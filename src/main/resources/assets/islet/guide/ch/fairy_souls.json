@@ -1,0 +1,67 @@
+{
+  "id": "fairy_souls",
+  "part": "systems",
+  "title": "Fairy Souls",
+  "summary": "Hidden glowing souls spread over every island: where to find them, what Tia pays, and how to hunt them without losing your mind.",
+  "icon": "TIA_THE_FAIRY_NPC",
+  "pages": [
+    {
+      "id": "fairy_souls_overview",
+      "title": "What Fairy Souls are",
+      "summary": "A permanent collectible with a small but certain payout.",
+      "blocks": [
+        {"t": "p", "text": "Fairy Souls are small glowing fairies hidden around SkyBlock. Clicking one collects it for you, forever. Collecting is free and the souls never respawn, so every soul you find is a permanent gain for that profile."},
+        {"t": "p", "text": "The community wiki lists 295 souls in total, and the game data lists coordinates for most of them across 16 areas. Souls give **SkyBlock XP** when you exchange them, and extra backpack slots at fixed counts. The old permanent stat bonuses were removed in an earlier update, so the souls are now mainly about XP and storage."},
+        {"t": "npcs", "rows": [
+          {"id": "TIA_THE_FAIRY_NPC", "mark": "required", "why": "Tia is the only NPC who swaps souls for rewards. Without her the souls you collect would give you nothing.", "wants": "Collected souls, taken in groups of 5.", "reward": "SkyBlock XP for each exchange, plus new backpack slots at set totals."}
+        ]},
+        {"t": "p", "text": "Every 5 souls you hold can be exchanged for 10 SkyBlock XP according to the community wiki. Backpack slots unlock when your exchanged total reaches 5, 10, 20, 30, 40, 50, 65, 80, 95, 110, 125, 140, 155, 170, 185, 200 and 220, so the first 50 are the most valuable."},
+        {"t": "hint", "kind": "info", "text": "The rewards of Fairy Souls have changed in the past. If your exchange menu shows something different, trust the menu."},
+        {"t": "h", "text": "Pages in this chapter"},
+        {"t": "list", "items": [
+          "[[#fairy_souls_where]] shows how many souls each island has.",
+          "[[#fairy_souls_hunting]] gives tips for finding them quickly.",
+          "[[#levels_skyblock]] covers the other XP sources it fits in with."
+        ]}
+      ]
+    },
+    {
+      "id": "fairy_souls_where",
+      "title": "Where they are",
+      "summary": "Soul counts per island.",
+      "blocks": [
+        {"t": "p", "text": "The numbers below are the souls with listed coordinates in the game data. The total is a little lower than 295, because some souls are tied to special content (fishing in a Fairy Grotto, the Garden, the Rift and Glacite Mineshafts) and have no fixed place."},
+        {"t": "gen", "what": "fairysouls"},
+        {"t": "list", "items": [
+          "The **Hub** has by far the most, with 81 listed souls, and it is a good first target because the island is safe.",
+          "**Deep Caverns** (22) and **Dwarven Mines** (15) have many souls in hard to reach spots. Do them when you have a grappling hook or a teleport weapon.",
+          "**Crimson Isle** has 29 listed souls, see [[#crimson]].",
+          "The Galatea islands have 13 on Moonglade Marsh and 12 on Torrhus Canyon, plus 6 on Lotus Atoll, see [[#foraging]].",
+          "**Jerry's Workshop** has 5, see [[#events_workshop]]."
+        ]},
+        {"t": "p", "text": "The Fairy Grotto, a fishing spot, can give 2 more souls with a very low chance per cast, and the 2nd, 9th and 24th treasure catches of a trip are guaranteed to give a soul according to the wiki. Check [[#fishing]] for the details."}
+      ]
+    },
+    {
+      "id": "fairy_souls_hunting",
+      "title": "Hunting tips",
+      "summary": "A tidy way to collect all of them.",
+      "blocks": [
+        {"t": "steps", "items": [
+          "Start in the Hub. It has the most souls and the least danger.",
+          "Take the island one region at a time, and finish an area before you go on to the next. A list of coordinates in the game data or a mod waypoint saves hours.",
+          "Exchange with Tia as you go, in groups of 5, so you notice when you cross a backpack slot threshold.",
+          "Save the hard islands (Deep Caverns, the Dwarven Mines, the End, the Crimson Isle) for when you have the right travel tools."
+        ]},
+        {"t": "list", "items": [
+          "Bring an [[ASPECT_OF_THE_END]] and some ender pearls, since some souls sit on top of cliffs.",
+          "A grappling hook is the cheap alternative early on.",
+          "Use the Fast Travel menu to jump between islands, see [[#levels_menu]].",
+          "A mod with waypoints, such as Skyblocker, shows the souls you have not collected yet."
+        ]},
+        {"t": "hint", "kind": "tip", "text": "Do not go hunting for the last few souls at once. Collect the souls that are in the area where you are playing anyway, and you will have them all after a few months without ever feeling like a chore."},
+        {"t": "p", "text": "Next, read [[#museum_overview]] and [[#bestiary_overview]] for the other one off sources of SkyBlock XP, and [[#abiphone_overview]] for the contact XP."}
+      ]
+    }
+  ]
+}

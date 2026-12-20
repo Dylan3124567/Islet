@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "islet:item/scotts_contact_baked_in_bread"
+ }
+}

@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Islet texture editor</title>
+<style>
+:root {
+  color-scheme: dark;
+  --bg: #282828; --panel: #343434; --light: #585858; --dark: #191919;
+  --text: #f2f2f2; --dim: #b0b0b0; --gold: #ffd452; --slot: #8b8b8b;
+  font: 14px/1.45 "Segoe UI", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; height: 100vh; display: grid; grid-template: auto minmax(0, 1fr) / 324px minmax(0, 1fr) 310px; background: var(--bg); color: var(--text); }
+h1, h2, h3, p { margin: 0; }
+button, input, select { font: inherit; color: inherit; }
+button, select, input[type=search] {
+  background: var(--panel); border: 2px solid; border-color: var(--light) var(--dark) var(--dark) var(--light); padding: 4px 10px;
+}
+button { cursor: pointer; white-space: nowrap; }
+button:hover:not(:disabled) { background: #444; }
+button:disabled { opacity: .45; cursor: default; }
+button[aria-pressed=true] { background: #1f1f1f; border-color: var(--dark) var(--light) var(--light) var(--dark); color: var(--gold); }
+input[type=search], select { background: #1f1f1f; border-color: var(--dark) var(--light) var(--light) var(--dark); width: 100%; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 1px; }
+img, canvas { image-rendering: pixelated; display: block; }
+.row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.small { color: var(--dim); font-size: 12px; }
+
+header { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; padding: 8px 14px; background: var(--panel); border-bottom: 2px solid var(--dark); }
+header h1 { font-size: 16px; font-weight: 600; }
+#counts { color: var(--dim); font-variant-numeric: tabular-nums; flex: 1; }
+#message { color: var(--gold); }
+
+nav { display: flex; flex-direction: column; border-right: 2px solid var(--dark); min-height: 0; }
+#filters { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 10px; border-bottom: 2px solid var(--dark); }
+#filters input { grid-column: 1 / -1; }
+#list { overflow-y: auto; flex: 1; padding: 0 10px 30px; }
+#list h2 { font-size: 14px; font-weight: 600; margin: 12px 0 6px; }
+.tiles { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 3px; }
+.group { margin-bottom: 8px; content-visibility: auto; contain-intrinsic-size: auto 290px auto 150px; }
+.group h3 { font-size: 12px; font-weight: 400; color: var(--dim); margin-bottom: 2px; }
+.tile { position: relative; display: block; padding: 0; border: 0; background: none; }
+.tile:hover:not(:disabled) { background: none; }
+.tile:hover .slot { border-color: var(--gold); }
+.tile[aria-current] .slot { border-color: var(--gold); box-shadow: inset 0 0 0 1px var(--gold); }
+.slot { background: var(--back, var(--slot)); border: 2px solid; border-color: #373737 #fff #fff #373737; padding: 1px; display: flex; align-items: center; justify-content: center; min-width: 54px; min-height: 54px; }
+.slot img { width: 48px; height: 48px; object-fit: contain; }
+.drawn { position: absolute; top: 0; right: 0; width: 14px; height: 14px; background: var(--gold); border: 2px solid #111; }
+.checks { --back: repeating-conic-gradient(#777 0 25%, #a5a5a5 0 50%) 0 0 / 16px 16px; }
+.white { --back: #e4e4e4; }
+.black { --back: #141414; }
+
+main { display: flex; flex-direction: column; gap: 8px; padding: 10px 14px; min-width: 0; }
+#name { font-size: 18px; font-weight: 600; line-height: 1.25; }
+#path { color: var(--dim); font: 12px Consolas, monospace; overflow-wrap: anywhere; }
+#spot { font-variant-numeric: tabular-nums; }
+kbd { font: 11px Consolas, monospace; color: var(--dim); margin-left: 3px; }
+#stage { flex: 1; min-height: 280px; overflow: auto; background: #202020; border: 2px solid; border-color: var(--dark) var(--light) var(--light) var(--dark); display: flex; }
+#stage canvas { margin: auto; flex: none; background: var(--back, var(--slot)); touch-action: none; cursor: crosshair; }
+#stage.picks canvas { cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Cpath d='M2 22l1-5L13 7l4 4L7 21z' fill='%23fff' stroke='%23000' stroke-width='1.5'/%3E%3Cpath d='M12 4l8 8 1-2-2-2 3-3-3-3-3 3-2-2z' fill='%23ffd452' stroke='%23000' stroke-width='1.5'/%3E%3C/svg%3E") 2 22, copy; }
+#where { color: var(--dim); font-variant-numeric: tabular-nums; min-height: 20px; }
+
+aside { overflow-y: auto; padding: 10px 14px 24px; display: flex; flex-direction: column; gap: 16px; border-left: 2px solid var(--dark); }
+aside h3 { font-size: 13px; font-weight: 600; margin-bottom: 5px; }
+#color { width: 64px; height: 44px; padding: 2px; border: 2px solid var(--light); background: none; cursor: pointer; }
+#alpha { width: 150px; display: block; }
+#colors { display: flex; flex-wrap: wrap; gap: 3px; margin-top: 10px; padding: 2px; max-height: 260px; overflow-y: auto; }
+#colors button { width: 25px; height: 25px; padding: 0; border: 1px solid #000; }
+#colors button[aria-pressed=true] { outline: 2px solid var(--gold); }
+#sizes { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 8px; }
+#sizes .slot { min-width: 0; min-height: 0; }
+
+@media (max-width: 1000px) {
+  body { display: block; height: auto; }
+  nav { height: 40vh; }
+  #stage { flex: none; height: 60vh; }
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>Islet texture editor</h1>
+  <div id="counts"></div>
+  <div id="message" role="status"></div>
+  <button id="open" title="Loads the edits from a file you saved before">Open a saved file</button>
+  <button id="save" title="A zip with all your edits. It also works as a resource pack">Save to a file</button>
+  <input type="file" id="openFile" accept=".zip" hidden>
+</header>
+<nav>
+  <div id="filters">
+    <input type="search" id="search" placeholder="Search" aria-label="Search">
+    <select id="kind" aria-label="Kind"></select>
+    <select id="show" aria-label="Show">
+      <option value="">Everything</option>
+      <option value="drawn">Edited</option>
+      <option value="low">You rated 5 or less</option>
+    </select>
+  </div>
+  <div id="list"></div>
+</nav>
+<main>
+  <div class="row">
+    <div style="flex:1;min-width:200px"><h2 id="name"></h2><div id="path"></div></div>
+    <button id="prev" title="Left arrow">&lt; Previous</button><span id="spot" class="small"></span><button id="next" title="Right arrow">Next &gt;</button>
+  </div>
+  <div class="row" id="pens"></div>
+  <div id="stage"><canvas id="big"></canvas></div>
+  <div id="where"></div>
+</main>
+<aside>
+  <div><h3>Color</h3>
+    <div class="row"><input type="color" id="color" value="#ffffff" aria-label="Color">
+      <label class="small">Opacity <input type="range" id="alpha" min="1" max="255" value="255"></label></div>
+    <div id="colors"></div></div>
+  <div><h3>In the game</h3><div id="sizes"></div></div>
+  <div id="rest"></div>
+  <div id="uses" class="small"></div>
+  <div><h3>This picture</h3>
+    <div class="row">
+      <button id="compare">Hold for the original</button>
+      <button id="reset">Back to the original</button>
+      <button id="replace">Use a PNG</button>
+      <button id="download">Download PNG</button>
+      <input type="file" id="png" accept="image/png" hidden>
+    </div></div>
+  <div><h3><label for="back">Background</label></h3>
+    <select id="back">
+      <option value="">Inventory slot</option>
+      <option value="checks">Checkers</option>
+      <option value="white">White</option>
+      <option value="black">Black</option>
+    </select></div>
+</aside>
+<script>
+/*DATA*/
+</script>
+<script>
+const $ = id => document.getElementById(id);
+const all = DATA.textures;
+const byPath = new Map(all.map(t => [t.path, t]));
+const KEY = "islet textures/";
+const KEEPS = /^(file|https?):$/.test(location.protocol); //a preview inside another app forgets everything
+const TIERS = {uncommon: "#5f5", rare: "#8a8aff", epic: "#d06be0", legendary: "#fa0", mythic: "#f7f", divine: "#5ff", special: "#f66", very_special: "#f66", supreme: "#f66", ultimate: "#f66"};
+const mine = new Map(); //what was drawn or rated, by path
+const pictures = new Map();
+let shown = [], safe = true;
+
+const esc = text => text.replace(/[&<>"]/g, c => "&#" + c.charCodeAt(0) + ";");
+const of = t => mine.get(t.path) || {};
+const url = t => of(t).png || "data:image/png;base64," + t.png;
+
+function say(text) {
+  $("message").textContent = text;
+}
+
+//every change is kept in the browser right away
+function put(t, change) {
+  const now = {...of(t), ...change};
+  for (const key in now) if (!now[key]) delete now[key];
+  const empty = !Object.keys(now).length;
+  empty ? mine.delete(t.path) : mine.set(t.path, now);
+  try {
+    empty ? localStorage.removeItem(KEY + t.path) : localStorage.setItem(KEY + t.path, JSON.stringify(now));
+  } catch (e) {
+    safe = false;
+    say("Your browser can't keep this. Press Save to a file before you close the page.");
+  }
+}
+
+function load() {
+  try {
+    for (let i = 0; i < localStorage.length; i++) {
+      const key = localStorage.key(i), t = key.startsWith(KEY) && byPath.get(key.slice(KEY.length));
+      if (!t) continue;
+      const now = JSON.parse(localStorage.getItem(key));
+      if (now.png && crc(bytesOf(now.png)) == t.took) delete now.png; //the mod has this one already
+      mine.set(t.path, now);
+    }
+  } catch (e) {
+    safe = false;
+    say("Your browser doesn't keep changes here. Press Save to a file before you close the page.");
+  }
+}
+
+function canvas(w, h) {
+  const c = document.createElement("canvas");
+  c.width = w;
+  c.height = h;
+  return c;
+}
+
+const pen = c => c.getContext("2d", {willReadFrequently: true});
+
+async function decode(src) {
+  const img = new Image();
+  img.src = src;
+  await img.decode();
+  const c = canvas(img.width, img.height);
+  pen(c).drawImage(img, 0, 0);
+  return c;
+}
+
+function picture(t) {
+  if (!pictures.has(t.path)) pictures.set(t.path, decode(url(t)));
+  return pictures.get(t.path);
+}
+
+//the first frame when its animated
+const frameOf = t => t.meta && JSON.parse(t.meta).animation;
+
+// ---- armor on a body
+
+//u v is where the box starts on the picture, then its width, height and depth
+function box(name, u, v, w, h, d) {
+  return [
+    {name: name + ", top", x: u + d, y: v, w, h: d}, {name: name + ", bottom", x: u + d + w, y: v, w, h: d},
+    {name: name + ", right side", x: u, y: v + d, w: d, h}, {name: name + ", front", x: u + d, y: v + d, w, h},
+    {name: name + ", left side", x: u + d + w, y: v + d, w: d, h}, {name: name + ", back", x: u + 2 * d + w, y: v + d, w, h}];
+}
+const FACES = [...box("Head", 0, 0, 8, 8, 8), ...box("Head, outer layer", 32, 0, 8, 8, 8), ...box("Leg", 0, 16, 4, 12, 4), ...box("Body", 16, 16, 8, 12, 4), ...box("Arm", 40, 16, 4, 12, 4)];
+const face = (x, y) => FACES.find(f => x >= f.x && x < f.x + f.w && y >= f.y && y < f.y + f.h);
+//source x y, size, where it goes, and if its the mirrored one
+const VIEWS = [
+  [[8, 8, 8, 8, 4, 0], [40, 8, 8, 8, 4, 0], [20, 20, 8, 12, 4, 8], [44, 20, 4, 12, 0, 8], [44, 20, 4, 12, 12, 8, 1], [4, 20, 4, 12, 4, 20], [4, 20, 4, 12, 8, 20, 1]],
+  [[0, 8, 8, 8, 4, 0], [32, 8, 8, 8, 4, 0], [16, 20, 4, 12, 6, 8], [0, 20, 4, 12, 6, 20], [40, 20, 4, 12, 6, 8]],
+  [[24, 8, 8, 8, 4, 0], [56, 8, 8, 8, 4, 0], [32, 20, 8, 12, 4, 8], [52, 20, 4, 12, 12, 8], [52, 20, 4, 12, 0, 8, 1], [12, 20, 4, 12, 8, 20], [12, 20, 4, 12, 4, 20, 1]]];
+
+function body(layers, views) {
+  const c = canvas(views.length * 18 - 2, 32), g = pen(c);
+  views.forEach((view, i) => {
+    const left = i * 18;
+    for (const [, , w, h, x, y] of VIEWS[view]) {
+      g.fillStyle = y == 0 ? "#b9a08c" : y == 8 ? "#a8917e" : "#97816f";
+      g.fillRect(left + x, y, w, h);
+    }
+    if (view == 0) {
+      g.fillStyle = "#4c4038";
+      g.fillRect(left + 5, 4, 2, 1);
+      g.fillRect(left + 9, 4, 2, 1);
+    }
+    for (const layer of layers) {
+      const size = layer.width / 64;
+      for (const [u, v, w, h, x, y, flip] of VIEWS[view]) {
+        g.save();
+        g.translate(left + x + (flip ? w : 0), y);
+        if (flip) g.scale(-1, 1);
+        g.imageSmoothingEnabled = false;
+        g.drawImage(layer, u * size, v * size, w * size, h * size, 0, 0, w, h);
+        g.restore();
+      }
+    }
+  });
+  return c;
+}
+
+const group = t => t.set ? all.filter(o => o.kind == t.kind && o.set == t.set) : [t];
+//leggings first, the rest goes over them
+const layersOf = t => group(t).filter(o => o.worn).sort((a, b) => b.worn.length - a.worn.length);
+
+// ---- the list
+
+function tile(t) {
+  const pic = t.worn || frameOf(t) ? "" : "<img src='" + url(t) + "' alt=''>";
+  return "<button class='tile' data-path='" + t.path + "' title=\"" + esc(t.name) + "\"" + (t == one ? " aria-current='true'" : "") + "><span class='slot'>" + pic + "</span>"
+    + (of(t).png ? "<span class='drawn' title='Edited'></span>" : "") + "</button>";
+}
+
+async function fill(button) {
+  const t = byPath.get(button.dataset.path), slot = button.querySelector(".slot");
+  if (slot.firstChild) return;
+  let c = await picture(t);
+  if (t.worn) c = body([c], [0, 2]);
+  else {
+    const frame = canvas(c.width, c.width * frameOf(t).height / frameOf(t).width);
+    pen(frame).drawImage(c, 0, 0);
+    c = frame;
+  }
+  const size = Math.min(72 / c.width, 64 / c.height) >= 2 ? 2 : 1;
+  c.style.width = c.width * size + "px";
+  slot.replaceChildren(c);
+}
+const seen = new IntersectionObserver(found => {
+  for (const {target, isIntersecting} of found) {
+    if (!isIntersecting) continue;
+    seen.unobserve(target);
+    fill(target);
+  }
+}, {rootMargin: "400px"});
+
+function wake(root) {
+  for (const button of root.querySelectorAll(".tile")) if (!button.querySelector(".slot").firstChild) seen.observe(button);
+}
+
+function wanted(t) {
+  const now = of(t), show = $("show").value, kind = $("kind").value;
+  if (kind && t.kind != kind || show == "drawn" && !now.png || show == "low" && !(now.rating <= 5)) return false;
+  const words = $("search").value.toLowerCase().split(" ").filter(Boolean);
+  const text = (t.name + " " + t.path + " " + (t.uses || []).join(" ")).toLowerCase();
+  return words.every(word => text.includes(word));
+}
+
+function list() {
+  shown = all.filter(wanted);
+  let html = shown.length ? "" : "<h2>Nothing here</h2><p class='small'>Pick another kind or change what is shown.</p>";
+  for (const name of new Set(shown.map(t => t.kind))) {
+    const some = shown.filter(t => t.kind == name);
+    html += "<h2>" + name + "</h2>";
+    if (some[0].set) {
+      const sets = Map.groupBy(some, t => t.set);
+      html += [...sets].map(([key, pieces]) => "<div class='group'><h3>" + esc(DATA.sets[key]) + "</h3><div class='tiles'>" + pieces.map(tile).join("") + "</div></div>").join("");
+    } else {
+      html += "<div class='tiles'>" + some.map(tile).join("") + "</div>";
+    }
+  }
+  $("list").innerHTML = html;
+  $("list").scrollTop = 0;
+  wake($("list"));
+  place();
+}
+
+function counts() {
+  $("counts").textContent = all.filter(t => of(t).png).length + " of " + all.length.toLocaleString("en") + " edited";
+}
+
+//redraws the tiles of one picture and nothing else
+function retile(t) {
+  for (const old of document.querySelectorAll(".tile[data-path='" + t.path + "']")) {
+    const holder = document.createElement("div");
+    holder.innerHTML = tile(t);
+    old.replaceWith(holder.firstChild);
+  }
+  wake(document);
+}
+
+// ---- one picture
+
+const HINT = "Hold Ctrl and click to pick a color. The left and right arrows go to the next texture.";
+const PENS = {Pencil: "B", Eraser: "E", Fill: "F", "Pick color": "Ctrl", Lighten: "L", Darken: "D"};
+//coming is the one thats still loading, so nothing gets drawn on the wrong picture
+let one, coming, pic, first, zoom, tool = "Pencil", past = [], future = [], hover = null, stroke = null, peek = false, mirror = false, picks = false;
+
+async function open(t) {
+  if (!t) return;
+  lift();
+  coming = t;
+  const [c, f] = await Promise.all([picture(t), decode("data:image/png;base64," + t.png)]);
+  if (coming != t) return;
+  one = t;
+  pic = c;
+  first = f;
+  past = [];
+  future = [];
+  hover = null;
+  peek = false;
+  if (KEEPS) location.replace("#" + t.path); //a refresh comes back to this one
+  $("name").textContent = t.name;
+  $("name").style.color = TIERS[t.tier] || "";
+  $("path").textContent = [t.path, ...t.also || []].map(p => p + ".png").join("  and  ") + "  (" + pic.width + " x " + pic.height + ")";
+  $("where").textContent = HINT;
+  $("uses").textContent = t.uses ? "Used by " + t.uses.length + " items: " + t.uses.join(", ") + ". An edit changes all of them." : "";
+  const others = group(t);
+  $("rest").innerHTML = others.length < 2 ? "" : "<h3>" + esc(DATA.sets[t.set]) + "</h3><div class='tiles'>" + others.map(tile).join("") + "</div>";
+  wake($("rest"));
+  for (const old of $("list").querySelectorAll("[aria-current]")) old.removeAttribute("aria-current");
+  const now = $("list").querySelector("[data-path='" + t.path + "']");
+  if (now) now.setAttribute("aria-current", "true"), now.scrollIntoView({block: "nearest"});
+  place();
+  fit();
+  refresh();
+}
+
+function place() {
+  const at = shown.indexOf(one);
+  $("spot").textContent = at < 0 ? "" : (at + 1) + " of " + shown.length;
+  $("prev").disabled = at <= 0;
+  $("next").disabled = at >= shown.length - 1;
+}
+
+function go(way) {
+  open(shown[shown.indexOf(coming) + way]);
+}
+
+function fit() {
+  const room = $("stage").getBoundingClientRect();
+  const tall = frameOf(one) ? pic.width * frameOf(one).height / frameOf(one).width * 2 : pic.height;
+  zoom = Math.max(2, Math.min(60, Math.floor(Math.min((room.width - 24) / pic.width, (room.height - 24) / tall))));
+}
+
+function refresh() {
+  $("reset").disabled = $("compare").disabled = !of(one).png;
+  buttons();
+  palette();
+  paint();
+  sizes();
+}
+
+function buttons() {
+  for (const button of $("pens").querySelectorAll("[data-pen]")) button.setAttribute("aria-pressed", button.dataset.pen == (picks ? "Pick color" : tool));
+  $("mirror").setAttribute("aria-pressed", mirror);
+  $("undo").disabled = !past.length;
+  $("redo").disabled = !future.length;
+  $("stage").classList.toggle("picks", picks || tool == "Pick color");
+}
+
+function palette() {
+  const {data} = pen(pic).getImageData(0, 0, pic.width, pic.height), found = new Map();
+  for (let i = 0; i < data.length; i += 4) {
+    if (data[i + 3]) found.set([data[i], data[i + 1], data[i + 2], data[i + 3]].join(), data[i] * .3 + data[i + 1] * .6 + data[i + 2] * .1);
+  }
+  const now = color().join();
+  $("colors").innerHTML = [...found].sort((a, b) => a[1] - b[1]).map(([c]) => "<button data-color='" + c + "' aria-label='Color " + c + "' aria-pressed='" + (c == now) + "' style='background:rgba(" + c.replace(/,(\d+)$/, (_, a) => "," + a / 255) + ")'></button>").join("");
+}
+
+function color() {
+  const hex = $("color").value;
+  return [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16)).concat(+$("alpha").value);
+}
+
+function setColor([r, g, b, a]) {
+  $("color").value = "#" + [r, g, b].map(v => v.toString(16).padStart(2, "0")).join("");
+  $("alpha").value = a;
+  if (tool != "Fill") tool = "Pencil";
+  buttons();
+  palette();
+}
+
+function paint() {
+  const c = $("big"), g = c.getContext("2d");
+  c.width = pic.width * zoom;
+  c.height = pic.height * zoom;
+  g.imageSmoothingEnabled = false;
+  g.drawImage(peek ? first : pic, 0, 0, c.width, c.height);
+  g.lineWidth = 1;
+  if (zoom >= 8) {
+    g.strokeStyle = "rgba(0,0,0,.2)";
+    g.beginPath();
+    for (let x = 1; x < pic.width; x++) g.moveTo(x * zoom + .5, 0), g.lineTo(x * zoom + .5, c.height);
+    for (let y = 1; y < pic.height; y++) g.moveTo(0, y * zoom + .5), g.lineTo(c.width, y * zoom + .5);
+    g.stroke();
+  }
+  if (!hover) return;
+  const part = faceAt(hover);
+  if (part) {
+    const size = pic.width / 64 * zoom;
+    g.strokeStyle = "#ffd452";
+    g.strokeRect(part.x * size + .5, part.y * size + .5, part.w * size - 1, part.h * size - 1);
+  }
+  g.strokeStyle = "#fff";
+  g.strokeRect(hover.x * zoom + .5, hover.y * zoom + .5, zoom - 1, zoom - 1);
+}
+
+const faceAt = ({x, y}) => one.worn && face(Math.floor(x * 64 / pic.width), Math.floor(y * 64 / pic.width));
+
+//how it looks at the sizes of the game, and on a body when its armor
+async function sizes() {
+  const t = one, layers = layersOf(t), out = [];
+  const slot = (c, width) => {
+    const holder = document.createElement("span");
+    holder.className = "slot";
+    c.style.width = width + "px";
+    holder.append(c);
+    out.push(holder);
+  };
+  const copy = c => {
+    const d = canvas(c.width, c.height);
+    pen(d).drawImage(c, 0, 0);
+    return d;
+  };
+  const move = frameOf(t);
+  if (move) {
+    const c = canvas(pic.width, pic.width * move.height / move.width);
+    c.dataset.frames = pic.height / c.height;
+    slot(c, 192);
+    roll(c, 0);
+  } else if (!t.worn) {
+    for (const size of [16, 32, 48]) slot(copy(pic), Math.round(size * pic.width / Math.max(pic.width, pic.height)));
+  }
+  if (layers.length) slot(body(await Promise.all(layers.map(picture)), [0, 1, 2]), 260);
+  if (one == t) $("sizes").replaceChildren(...out);
+}
+
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+function roll(c, frame) {
+  if (one && frameOf(one)) {
+    const g = pen(c);
+    g.clearRect(0, 0, c.width, c.height);
+    g.drawImage(pic, 0, -(frame % c.dataset.frames) * c.height);
+    if (!still) setTimeout(() => (c.isConnected || !frame) && roll(c, frame + 1), 50);
+  }
+}
+
+// ---- drawing
+
+function keep() {
+  const size = [0, 0, pic.width, pic.height], old = pen(first).getImageData(...size).data;
+  const same = pen(pic).getImageData(...size).data.every((v, i) => v == old[i]);
+  put(one, {png: same ? "" : pic.toDataURL("image/png")});
+  pictures.set(one.path, Promise.resolve(pic));
+  retile(one);
+  counts();
+  refresh();
+}
+
+function remember() {
+  past.push(pen(pic).getImageData(0, 0, pic.width, pic.height));
+  if (past.length > 100) past.shift();
+  future = [];
+}
+
+function step(from, to) {
+  if (!from.length || stroke) return;
+  to.push(pen(pic).getImageData(0, 0, pic.width, pic.height));
+  pen(pic).putImageData(from.pop(), 0, 0);
+  keep();
+}
+
+//mirrors inside the part of the body youre on, or over the whole picture
+function spots(x, y) {
+  if (!mirror) return [[x, y]];
+  const part = faceAt({x, y}), size = pic.width / 64;
+  const left = part ? part.x * size : 0, width = part ? part.w * size : pic.width;
+  return [[x, y], [2 * left + width - 1 - x, y]];
+}
+
+function dab(x, y) {
+  const g = pen(pic);
+  for (const [px, py] of spots(x, y)) {
+    const key = px + "," + py;
+    if (stroke.done.has(key) || px < 0 || py < 0 || px >= pic.width || py >= pic.height) continue;
+    stroke.done.add(key); //so going over it twice doesnt shade it twice
+    const dot = g.getImageData(px, py, 1, 1), d = dot.data;
+    if (tool == "Pencil") d.set(color());
+    if (tool == "Eraser") d.fill(0);
+    if (tool == "Lighten") {
+      //scales all three the same so the color stays, white only gets in once its as bright as it goes
+      const top = Math.max(d[0], d[1], d[2]), up = top + Math.max(12, top * .14), white = Math.max(0, up - 255) / 510;
+      for (let i = 0; i < 3; i++) {
+        const v = top ? d[i] * Math.min(up, 255) / top : up;
+        d[i] = v + (255 - v) * white;
+      }
+    }
+    if (tool == "Darken") for (let i = 0; i < 3; i++) d[i] *= .88;
+    g.putImageData(dot, px, py);
+  }
+}
+
+function line(a, b) {
+  const steps = Math.max(Math.abs(a.x - b.x), Math.abs(a.y - b.y), 1);
+  for (let i = 0; i <= steps; i++) dab(Math.round(a.x + (b.x - a.x) * i / steps), Math.round(a.y + (b.y - a.y) * i / steps));
+}
+
+function flood(x, y) {
+  const g = pen(pic), image = g.getImageData(0, 0, pic.width, pic.height), d = image.data, to = color();
+  const read = i => d.slice(i, i + 4).join();
+  for (const [sx, sy] of spots(x, y)) {
+    const from = read((sy * pic.width + sx) * 4), todo = [[sx, sy]];
+    if (from == to.join()) continue;
+    while (todo.length) {
+      const [px, py] = todo.pop(), i = (py * pic.width + px) * 4;
+      if (px < 0 || py < 0 || px >= pic.width || py >= pic.height || read(i) != from) continue;
+      d.set(to, i);
+      todo.push([px + 1, py], [px - 1, py], [px, py + 1], [px, py - 1]);
+    }
+  }
+  g.putImageData(image, 0, 0);
+}
+
+function pick({x, y}) {
+  const d = pen(pic).getImageData(x, y, 1, 1).data;
+  if (d[3]) setColor(d);
+}
+
+function setPicks(on) {
+  if (on == picks) return;
+  picks = on;
+  buttons();
+}
+
+function pointer(event) {
+  const r = $("big").getBoundingClientRect();
+  const x = Math.floor((event.clientX - r.left) / zoom), y = Math.floor((event.clientY - r.top) / zoom);
+  return x >= 0 && y >= 0 && x < pic.width && y < pic.height ? {x, y} : null;
+}
+
+const picking = event => event.ctrlKey || event.altKey || event.buttons == 2 || tool == "Pick color";
+
+$("big").onpointerdown = event => {
+  const p = pointer(event);
+  if (!p) return;
+  event.preventDefault();
+  document.activeElement.blur(); //or the keys still go to the search box
+  if (picking(event)) return pick(p);
+  if (event.button) return;
+  remember();
+  if (tool == "Fill") {
+    flood(p.x, p.y);
+    return keep();
+  }
+  $("big").setPointerCapture(event.pointerId);
+  stroke = {last: p, done: new Set()};
+  dab(p.x, p.y);
+  paint();
+};
+$("big").onpointermove = event => {
+  hover = pointer(event);
+  setPicks(event.ctrlKey);
+  if (stroke && hover) {
+    line(stroke.last, hover);
+    stroke.last = hover;
+  }
+  if (hover) {
+    if (!stroke && event.buttons && picking(event)) pick(hover);
+    const d = pen(pic).getImageData(hover.x, hover.y, 1, 1).data, part = faceAt(hover);
+    $("where").textContent = (part ? part.name + ".  " : "") + hover.x + ", " + hover.y + "  " + (d[3] ? "#" + [...d.slice(0, 3)].map(v => v.toString(16).padStart(2, "0")).join("") + (d[3] < 255 ? ", " + Math.round(d[3] / 2.55) + "% solid" : "") : "empty");
+  }
+  paint();
+};
+function lift() {
+  if (!stroke) return;
+  stroke = null;
+  keep();
+}
+$("big").onpointerup = $("big").onpointercancel = lift;
+$("big").onpointerleave = () => {
+  hover = null;
+  $("where").textContent = HINT;
+  paint();
+};
+$("big").oncontextmenu = event => event.preventDefault();
+
+function swap(c) {
+  pen(pic).clearRect(0, 0, pic.width, pic.height);
+  pen(pic).drawImage(c, 0, 0);
+}
+
+async function useFile(file) {
+  let c;
+  try {
+    const src = await new Promise((done, fail) => {
+      const reader = new FileReader();
+      reader.onload = () => done(reader.result);
+      reader.onerror = fail;
+      reader.readAsDataURL(file);
+    });
+    c = await decode(src);
+  } catch (e) {
+    return say("That file isn't a picture.");
+  }
+  if (c.width != pic.width || c.height != pic.height) return say("That picture is " + c.width + " x " + c.height + ", this one has to be " + pic.width + " x " + pic.height + ".");
+  remember();
+  swap(c);
+  keep();
+  say("");
+}
+
+function give(blob, name) {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = name;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 10000);
+}
+
+// ---- the saved file, a zip that is a resource pack too
+
+const CRC = Uint32Array.from({length: 256}, (_, n) => {
+  for (let i = 0; i < 8; i++) n = n & 1 ? n >>> 1 ^ 0xEDB88320 : n >>> 1;
+  return n;
+});
+const crc = bytes => ~bytes.reduce((c, b) => c >>> 8 ^ CRC[(c ^ b) & 255], -1) >>> 0;
+const bytesOf = dataUrl => Uint8Array.from(atob(dataUrl.split(",")[1]), c => c.charCodeAt(0));
+
+function zip(files) {
+  const parts = [], index = [];
+  let offset = 0;
+  for (const [name, content] of files) {
+    const data = typeof content == "string" ? new TextEncoder().encode(content) : content, label = new TextEncoder().encode(name);
+    const head = new DataView(new ArrayBuffer(26));
+    head.setUint16(0, 20, true);
+    head.setUint16(2, 0x800, true); //names are utf8
+    head.setUint16(8, 0x21, true); //1 january 1980, the zip needs some date
+    head.setUint32(10, crc(data), true);
+    head.setUint32(14, data.length, true);
+    head.setUint32(18, data.length, true);
+    head.setUint16(22, label.length, true);
+    const entry = new DataView(new ArrayBuffer(16));
+    entry.setUint32(12, offset, true);
+    parts.push(Uint8Array.of(80, 75, 3, 4), head, label, data);
+    index.push(Uint8Array.of(80, 75, 1, 2, 20, 0), head, new Uint8Array(entry.buffer, 2), label);
+    offset += 30 + label.length + data.length;
+  }
+  const end = new DataView(new ArrayBuffer(22));
+  end.setUint32(0, 0x06054b50, true);
+  end.setUint16(8, files.length, true);
+  end.setUint16(10, files.length, true);
+  end.setUint32(12, index.reduce((sum, part) => sum + part.byteLength, 0), true);
+  end.setUint32(16, offset, true);
+  return new Blob([...parts, ...index, end], {type: "application/zip"});
+}
+
+async function unzip(buffer) {
+  const view = new DataView(buffer), out = new Map();
+  let end = buffer.byteLength - 22;
+  while (view.getUint32(end, true) != 0x06054b50) end--;
+  let p = view.getUint32(end + 16, true);
+  for (let n = view.getUint16(end + 10, true); n > 0; n--) {
+    const packed = view.getUint16(p + 10, true), size = view.getUint32(p + 20, true), label = view.getUint16(p + 28, true), start = view.getUint32(p + 42, true);
+    const name = new TextDecoder().decode(new Uint8Array(buffer, p + 46, label));
+    const data = new Uint8Array(buffer, start + 30 + view.getUint16(start + 26, true) + view.getUint16(start + 28, true), size);
+    out.set(name, packed ? new Uint8Array(await new Response(new Blob([data]).stream().pipeThrough(new DecompressionStream("deflate-raw"))).arrayBuffer()) : data);
+    p += 46 + label + view.getUint16(p + 30, true) + view.getUint16(p + 32, true);
+  }
+  return out;
+}
+
+const FOLDER = "assets/islet/textures/";
+$("save").onclick = () => {
+  const notes = {}, files = [["pack.mcmeta", JSON.stringify({pack: {description: "My Islet textures", min_format: 97, max_format: 97}}, null, 2)]];
+  for (const t of all) {
+    const now = of(t);
+    if (!mine.has(t.path)) continue;
+    notes[t.path] = {name: t.name, rating: now.rating, edited: !!now.png};
+    if (!now.png) continue;
+    for (const path of [t.path, ...t.also || []]) {
+      files.push([FOLDER + path + ".png", bytesOf(now.png)]);
+      if (t.meta) files.push([FOLDER + path + ".png.mcmeta", t.meta]);
+    }
+  }
+  files.push(["ratings.json", JSON.stringify(notes, null, 1)]);
+  give(zip(files), "islet-textures.zip");
+  say("Saved islet-textures.zip to your downloads.");
+};
+$("open").onclick = () => $("openFile").click();
+$("openFile").onchange = async event => {
+  const file = event.target.files[0];
+  event.target.value = "";
+  if (!file) return;
+  let files, notes;
+  try {
+    files = await unzip(await file.arrayBuffer());
+    notes = JSON.parse(new TextDecoder().decode(files.get("ratings.json")));
+  } catch (e) {
+    return say("That isn't a file this page saved.");
+  }
+  let edits = 0;
+  for (const [path, {rating}] of Object.entries(notes)) {
+    const t = byPath.get(path), png = files.get(FOLDER + path + ".png");
+    if (!t) continue;
+    put(t, png ? {rating, png: "data:image/png;base64," + btoa(String.fromCharCode(...png))} : {rating});
+    pictures.delete(path);
+    edits += !!png;
+  }
+  if (safe) say("Loaded " + edits + " edits.");
+  counts();
+  list();
+  open(one);
+};
+
+// ---- buttons and keys
+
+$("kind").innerHTML = "<option value=''>All kinds</option>" + [...new Set(all.map(t => t.kind))].map(name => "<option>" + name + "</option>").join("");
+$("pens").innerHTML = Object.keys(PENS).map(name => "<button data-pen='" + name + "'>" + name + "<kbd>" + PENS[name] + "</kbd></button>").join("")
+  + "<button id='mirror'>Mirror<kbd>M</kbd></button><button id='undo' title='Ctrl+Z'>Undo</button><button id='redo' title='Ctrl+Y'>Redo</button><button id='closer'>Zoom in</button><button id='further'>Zoom out</button>";
+
+$("search").oninput = $("show").onchange = $("kind").onchange = list;
+$("back").onchange = () => {
+  document.body.className = $("back").value;
+};
+document.addEventListener("click", event => {
+  const button = event.target.closest(".tile");
+  if (button) open(byPath.get(button.dataset.path));
+});
+$("prev").onclick = () => go(-1);
+$("next").onclick = () => go(1);
+$("replace").onclick = () => $("png").click();
+$("png").onchange = event => {
+  if (event.target.files[0]) useFile(event.target.files[0]);
+  event.target.value = "";
+};
+$("stage").ondragover = event => event.preventDefault();
+$("stage").ondrop = event => {
+  event.preventDefault();
+  if (event.dataTransfer.files[0]) useFile(event.dataTransfer.files[0]);
+};
+$("download").onclick = () => pic.toBlob(blob => give(blob, one.path.split("/").pop() + ".png"));
+$("reset").onclick = () => {
+  remember();
+  swap(first);
+  keep();
+};
+$("compare").onpointerdown = () => {
+  peek = true;
+  paint();
+};
+$("compare").onpointerup = $("compare").onpointerleave = () => {
+  peek = false;
+  paint();
+};
+$("pens").onclick = event => {
+  const button = event.target.closest("button");
+  if (!button) return;
+  if (button.dataset.pen) tool = button.dataset.pen;
+  if (button.id == "mirror") mirror = !mirror;
+  if (button.id == "undo") return step(past, future);
+  if (button.id == "redo") return step(future, past);
+  if (button.id == "closer") zoom = Math.min(80, Math.ceil(zoom * 1.3));
+  if (button.id == "further") zoom = Math.max(2, Math.floor(zoom / 1.3));
+  buttons();
+  paint();
+};
+$("colors").onclick = event => event.target.dataset.color && setColor(event.target.dataset.color.split(",").map(Number));
+$("color").oninput = $("alpha").oninput = palette;
+
+document.addEventListener("keydown", event => {
+  const key = event.key.toLowerCase();
+  if (!one || event.target.matches("input[type=search], select") || event.target.type == "range" && key.startsWith("arrow")) return;
+  if (key == "control") return setPicks(true);
+  if (event.ctrlKey || event.metaKey) {
+    if (key == "z" || key == "y") {
+      event.preventDefault();
+      key == "y" || event.shiftKey ? step(future, past) : step(past, future);
+    }
+    return;
+  }
+  if (event.altKey) return;
+  if (key == "arrowleft") go(-1);
+  else if (key == "arrowright") go(1);
+  else if (key == "m") mirror = !mirror, buttons();
+  else {
+    const found = key == "i" ? "Pick color" : Object.keys(PENS).find(name => PENS[name].toLowerCase() == key);
+    if (found) tool = found, buttons();
+  }
+});
+document.addEventListener("keyup", event => {
+  if (event.key == "Control") setPicks(false);
+});
+addEventListener("resize", () => {
+  if (one) fit(), paint();
+});
+addEventListener("beforeunload", event => {
+  if (!safe && mine.size) event.preventDefault();
+});
+
+load();
+counts();
+list();
+if (!KEEPS) say("This is only a preview. Open textures.html in Chrome, or your edits are gone when you close it.");
+open(byPath.get(location.hash.slice(1)) || all[0]);
+</script>
+</body>
+</html>

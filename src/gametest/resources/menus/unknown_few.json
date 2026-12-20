@@ -1,0 +1,641 @@
+{
+ "title": "Warp Statue",
+ "size": 72,
+ "slots": [
+  {
+   "slot": 0,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 1,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 2,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 3,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 4,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 5,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 6,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 7,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 8,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 9,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 10,
+   "stack": {
+    "id": "minecraft:ender_pearl",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Surface",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Back to the island.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to travel!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 11,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 12,
+   "stack": {
+    "id": "minecraft:stone",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Cave",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Down into the mine.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to travel!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 13,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 14,
+   "stack": {
+    "id": "minecraft:lava_bucket",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Volcano",
+      "italic": false,
+      "color": "red"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Hot and dangerous.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to travel!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 15,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 16,
+   "stack": {
+    "id": "minecraft:water_bucket",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Lagoon",
+      "italic": false,
+      "color": "aqua"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Cool water.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to travel!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 17,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 18,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 19,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 20,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 21,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 22,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 23,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 24,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 25,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 26,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 27,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 28,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 29,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 30,
+   "stack": {
+    "id": "minecraft:arrow",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Go Back",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      {
+       "text": "To SkyBlock Menu",
+       "italic": false,
+       "color": "gray"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 31,
+   "stack": {
+    "id": "minecraft:barrier",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Close",
+      "italic": false,
+      "color": "white"
+     }
+    }
+   }
+  },
+  {
+   "slot": 32,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 33,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 34,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 35,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  }
+ ]
+}

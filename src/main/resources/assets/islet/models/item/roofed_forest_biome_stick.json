@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:item/handheld",
+ "textures": {
+  "layer0": "islet:item/roofed_forest_biome_stick"
+ }
+}

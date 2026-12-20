@@ -1,0 +1,2113 @@
+[
+ {
+  "id": "going_deeper",
+  "name": "Going Deeper",
+  "category": "islands",
+  "island": "mining_2",
+  "npc": "Lift Operator",
+  "story": "The Lift Operator takes you down to the Deep Caverns.",
+  "npcs": [
+   "Lift Operator"
+  ],
+  "place": "Deep Caverns",
+  "requires": [
+   "Reach Mining 5",
+   "Visit the Gold Mine"
+  ],
+  "steps": [
+   {
+    "text": "Reach Mining level 5",
+    "npc": ""
+   },
+   {
+    "text": "Travel to the Deep Caverns",
+    "npc": ""
+   },
+   {
+    "text": "Talk to the Lift Operator",
+    "npc": "Lift Operator"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "15 Mining XP"
+   }
+  ]
+ },
+ {
+  "id": "there_are_dwarves",
+  "name": "There are Dwarves?",
+  "category": "islands",
+  "island": "mining_2",
+  "npc": "Rhys",
+  "story": "Rhys wants enchanted mining goods, and in return gives you the Heart of the Mountain and the way into the Dwarven Mines.",
+  "npcs": [
+   "Rhys"
+  ],
+  "place": "Obsidian Sanctuary",
+  "requires": [],
+  "steps": [
+   {
+    "text": "Give Rhys 15 enchanted mining items in total, any mix of enchanted redstone, iron, coal, emerald, lapis, diamond or gold",
+    "npc": "Rhys"
+   },
+   {
+    "text": "Talk to Rhys, or reach Mining level 12",
+    "npc": "Rhys"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "Heart of the Mountain"
+   },
+   {
+    "text": "Access to the Dwarven Mines"
+   }
+  ]
+ },
+ {
+  "id": "go_deeper_still",
+  "name": "We Need to Go Deeper",
+  "category": "islands",
+  "island": "mining_3",
+  "npc": "Gwendolyn",
+  "story": "Gwendolyn sends you to the Crystal Hollows and Emissary Braum waits at the end.",
+  "npcs": [
+   "Gwendolyn",
+   "Emissary Braum"
+  ],
+  "place": "Dwarven Mines, Crystal Hollows",
+  "requires": [
+   "Reach Heart of the Mountain 4"
+  ],
+  "steps": [
+   {
+    "text": "Reach Heart of the Mountain level 4",
+    "npc": ""
+   },
+   {
+    "text": "Talk to Gwendolyn",
+    "npc": "Gwendolyn"
+   },
+   {
+    "text": "Visit the Crystal Hollows",
+    "npc": ""
+   },
+   {
+    "text": "Mine 10 ruby gemstones",
+    "npc": ""
+   },
+   {
+    "text": "Talk to Emissary Braum",
+    "npc": "Emissary Braum"
+   }
+  ],
+  "rewards": []
+ },
+ {
+  "id": "beyond_the_wall",
+  "name": "Beyond the Wall",
+  "category": "islands",
+  "island": "mining_3",
+  "npc": "Dulin",
+  "story": "Dulin helps you forge a railroad pass for the Ticket Master.",
+  "npcs": [
+   "Dulin",
+   "Ticket Master"
+  ],
+  "place": "Hanging Court, The Forge, Dwarven Base Camp",
+  "requires": [
+   "Reach Heart of the Mountain 7"
+  ],
+  "steps": [
+   {
+    "text": "Reach Heart of the Mountain level 7",
+    "npc": ""
+   },
+   {
+    "text": "Talk to Dulin in the Hanging Court",
+    "npc": "Dulin"
+   },
+   {
+    "text": "Forge the Secret Railroad Pass",
+    "npc": ""
+   },
+   {
+    "text": "Give the pass to the Ticket Master",
+    "npc": "Ticket Master"
+   },
+   {
+    "text": "Ride the minecart to the Dwarven Base Camp",
+    "npc": ""
+   }
+  ],
+  "rewards": [
+   {
+    "text": "25,000 Mining XP"
+   },
+   {
+    "text": "5 SkyBlock XP"
+   }
+  ]
+ },
+ {
+  "id": "trial_of_the_jungle",
+  "name": "Trial of the Jungle",
+  "category": "islands",
+  "island": "crystal_hollows",
+  "npc": "Kalhuiki Door Guardian",
+  "story": "A guardian tests you before you may enter the jungle part of the Crystal Hollows.",
+  "npcs": [
+   "Kalhuiki Door Guardian"
+  ],
+  "place": "Crystal Hollows",
+  "requires": [
+   "Visit the Crystal Hollows"
+  ],
+  "steps": [
+   {
+    "text": "Find a Jungle Key in the jungle of the Crystal Hollows",
+    "npc": ""
+   },
+   {
+    "text": "Finish the parkour in the Jungle Temple to get an Amethyst Crystal",
+    "npc": ""
+   },
+   {
+    "text": "Mine 100 amethyst gemstones",
+    "npc": ""
+   }
+  ],
+  "rewards": []
+ },
+ {
+  "id": "robots",
+  "name": "Now there's Robots?",
+  "category": "islands",
+  "island": "crystal_hollows",
+  "npc": "Professor Robot",
+  "story": "Professor Robot is busy in the Precursor Remnants and needs hands.",
+  "npcs": [
+   "Professor Robot"
+  ],
+  "place": "Precursor Remnants, Lost Precursor City",
+  "requires": [
+   "Visit the Crystal Hollows"
+  ],
+  "steps": [
+   {
+    "text": "Kill 100 automatons in the Precursor Remnants",
+    "npc": ""
+   },
+   {
+    "text": "Talk to Professor Robot",
+    "npc": "Professor Robot"
+   },
+   {
+    "text": "Mine 100 sapphire gemstones",
+    "npc": ""
+   }
+  ],
+  "rewards": []
+ },
+ {
+  "id": "royal_goblins",
+  "name": "Royal Goblins",
+  "category": "islands",
+  "island": "crystal_hollows",
+  "npc": "King Yolkar",
+  "story": "King Yolkar rules the Goblin Holdout.",
+  "npcs": [
+   "King Yolkar"
+  ],
+  "place": "Goblin Holdout",
+  "requires": [
+   "Visit the Crystal Hollows"
+  ],
+  "steps": [
+   {
+    "text": "Talk to King Yolkar in the Goblin Holdout",
+    "npc": "King Yolkar"
+   },
+   {
+    "text": "Find the Goblin Queen's Den",
+    "npc": ""
+   },
+   {
+    "text": "Mine 100 amber gemstones",
+    "npc": ""
+   }
+  ],
+  "rewards": []
+ },
+ {
+  "id": "divans_quest",
+  "name": "Divan's Quest",
+  "category": "islands",
+  "island": "crystal_hollows",
+  "npc": "Keepers",
+  "story": "The Keepers guard the Mines of Divan.",
+  "npcs": [
+   "Keepers"
+  ],
+  "place": "Mines of Divan",
+  "requires": [
+   "Visit the Crystal Hollows"
+  ],
+  "steps": [
+   {
+    "text": "Enter the Mines of Divan",
+    "npc": ""
+   },
+   {
+    "text": "Take a Metal Detector from the Keepers",
+    "npc": "Keepers"
+   },
+   {
+    "text": "Find 4 scavenged items and return them to the Keepers",
+    "npc": "Keepers"
+   },
+   {
+    "text": "Mine 100 jade gemstones",
+    "npc": ""
+   }
+  ],
+  "rewards": []
+ },
+ {
+  "id": "back_at_barnyard",
+  "name": "Back at the Barnyard",
+  "category": "islands",
+  "island": "farming_1",
+  "npc": "Farmhand",
+  "story": "The Farmhand in The Barn wants to see your minion and some harvests.",
+  "npcs": [
+   "Farmhand"
+  ],
+  "place": "The Barn",
+  "requires": [
+   "Visit The Barn"
+  ],
+  "steps": [
+   {
+    "text": "Talk to the Farmhand in The Barn",
+    "npc": "Farmhand"
+   },
+   {
+    "text": "Show the Farmhand a Wheat Minion",
+    "npc": "Farmhand"
+   },
+   {
+    "text": "Harvest carrots, potatoes, pumpkins and melons",
+    "npc": ""
+   },
+   {
+    "text": "Harvest raw porkchop, raw chicken and leather",
+    "npc": ""
+   }
+  ],
+  "rewards": [
+   {
+    "text": "Chicken Pet",
+    "icon": "CHICKEN"
+   },
+   {
+    "text": "120 Farming XP"
+   },
+   {
+    "text": "5 SkyBlock XP"
+   }
+  ]
+ },
+ {
+  "id": "intermediate_farmer",
+  "name": "Intermediate Farmer",
+  "category": "islands",
+  "island": "farming_1",
+  "npc": "",
+  "story": "Take on farming jobs across The Barn and the Mushroom Desert.",
+  "npcs": [],
+  "place": "The Barn, Mushroom Desert",
+  "requires": [
+   "Visit The Barn"
+  ],
+  "steps": [
+   {
+    "text": "Reach Farming level 5",
+    "npc": ""
+   },
+   {
+    "text": "Travel to the Mushroom Desert",
+    "npc": ""
+   },
+   {
+    "text": "Harvest sugar cane, cocoa beans and cactus",
+    "npc": ""
+   },
+   {
+    "text": "Harvest raw mutton and raw rabbit",
+    "npc": ""
+   }
+  ],
+  "rewards": [
+   {
+    "text": "345 Farming XP"
+   },
+   {
+    "text": "5 SkyBlock XP"
+   }
+  ]
+ },
+ {
+  "id": "helpful_farmer",
+  "name": "Helpful Farmer",
+  "category": "islands",
+  "island": "garden",
+  "npc": "",
+  "story": "Sam is your guide in The Garden.",
+  "npcs": [
+   "Sam"
+  ],
+  "place": "The Garden",
+  "requires": [
+   "SkyBlock Level 5"
+  ],
+  "steps": [
+   {
+    "text": "Unlock and visit The Garden",
+    "npc": ""
+   },
+   {
+    "text": "Talk to Sam",
+    "npc": "Sam"
+   },
+   {
+    "text": "Give Sam 25 wheat",
+    "npc": "Sam"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "5 SkyBlock XP"
+   }
+  ]
+ },
+ {
+  "id": "learning_to_compost",
+  "name": "Learning to Compost",
+  "category": "islands",
+  "island": "garden",
+  "npc": "",
+  "story": "Sam shows you the composter.",
+  "npcs": [
+   "Sam"
+  ],
+  "place": "The Garden",
+  "requires": [
+   "Finish Helpful Farmer"
+  ],
+  "steps": [
+   {
+    "text": "Talk to Sam by the composter",
+    "npc": "Sam"
+   },
+   {
+    "text": "Buy fuel from the SkyMart",
+    "npc": ""
+   },
+   {
+    "text": "Put the fuel in the composter",
+    "npc": ""
+   },
+   {
+    "text": "Take out the compost",
+    "npc": ""
+   }
+  ],
+  "rewards": [
+   {
+    "text": "5 SkyBlock XP"
+   }
+  ]
+ },
+ {
+  "id": "prepping_the_plot",
+  "name": "Prepping the Plot",
+  "category": "islands",
+  "island": "garden",
+  "npc": "",
+  "story": "You buy your first plot and clear it.",
+  "npcs": [
+   "Sam"
+  ],
+  "place": "The Garden",
+  "requires": [
+   "Finish Learning to Compost"
+  ],
+  "steps": [
+   {
+    "text": "Buy a plot at the desk",
+    "npc": ""
+   },
+   {
+    "text": "Break blocks on the plot until destruction reaches 100%",
+    "npc": ""
+   },
+   {
+    "text": "Listen to Sam, she starts talking by herself",
+    "npc": "Sam"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "5 SkyBlock XP"
+   }
+  ]
+ },
+ {
+  "id": "crop_n_profit",
+  "name": "Crop 'n Profit",
+  "category": "islands",
+  "island": "garden",
+  "npc": "",
+  "story": "Sam sets you up with a visitor stand and your first visitor, Jerry.",
+  "npcs": [
+   "Sam",
+   "Jerry"
+  ],
+  "place": "The Garden",
+  "requires": [
+   "Finish Prepping the Plot"
+  ],
+  "steps": [
+   {
+    "text": "Talk to Sam, she suggests a visitor stand",
+    "npc": "Sam"
+   },
+   {
+    "text": "Give Sam 100 wheat, she gives back 5 and opens the stand",
+    "npc": "Sam"
+   },
+   {
+    "text": "Visitor Jerry comes and asks for 5 bread",
+    "npc": ""
+   },
+   {
+    "text": "Accept Jerry's offer",
+    "npc": ""
+   }
+  ],
+  "rewards": [
+   {
+    "text": "Visitor rewards"
+   },
+   {
+    "text": "50 Coins",
+    "icon": "SKYBLOCK_COIN"
+   },
+   {
+    "text": "5 SkyBlock XP"
+   }
+  ]
+ },
+ {
+  "id": "gearing_up",
+  "name": "Gearing Up",
+  "category": "islands",
+  "island": "garden",
+  "npc": "Jeff",
+  "story": "Jeff gives you the first Garden chip.",
+  "npcs": [
+   "Jeff"
+  ],
+  "place": "The Garden",
+  "requires": [
+   "Finish Crop 'n Profit",
+   "Reach Garden level 4"
+  ],
+  "steps": [
+   {
+    "text": "Reach Garden level 4",
+    "npc": ""
+   },
+   {
+    "text": "Talk to Jeff",
+    "npc": "Jeff"
+   },
+   {
+    "text": "Show Jeff a specialized farming tool",
+    "npc": "Jeff"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "Cropshot Chip, which unlocks chips when consumed"
+   },
+   {
+    "text": "5,000 Farming XP"
+   },
+   {
+    "text": "5 SkyBlock XP"
+   }
+  ]
+ },
+ {
+  "id": "rooting_for_you",
+  "name": "Rooting for You",
+  "category": "islands",
+  "island": "garden",
+  "npc": "",
+  "story": "The Carpenter visits as a visitor and Sam helps you build the greenhouse.",
+  "npcs": [
+   "Carpenter",
+   "Sam"
+  ],
+  "place": "The Garden",
+  "requires": [
+   "Reach Garden level 7"
+  ],
+  "steps": [
+   {
+    "text": "Finish the Carpenter's visitor offer to get the Greenhouse Blueprint",
+    "npc": "Carpenter"
+   },
+   {
+    "text": "Give the blueprint to Sam",
+    "npc": "Sam"
+   },
+   {
+    "text": "Turn the first plot into a greenhouse with 64 enchanted oak logs and 128 enchanted sand",
+    "npc": ""
+   },
+   {
+    "text": "Take the carrot and HydroCan 1000 from Sam, place and water the carrot",
+    "npc": "Sam"
+   },
+   {
+    "text": "Place the two carrots Sam gives you side by side to grow a Dustgrain",
+    "npc": "Sam"
+   },
+   {
+    "text": "Use the Plant Diagnostics Tool Sam gives you",
+    "npc": ""
+   },
+   {
+    "text": "Listen to Sam's mutation lesson and take the 2 wheat seeds",
+    "npc": "Sam"
+   },
+   {
+    "text": "Harvest, then talk to Sam to finish",
+    "npc": "Sam"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "Access to the Greenhouse and its upgrades"
+   },
+   {
+    "text": "5,000 Coins",
+    "icon": "SKYBLOCK_COIN"
+   },
+   {
+    "text": "5,000 Farming XP"
+   },
+   {
+    "text": "5 SkyBlock XP"
+   }
+  ]
+ },
+ {
+  "id": "shady_jake",
+  "name": "Shady Jake",
+  "category": "islands",
+  "island": "garden",
+  "npc": "",
+  "story": "Beth keeps visiting your garden with an odd request that leads to a mushroom cave.",
+  "npcs": [
+   "Beth",
+   "Jake"
+  ],
+  "place": "The Garden, Glowing Mushroom Cave",
+  "requires": [
+   "Beth shows up as a visitor"
+  ],
+  "steps": [
+   {
+    "text": "Accept Beth's offer three times",
+    "npc": "Beth"
+   },
+   {
+    "text": "Dig at 175, 42, -470 in the Glowing Mushroom Cave",
+    "npc": ""
+   },
+   {
+    "text": "Meet Beth at the dig site after her next visit, Jake appears",
+    "npc": "Beth"
+   },
+   {
+    "text": "Sit through the conversation",
+    "npc": "Jake"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "Jake's Plushie"
+   },
+   {
+    "text": "5 SkyBlock XP"
+   }
+  ]
+ },
+ {
+  "id": "investigate_jake",
+  "name": "Further Investigate Jake",
+  "category": "islands",
+  "island": "garden",
+  "npc": "",
+  "story": "Beth takes you to an underground lab where Jake explains the Crop Analyzer.",
+  "npcs": [
+   "Beth",
+   "Jake"
+  ],
+  "place": "The Garden, Underground Lab",
+  "requires": [
+   "Finish Shady Jake",
+   "Unlock the Greenhouse"
+  ],
+  "steps": [
+   {
+    "text": "Accept Beth's offer in The Garden",
+    "npc": "Beth"
+   },
+   {
+    "text": "Meet Beth in the Underground Lab",
+    "npc": "Beth"
+   },
+   {
+    "text": "Pull the lever on the wall to enter the next room",
+    "npc": ""
+   },
+   {
+    "text": "Listen to Jake explain the Crop Analyzer and mutations",
+    "npc": "Jake"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "Access to the Crop Analyzer"
+   },
+   {
+    "text": "5 SkyBlock XP"
+   }
+  ]
+ },
+ {
+  "id": "crop_analyzer",
+  "name": "Introduction to the Crop Analyzer",
+  "category": "islands",
+  "island": "garden",
+  "npc": "Jake",
+  "story": "Jake stops you from using the Crop Analyzer until you bring him something to analyze.",
+  "npcs": [
+   "Jake"
+  ],
+  "place": "Underground Lab",
+  "requires": [
+   "Finish Further Investigate Jake"
+  ],
+  "steps": [
+   {
+    "text": "Try the Crop Analyzer, Jake stops you",
+    "npc": "Jake"
+   },
+   {
+    "text": "Bring Jake a Dustgrain",
+    "npc": "Jake"
+   },
+   {
+    "text": "Analyze the Dustgrain as Jake asks",
+    "npc": "Jake"
+   }
+  ],
+  "rewards": []
+ },
+ {
+  "id": "finding_the_engine",
+  "name": "Finding the Engine",
+  "category": "islands",
+  "island": "hub",
+  "npc": "Fisherman Gerald",
+  "story": "A rusty ship needs its engine, and you fish for it.",
+  "npcs": [
+   "Fisherman Gerald",
+   "Captain Baha"
+  ],
+  "place": "Fishing Outpost, Fisherman's Hut",
+  "requires": [
+   "Finish the Fishing Tutorial",
+   "Reach Fishing level 5"
+  ],
+  "steps": [
+   {
+    "text": "Talk to Fisherman Gerald",
+    "npc": "Fisherman Gerald"
+   },
+   {
+    "text": "Fish up a Rusty Ship Engine",
+    "npc": ""
+   },
+   {
+    "text": "Show the engine to Gerald and Captain Baha, this unlocks the Ship Navigator",
+    "npc": "Baha"
+   },
+   {
+    "text": "Apply the engine to the ship",
+    "npc": ""
+   }
+  ],
+  "rewards": [
+   {
+    "text": "64 Fish Bait",
+    "icon": "FISH_BAIT"
+   },
+   {
+    "text": "250 Fishing XP"
+   },
+   {
+    "text": "5 SkyBlock XP"
+   },
+   {
+    "text": "Access to Backwater Bayou"
+   }
+  ]
+ },
+ {
+  "id": "one_mans_trash",
+  "name": "One Man's Trash",
+  "category": "islands",
+  "island": "fishing_1",
+  "npc": "Junker Joel",
+  "story": "Junker Joel and Roddy turn your fishing junk into something useful.",
+  "npcs": [
+   "Junker Joel",
+   "Roddy"
+  ],
+  "place": "Backwater Bayou",
+  "requires": [
+   "Finish Finding the Engine",
+   "Reach Backwater Bayou with the Ship Navigator"
+  ],
+  "steps": [
+   {
+    "text": "Talk to Junker Joel and take the Junk Sinker",
+    "npc": "Junker Joel"
+   },
+   {
+    "text": "Talk to Roddy",
+    "npc": "Roddy"
+   },
+   {
+    "text": "Apply the Junk Sinker to a fishing rod",
+    "npc": ""
+   }
+  ],
+  "rewards": [
+   {
+    "text": "50 Fishing XP (+200 more through two chapter tasks)"
+   },
+   {
+    "text": "5 SkyBlock XP"
+   }
+  ]
+ },
+ {
+  "id": "hotspotting",
+  "name": "Hotspotting",
+  "category": "islands",
+  "island": "fishing_1",
+  "npc": "Hattie",
+  "story": "Hattie shows you how fishing hotspots work.",
+  "npcs": [
+   "Hattie"
+  ],
+  "place": "Backwater Bayou",
+  "requires": [
+   "Visit Backwater Bayou"
+  ],
+  "steps": [
+   {
+    "text": "Talk to Hattie",
+    "npc": "Hattie"
+   },
+   {
+    "text": "Fish at the hotspot that appears behind her",
+    "npc": ""
+   },
+   {
+    "text": "Talk to Hattie again",
+    "npc": "Hattie"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "1,000 Coins",
+    "icon": "SKYBLOCK_COIN"
+   },
+   {
+    "text": "100 Fishing XP (+100 more through chapters)"
+   },
+   {
+    "text": "5 SkyBlock XP"
+   }
+  ]
+ },
+ {
+  "id": "into_the_woods",
+  "name": "Into the Woods",
+  "category": "islands",
+  "island": "foraging_1",
+  "npc": "Charlie",
+  "story": "Charlie wants birch logs and thanks you with trousers.",
+  "npcs": [
+   "Charlie"
+  ],
+  "place": "Birch Park",
+  "requires": [
+   "Finish the Foraging Tutorial"
+  ],
+  "steps": [
+   {
+    "text": "Talk to Charlie in Birch Park",
+    "npc": "Charlie"
+   },
+   {
+    "text": "Bring him 64 birch logs",
+    "npc": "Charlie"
+   },
+   {
+    "text": "Take Charlie's Trousers",
+    "npc": ""
+   },
+   {
+    "text": "Talk to Charlie again",
+    "npc": "Charlie"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "Charlie's Trousers"
+   },
+   {
+    "text": "Travel Scroll to The Park"
+   },
+   {
+    "text": "1,000 Coins",
+    "icon": "SKYBLOCK_COIN"
+   },
+   {
+    "text": "250 Foraging XP"
+   },
+   {
+    "text": "5 SkyBlock XP"
+   },
+   {
+    "text": "Access to Spruce Woods"
+   }
+  ]
+ },
+ {
+  "id": "a_helping_hand",
+  "name": "A Helping Hand",
+  "category": "islands",
+  "island": "foraging_1",
+  "npc": "Kelly",
+  "story": "Kelly in Spruce Woods needs spruce logs.",
+  "npcs": [
+   "Kelly"
+  ],
+  "place": "Spruce Woods",
+  "requires": [
+   "Finish Into the Woods"
+  ],
+  "steps": [
+   {
+    "text": "Talk to Kelly in Spruce Woods",
+    "npc": "Kelly"
+   },
+   {
+    "text": "Bring her 128 spruce logs",
+    "npc": "Kelly"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "Kelly's T-Shirt"
+   },
+   {
+    "text": "1,500 Coins",
+    "icon": "SKYBLOCK_COIN"
+   },
+   {
+    "text": "500 Foraging XP"
+   },
+   {
+    "text": "5 SkyBlock XP"
+   },
+   {
+    "text": "Access to the Dark Thicket"
+   }
+  ]
+ },
+ {
+  "id": "campfire_cult",
+  "name": "The Campfire Cult",
+  "category": "islands",
+  "island": "foraging_1",
+  "npc": "Ryan",
+  "story": "Ryan in the Dark Thicket puts you through the first trial of fire.",
+  "npcs": [
+   "Ryan"
+  ],
+  "place": "Dark Thicket, Trials of Fire",
+  "requires": [
+   "Finish A Helping Hand"
+  ],
+  "steps": [
+   {
+    "text": "Sneak up on Ryan in the Dark Thicket",
+    "npc": "Ryan"
+   },
+   {
+    "text": "Stand in the campfire for 10 seconds to pass Trial of Fire I",
+    "npc": ""
+   },
+   {
+    "text": "Talk to Ryan again, he wants 256 dark oak logs",
+    "npc": "Ryan"
+   },
+   {
+    "text": "Bring Ryan 256 dark oak logs",
+    "npc": "Ryan"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "Campfire Initiate Badge I"
+   },
+   {
+    "text": "2,000 Coins",
+    "icon": "SKYBLOCK_COIN"
+   },
+   {
+    "text": "1,000 Foraging XP"
+   },
+   {
+    "text": "5 SkyBlock XP"
+   },
+   {
+    "text": "Access to Savanna Woodland"
+   }
+  ]
+ },
+ {
+  "id": "campfire_trials",
+  "name": "The Campfire Trials",
+  "category": "islands",
+  "island": "foraging_1",
+  "npc": "Ryan",
+  "story": "Harder trials of fire follow the first one.",
+  "npcs": [
+   "Ryan"
+  ],
+  "place": "Trials of Fire",
+  "requires": [
+   "Finish The Campfire Cult"
+  ],
+  "steps": [
+   {
+    "text": "Pass higher and higher trials of fire",
+    "npc": "Ryan"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "Campfire Badge upgrades"
+   }
+  ]
+ },
+ {
+  "id": "the_rebuild",
+  "name": "The Rebuild",
+  "category": "islands",
+  "island": "foraging_1",
+  "npc": "Worker Xavier",
+  "story": "Worker Xavier and Melody are rebuilding in the Savanna Woodland.",
+  "npcs": [
+   "Worker Xavier",
+   "Melody"
+  ],
+  "place": "Savanna Woodland, Melody's Plateau",
+  "requires": [
+   "Finish The Campfire Cult"
+  ],
+  "steps": [
+   {
+    "text": "Travel to the Savanna Woodland, Worker Xavier starts talking",
+    "npc": "Worker Xavier"
+   },
+   {
+    "text": "Check on Melody on Melody's Plateau",
+    "npc": "Melody"
+   },
+   {
+    "text": "Bring Melody 512 acacia logs to fix her harp",
+    "npc": "Melody"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "Melody's Shoes"
+   },
+   {
+    "text": "2,000 Coins",
+    "icon": "SKYBLOCK_COIN"
+   },
+   {
+    "text": "1,500 Foraging XP"
+   },
+   {
+    "text": "5 SkyBlock XP"
+   },
+   {
+    "text": "Melody's Harp and access to the Jungle Island"
+   }
+  ]
+ },
+ {
+  "id": "mole_problems",
+  "name": "Mole Problems",
+  "category": "islands",
+  "island": "foraging_1",
+  "npc": "Molbert",
+  "story": "Molbert on the Jungle Island has a mole problem.",
+  "npcs": [
+   "Molbert"
+  ],
+  "place": "Jungle Island",
+  "requires": [
+   "Finish The Rebuild"
+  ],
+  "steps": [
+   {
+    "text": "Talk to Molbert on the Jungle Island",
+    "npc": "Molbert"
+   },
+   {
+    "text": "Bring him 512 jungle logs",
+    "npc": "Molbert"
+   },
+   {
+    "text": "Leave and come back, Molbert asks you to place three traps",
+    "npc": "Molbert"
+   },
+   {
+    "text": "Talk to him, then leave and come back again",
+    "npc": "Molbert"
+   },
+   {
+    "text": "Free Molbert after he gets stuck in a trap",
+    "npc": "Molbert"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "Mole Hat"
+   },
+   {
+    "text": "1,500 Coins",
+    "icon": "SKYBLOCK_COIN"
+   },
+   {
+    "text": "500 Foraging XP"
+   },
+   {
+    "text": "5 SkyBlock XP"
+   },
+   {
+    "text": "Access to Moonglade Marsh (needs Foraging level 12)"
+   }
+  ]
+ },
+ {
+  "id": "heart_of_the_forest",
+  "name": "Heart of the Forest",
+  "category": "islands",
+  "island": "foraging_2",
+  "npc": "Hina",
+  "story": "Hina in Tangleburg's Path gives you the Heart of the Forest.",
+  "npcs": [
+   "Hina"
+  ],
+  "place": "Tangleburg's Path",
+  "requires": [
+   "Visit Moonglade Marsh"
+  ],
+  "steps": [
+   {
+    "text": "Talk to Hina in Tangleburg's Path",
+    "npc": "Hina"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "Heart of the Forest"
+   }
+  ]
+ },
+ {
+  "id": "swoops_instructions",
+  "name": "Swoop's Instructions",
+  "category": "islands",
+  "island": "foraging_2",
+  "npc": "Swoop",
+  "story": "Swoop teaches you about sweep and tree gifts.",
+  "npcs": [
+   "Swoop"
+  ],
+  "place": "Tangleburg",
+  "requires": [
+   "Finish Heart of the Forest"
+  ],
+  "steps": [
+   {
+    "text": "Talk to Swoop in Tangleburg",
+    "npc": "Swoop"
+   },
+   {
+    "text": "Destroy the berry below him",
+    "npc": ""
+   },
+   {
+    "text": "Cut down a fig tree",
+    "npc": ""
+   },
+   {
+    "text": "Listen to his lesson on sweep and tree gifts",
+    "npc": "Swoop"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "10,000 Coins",
+    "icon": "SKYBLOCK_COIN"
+   },
+   {
+    "text": "5,000 Foraging XP"
+   },
+   {
+    "text": "5 SkyBlock XP"
+   }
+  ]
+ },
+ {
+  "id": "davids_hunting",
+  "name": "David's Hunting Lessons",
+  "category": "islands",
+  "island": "foraging_2",
+  "npc": "David Hunterborough",
+  "story": "David teaches hunting, and three other hunters hand you tools.",
+  "npcs": [
+   "David Hunterborough",
+   "Auryon",
+   "Kysha",
+   "Agatha"
+  ],
+  "place": "Tangleburg, Evergreen Plateau, Fusion House, Murkwater Loch",
+  "requires": [
+   "Finish Swoop's Instructions"
+  ],
+  "steps": [
+   {
+    "text": "Talk to David Hunterborough in Tangleburg to learn how hunting works",
+    "npc": "David Hunterborough"
+   },
+   {
+    "text": "Talk to Auryon, Kysha and Agatha to get hunting items and try them out",
+    "npc": "Auryon"
+   }
+  ],
+  "rewards": []
+ },
+ {
+  "id": "beginning_of_the_end",
+  "name": "Beginning of The End",
+  "category": "islands",
+  "island": "combat_3",
+  "npc": "Pearl Dealer",
+  "story": "The Pearl Dealer shows you around the End.",
+  "npcs": [
+   "Pearl Dealer"
+  ],
+  "place": "The End, Dragon's Nest",
+  "requires": [
+   "Visit The End"
+  ],
+  "steps": [
+   {
+    "text": "Talk to the Pearl Dealer",
+    "npc": "Pearl Dealer"
+   },
+   {
+    "text": "Mine 1 end stone",
+    "npc": ""
+   },
+   {
+    "text": "Go to the Dragon's Nest and be there when an Ender Dragon spawns",
+    "npc": ""
+   }
+  ],
+  "rewards": [
+   {
+    "text": "100 Combat XP"
+   }
+  ]
+ },
+ {
+  "id": "select_a_faction",
+  "name": "Select a Faction",
+  "category": "islands",
+  "island": "crimson_isle",
+  "npc": "Elle",
+  "story": "Elle starts you off on the Crimson Isle and sends you to meet both factions.",
+  "npcs": [
+   "Elle"
+  ],
+  "place": "Stronghold, Dragontail, Scarleton",
+  "requires": [
+   "Visit the Crimson Isle"
+  ],
+  "steps": [
+   {
+    "text": "Talk to Elle and help kill the 3 blazes attacking her",
+    "npc": "Elle"
+   },
+   {
+    "text": "Bring Elle 4 magma chunks, 3 blaze ashes and 2 spectre dust in the Stronghold",
+    "npc": "Elle"
+   },
+   {
+    "text": "Talk to 4 NPCs of each faction",
+    "npc": ""
+   },
+   {
+    "text": "Pick your faction, the quest branches here",
+    "npc": ""
+   }
+  ],
+  "rewards": [
+   {
+    "text": "Faction access"
+   }
+  ]
+ },
+ {
+  "id": "join_mages",
+  "name": "Join the Mage Faction",
+  "category": "islands",
+  "island": "crimson_isle",
+  "npc": "Elle",
+  "story": "Elle sends you to Dean and then Queen Nyx.",
+  "npcs": [
+   "Elle",
+   "Dean",
+   "Queen Nyx"
+  ],
+  "place": "Scarleton, Cathedral, Mage Council",
+  "requires": [
+   "Finish Select a Faction"
+  ],
+  "steps": [
+   {
+    "text": "Talk to Elle to choose the Mages and take the temporary batphone",
+    "npc": "Elle"
+   },
+   {
+    "text": "Give the batphone to Dean for a letter of recommendation",
+    "npc": "Dean"
+   },
+   {
+    "text": "Give the letter to Queen Nyx",
+    "npc": "Queen Nyx"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "Mage Faction access"
+   }
+  ]
+ },
+ {
+  "id": "purchase_abiphone",
+  "name": "Purchase an Abiphone",
+  "category": "islands",
+  "island": "crimson_isle",
+  "npc": "Udel",
+  "story": "Udel sells you an Abiphone at the Scarleton Bank.",
+  "npcs": [
+   "Udel",
+   "Dean"
+  ],
+  "place": "Scarleton Bank",
+  "requires": [
+   "Finish Join the Mage Faction"
+  ],
+  "steps": [
+   {
+    "text": "Talk to Udel in the Scarleton Bank",
+    "npc": "Udel"
+   },
+   {
+    "text": "Buy an Abiphone",
+    "npc": ""
+   },
+   {
+    "text": "Call Dean on it",
+    "npc": "Dean"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "Dean as an Abiphone contact"
+   }
+  ]
+ },
+ {
+  "id": "recover_lost_research",
+  "name": "Recover Lost Research",
+  "category": "islands",
+  "island": "crimson_isle",
+  "npc": "Elle",
+  "story": "Elle sends you into the Bastion for stolen research.",
+  "npcs": [
+   "Elle",
+   "Dean"
+  ],
+  "place": "Stronghold, The Bastion, Mage Council",
+  "requires": [
+   "Finish Purchase an Abiphone"
+  ],
+  "steps": [
+   {
+    "text": "Talk to Elle in the Stronghold to get her contact",
+    "npc": "Elle"
+   },
+   {
+    "text": "Sneak into the Bastion and recover the stolen research",
+    "npc": ""
+   },
+   {
+    "text": "Call Dean on your Abiphone",
+    "npc": "Dean"
+   },
+   {
+    "text": "Go to the Mage Council and talk to Dean",
+    "npc": "Dean"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "100 Mage Reputation"
+   },
+   {
+    "text": "Elle as an Abiphone contact"
+   }
+  ]
+ },
+ {
+  "id": "find_deans_apprentice",
+  "name": "Find the Dean's Apprentice",
+  "category": "islands",
+  "island": "crimson_isle",
+  "npc": "Dean",
+  "story": "Dean's apprentice is missing somewhere out in the Burning Desert.",
+  "npcs": [
+   "Dean",
+   "Captain Ahone"
+  ],
+  "place": "Cathedral, Burning Desert",
+  "requires": [
+   "Finish Recover Lost Research"
+  ],
+  "steps": [
+   {
+    "text": "Talk to Dean in the Cathedral to get the task",
+    "npc": "Dean"
+   },
+   {
+    "text": "Meet Captain Ahone in the Burning Desert and get his contact",
+    "npc": "Captain Ahone"
+   },
+   {
+    "text": "Call the apprentice on your Abiphone so they appear, then splash them with healing potions",
+    "npc": ""
+   },
+   {
+    "text": "Talk to Dean again",
+    "npc": "Dean"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "Captain Ahone as an Abiphone contact"
+   }
+  ]
+ },
+ {
+  "id": "help_dean",
+  "name": "Help Dean",
+  "category": "islands",
+  "island": "crimson_isle",
+  "npc": "Dean",
+  "story": "A string of errands for Dean and his neighbours.",
+  "npcs": [
+   "Dean",
+   "Igrupan",
+   "Odexar",
+   "Odger"
+  ],
+  "place": "Cathedral, Scarleton, Odger's Hut",
+  "requires": [
+   "Finish Find the Dean's Apprentice"
+  ],
+  "steps": [
+   {
+    "text": "Bring Dean 10 magma chunks and 5 burning eyes for 150 reputation",
+    "npc": "Dean"
+   },
+   {
+    "text": "Help Igrupan find his 5 lost chickens for 50 reputation",
+    "npc": "Igrupan"
+   },
+   {
+    "text": "Talk to Odexar to get a volcanic stonefish and give it to Odger",
+    "npc": "Odexar"
+   },
+   {
+    "text": "Odger turns the damaged fish down, so fish up a new one and bring it to him",
+    "npc": "Odger"
+   },
+   {
+    "text": "Give the framed stonefish Odger hands you to Odexar for 100 reputation and 80 coins",
+    "npc": "Odexar"
+   },
+   {
+    "text": "Bring Dean a hallowed skull, lumino fiber and leather cloth",
+    "npc": "Dean"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "300 Mage Reputation"
+   },
+   {
+    "text": "80 Coins",
+    "icon": "SKYBLOCK_COIN"
+   }
+  ]
+ },
+ {
+  "id": "sulphur_mage",
+  "name": "Recover Sulphur (Mage)",
+  "category": "islands",
+  "island": "crimson_isle",
+  "npc": "Captain Ahone",
+  "story": "Stolen sulphur leads you to a meeting at the Forgotten Skull and a fight with Kuudra.",
+  "npcs": [
+   "Captain Ahone",
+   "Dean"
+  ],
+  "place": "Forgotten Skull, Kuudra's Hollow",
+  "requires": [
+   "Finish Help Dean"
+  ],
+  "steps": [
+   {
+    "text": "Talk to Captain Ahone about the stolen sulphur, a meeting starts at the Forgotten Skull",
+    "npc": "Captain Ahone"
+   },
+   {
+    "text": "Defeat Kuudra",
+    "npc": ""
+   },
+   {
+    "text": "Talk to Dean to finish the Mage storyline",
+    "npc": "Dean"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "200 Mage Reputation"
+   },
+   {
+    "text": "Access to the Kuudra fight"
+   }
+  ]
+ },
+ {
+  "id": "join_barbarians",
+  "name": "Join the Barbarian Faction",
+  "category": "islands",
+  "island": "crimson_isle",
+  "npc": "Elle",
+  "story": "Elle sends you into the Burning Desert to win over the Barbarians.",
+  "npcs": [
+   "Elle",
+   "Ugo",
+   "Chief Scorn"
+  ],
+  "place": "Crimson Isle, Burning Desert",
+  "requires": [
+   "Finish Select a Faction"
+  ],
+  "steps": [
+   {
+    "text": "Talk to Elle, she wants the Corrupted Flaming Spider in the Burning Desert defeated",
+    "npc": "Elle"
+   },
+   {
+    "text": "Use the sulphur you get on Ugo",
+    "npc": "Ugo"
+   },
+   {
+    "text": "Kill nearby mobs while you escort Ugo and Elle to the Chief's Hut",
+    "npc": ""
+   },
+   {
+    "text": "Talk to Chief Scorn to get the Barbarian invite",
+    "npc": "Chief Scorn"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "Barbarian Faction access"
+   }
+  ]
+ },
+ {
+  "id": "recover_deans_research",
+  "name": "Recover the Dean's Research",
+  "category": "islands",
+  "island": "crimson_isle",
+  "npc": "Ugo",
+  "story": "The Barbarians want to steal research from the Mages.",
+  "npcs": [
+   "Ugo",
+   "Elle",
+   "Chief Scorn"
+  ],
+  "place": "Dragontail, Cathedral",
+  "requires": [
+   "Finish Join the Barbarian Faction"
+  ],
+  "steps": [
+   {
+    "text": "Talk to Ugo and Elle about stealing research from the Mages",
+    "npc": "Ugo"
+   },
+   {
+    "text": "Go to the Cathedral with Elle and take the research from Dean's office",
+    "npc": "Elle"
+   },
+   {
+    "text": "Talk to Elle, Ugo and Chief Scorn",
+    "npc": "Chief Scorn"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "100 Barbarian Reputation"
+   }
+  ]
+ },
+ {
+  "id": "barbarian_training",
+  "name": "Barbarian Training",
+  "category": "islands",
+  "island": "crimson_isle",
+  "npc": "Ugo",
+  "story": "Four trainers put you through the Barbarian ways.",
+  "npcs": [
+   "Ugo",
+   "Lasea",
+   "Odger",
+   "Gris"
+  ],
+  "place": "Dojo, Magma Chamber, Dragontail, Burning Desert",
+  "requires": [
+   "Finish Recover the Dean's Research"
+  ],
+  "steps": [
+   {
+    "text": "Do the dojo tasks for Ugo",
+    "npc": "Ugo"
+   },
+   {
+    "text": "Defeat the Magma Boss for Ugo",
+    "npc": "Ugo"
+   },
+   {
+    "text": "Give Lasea a skeleton fish and a flyfish",
+    "npc": "Lasea"
+   },
+   {
+    "text": "Talk to Odger",
+    "npc": "Odger"
+   },
+   {
+    "text": "Talk to Gris",
+    "npc": "Gris"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "250 Barbarian Reputation (150 from the Ugo step, 100 from the Lasea step)"
+   }
+  ]
+ },
+ {
+  "id": "sulphur_pearl",
+  "name": "Recover Sulphur (Heavy Pearl)",
+  "category": "islands",
+  "island": "crimson_isle",
+  "npc": "Gris",
+  "story": "Gris wants a heavy pearl from the Matriarch.",
+  "npcs": [
+   "The Matriarch",
+   "Gris"
+  ],
+  "place": "Matriarch's Lair, Dragontail",
+  "requires": [
+   "Finish Barbarian Training"
+  ],
+  "steps": [
+   {
+    "text": "Get a Heavy Pearl from the Matriarch in her lair",
+    "npc": "The Matriarch"
+   },
+   {
+    "text": "Bring the Heavy Pearl to Gris in Dragontail",
+    "npc": "Gris"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "150 Barbarian Reputation"
+   },
+   {
+    "text": "200,000 Coins",
+    "icon": "SKYBLOCK_COIN"
+   }
+  ]
+ },
+ {
+  "id": "sulphur_barbarian",
+  "name": "Recover Sulphur (Barbarian)",
+  "category": "islands",
+  "island": "crimson_isle",
+  "npc": "Chief Scorn",
+  "story": "The same stolen sulphur, from the Barbarian side, ends with Kuudra.",
+  "npcs": [
+   "Chief Scorn",
+   "Captain Ahone",
+   "Elle",
+   "Ugo",
+   "Crag"
+  ],
+  "place": "Chief's Hut, Forgotten Skull, Kuudra's Hollow",
+  "requires": [
+   "Finish Recover Sulphur (Heavy Pearl)"
+  ],
+  "steps": [
+   {
+    "text": "Talk to Chief Scorn about the stolen sulphur, a meeting starts at the Forgotten Skull",
+    "npc": "Chief Scorn"
+   },
+   {
+    "text": "Defeat Kuudra",
+    "npc": ""
+   },
+   {
+    "text": "Talk to Chief Scorn again",
+    "npc": "Chief Scorn"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "400 Barbarian Reputation (200 for Kuudra, 200 for the last talk)"
+   },
+   {
+    "text": "Access to the Kuudra fight"
+   }
+  ]
+ },
+ {
+  "id": "romero",
+  "name": "Romero and Juliette",
+  "category": "islands",
+  "island": "foraging_1",
+  "npc": "Juliette",
+  "story": "Romero wants to win Juliette's heart and hides somewhere new after every gift. Find him, get what he asks for and bring it to Juliette. The whole story costs around 50 million coins, so most players finish it late.",
+  "npcs": [
+   "Juliette",
+   "Romero"
+  ],
+  "place": "The Park, Savanna Woodland",
+  "requires": [
+   "Combat level 22"
+  ],
+  "steps": [
+   {
+    "text": "Talk to Juliette in the Savanna Woodland",
+    "npc": "Juliette"
+   },
+   {
+    "text": "Find Romero in the savanna cave and bring Juliette a Yellow Rock, it drops from gold ore in the savanna caves without Silk Touch",
+    "npc": "Romero",
+    "island": "foraging_1",
+    "at": [
+     -456,
+     100,
+     30
+    ]
+   },
+   {
+    "text": "Find Romero by Marco's hut in the Village and bring Juliette 16 Poppies",
+    "npc": "Romero",
+    "island": "hub",
+    "at": [
+     106,
+     72,
+     50
+    ]
+   },
+   {
+    "text": "Find Romero at the emerald altar in the Graveyard and bring Juliette 64 Emeralds",
+    "npc": "Romero",
+    "island": "hub",
+    "at": [
+     -118,
+     74,
+     -171
+    ]
+   },
+   {
+    "text": "Find Romero at the hidden Nether Wart farm in the Crimson Isle and bring Juliette an Enchanted Red Mushroom Block",
+    "npc": "Romero",
+    "island": "crimson_isle",
+    "at": [
+     -389,
+     94,
+     -479
+    ]
+   },
+   {
+    "text": "Find Romero on the wooden platform on the Mountain and bring Juliette a Rabbit VI Potion, brewed with coffee from the Bartender",
+    "npc": "Romero",
+    "island": "hub",
+    "at": [
+     -54,
+     169,
+     73
+    ]
+   },
+   {
+    "text": "Find Romero at the campfire in the Golemforge and bring Juliette an Enchanted Lava Bucket",
+    "npc": "Romero",
+    "island": "mining_1",
+    "at": [
+     15,
+     70,
+     -293
+    ]
+   },
+   {
+    "text": "Find Romero in the treehouse near Tia the Fairy and come back with at least 1,291 Intelligence",
+    "npc": "Romero",
+    "island": "hub",
+    "at": [
+     145,
+     112,
+     114
+    ]
+   },
+   {
+    "text": "Find Romero behind the Colosseum and bring Juliette an Emerald Blade",
+    "npc": "Romero",
+    "island": "hub",
+    "at": [
+     176,
+     66,
+     129
+    ]
+   },
+   {
+    "text": "Find Romero in the small house in the Mushroom Desert and bring Juliette a Flower Minion from the Dark Auction",
+    "npc": "Romero",
+    "island": "farming_1",
+    "at": [
+     297,
+     87,
+     -562
+    ]
+   },
+   {
+    "text": "Wear a Tuxedo from Seymour and talk to Romero, who now stands next to Juliette",
+    "npc": "Juliette"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "Ring of Love, upgraded with every gift up to Legendary",
+    "icon": "WEDDING_RING_9"
+   }
+  ]
+ },
+ {
+  "id": "fallen_star_cult",
+  "name": "Cult of the Fallen Star",
+  "category": "islands",
+  "island": "mining_3",
+  "npc": "Dalir",
+  "story": "A cult meets in a cave in the Cliffside Veins and waits for fallen stars. They only meet between midnight and 6 AM on the 7th, 14th, 21st and 28th of every SkyBlock month.",
+  "npcs": [
+   "Dalir",
+   "Silnar"
+  ],
+  "place": "Cliffside Veins, Dwarven Mines",
+  "requires": [
+   "Visit the Dwarven Mines"
+  ],
+  "steps": [
+   {
+    "text": "Go to the cave during a meeting, talk to Dalir and say yes to get the Fallen Star Helmet",
+    "npc": "Dalir",
+    "island": "mining_3",
+    "at": [
+     -26,
+     198,
+     40
+    ]
+   },
+   {
+    "text": "Come back to the next meeting with the helmet on and talk to Dalir to attend",
+    "npc": "Dalir",
+    "island": "mining_3",
+    "at": [
+     -26,
+     198,
+     40
+    ]
+   },
+   {
+    "text": "Attend 3 meetings, then Dalir offers his Abiphone contact for a Powder Pie",
+    "npc": "Dalir",
+    "island": "mining_3",
+    "at": [
+     -26,
+     198,
+     40
+    ]
+   }
+  ],
+  "rewards": [
+   {
+    "text": "Fallen Star Helmet",
+    "icon": "FALLEN_STAR_HAT"
+   },
+   {
+    "text": "200 Starfall for every meeting with the helmet on",
+    "icon": "STARFALL"
+   },
+   {
+    "text": "Dalir's Abiphone contact",
+    "icon": ""
+   }
+  ]
+ },
+ {
+  "id": "bednom",
+  "name": "Bednom",
+  "category": "islands",
+  "island": "mining_3",
+  "npc": "Bednom",
+  "story": "Bednom in the Dwarven Village sleeps badly and tells you about the same dream night after night.",
+  "npcs": [
+   "Bednom"
+  ],
+  "place": "Dwarven Village",
+  "requires": [
+   "Visit the Dwarven Mines"
+  ],
+  "steps": [
+   {
+    "text": "Talk to Bednom on 3 different SkyBlock days",
+    "npc": "Bednom",
+    "island": "mining_3",
+    "at": [
+     -30,
+     214,
+     -89
+    ]
+   },
+   {
+    "text": "Mine the gravel next to the bridge to uncover the chest from the dream",
+    "npc": "Bednom",
+    "island": "mining_3",
+    "at": [
+     -12,
+     127,
+     57
+    ]
+   },
+   {
+    "text": "Bring Bednom a Black Coffee and come back a SkyBlock day later for the Nightmare Nullifier",
+    "npc": "Bednom",
+    "island": "mining_3",
+    "at": [
+     -30,
+     214,
+     -89
+    ]
+   }
+  ],
+  "rewards": [
+   {
+    "text": "500 Mithril Powder",
+    "icon": ""
+   },
+   {
+    "text": "10 Enchanted Mithril",
+    "icon": "ENCHANTED_MITHRIL"
+   },
+   {
+    "text": "7 Enchanted Gold Ingots",
+    "icon": "ENCHANTED_GOLD"
+   },
+   {
+    "text": "3 Enchanted Titanium",
+    "icon": "ENCHANTED_TITANIUM"
+   },
+   {
+    "text": "3 Enchanted Diamonds",
+    "icon": "ENCHANTED_DIAMOND"
+   },
+   {
+    "text": "Nightmare Nullifier",
+    "icon": "NIGHTMARE_NULLIFIER"
+   }
+  ]
+ },
+ {
+  "id": "royal_resident",
+  "name": "Royal Resident",
+  "category": "islands",
+  "island": "mining_3",
+  "npc": "Royal Resident",
+  "story": "He lives in the Royal Palace and really wants you to leave his room. Stay and keep talking, the cake takes 15 to 20 minutes.",
+  "npcs": [
+   "Royal Resident"
+  ],
+  "place": "Barracks of Heroes, Dwarven Mines",
+  "requires": [
+   "Visit the Dwarven Mines"
+  ],
+  "steps": [
+   {
+    "text": "Go into his room in the Royal Palace",
+    "npc": "Royal Resident",
+    "island": "mining_3",
+    "at": [
+     65,
+     211,
+     198
+    ]
+   },
+   {
+    "text": "Keep clicking him until he gives you The Cake",
+    "npc": "Royal Resident",
+    "island": "mining_3",
+    "at": [
+     65,
+     211,
+     198
+    ]
+   }
+  ],
+  "rewards": [
+   {
+    "text": "The Cake, he can visit your Garden after that",
+    "icon": "THE_CAKE"
+   }
+  ]
+ },
+ {
+  "id": "lucius",
+  "name": "Lucius",
+  "category": "islands",
+  "island": "hub",
+  "npc": "Lucius",
+  "story": "Lucius sells the Seal of the Family ring line in the Wilderness, but only to regulars of the Dark Auction.",
+  "npcs": [
+   "Lucius",
+   "Sirius"
+  ],
+  "place": "Wilderness",
+  "requires": [],
+  "steps": [
+   {
+    "text": "Buy an item in the Dark Auction, then buy the Shady Ring from Lucius for 500,000 coins",
+    "npc": "Lucius",
+    "island": "hub",
+    "at": [
+     125,
+     73,
+     165
+    ]
+   },
+   {
+    "text": "Buy 3 items in the Dark Auction, then trade the Shady Ring and 2,000,000 coins for the Crooked Artifact",
+    "npc": "Lucius",
+    "island": "hub",
+    "at": [
+     125,
+     73,
+     165
+    ]
+   },
+   {
+    "text": "Buy 7 items in the Dark Auction, then trade the Crooked Artifact and 10,000,000 coins for the Seal of the Family",
+    "npc": "Lucius",
+    "island": "hub",
+    "at": [
+     125,
+     73,
+     165
+    ]
+   }
+  ],
+  "rewards": [
+   {
+    "text": "Shady Ring",
+    "icon": "SHADY_RING"
+   },
+   {
+    "text": "Crooked Artifact",
+    "icon": "CROOKED_ARTIFACT"
+   },
+   {
+    "text": "Seal of the Family",
+    "icon": "SEAL_OF_THE_FAMILY"
+   }
+  ]
+ }
+]

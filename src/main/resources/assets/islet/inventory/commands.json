@@ -1,0 +1,36 @@
+[
+  {"id": "menu", "command": "/sbmenu", "group": "you", "show": true, "title": "^SkyBlock Menu$"},
+  {"id": "craft", "command": "/craft", "group": "you", "show": true, "title": "^Craft Item$"},
+  {"id": "skills", "command": "/skills", "group": "you", "show": true, "title": "^Your Skills$"},
+  {"id": "collections", "command": "/collections", "group": "you", "show": true, "title": "^Collections$"},
+  {"id": "pets", "command": "/pets", "group": "you", "show": true, "title": "^Pets$"},
+  {"id": "wardrobe", "command": "/wardrobe", "group": "you", "show": true, "title": "^(\\(\\d+/\\d+\\) )?(Armor|Equipment) Sets$"},
+  {"id": "equipment", "command": "/equipment", "group": "you", "title": "^(Your Equipment and Stats|Stats & Equipment)$"},
+  {"id": "loadouts", "command": "/loadouts", "group": "you", "title": "^(\\(\\d+/\\d+\\) )?Loadouts$"},
+  {"id": "levels", "command": "/sblevels", "group": "you", "title": "^SkyBlock Leveling$"},
+  {"id": "recipes", "command": "/recipebook", "group": "you", "title": "^Recipe Book$"},
+  {"id": "profile", "command": "/profiles", "group": "you", "title": "^Profile Management$"},
+  {"id": "quests", "command": "/islet quests", "group": "you"},
+  {"id": "guide", "command": "/islet guide", "group": "you"},
+  {"id": "chat", "command": "/islet chat", "group": "you", "show": true},
+
+  {"id": "storage", "command": "/storage", "group": "storage", "show": true, "title": "^(Storage|Ender Chest.*|.*Backpack.*)$"},
+  {"id": "sacks", "command": "/sacks", "group": "storage", "show": true, "bag": true, "title": "^(Sack of Sacks|.* Sack)$"},
+  {"id": "accessories", "command": "/accessories", "group": "storage", "show": true, "title": "^Accessory Bag(?: \\(\\d+/\\d+\\))?$"},
+  {"id": "quiver", "command": "/quiver", "group": "storage", "cookie": true, "title": "^Quiver$"},
+  {"id": "potionbag", "command": "/potionbag", "group": "storage", "cookie": true, "title": "^Potion Bag$"},
+
+  {"id": "home", "command": "/is", "group": "world", "show": true},
+  {"id": "hub", "command": "/hub", "group": "world", "show": true},
+  {"id": "warp", "command": "/warp", "group": "world", "show": true, "title": "^Fast Travel$"},
+  {"id": "calendar", "command": "/calendar", "group": "world", "title": "^Calendar and Events$"},
+  {"id": "bestiary", "command": "/bestiary", "group": "world", "title": "^Bestiary.*$"},
+
+  {"id": "auction", "command": "/ah", "group": "trade", "show": true, "cookie": true, "title": "^(Auctions Browser|Co-op Auction House|Auction House|Manage Auctions|Your Bids|BIN Auction View|Auction View|Auctions:.*)$"},
+  {"id": "bazaar", "command": "/bz", "group": "trade", "show": true, "cookie": true, "title": "^(Co-op )?Bazaar.*$"},
+  {"id": "bank", "command": "/bank", "group": "trade", "cookie": true, "title": "^(Bank|Co-op Bank Account|Bank Account|Bank Deposit|Bank Withdrawal)$"},
+  {"id": "trades", "command": "/trades", "group": "trade", "title": "^Trades$"},
+
+  {"id": "enderchest", "command": "/ec"},
+  {"id": "backpack", "command": "/bp %d", "count": 9}
+]

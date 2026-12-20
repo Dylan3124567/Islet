@@ -1,0 +1,341 @@
+{
+  "id": "fishing",
+  "part": "systems",
+  "title": "Fishing",
+  "summary": "Everything about fishing from your first Fishing Rod to Hellfire lava fishing: rods and rod parts, bait, sea creatures, the two island questlines, trophy fish and the mistakes that cost the most time.",
+  "icon": "FISHING_ROD",
+  "pages": [
+    {
+      "id": "fishing_overview",
+      "title": "Fishing at a glance",
+      "summary": "What fishing gives you, how the pages in this chapter fit together and the order to learn things in.",
+      "blocks": [
+        {"t": "p", "text": "Fishing is one of the few skills where the activity itself is the whole game loop: you cast a [[FISHING_ROD]], wait for the bobber to dip, and the game rolls what you caught. That roll can be a sea creature you have to kill, a treasure item, a trophy fish, or plain junk, and almost every upgrade in this skill is a way of tilting that roll."},
+        {"t": "p", "text": "It rewards patience more than gear score. A cheap rod and decent bait already earn real coins and Fishing XP, and the expensive parts only start to matter once you are fishing for specific rare creatures or trophy fish on the [[#crimson]] Isle."},
+        {"t": "p", "text": "Fishing is also a good way to level your pets: pets that match the Fishing skill, like the [[BLUE_WHALE;4|Blue Whale]] and [[DOLPHIN;4|Dolphin]], are covered on [[#pets_by_skill]]."},
+        {"t": "h", "text": "Where this chapter goes"},
+        {"t": "list", "items": [
+          "[[#fishing_basics]] explains what a cast actually rolls, which stats move the roll and what a skill level gives you.",
+          "[[#fishing_rods]] lists every rod you will realistically use, in order, plus the rod parts you can attach with Roddy.",
+          "[[#fishing_bait]] covers bait, the bait sacks, hotspots and the enchantments that matter on a rod.",
+          "[[#fishing_bayou]] and [[#fishing_lotus]] walk through the two water islands and their questlines, which unlock the best rod parts.",
+          "[[#fishing_creatures]] is the sea creature reference with the drops worth chasing.",
+          "[[#fishing_lava]] and [[#fishing_trophy]] cover the Crimson Isle: lava rods, trophy fish and Odger.",
+          "[[#fishing_progression]] gives a stage by stage plan, and [[#fishing_mistakes]] lists the errors that waste the most time."
+        ]},
+        {"t": "hint", "kind": "info", "text": "Fishing changed a lot in the last two years. Rods now take parts (a hook, a line and a sinker), and the island called Backwater Bayou is where you apply them. If you are following an old video, ignore anything that does not mention rod parts."},
+        {"t": "hint", "kind": "tip", "text": "You earn no Fishing XP on your Private Island and its sea creature chance is lower there, so always fish in a real area."},
+        {"t": "npcs", "rows": [
+          {"id": "FISHERWOMAN_ENID_NPC", "mark": "worth", "why": "She is the classic starting point for a first rod and the fishing tutorial in the hub.", "reward": "A basic rod to start fishing"},
+          {"id": "FISHING_MERCHANT_NPC", "mark": "worth", "why": "Cheap basic gear, bait and the Angler armor set, which is the base for the Backwater upgrades later."},
+          {"id": "ANGLER_MARVIN_NPC", "mark": "flavor", "why": "He sells a Dolphin pet and Dolphin charms, which is cute but you can buy better pets elsewhere."}
+        ]}
+      ]
+    },
+    {
+      "id": "fishing_basics",
+      "title": "How a cast works",
+      "summary": "The roll order, the stats that matter and what skill levels give you.",
+      "blocks": [
+        {"t": "p", "text": "When you reel in something, the game rolls in a fixed order: first sea creatures using your Sea Creature Chance, then trophy fish using your Trophy Chance (only where trophy fish exist), and only then treasure and plain items. Knowing this order explains most surprises, for example why a high Sea Creature Chance makes you see less treasure."},
+        {"t": "h", "text": "The stats"},
+        {"t": "list", "items": [
+          "**Fishing Speed** shortens the wait before the bobber is pulled. Rods, fishing armor, the skill level (+1 per level) and some pets all add to it.",
+          "**Sea Creature Chance** is the chance that a catch becomes a sea creature. Rods and the Sea Creature accessories raise it.",
+          "**Double Hook Chance** is the chance that a sea creature catch gives you two instead of one. The Titan Line rod part adds to it.",
+          "**Trophy Chance** only matters on the lava islands and the Lotus Atoll, where it raises the chance of getting a trophy fish or frog and of a higher tier.",
+          "**Treasure Chance** is the chance of a treasure instead of a plain item."
+        ]},
+        {"t": "p", "text": "A cast that does not become a sea creature or trophy is a treasure roll: roughly 89% of treasure catches are Good, about 10% are Great and about 1% are Outstanding, and [[BLESSED_BAIT]] raises the Great and Outstanding share by 50%."},
+        {"t": "hint", "kind": "info", "text": "The community wiki lists soft caps on Fishing Speed per area (the hub is much lower than the Crimson Isle). Treat them as a rule of thumb, not a promise, and check your own stats menu when you stack speed."},
+        {"t": "h", "text": "Skill levels"},
+        {"t": "p", "text": "Fishing has a maximum level of 50. You level it mostly by killing sea creatures and by catching treasure and trophy fish, not by just standing there, so a rod with a good Sea Creature Chance levels you faster than one with a bit more Fishing Speed."},
+        {"t": "gen", "what": "skillxp"},
+        {"t": "p", "text": "Many rods, rod parts and areas ask for a fishing level, which is why the plan on [[#fishing_progression]] pairs each level range with a rod."},
+        {"t": "h", "text": "Water and lava"},
+        {"t": "p", "text": "Water and lava are two separate branches. A normal rod only works in water, and a lava rod only works in lava, so you need one of each if you want to do both. Lava fishing happens on the [[#crimson]] Isle and is covered on [[#fishing_lava]]."},
+        {"t": "hint", "kind": "tip", "text": "Bait is used up when you catch something, but not when you pull in an empty line, so there is no reason to hold back for fear of wasting bait on a misclick."}
+      ]
+    },
+    {
+      "id": "fishing_rods",
+      "title": "Rods and rod parts",
+      "summary": "Every rod worth using in order of fishing level, and how to customise it with Roddy.",
+      "blocks": [
+        {"t": "p", "text": "Rods are the biggest single upgrade in this skill. The tables below use the numbers from the item data, so you can compare them directly: Fishing Speed, Sea Creature Chance and the Fishing level they ask for."},
+        {"t": "h", "text": "Water rods"},
+        {"t": "table", "head": ["Rod", "Needs", "Fishing Speed", "Sea Creature Chance"], "rows": [
+          ["[[FISHING_ROD]]", "Nothing", "+20", "+2%"],
+          ["[[CHALLENGE_ROD]]", "Fishing 5", "+35", "+4%"],
+          ["[[CHAMP_ROD]]", "Fishing 15", "+50", "+8%"],
+          ["[[LEGEND_ROD]]", "Fishing 20", "+65", "+12%"],
+          ["[[ROD_OF_THE_SEA]]", "Fishing 24", "+80", "+15%"]
+        ]},
+        {"t": "p", "text": "The Challenging Rod is bought from Junker Joel in Backwater Bayou for a basic rod and 8 [[RUSTY_COIN|Rusty Coins]]. The Rod of the Sea is crafted from a Rod of Legends surrounded by shark fins and Great White Shark Teeth, which come from the shark event creatures."},
+        {"t": "recipe", "id": "ROD_OF_THE_SEA"},
+        {"t": "h", "text": "Lava rods"},
+        {"t": "table", "head": ["Rod", "Needs", "Fishing Speed", "Trophy Chance"], "rows": [
+          ["[[STARTER_LAVA_ROD]]", "Fishing 10", "+10", "+5%"],
+          ["[[POLISHED_TOPAZ_ROD]]", "Fishing 19 and Heart of the Mountain tier 5", "+40", "none (+10% Sea Creature Chance)"],
+          ["[[MAGMA_ROD]]", "Fishing 27", "+40", "+15%"],
+          ["[[INFERNO_ROD]]", "Fishing 30", "+50", "+20%"],
+          ["[[HELLFIRE_ROD]]", "Fishing 35", "+60", "+25%"]
+        ]},
+        {"t": "p", "text": "The Starter Lava Rod is sold by Odger on the Crimson Isle for 10,000 coins. The Magma Rod and the Inferno Rod are crafted from Magmafish, which you earn by filleting trophy fish, so lava gear is gated by trophy fishing."},
+        {"t": "recipe", "id": "MAGMA_ROD"},
+        {"t": "recipe", "id": "INFERNO_ROD"},
+        {"t": "h", "text": "Rod parts"},
+        {"t": "p", "text": "Every modern rod has 3 slots: a hook, a line and a sinker. You apply them by talking to Roddy in Backwater Bayou, which is why the [[#fishing_bayou]] page is the first stop for anyone serious about fishing."},
+        {"t": "list", "items": [
+          "**Hooks** change what you catch. [[COMMON_HOOK]], [[UNCOMMON_HOOK]], [[RARE_HOOK]] and [[EPIC_HOOK]] each add 25% to the chance of that rarity of sea creature, and they unlock through the Lily Pad collection.",
+          "[[HOTSPOT_HOOK]] adds 20% to hotspot sea creatures while you fish in a hotspot, and [[PUDDLE_JUMPER_HOOK]] multiplies the chance of a Puddle Jumper by 400%.",
+          "[[TREASURE_HOOK]] makes you catch only items and treasure, which removes sea creatures and trophies completely. It is for treasure farming, not for levelling.",
+          "**Lines** are global stats: [[SPEEDY_LINE]] gives +10 Fishing Speed, [[SHREDDED_LINE]] gives +250 damage and +50 Ferocity, [[TROPHY_LINE]] gives +5 Trophy Chance and [[TITAN_LINE]] gives +2 Double Hook Chance.",
+          "**Sinkers** add special abilities: [[STINGY_SINKER]] gives a 10% chance to not consume bait, [[HOTSPOT_SINKER]] doubles hotspot bonuses, and the material sinkers such as [[SPONGE_SINKER]], [[LOTUS_SINKER]] and [[PRISMARINE_SINKER]] put that item in your inventory on each catch.",
+          "[[JUNK_SINKER]] replaces treasure with junk, which is how you farm Rusty Coins on the Bayou, and [[CHUM_SINKER]] feeds chum into your inventory on each catch."
+        ]},
+        {"t": "hint", "kind": "warn", "text": "A Treasure Hook is a trap if you want Fishing XP or sea creature drops. Many players put one on, forget about it and wonder why nothing fights them. Check your hook first when your catches suddenly look wrong."},
+        {"t": "items", "title": "Rods and parts to aim for", "ids": ["CHALLENGE_ROD", "LEGEND_ROD", "ROD_OF_THE_SEA", "STARTER_LAVA_ROD", "MAGMA_ROD", "HELLFIRE_ROD", "TITAN_LINE", "STINGY_SINKER"]}
+      ]
+    },
+    {
+      "id": "fishing_bait",
+      "title": "Bait, hotspots and enchantments",
+      "summary": "What bait is for, what to carry and which rod enchantments are worth money.",
+      "blocks": [
+        {"t": "p", "text": "Bait works automatically: the best bait in your bait sack is picked up whenever you fish, and one piece is used when you catch something. You do not click anything to use it, you only choose what to carry."},
+        {"t": "p", "text": "Bait is stored in a Bait Sack, bought in three sizes ([[SMALL_BAIT_SACK]], [[MEDIUM_BAIT_SACK]] and [[LARGE_BAIT_SACK]]), where you can also switch single baits off or put them in a priority order. If you fish a lot, the sack pays for itself quickly because it keeps your inventory free."},
+        {"t": "h", "text": "Common bait"},
+        {"t": "list", "items": [
+          "[[MINNOW_BAIT|Basic Bait]] is the cheapest bait and is sold by the Fishing Merchant for 15 coins, which makes it the right choice while you learn.",
+          "[[COMMON_BAIT]], [[RARE_BAIT]] and the other rarity baits raise the chance of sea creatures of that rarity, so they are best used when you are hunting one specific creature.",
+          "[[FISH_BAIT]] and [[GLOWY_CHUM_BAIT]] are cheap general purpose baits for long sessions.",
+          "[[WHALE_BAIT]] is the best bait for elusive sea creatures: it grants +25 tracking towards elusive creatures such as Thunder, Lord Jawbus and the Loch Emperor.",
+          "[[BLESSED_BAIT]] is for treasure, not for creatures. It raises the Great and Outstanding share of treasure catches by 50%.",
+          "[[HOTSPOT_BAIT]] gives a 20% chance for hotspot sea creatures, but only while you stand in a hotspot.",
+          "[[TREASURE_BAIT]] can be bought at the Bayou for Rusty Coins and is a cheap treasure bait."
+        ]},
+        {"t": "p", "text": "There are also event baits, such as [[CARROT_BAIT]] and [[SHARK_BAIT]], which catch event creatures like the Carrot King. They are cheap when the event is active and mostly worthless the rest of the time."},
+        {"t": "h", "text": "Hotspots"},
+        {"t": "p", "text": "Hotspots are small glowing patches on the water or lava that show up for a while. Inside one you get bonuses to Fishing Speed and Sea Creature Chance, and you can catch hotspot-only sea creatures, which is where you find creatures like the Ragnarok. Hattie in Backwater Bayou explains the mechanic and gives you a small starter task."},
+        {"t": "hint", "kind": "tip", "text": "The Hotspot Hook, Hotspot Sinker and Hotspot Bait all stack with each other, so when a hotspot appears, swap to that setup for the few minutes it lasts."},
+        {"t": "h", "text": "Enchantments"},
+        {"t": "p", "text": "Fishing rods take their own enchantments. The ones to look at first are Angler, Luck of the Sea, Magnet, Charm, Piscary, Frail, Quick Bite, Blessing and the Spiked Hook family, and the ultimate enchantment Flash from creature drops. Click each book in the gallery to read what it does at your level, and compare the price on the Bazaar before you buy."},
+        {"t": "items", "title": "Enchant books for a fishing rod", "ids": ["ANGLER;4", "CHARM;4", "MAGNET;4", "LUCK_OF_THE_SEA;4", "QUICK_BITE;4", "SPIKED_HOOK;4", "BLESSING;4", "PISCARY;4"]},
+        {"t": "p", "text": "Fishing accessories are cheap early wins: the [[SEA_CREATURE_TALISMAN]] line (up to the [[SEA_CREATURE_ARTIFACT]]) and the [[BAIT_TALISMAN]] line add Sea Creature Chance or save bait. See [[#accessories]] for how to fit them into your bag."}
+      ]
+    },
+    {
+      "id": "fishing_bayou",
+      "title": "Backwater Bayou",
+      "summary": "The swamp island that unlocks rod parts, junk fishing and the first fishing questline.",
+      "blocks": [
+        {"t": "p", "text": "Backwater Bayou is the first stop on the Ship Navigator and the home of rod parts. To get there you need Fishing level 5 and a chat with Captain Baha at the Fishing Outpost in the hub. The island also has 5 Fairy Souls, which counts for [[#fairy_souls]]."},
+        {"t": "h", "text": "What to do first"},
+        {"t": "steps", "items": [
+          "Talk to Junker Joel to learn about junk and what he trades.",
+          "Talk to Roddy to apply your first rod part, then try it out.",
+          "Talk to Hattie to learn about hotspots.",
+          "Talk to Jonesy to see the seven chapters of the island questline."
+        ]},
+        {"t": "p", "text": "Each of those first three tasks is worth 100 Fishing XP, and finishing the whole chapter gives you 4 Treasure Bait and a small SkyBlock XP reward. The remaining chapters grow in XP from 250 to 10,000 per task and end with the Pearl of the Swamp, which is a permanent +1 Treasure Chance."},
+        {"t": "npcs", "rows": [
+          {"id": "JUNKER_JOEL_NPC", "mark": "required", "why": "He runs the junk economy: a Treasure Hook, a Challenging Rod and the Backwater armor all come from him.", "wants": "Rusty Coins and other junk", "reward": "Challenging Rod, Backwater armor, Treasure Hook, Junk accessories"},
+          {"id": "RODDY_NPC", "mark": "required", "why": "He is the only person who can attach hooks, lines and sinkers to your rod.", "wants": "A rod part and a rod", "reward": "Rod part customisation"},
+          {"id": "HATTIE_NPC", "mark": "worth", "why": "She explains hotspots and is a quick task for a first chunk of Fishing XP."},
+          {"id": "JONESY_NPC", "mark": "worth", "why": "He shows the chapter list and gives you the long term goals of this island."},
+          {"id": "CARLY_NPC", "mark": "flavor", "why": "She lists the sea creatures you can catch here, which is handy but also in the next section."},
+          {"id": "RESEARCHER_GILBERT_NPC", "mark": "required", "why": "He joins your ship crew and opens the route to the Lotus Atoll once you reach Fishing 10."}
+        ]},
+        {"t": "h", "text": "Junk and Rusty Coins"},
+        {"t": "p", "text": "Junk is the currency of this island. A [[JUNK_SINKER]] on your rod replaces all treasure catches with junk, and most of that junk is [[RUSTY_COIN|Rusty Coins]], with [[BUSTED_BELT_BUCKLE]] and [[OLD_LEATHER_BOOT]] as rarer pieces."},
+        {"t": "p", "text": "Junker Joel trades junk for things that are hard to get any other way. The Challenging Rod is 8 Rusty Coins, each Backwater armor piece upgrades an Angler piece for 4 Rusty Coins, the [[JUNK_TALISMAN]] costs 32, and a Treasure Hook asks for a [[BAYOU_WATER_ORB]], 4 old boots, 32 belt buckles and 256 Rusty Coins."},
+        {"t": "items", "title": "What junk buys", "ids": ["CHALLENGE_ROD", "BACKWATER_HELMET", "BACKWATER_CHESTPLATE", "BACKWATER_NECKLACE", "JUNK_TALISMAN", "JUNK_ARTIFACT", "TREASURE_HOOK", "GOLD_BOTTLE_CAP"]},
+        {"t": "h", "text": "Bayou sea creatures"},
+        {"t": "table", "head": ["Creature", "Rarity", "Base chance"], "rows": [
+          ["[[TRASH_GOBBLER_SC]]", "Common", "50%"],
+          ["[[DUMPSTER_DIVER_SC]]", "Uncommon", "28.75%"],
+          ["Banshee", "Rare", "15%"],
+          ["[[BAYOU_SLUDGE_SC]]", "Epic", "5%"],
+          ["[[ALLIGATOR_SC]]", "Legendary", "1%"],
+          ["[[TITANOBOA_SC]]", "Mythic", "0.25%"]
+        ]},
+        {"t": "p", "text": "The Titanoboa is the one to remember: catching it is a task in the last chapter, and it drops a Bayou Water Orb ingredient. If you only want to complete the questline, your first goal is just a rod with a Common or Rare Hook so the odds shift towards what you need."},
+        {"t": "hint", "kind": "info", "text": "The Bayou has weather: smog (a small speed and creature chance boost) and acid rain (a larger one, plus a chance of extra junk). Time your longer sessions around it."},
+        {"t": "p", "text": "After the Bayou, continue to the second island at [[#fishing_lotus]], or head to the Crimson Isle once you have a lava rod ([[#fishing_lava]])."}
+      ]
+    },
+    {
+      "id": "fishing_lotus",
+      "title": "Lotus Atoll",
+      "summary": "Trophy frogs, the Researcher questline and Lotus: the second water island and the source of the best water rod parts.",
+      "blocks": [
+        {"t": "p", "text": "The Lotus Atoll is reached by ship after Researcher Gilbert on the Bayou joins your crew, which needs Fishing level 10. The island has 6 Fairy Souls and three sub areas called Lotus Eater's Cave, Lotus Highlands and Tewtil Tunnel."},
+        {"t": "p", "text": "Its main loop is trophy frogs: you catch frogs in four tiers (Bronze, Silver, Gold, Diamond), trade them to Researcher Ribery for [[LOTUS]] and spend Lotus on gear. The Lotus collection, in turn, unlocks the [[LOTUS_SINKER]], the [[PUDDLE_JUMPER_HOOK]] and the [[TROPHY_LINE]], so this island upgrades your rod for the lava as well."},
+        {"t": "h", "text": "What to do first"},
+        {"t": "steps", "items": [
+          "Talk to Researcher Ribery for a first Fishing XP reward.",
+          "Catch a Bronze Trophy Frog and trade it to Ribery for Lotus.",
+          "Catch an Atoll Croaker, the common creature of the island.",
+          "Talk to Researcher Betty to open the chapter list, a seven chapter questline."
+        ]},
+        {"t": "npcs", "rows": [
+          {"id": "RESEARCHER_RIBERY_NPC", "mark": "required", "why": "He is the only shop for frogs, and he sells the Frog Sacks and the Lotus Atoll travel scroll.", "wants": "Trophy Frogs", "reward": "Lotus, frog sacks and a travel scroll"},
+          {"id": "RESEARCHER_BETTY_NPC", "mark": "required", "why": "She hands out the chapter questline, which ends with a permanent Trophy Chance bonus."},
+          {"id": "RESEARCHER_LILY_NPC", "mark": "worth", "why": "She explains wormholes, Froggles and the Reality Hopper, which unlock the rarest frogs."},
+          {"id": "RESEARCHER_TINA_NPC", "mark": "worth", "why": "She explains how Lotus and Trophy Chance work."},
+          {"id": "RESEARCHER_TIMMY_NPC", "mark": "flavor", "why": "She explains when the rain comes, which you can also see from the weather."},
+          {"id": "RESEARCHER_JESSICA_NPC", "mark": "flavor", "why": "She gives hints on Tewtil shards in the tunnel."},
+          {"id": "RESEARCHER_KAY_NPC", "mark": "worth", "why": "She launches you up to the Lotus Highlands, needed for the highland frogs."},
+          {"id": "RESEARCHER_TAY_NPC", "mark": "flavor", "why": "She brings you back down from the Highlands."},
+          {"id": "LOTUS_EATER_NPC", "mark": "flavor", "why": "He only appears after you throw 4 Frogcoins into the water and sells a Frogspawn Bucket for a Diamond Lotus and 8 Condensed Lily Pads."}
+        ]},
+        {"t": "h", "text": "Frogs"},
+        {"t": "p", "text": "There are 12 frog species. The Common Frog is the easiest (25% for Bronze), Exploding Frogs come from exploding lily pads, Leap Frogs have to be caught mid air, Wetlands Frogs only appear in rain and Reality Hoppers live in wormholes. Rarer ones like the Cave Frog, Highlands Frog and Tree Frog sit around 2% for Bronze."},
+        {"t": "p", "text": "There is a pity counter for every species, so a long dry streak of one frog eventually guarantees a higher tier. Wear Froggles to see the wormholes, and the Lotus Crown pet item makes diamond trophies 10% more likely."},
+        {"t": "items", "title": "Frog gear and rewards", "ids": ["FROGGLES", "RED_SWEATER", "LOTUS_CROWN", "LOTUS_SINKER", "PUDDLE_JUMPER_HOOK", "TROPHY_LINE", "BRONZE_TROPHY_FROG_SACK", "LOTUS_ATOLL_TRAVEL_SCROLL"]},
+        {"t": "h", "text": "Atoll sea creatures"},
+        {"t": "table", "head": ["Creature", "Rarity", "Base chance"], "rows": [
+          ["[[ATOLL_CROAKER_SC]]", "Common", "50%"],
+          ["[[LOTUS_GUARDIAN_SC]]", "Uncommon", "28.75%"],
+          ["[[GORF_SC]]", "Rare", "15%"],
+          ["[[DROWNED_CAPTAIN_SC]]", "Epic", "5%"],
+          ["[[PUDDLE_JUMPER_SC]]", "Legendary", "1%"],
+          ["[[FROG_PRINCE_SC]]", "Mythic", "0.25%"]
+        ]},
+        {"t": "hint", "kind": "tip", "text": "A Puddle Jumper hook is worth it the moment you unlock Lotus 8: the Puddle Jumper drops the guaranteed Puddle Jumper trophy frog and is the creature that fuels the highest frog tiers."},
+        {"t": "p", "text": "Finishing all seven chapters grants the Pearl of the Lotus, a permanent +2.5 Trophy Chance, which also helps your lava fishing. Next, see [[#fishing_trophy]]."}
+      ]
+    },
+    {
+      "id": "fishing_creatures",
+      "title": "Sea creatures and drops",
+      "summary": "The creatures people actually hunt, where to catch them and what they drop.",
+      "blocks": [
+        {"t": "p", "text": "Sea creature tiers grow with your Fishing level: the common ones are catchable from the start, and the strong ones show up only once your level, area and Sea Creature Chance allow them. They are real mobs you have to kill, and only a few damage sources work well against them."},
+        {"t": "p", "text": "Elusive creatures (marked Elusive in their tooltip) are the jackpots. They are rare, strong and give the best drops, which is why [[WHALE_BAIT]] and a good Sea Creature Chance matter so much."},
+        {"t": "h", "text": "Water creatures"},
+        {"t": "table", "head": ["Creature", "Where", "Notes"], "rows": [
+          ["[[SQUID_SC]]", "Most islands", "The first one you will catch, drops ink and raw fish."],
+          ["[[SEA_WITCH_SC]]", "Most islands", "An uncommon early step on the way to bigger things."],
+          ["[[WATER_HYDRA_SC]]", "Hub", "A top water boss on the old line: drops Sponge, Hydra Heart and sometimes a Hydra Head."],
+          ["[[YETI_SC]]", "Jerry's Workshop", "Drops ice items and gifts."],
+          ["[[THE_LOCH_EMPEROR_SC]]", "Moonglade Marsh", "A legendary creature that drops Emperor's Skull pieces and rare materials."],
+          ["[[NESSIE_SC]]", "Moonglade Marsh", "Drops mangrove logs and the Mangcore."],
+          ["[[CARROT_KING_SC]]", "Anywhere with Carrot Bait", "A bait based creature with a small chance of a Lucky Clover core."]
+        ]},
+        {"t": "h", "text": "Lava creatures"},
+        {"t": "table", "head": ["Creature", "Where", "Notes"], "rows": [
+          ["[[MOOGMA_SC]]", "Crimson Isle", "A lava creature of the Crimson Isle."],
+          ["[[THUNDER_SC]]", "Crimson Isle", "An elusive creature that drops Silver Magmafish and Thunder Shards."],
+          ["[[LORD_JAWBUS_SC]]", "Crimson Isle", "A mythic creature and the source of the Magma Lord armor fragment."],
+          ["[[RAGNAROK_SC]]", "Crimson Isle hotspots", "A hotspot only creature with valuable enchanted drops."]
+        ]},
+        {"t": "items", "title": "Valuable creature drops", "ids": ["MAGMA_LORD_FRAGMENT", "RADIOACTIVE_VIAL", "HYDRA_HEART", "WATER_HYDRA_HEAD", "DIVER_FRAGMENT", "MANGCORE", "PRINCE_CROWN_JEWEL", "ULTIMATE_FLASH;1"]},
+        {"t": "p", "text": "The Magma Lord set, built from fragments dropped by Lord Jawbus, is one of the more useful fishing armors. See [[MAGMA_LORD_HELMET]] and the rest of the set, and compare it with the Diver's gear from the Loch Emperor."},
+        {"t": "h", "text": "Event creatures"},
+        {"t": "p", "text": "During certain events the water gets extra creatures. The Fishing Festival adds shark creatures such as the [[NURSE_SHARK_SC]], [[BLUE_SHARK_SC]], [[TIGER_SHARK_SC]] and [[GREAT_WHITE_SHARK_SC]], and their teeth and fins are how you craft the Rod of the Sea. Other events bring the Grim Reaper, Nightmare, Scarecrow and others. See [[#events]] for when each one runs."},
+        {"t": "hint", "kind": "warn", "text": "Sea creatures are real mobs. If you keep catching things you cannot kill, move to an easier area or improve your combat gear first."},
+        {"t": "hint", "kind": "tip", "text": "Wearing at least 2 pieces of Bronze Hunter armor turns off sea creatures completely, which is handy if you only want to fish up treasure."}
+      ]
+    },
+    {
+      "id": "fishing_lava",
+      "title": "Lava fishing on the Crimson Isle",
+      "summary": "Lava rods, the Crimson Isle creatures and what you need before you start.",
+      "blocks": [
+        {"t": "p", "text": "Lava fishing is what Fishing turns into once you are done with water. It happens on the [[#crimson]] Isle and uses a different class of rods that fish in lava, with different creatures, trophy fish and loot."},
+        {"t": "h", "text": "Getting started"},
+        {"t": "steps", "items": [
+          "Reach Fishing level 10 and buy the [[STARTER_LAVA_ROD]] from Odger for 10,000 coins.",
+          "Learn the basics on Magmafish and the lava creatures, which are mostly beginner safe at the start.",
+          "Put a few trophy fish into Odger's shop to earn Magmafish.",
+          "Craft the [[MAGMA_ROD]] (Fishing 27) and then the [[INFERNO_ROD]] (Fishing 30) with the Magmafish you collect.",
+          "Chase the [[HELLFIRE_ROD]] at Fishing 35 as your end game lava rod."
+        ]},
+        {"t": "p", "text": "Odger lives in a cave on the Crimson Isle and does three jobs: he keeps track of your trophy fish, fillets them into Magmafish and sells a ladder of gear for coins. You will see him again on [[#fishing_trophy]]."},
+        {"t": "npcs", "rows": [
+          {"id": "ODGER_NPC", "mark": "required", "why": "He sells the Starter Lava Rod and fillets trophy fish into Magmafish, so no lava progression happens without him.", "wants": "Trophy fish and coins", "reward": "Lava rod, Hunter armor, Odger's Teeth and trophy sacks"}
+        ]},
+        {"t": "h", "text": "What lava gives"},
+        {"t": "p", "text": "Lava treasure is mostly Magmafish (about 17% of treasure), magma cream and a small chance of Blaze Rods. Coin treasure from lava was nerfed in 2022, so the money here comes from creature drops and trophy fish, not from coin chests."},
+        {"t": "p", "text": "The creatures grow with your level and rod: Lava Pigmen, Lava Blazes and Lava Flames early, then the Thunder, Lord Jawbus and Ragnarok above. Their drops are covered on [[#fishing_creatures]], and the full spread of fishing armor is on [[#fishing_progression]]."},
+        {"t": "hint", "kind": "info", "text": "The Topaz Rod is the one lava rod gated by another skill: it needs Heart of the Mountain tier 5 on top of Fishing 19. See [[#hotm]] if you are not there yet."},
+        {"t": "hint", "kind": "warn", "text": "A lava rod does not work in water and a water rod does not work in lava. Players waste a surprising amount of time standing at the wrong liquid with the wrong rod."},
+        {"t": "items", "title": "Lava gear", "ids": ["STARTER_LAVA_ROD", "POLISHED_TOPAZ_ROD", "MAGMA_ROD", "INFERNO_ROD", "HELLFIRE_ROD", "MAGMA_FISH_SILVER", "MAGMA_FISH_GOLD", "MAGMA_FISH_DIAMOND"]}
+      ]
+    },
+    {
+      "id": "fishing_trophy",
+      "title": "Trophy fish and Odger",
+      "summary": "The trophy fish system, the thresholds in the table and what Odger gives you.",
+      "blocks": [
+        {"t": "p", "text": "Trophy fish are special catches on the Crimson Isle. Each one has its own rule for where, when or with what bait you can catch it, and each comes in Bronze, Silver, Gold and Diamond. The roll goes from rarest to commonest, so a Diamond is checked first and a Bronze is the fallback when nothing else hit."},
+        {"t": "p", "text": "At base, the tier odds on the community wiki are about 0.2% Diamond, 2% Gold, 24% Silver and 73% Bronze, and Trophy Chance moves them up. There is also a pity counter: a Gold is guaranteed after a long dry streak of the same fish, and a Diamond after a much longer one."},
+        {"t": "p", "text": "The table below is generated from the item data. For each fish it shows the Magmafish Odger pays when you fillet a Bronze, Silver, Gold or Diamond one."},
+        {"t": "gen", "what": "trophyfish"},
+        {"t": "h", "text": "Odger"},
+        {"t": "p", "text": "Odger fillets your trophy fish for Magmafish: the better the tier, the more you get, and the best fish like the [[GOLDEN_FISH_BRONZE|Golden Fish]] are worth hundreds of Magmafish. He also trades coins for tooth accessories and for the Hunter armor, which goes from Bronze to Diamond."},
+        {"t": "table", "head": ["Tier", "Cost for gear", "Examples"], "rows": [
+          ["Bronze", "100,000 coins per piece", "[[ODGERS_BRONZE_TOOTH]] and [[BRONZE_HUNTER_HELMET]]"],
+          ["Silver", "500,000 coins per piece", "[[ODGERS_SILVER_TOOTH]] and [[SILVER_HUNTER_HELMET]]"],
+          ["Gold", "1,000,000 coins per piece", "[[ODGERS_GOLD_TOOTH]] and [[GOLD_HUNTER_HELMET]]"],
+          ["Diamond", "2,500,000 coins per piece", "[[ODGERS_DIAMOND_TOOTH]] and [[DIAMOND_HUNTER_HELMET]]"]
+        ]},
+        {"t": "p", "text": "Odger also sells trophy fishing sacks for 1,000,000 coins (bronze) and 5,000,000 coins (silver), which store trophy fish so they do not take up inventory."},
+        {"t": "h", "text": "Trophy tools"},
+        {"t": "list", "items": [
+          "Trophy Chance from the lava rods, the [[TROPHY_LINE]] and the Pearl of the Lotus stacks up.",
+          "The [[LOTUS_CROWN]] pet item adds 10% to the chance of a diamond trophy.",
+          "The [[TERA_SHELL_NECKLACE]] does the opposite: you cannot catch trophies while wearing it, which is useful when you only want Magmafish creatures. Take it off before you trophy fish."
+        ]},
+        {"t": "hint", "kind": "tip", "text": "Do not fillet your first Silver or Gold of each fish. The first catch of each tier gives SkyBlock XP and counts for your Trophy Fisher level, so keep one of each until you have all the tiers you can get."},
+        {"t": "hint", "kind": "warn", "text": "Many old guides tell you to fillet everything for the quickest Magmafish. That makes you lose the milestone rewards and the Hunter armor needs a whole set of the right tier, so plan before you sell."},
+        {"t": "p", "text": "Odger also gives you an Abiphone contact when you hand him any Diamond trophy fish, see [[#abiphone]]. Next, a plan for the whole skill on [[#fishing_progression]]."}
+      ]
+    },
+    {
+      "id": "fishing_progression",
+      "title": "Stage by stage plan",
+      "summary": "What to fish with and where at each stage, with Double Hook and the pet side of it.",
+      "blocks": [
+        {"t": "h", "text": "Stage 1: Fishing 1 to 10"},
+        {"t": "p", "text": "Pick up the basic [[FISHING_ROD]] and a few [[MINNOW_BAIT|Basic Bait]], put on the Angler armor from the Fishing Merchant and fish at the Fishing Outpost in the hub. Your goal is Fishing 5 so you can reach the Bayou, and then Fishing 10 for the Lotus Atoll."},
+        {"t": "p", "text": "Do the Bayou questline as you go: the early chapters are almost free Fishing XP and give you the Challenging Rod. This is the point to read [[#fishing_bayou]] properly."},
+        {"t": "h", "text": "Stage 2: Fishing 10 to 24"},
+        {"t": "p", "text": "Buy the [[STARTER_LAVA_ROD]] from Odger and begin lava fishing, while using a Rod of Champions and then a [[LEGEND_ROD]] in water. Work on Lotus Atoll chapters, frogs and the Lotus collection so you unlock the rod parts."},
+        {"t": "p", "text": "A good rod setup here is a rarity hook that matches your target creature, the [[SPEEDY_LINE]] and a [[STINGY_SINKER]]. Add the Sea Creature accessories from [[#accessories]] while you are at it."},
+        {"t": "h", "text": "Stage 3: Fishing 24 to 35"},
+        {"t": "p", "text": "Craft the [[ROD_OF_THE_SEA]] for water and the Magma, then Inferno Rod for lava. Fish hotspots with the matching hook, sinker and bait, and use [[WHALE_BAIT]] when you are after the elusive creatures. Start collecting the Magma Lord armor from Lord Jawbus drops."},
+        {"t": "h", "text": "Stage 4: end game"},
+        {"t": "p", "text": "The [[HELLFIRE_ROD]] with a Titan Line (for Double Hook), Trophy Line and a hotspot sinker is the standard lava setup, and the Magma Lord or Diver armor with Fishing Speed reforges is the standard body. At this point most of the money is in elusive drops and Diamond trophy fish."},
+        {"t": "h", "text": "Double Hook"},
+        {"t": "p", "text": "Double Hook Chance is the chance that a sea creature catch gives you two. It is a large multiplier on any creature you are farming, so it is worth a Titan Line and other sources. The Lord Jawbus shard also boosts it."},
+        {"t": "h", "text": "Pets and fishing XP"},
+        {"t": "p", "text": "Fishing pets level from your Fishing XP, and Fishing XP counts for more than most other skills for pet levelling. [[BLUE_WHALE;4|Blue Whale]] for health, [[DOLPHIN;4|Dolphin]] for sea creature chance and [[FLYING_FISH;4|Flying Fish]] for fishing speed are the standard picks, and [[#pets_by_skill]] compares them."},
+        {"t": "h", "text": "Related systems"},
+        {"t": "list", "items": [
+          "The [[#events]] chapter lists when the Fishing Festival and other creature events run.",
+          "[[#minions]] covers the Fishing Minion, which brings in passive fishing XP.",
+          "[[#attributes]] covers attribute shards, many of which are Fishing related.",
+          "[[#bestiary]] tracks your sea creature kills."
+        ]}
+      ]
+    },
+    {
+      "id": "fishing_mistakes",
+      "title": "Common mistakes",
+      "summary": "The errors that waste the most time, in rough order of how much they cost.",
+      "blocks": [
+        {"t": "hint", "kind": "warn", "text": "Leaving a Treasure Hook or a Junk Sinker on your rod while trying to level. Both change your loot completely and a Treasure Hook turns sea creatures off."},
+        {"t": "hint", "kind": "warn", "text": "Fishing on your Private Island. There is no Fishing XP there and the sea creature chance is lower."},
+        {"t": "hint", "kind": "warn", "text": "Filleting every trophy fish at once. Keep the tier firsts for the milestones and the Hunter armor, and see [[#fishing_trophy]]."},
+        {"t": "hint", "kind": "warn", "text": "Wearing the Tera Shell Necklace while trying to trophy fish, since it blocks trophies entirely."},
+        {"t": "hint", "kind": "tip", "text": "Use one bait for your longest session and one for the rare event, not a mix. The sack picks the best you carry, so a few stacks of the right bait beat dozens of types."},
+        {"t": "hint", "kind": "tip", "text": "Re-check your Fishing level before buying a rod. Each rod has a level requirement, and a rod you cannot use yet is a wasted purchase."},
+        {"t": "p", "text": "If you ran into a creature you cannot kill, rely on a combat setup first: see [[#dungeons]] and [[#slayers]] for the gear that will carry you."},
+        {"t": "p", "text": "Back to the start of this chapter at [[#fishing]], or go to [[#crimson]] to begin lava fishing."}
+      ]
+    }
+  ]
+}

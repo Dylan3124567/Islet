@@ -1,0 +1,151 @@
+{
+  "id": "glacite",
+  "part": "journey",
+  "title": "Glacite Tunnels",
+  "summary": "The newest mining area: Dwarven Base Camp, the Glacite Tunnels, Glacite Mineshafts with frozen corpses, and fossils. You go here with Heart of the Mountain tier 7 and leave with the best mining gear.",
+  "icon": "GLACITE",
+  "level": [50, 110],
+  "pages": [
+    {
+      "id": "glacite_overview",
+      "title": "Glacite overview",
+      "summary": "What the area is and why it is the late-game mining hub.",
+      "blocks": [
+        {"t": "p", "text": "Past the Great Ice Wall at the far side of the Dwarven Mines lies Dwarven Base Camp and, past it, the Glacite Tunnels. This is the third mining island after the [[#dwarven]] Mines and the [[#crystal_hollows]], and it is the home of a third Powder, Glacite Powder, a new ore called [[GLACITE]], and a kind of dungeon called a Glacite Mineshaft. It is also where the last perks of [[#hotm]] live, which is why tiers 8, 9 and 10 matter."},
+        {"t": "p", "text": "You need Heart of the Mountain tier 7 and you must finish Dulin's quest called Beyond the Wall. To make the trip to Dwarven Base Camp, Dulin in the Hanging Court gives you the recipe for the [[SECRET_RAILROAD_PASS]], which is forged from a Flawless Ruby Gemstone, 2 Refined Mithril and 8 Corleonite and then handed to a Ticket Master. These requirements come from a community wiki, so confirm them in game."},
+        {"t": "h", "text": "What changed with this area"},
+        {"t": "list", "items": [
+          "Heart of the Mountain now has 10 tiers. Tiers 8, 9 and 10 were added in April 2024 with this area, and their perks cost Glacite Powder.",
+          "In August 2024 the Crystal Hollows entry tier was raised, and Mithril Powder stopped dropping from Hollows chests.",
+          "Mining in the Tunnels can open a portal to a Glacite Mineshaft, and there you can loot frozen corpses.",
+          "The Fossil Research Center turns Suspicious Scrap into rewards and gives a daily fossil job.",
+          "I could not find a reliable list of everything new in 2025 and 2026 and the official wiki has closed, so I only describe what I could verify."
+        ]},
+        {"t": "h", "text": "Pages in this chapter"},
+        {"t": "list", "items": [
+          "[[#glacite_getting_there]] explains the trip and the first hour.",
+          "[[#glacite_tunnels]] covers the tunnel areas, mobs and Cold.",
+          "[[#glacite_mineshafts]] explains portals, ores and leaving.",
+          "[[#glacite_corpses]] covers corpses and keys.",
+          "[[#glacite_fossils]] covers fossils, Suspicious Scrap and the Excavator.",
+          "[[#glacite_gear]] has the gear and money.",
+          "[[#glacite_npcs]] and [[#glacite_mistakes]] finish the chapter."
+        ]}
+      ]
+    },
+    {
+      "id": "glacite_getting_there",
+      "title": "Getting there",
+      "summary": "The route and the first hour.",
+      "blocks": [
+        {"t": "steps", "items": [
+          "Reach Heart of the Mountain tier 7 (see [[#hotm_tiers]]).",
+          "Talk to Dulin in the Hanging Court of the Dwarven Mines and complete Beyond the Wall.",
+          "Forge the [[SECRET_RAILROAD_PASS]] and give it to the Ticket Master.",
+          "Ride to Dwarven Base Camp, then walk on to the Tunnels.",
+          "Buy a Cold resistance source before you go deep, such as the [[ICE_COLD;5|Ice Cold]] enchantment or a Cold Resistance potion."
+        ]},
+        {"t": "p", "text": "The Base Camp is safe and holds your shops and quest givers. Your first hour should be: read the tooltip of each new NPC, set a Commission with the Emissary here (they pay 750 experience each, the best of the three islands), and then mine a few blocks to feel how the Powder and Mineshaft pity counter work."},
+        {"t": "hint", "kind": "tip", "text": "An [[ASCENSION_ROPE]] takes you from the Tunnels or a Mineshaft back to Base Camp, so carry a few. It is the fastest way out and gives a Powder bonus in a Mineshaft if you use it before Cold reaches -100."},
+        {"t": "npcs", "rows": [
+          {"id": "DULIN_NPC", "mark": "required", "why": "Gives the Beyond the Wall quest and the railroad pass recipe.", "reward": "Access to Dwarven Base Camp"},
+          {"id": "GRANDPA_WOLF_NPC", "mark": "flavor", "why": "His cave is one of the two named places in the Tunnels, and he is part of the lore."}
+        ]}
+      ]
+    },
+    {
+      "id": "glacite_tunnels",
+      "title": "The Tunnels, mobs and Cold",
+      "summary": "What lives here and what Cold does.",
+      "blocks": [
+        {"t": "p", "text": "The Tunnels have two named places, Grandpa Wolf's Cave and the Great Glacite Lake. The mobs are cold-themed: [[GLACITE_BOWMAN_MONSTER|Glacite Bowman]], [[GLACITE_CAVER_MONSTER|Glacite Caver]], [[GLACITE_MAGE_MONSTER|Glacite Mage]], [[GLACITE_MUTT_MONSTER|Glacite Mutt]] and the miniboss [[LITTLEFOOT_MONSTER|Littlefoot]]. Their drops include [[ENCHANTED_GLACITE]], [[GLACITE_AMALGAMATION]], Glacite Powder, fine gemstones such as [[FINE_PERIDOT_GEM]] and [[LITTLEFOOT_FLUFF]]."},
+        {"t": "p", "text": "Cold is a counter that goes down when Glacite mobs hit you. Normal Glacite mobs take about 1 point per hit, and Littlefoot takes about 3. When Cold gets low you start to freeze, so the safe plan is to leave before -100. Keep it up with Cold Resistance from gear, the Warm Heart perk, the Ice Cold enchant and potions, and with a [[TUNGSTEN_KEYCHAIN|Tungsten Regulator]] drill part at tier 8."},
+        {"t": "p", "text": "Mining here uses Glacite Powder and a pity counter. Breaking almost any block except Hard Stone adds to a counter, with a base chance of 0.05% per block to spawn a portal to a Glacite Mineshaft and a guaranteed portal at 2,000. Using Mining Spread or Pickobulus halves what each block adds, so mine single blocks when you want a portal. The Surveyor perk raises your portal chance."},
+        {"t": "hint", "kind": "info", "text": "The pity and chance numbers are from a community wiki. They can be changed in patches, so treat them as typical and watch for the in-game message."},
+        {"t": "items", "title": "Materials", "ids": ["GLACITE", "ENCHANTED_GLACITE", "GLACITE_AMALGAMATION", "TUNGSTEN", "ENCHANTED_TUNGSTEN", "UMBER", "ENCHANTED_UMBER", "REFINED_TUNGSTEN", "REFINED_UMBER"]}
+      ]
+    },
+    {
+      "id": "glacite_mineshafts",
+      "title": "Glacite Mineshafts",
+      "summary": "Portals, shafts, ores and how to leave.",
+      "blocks": [
+        {"t": "p", "text": "When a portal appears, you have 30 seconds to step in. Only the player who spawned it can use it, and once it spawns the counter resets and cannot rise again for 1 minute in the same lobby. Inside, each shaft is built around one resource, such as Umber, Tungsten or a gemstone. Mobs like the Glacite Maniacs wait, and each hit drops your Cold."},
+        {"t": "p", "text": "Suspicious Scrap drops while you mine ores, Dwarven metals or gemstones inside a shaft, with a 0.5% chance per block that halves each time you find one. [[SUSPICIOUS_SCRAP]] is used at the Fossil Excavator (see [[#glacite_fossils]]), and the No Stone Unturned perk raises the chance."},
+        {"t": "p", "text": "You leave by the entrance, or with an [[ASCENSION_ROPE]]. Leaving gives a base 1,000 Glacite Powder and 500 Heart of the Mountain experience, plus 500 Powder per Suspicious Scrap, 250 per corpse looted and 10 per point of Cold you endured. If you die in a shaft you land back at Base Camp and cannot re-enter that shaft."},
+        {"t": "p", "text": "A shaft can also contain a Gemstone Crystal. These are rare, they are Ruby, Jasper, Opal, Onyx, Aquamarine, Citrine or Peridot crystals, and only the shaft's owner can pick them up. They are the ingredients for Perfect gemstones (see [[#gemstones_quality]])."},
+        {"t": "list", "items": [
+          "Surveyor, Crystalline, Vanguard Seeker and Dead Man's Chest are all perks that raise what you find in a shaft.",
+          "Mineshaft Mayhem gives a random buff each time you enter.",
+          "Rags to Riches, Eager Adventurer and Steady Hand add stats only inside shafts.",
+          "Glacite mining blocks add to the portal counter by the block's quality: Titanium adds 8, Umber and Tungsten add 4, and Onyx, Citrine, Peridot and Aquamarine add 10."
+        ]}
+      ]
+    },
+    {
+      "id": "glacite_corpses",
+      "title": "Frozen corpses and keys",
+      "summary": "The chests of the mineshaft.",
+      "blocks": [
+        {"t": "p", "text": "Each shaft has between 1 and 3 Frozen Corpses, and more with perks. They hold loot you open with a key. The corpse types in the repo are [[SKYBLOCK_CORPSE_LAPIS|Lapis]], [[SKYBLOCK_CORPSE_UMBER|Umber]], [[SKYBLOCK_CORPSE_TUNGSTEN|Tungsten]] and [[SKYBLOCK_CORPSE_VANGUARD|Vanguard]]."},
+        {"t": "table", "head": ["Corpse", "Key", "Needs"], "rows": [
+          ["Umber", "[[UMBER_KEY]]", "Umber collection IV and tier 7"],
+          ["Tungsten", "[[TUNGSTEN_KEY]]", "Tungsten collection IV and tier 7"],
+          ["Lapis", "Not confirmed", "Not confirmed"],
+          ["Vanguard", "Not confirmed", "Only appears in some shaft layouts"]
+        ]},
+        {"t": "p", "text": "Gifts from the Departed gives a chance of an extra item from a corpse, and Dead Man's Chest can spawn an extra corpse. Corpse loot includes Ice Cold enchantment books. Drop lists and exact chances for corpses are not given here because I could not confirm them."},
+        {"t": "hint", "kind": "tip", "text": "Always loot corpses before you leave. Each opened corpse adds 250 Powder to your payout, even before you count the loot."}
+      ]
+    },
+    {
+      "id": "glacite_fossils",
+      "title": "Fossils and the Research Center",
+      "summary": "Digging and donating.",
+      "blocks": [
+        {"t": "p", "text": "The Fossil Research Center is the quiet side of the island. You give [[SUSPICIOUS_SCRAP]] to the Fossil Excavator and get a fossil, and you give fossils to the Fossil Muncher. Donating a new fossil type gives 5,000 Heart of the Mountain experience, with a 15,000 bonus when you have donated every type, and the Fossil Muncher also sets a daily job that pays 25,000 Glacite Powder and 100 [[ESSENCE_FOSSIL]]."},
+        {"t": "items", "title": "Fossil types", "ids": ["CLAW_FOSSIL", "CLUBBED_FOSSIL", "FOOTPRINT_FOSSIL", "HELIX", "SPINE_FOSSIL", "ESSENCE_FOSSIL"]},
+        {"t": "npcs", "rows": [
+          {"id": "FOSSIL_EXCAVATOR_NPC", "mark": "worth", "why": "Turns Suspicious Scrap into fossils.", "wants": "Suspicious Scrap"},
+          {"id": "FOSSIL_MUNCHER_NPC", "mark": "worth", "why": "Daily fossil job worth 25,000 Glacite Powder, and the donation point for the 5,000 experience reward.", "reward": "Glacite Powder, Fossil Essence, Heart of the Mountain experience"}
+        ]}
+      ]
+    },
+    {
+      "id": "glacite_gear",
+      "title": "Gear, goals and money",
+      "summary": "What to wear, what to hold and what to sell.",
+      "blocks": [
+        {"t": "items", "title": "Gear for the Tunnels", "ids": ["GLACITE_HELMET", "GLACITE_CHESTPLATE", "GLACITE_LEGGINGS", "GLACITE_BOOTS", "DIVAN_DRILL", "AMBER_POLISHED_DRILL_ENGINE", "PERFECTLY_CUT_FUEL_TANK", "TUNGSTEN_KEYCHAIN", "GLACITE_GOLEM;4"]},
+        {"t": "p", "text": "[[GLACITE_CHESTPLATE]] and the rest of the Glacite set give a solid mix of Defense, True Defense, Mining Speed, Mining Fortune and Speed, and their set bonus Expert Miner gives +2 Mining Speed per Mining level. They have two gemstone slots each. For drill parts, [[PERFECTLY_CUT_FUEL_TANK]] needs tier 8 and [[AMBER_POLISHED_DRILL_ENGINE]] needs tier 9."},
+        {"t": "p", "text": "Pets: the [[GLACITE_GOLEM;4|Glacite Golem]] is the pet made for this area. Pick the right pet for the right place, with the full list in [[#pets]]."},
+        {"t": "p", "text": "Money comes from Glacite materials sold on the Bazaar, from corpse loot, and from gemstones from shaft mobs. Powder is for perks, not coins, so spend it on [[#hotm]]. Daily jobs here pay more Glacite Powder than anywhere else, so do them first."}
+      ]
+    },
+    {
+      "id": "glacite_npcs",
+      "title": "NPCs of the Tunnels",
+      "summary": "A short list, sorted.",
+      "blocks": [
+        {"t": "npcs", "rows": [
+          {"id": "DULIN_NPC", "mark": "required", "why": "Gate keeper for the whole area."},
+          {"id": "FOSSIL_EXCAVATOR_NPC", "mark": "worth", "why": "Source of fossils."},
+          {"id": "FOSSIL_MUNCHER_NPC", "mark": "worth", "why": "Daily Glacite Powder."},
+          {"id": "SCRAPIN_SALLY_NPC", "mark": "flavor", "why": "I could not confirm her use, so I do not recommend planning around her."},
+          {"id": "COLD_ENJOYER_NPC", "mark": "flavor", "why": "Lore character."}
+        ]}
+      ]
+    },
+    {
+      "id": "glacite_mistakes",
+      "title": "Mistakes and the next step",
+      "summary": "What not to do.",
+      "blocks": [
+        {"t": "hint", "kind": "warn", "text": "Do not go into a Mineshaft with no Cold resistance and no rope. Cold can drop quickly and a death sends you to Base Camp without re-entry."},
+        {"t": "hint", "kind": "warn", "text": "Do not use Mining Spread or Pickobulus when you are trying to open a portal, since both halve the pity counter gain."},
+        {"t": "hint", "kind": "warn", "text": "Do not skip Daily Grind and Daily Powder. They are free Powder."},
+        {"t": "p", "text": "Next step: finish the tree in [[#hotm]], use your crystals for Perfect gems in [[#gemstones]], and think about [[#endgame]] gear. If you want a combat break, try [[#crimson]] or [[#dungeons]]."}
+      ]
+    }
+  ]
+}

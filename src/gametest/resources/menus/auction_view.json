@@ -1,0 +1,776 @@
+{
+ "title": "BIN Auction View",
+ "size": 72,
+ "slots": [
+  {
+   "slot": 0,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 1,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 2,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 3,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 4,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 5,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 6,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 7,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 8,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 9,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 10,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 11,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 12,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 13,
+   "stack": {
+    "id": "minecraft:diamond_sword",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Hyperion",
+      "italic": false,
+      "color": "dark_purple"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Sword",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      [
+       {
+        "text": "Damage: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "+260",
+        "italic": false,
+        "color": "red"
+       }
+      ],
+      [
+       {
+        "text": "Strength: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "+150",
+        "italic": false,
+        "color": "red"
+       }
+      ],
+      [
+       {
+        "text": "Intelligence: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "+350",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Ability: Wither Impact  ",
+        "italic": false,
+        "color": "gold"
+       },
+       {
+        "text": "RIGHT CLICK",
+        "italic": false,
+        "color": "yellow",
+        "bold": true
+       }
+      ],
+      [
+       {
+        "text": "Teleport ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "10 blocks ",
+        "italic": false,
+        "color": "green"
+       },
+       {
+        "text": "ahead of you and implode.",
+        "italic": false,
+        "color": "gray"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "EPIC SWORD",
+       "italic": false,
+       "color": "dark_purple",
+       "bold": true
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Seller: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "[MVP",
+        "italic": false,
+        "color": "aqua"
+       },
+       {
+        "text": "+",
+        "italic": false,
+        "color": "red"
+       },
+       {
+        "text": "] Tuberculoso",
+        "italic": false,
+        "color": "aqua"
+       }
+      ],
+      [
+       {
+        "text": "Buy it now: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "4,350,000 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Ends in: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "2d 4h",
+        "italic": false,
+        "color": "yellow"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to inspect!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "HYPERION"
+     }
+    }
+   }
+  },
+  {
+   "slot": 14,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 15,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 16,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 17,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 18,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 19,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 20,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 21,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 22,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 23,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 24,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 25,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 26,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 27,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 28,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 29,
+   "stack": {
+    "id": "minecraft:gold_block",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Buy Item Right Now",
+      "italic": false,
+      "color": "gold"
+     },
+     "minecraft:lore": [
+      [
+       {
+        "text": "Price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "4,350,000 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to purchase this item and",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "have it sent to your inventory.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to purchase!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 30,
+   "stack": {
+    "id": "minecraft:arrow",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Go Back",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      {
+       "text": "To Auctions Browser",
+       "italic": false,
+       "color": "gray"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 31,
+   "stack": {
+    "id": "minecraft:barrier",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Close",
+      "italic": false,
+      "color": "white"
+     }
+    }
+   }
+  },
+  {
+   "slot": 32,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 33,
+   "stack": {
+    "id": "minecraft:book",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Bid History",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "No bids on this BIN auction.",
+       "italic": false,
+       "color": "gray"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 34,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 35,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,1981 @@
+{
+ "title": "Auctions Browser",
+ "size": 90,
+ "slots": [
+  {
+   "slot": 0,
+   "stack": {
+    "id": "minecraft:diamond_sword",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Weapons",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Browse weapons listed",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "on the Auction House.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Currently browsing!",
+       "italic": false,
+       "color": "green"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 1,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 2,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 3,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 4,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 5,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 6,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 7,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 8,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 9,
+   "stack": {
+    "id": "minecraft:diamond_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Armor",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Browse armor listed",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "on the Auction House.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to browse!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 10,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 11,
+   "stack": {
+    "id": "minecraft:diamond_sword",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Hyperion",
+      "italic": false,
+      "color": "dark_purple"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Weapon",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      [
+       {
+        "text": "Damage: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "+260",
+        "italic": false,
+        "color": "red"
+       }
+      ],
+      [
+       {
+        "text": "Strength: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "+150",
+        "italic": false,
+        "color": "red"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Seller: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "[MVP",
+        "italic": false,
+        "color": "aqua"
+       },
+       {
+        "text": "+",
+        "italic": false,
+        "color": "red"
+       },
+       {
+        "text": "] Tuberculoso",
+        "italic": false,
+        "color": "aqua"
+       }
+      ],
+      [
+       {
+        "text": "Buy it now: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "4,350,000 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Ends in: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "2d 4h",
+        "italic": false,
+        "color": "yellow"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to inspect!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "HYPERION"
+     }
+    }
+   }
+  },
+  {
+   "slot": 12,
+   "stack": {
+    "id": "minecraft:iron_sword",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Midas Sword",
+      "italic": false,
+      "color": "gold"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Weapon",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      [
+       {
+        "text": "Damage: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "+260",
+        "italic": false,
+        "color": "red"
+       }
+      ],
+      [
+       {
+        "text": "Strength: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "+150",
+        "italic": false,
+        "color": "red"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Seller: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "[MVP",
+        "italic": false,
+        "color": "aqua"
+       },
+       {
+        "text": "+",
+        "italic": false,
+        "color": "red"
+       },
+       {
+        "text": "] xXMinerXx",
+        "italic": false,
+        "color": "aqua"
+       }
+      ],
+      [
+       {
+        "text": "Buy it now: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "48,000,000 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Ends in: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "11h",
+        "italic": false,
+        "color": "yellow"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to inspect!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "MIDAS_SWORD"
+     }
+    }
+   }
+  },
+  {
+   "slot": 13,
+   "stack": {
+    "id": "minecraft:bow",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Terminator",
+      "italic": false,
+      "color": "gold"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Weapon",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      [
+       {
+        "text": "Damage: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "+260",
+        "italic": false,
+        "color": "red"
+       }
+      ],
+      [
+       {
+        "text": "Strength: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "+150",
+        "italic": false,
+        "color": "red"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Seller: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "[MVP",
+        "italic": false,
+        "color": "aqua"
+       },
+       {
+        "text": "+",
+        "italic": false,
+        "color": "red"
+       },
+       {
+        "text": "] Dwarfy",
+        "italic": false,
+        "color": "aqua"
+       }
+      ],
+      [
+       {
+        "text": "Buy it now: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "310,000,000 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Ends in: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "1d 2h",
+        "italic": false,
+        "color": "yellow"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to inspect!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "TERMINATOR"
+     }
+    }
+   }
+  },
+  {
+   "slot": 14,
+   "stack": {
+    "id": "minecraft:diamond_sword",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Aspect of the Dragons",
+      "italic": false,
+      "color": "dark_purple"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Weapon",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      [
+       {
+        "text": "Damage: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "+260",
+        "italic": false,
+        "color": "red"
+       }
+      ],
+      [
+       {
+        "text": "Strength: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "+150",
+        "italic": false,
+        "color": "red"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Seller: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "[MVP",
+        "italic": false,
+        "color": "aqua"
+       },
+       {
+        "text": "+",
+        "italic": false,
+        "color": "red"
+       },
+       {
+        "text": "] Sunnyday",
+        "italic": false,
+        "color": "aqua"
+       }
+      ],
+      [
+       {
+        "text": "Buy it now: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "7,100,000 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Ends in: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "23h",
+        "italic": false,
+        "color": "yellow"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to inspect!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "ASPECT_OF_THE_DRAGONS"
+     }
+    }
+   }
+  },
+  {
+   "slot": 15,
+   "stack": {
+    "id": "minecraft:iron_sword",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Reaper Falchion",
+      "italic": false,
+      "color": "blue"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Weapon",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      [
+       {
+        "text": "Damage: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "+260",
+        "italic": false,
+        "color": "red"
+       }
+      ],
+      [
+       {
+        "text": "Strength: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "+150",
+        "italic": false,
+        "color": "red"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Seller: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "[MVP",
+        "italic": false,
+        "color": "aqua"
+       },
+       {
+        "text": "+",
+        "italic": false,
+        "color": "red"
+       },
+       {
+        "text": "] Zubair",
+        "italic": false,
+        "color": "aqua"
+       }
+      ],
+      [
+       {
+        "text": "Buy it now: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "1,299,000 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Ends in: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "4d",
+        "italic": false,
+        "color": "yellow"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to inspect!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "REAPER_FALCHION"
+     }
+    }
+   }
+  },
+  {
+   "slot": 16,
+   "stack": {
+    "id": "minecraft:diamond_sword",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Livid Dagger",
+      "italic": false,
+      "color": "dark_purple"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Weapon",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      [
+       {
+        "text": "Damage: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "+260",
+        "italic": false,
+        "color": "red"
+       }
+      ],
+      [
+       {
+        "text": "Strength: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "+150",
+        "italic": false,
+        "color": "red"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Seller: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "[MVP",
+        "italic": false,
+        "color": "aqua"
+       },
+       {
+        "text": "+",
+        "italic": false,
+        "color": "red"
+       },
+       {
+        "text": "] Poisonn",
+        "italic": false,
+        "color": "aqua"
+       }
+      ],
+      [
+       {
+        "text": "Buy it now: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "790,000 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Ends in: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "2d 18h",
+        "italic": false,
+        "color": "yellow"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to inspect!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "LIVID_DAGGER"
+     }
+    }
+   }
+  },
+  {
+   "slot": 17,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 18,
+   "stack": {
+    "id": "minecraft:diamond",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Accessories",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Browse accessories listed",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "on the Auction House.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to browse!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 19,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 20,
+   "stack": {
+    "id": "minecraft:stick",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Bonemerang",
+      "italic": false,
+      "color": "gold"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Weapon",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      [
+       {
+        "text": "Damage: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "+260",
+        "italic": false,
+        "color": "red"
+       }
+      ],
+      [
+       {
+        "text": "Strength: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "+150",
+        "italic": false,
+        "color": "red"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Seller: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "[MVP",
+        "italic": false,
+        "color": "aqua"
+       },
+       {
+        "text": "+",
+        "italic": false,
+        "color": "red"
+       },
+       {
+        "text": "] Mellow",
+        "italic": false,
+        "color": "aqua"
+       }
+      ],
+      [
+       {
+        "text": "Buy it now: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "1,650,000 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Ends in: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "6h",
+        "italic": false,
+        "color": "yellow"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to inspect!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "BONEMERANG"
+     }
+    }
+   }
+  },
+  {
+   "slot": 21,
+   "stack": {
+    "id": "minecraft:bow",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Runaan's Bow",
+      "italic": false,
+      "color": "dark_purple"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Weapon",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      [
+       {
+        "text": "Damage: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "+260",
+        "italic": false,
+        "color": "red"
+       }
+      ],
+      [
+       {
+        "text": "Strength: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "+150",
+        "italic": false,
+        "color": "red"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Seller: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "[MVP",
+        "italic": false,
+        "color": "aqua"
+       },
+       {
+        "text": "+",
+        "italic": false,
+        "color": "red"
+       },
+       {
+        "text": "] Kiwi",
+        "italic": false,
+        "color": "aqua"
+       }
+      ],
+      [
+       {
+        "text": "Buy it now: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "5,990,000 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Ends in: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "3d",
+        "italic": false,
+        "color": "yellow"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to inspect!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "RUNAANS_BOW"
+     }
+    }
+   }
+  },
+  {
+   "slot": 22,
+   "stack": {
+    "id": "minecraft:iron_sword",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Ember Rod",
+      "italic": false,
+      "color": "blue"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Weapon",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      [
+       {
+        "text": "Damage: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "+260",
+        "italic": false,
+        "color": "red"
+       }
+      ],
+      [
+       {
+        "text": "Strength: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "+150",
+        "italic": false,
+        "color": "red"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Seller: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "[MVP",
+        "italic": false,
+        "color": "aqua"
+       },
+       {
+        "text": "+",
+        "italic": false,
+        "color": "red"
+       },
+       {
+        "text": "] Rowan",
+        "italic": false,
+        "color": "aqua"
+       }
+      ],
+      [
+       {
+        "text": "Buy it now: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "395,000 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Ends in: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "19h",
+        "italic": false,
+        "color": "yellow"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to inspect!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "EMBER_ROD"
+     }
+    }
+   }
+  },
+  {
+   "slot": 23,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 24,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 25,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 26,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 27,
+   "stack": {
+    "id": "minecraft:apple",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Consumables",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Browse consumables listed",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "on the Auction House.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to browse!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 28,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 29,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 30,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 31,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 32,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 33,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 34,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 35,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 36,
+   "stack": {
+    "id": "minecraft:cobblestone",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Blocks",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Browse blocks listed",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "on the Auction House.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to browse!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 37,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 38,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 39,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 40,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 41,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 42,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 43,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 44,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 45,
+   "stack": {
+    "id": "minecraft:fishing_rod",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Tools & Misc",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Browse tools & misc listed",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "on the Auction House.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to browse!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 46,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 47,
+   "stack": {
+    "id": "minecraft:anvil",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Reset Filters",
+      "italic": false,
+      "color": "red"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Clear every filter.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to reset!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 48,
+   "stack": {
+    "id": "minecraft:oak_sign",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Search",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Search for a specific item.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to search!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 49,
+   "stack": {
+    "id": "minecraft:arrow",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Go Back",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      {
+       "text": "To Auction House",
+       "italic": false,
+       "color": "gray"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 50,
+   "stack": {
+    "id": "minecraft:hopper",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Sort",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Select how to sort the listed",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "auctions.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "▶ Highest Price",
+       "italic": false,
+       "color": "aqua"
+      },
+      {
+       "text": " Lowest Price",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": " Ending soon",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to switch!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 51,
+   "stack": {
+    "id": "minecraft:diamond",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Item Tier",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Filter by item rarity.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": " All",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": " Common",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "▶ Legendary",
+       "italic": false,
+       "color": "aqua"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to switch!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 52,
+   "stack": {
+    "id": "minecraft:golden_carrot",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "BIN Filter",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Filter by auction type.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": " Show All",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "▶ BIN Only",
+       "italic": false,
+       "color": "aqua"
+      },
+      {
+       "text": " Auctions Only",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to switch!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 53,
+   "stack": {
+    "id": "minecraft:arrow",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Next Page",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Page 2",
+       "italic": false,
+       "color": "gray"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

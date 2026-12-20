@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "islet:divan"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "islet:divan"
+   }
+  ]
+ }
+}

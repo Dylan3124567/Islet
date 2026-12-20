@@ -1,0 +1,361 @@
+{
+  "id": "attributes",
+  "part": "systems",
+  "title": "Attributes",
+  "summary": "Attribute shards and Hunting: how to catch shards, level attributes in the Hunting Box, fuse shards and choose which attributes matter first.",
+  "icon": "ATTRIBUTE_SHARD_NATURE_ELEMENTAL;1",
+  "pages": [
+    {
+      "id": "attributes",
+      "title": "Attributes overview",
+      "summary": "What attribute shards are, how Hunting fits in and how this chapter is organised.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Attribute shards are small collectible items that each grant one permanent bonus once you feed them into the **Hunting Box**. The repo lists 326 of them, covering Health, Strength, Intelligence, Speed, Mining Fortune, Farming Fortune, Sea Creature Chance, Fishing Speed, damage against specific mob types, flat defense against them, and many tiny utility bonuses for the Garden, the Rift, fishing and the Hunt event. Every shard has a rarity (Common to Legendary) and one of three alignments: Forest (122 shards), Water (96) or Combat (108)."
+        },
+        {
+          "t": "p",
+          "text": "You collect shards by **Hunting**. Hunting is a skill (with its own levels, up to 50 according to the wiki mirror) and a set of tools: a lasso for forest creatures, a fishing net for water creatures, a Huntaxe plus a pocket black hole for combat creatures, and traps and charms for passive collection. Each shard you capture can go to the Hunting Box, where you syphon it into its attribute to level it up. Duplicate shards from the same attribute keep adding to the same level, up to level X (10)."
+        },
+        {
+          "t": "h",
+          "text": "Why it matters"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Attributes are the main source of small permanent stats that do not take a gear or accessory slot.",
+            "Some give very valuable systems access, such as [[ATTRIBUTE_SHARD_ACCESSORY_SIZE;1|Hideonring]] (more accessory bag slots, see [[#accessories_power]]) and [[ATTRIBUTE_SHARD_TUNING_BOX;1|Hideonbox]] (extra Tuning Points).",
+            "Hunting XP also gives SkyBlock level XP, coins and Charm Chance per level, which makes it a decent side activity for [[#levels]]."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "The pages"
+        },
+        {
+          "t": "list",
+          "items": [
+            "[[#attributes_hunting|Hunting, tools and the Hunting Box]] explains how to catch shards and use the box.",
+            "[[#attributes_levels|Levels and fusion]] has the shard cost table from the game data and explains fusion.",
+            "[[#attributes_picks|Which attributes first]] covers what to chase early, mid and late."
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Hunting is one of the newest systems and has been changing. The Hunting skill's levels 26 to 50 were added in July 2026 and fusion rewards were changed in August 2026, according to the wiki mirror. If something here disagrees with your game, trust the game."
+        },
+        {
+          "t": "items",
+          "title": "Early shards to know",
+          "ids": [
+            "ATTRIBUTE_SHARD_NATURE_ELEMENTAL;1",
+            "ATTRIBUTE_SHARD_FOG_ELEMENTAL;1",
+            "ATTRIBUTE_SHARD_LIGHT_ELEMENTAL;1",
+            "ATTRIBUTE_SHARD_ACCESSORY_SIZE;1",
+            "ATTRIBUTE_SHARD_TUNING_BOX;1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "attributes_hunting",
+      "title": "Hunting, tools and the Hunting Box",
+      "summary": "How to catch shards, level Hunting and use the box.",
+      "blocks": [
+        {
+          "t": "h",
+          "text": "Where it starts"
+        },
+        {
+          "t": "p",
+          "text": "The Hunting hub is in Moonglade Marsh (the repo calls this foraging_2; see [[#foraging]]). That is where you find [[DAVID_HUNTERBOROUGH_NPC]], who is tied to the trap hunts, and [[KYSHA_NPC]], who is the contact for fusion on your phone ([[#abiphone]])."
+        },
+        {
+          "t": "npcs",
+          "rows": [
+            {
+              "id": "DAVID_HUNTERBOROUGH_NPC",
+              "mark": "worth",
+              "why": "His trap hunts and milestones are a steady source of Hunting XP and shards.",
+              "wants": "Trap hunt tasks.",
+              "reward": "Hunting XP and shards."
+            },
+            {
+              "id": "KYSHA_NPC",
+              "mark": "worth",
+              "why": "She is the Abiphone contact that lets you fuse shards without walking to the Fusion House.",
+              "wants": "Having her number in your Abiphone.",
+              "reward": "Remote shard fusion."
+            }
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Ways to catch shards"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Method",
+            "Tool",
+            "How it works"
+          ],
+          "rows": [
+            [
+              "Forest",
+              "[[ABYSMAL_LASSO]] or better",
+              "Throw the lasso at a forest creature and reel it in when the prompt shows"
+            ],
+            [
+              "Water",
+              "[[BASIC_FISHING_NET]] or better",
+              "Throw the net at swimming fish; some are caught instantly and others need damage first"
+            ],
+            [
+              "Combat",
+              "A Huntaxe and a [[SMALL_POCKET_BLACK_HOLE]] or better",
+              "Hit the mob to low health, then place the black hole to capture the shard when it is under 10% health"
+            ],
+            [
+              "Charm",
+              "Killing mobs under a Charming effect (such as Salt)",
+              "Gives a small chance to capture a shard"
+            ],
+            [
+              "Trap",
+              "A Huntrap",
+              "Place it where the mob spawns and wait"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Each rarity gives a different amount of XP, according to the mirror: 75 Hunting XP for a Common mob, 150 for Uncommon, 300 for Rare, 500 for Epic and 1,000 for Legendary. Hunting level 15 unlocks the Critter Safari. Each level gives Hunting Fortune, Charm Chance and SkyBlock XP."
+        },
+        {
+          "t": "h",
+          "text": "The Hunting Box"
+        },
+        {
+          "t": "p",
+          "text": "Every shard you capture goes straight into the Hunting Box. Open it with /huntingbox or from the Hunting menu. There you can sort by ID or by newest, left-click a shard to **syphon** it (use it up to raise its attribute level), right-click a held shard to send it to the box, or right-click a shard in the box to take it back out as an item. You can also shift-right-click a stack to move them all, as the shard lore shows."
+        },
+        {
+          "t": "p",
+          "text": "There is a Hunting level requirement for syphoning each rarity: Common none, Uncommon 5, Rare 10, Epic 15 and Legendary 20 (the repo shard lore confirms Hideonbox needs Hunting 20). Attributes that existed before Hunting are exempt, except Attack Speed (the Inferno Demonlord shard), which needs Hunting 15."
+        },
+        {
+          "t": "h",
+          "text": "Hunting Toolkit and Wisdom"
+        },
+        {
+          "t": "p",
+          "text": "The [[HUNTING_TOOLKIT]] stores all your hunting tools in one item so you can swap quickly, and [[HUNTING_WISDOM_BOOSTER_COMMON]] and its upgrades can be combined with foraging gear to give Hunting Wisdom, which speeds up Hunting XP."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Shards also drop with pets and other sources, so check your Hunting Box once in a while: it may have collected useful shards for you while you were doing something else."
+        }
+      ]
+    },
+    {
+      "id": "attributes_levels",
+      "title": "Levels and fusion",
+      "summary": "How many shards each attribute level needs and how fusion works.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Every attribute starts at level 0 and goes to level X (10). The shards needed per level depend on the shard's rarity, which is why a Legendary shard is far cheaper to max than a Common one: you need 24 Legendary shards to reach level X and 96 Common ones. The table below is the game data, per level, not cumulative."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Level",
+            "Common",
+            "Uncommon",
+            "Rare",
+            "Epic",
+            "Legendary"
+          ],
+          "rows": [
+            [
+              "1",
+              "1",
+              "1",
+              "1",
+              "1",
+              "1"
+            ],
+            [
+              "2",
+              "3",
+              "2",
+              "2",
+              "1",
+              "1"
+            ],
+            [
+              "3",
+              "5",
+              "3",
+              "3",
+              "2",
+              "1"
+            ],
+            [
+              "4",
+              "6",
+              "4",
+              "3",
+              "2",
+              "2"
+            ],
+            [
+              "5",
+              "7",
+              "5",
+              "4",
+              "3",
+              "2"
+            ],
+            [
+              "6",
+              "8",
+              "6",
+              "4",
+              "3",
+              "2"
+            ],
+            [
+              "7",
+              "10",
+              "7",
+              "5",
+              "4",
+              "3"
+            ],
+            [
+              "8",
+              "14",
+              "8",
+              "6",
+              "4",
+              "3"
+            ],
+            [
+              "9",
+              "18",
+              "12",
+              "8",
+              "5",
+              "4"
+            ],
+            [
+              "10",
+              "24",
+              "16",
+              "12",
+              "7",
+              "5"
+            ],
+            [
+              "Total to max",
+              "96",
+              "64",
+              "48",
+              "32",
+              "24"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "A level 1 attribute gives the base value in its lore (for example [[ATTRIBUTE_SHARD_NATURE_ELEMENTAL;1|Grove]] gives +2 Health at level I, and the mirror says it reaches +20 at level X). Most bonuses scale linearly, but a few caps are special, such as Hideonring's up to 10 extra accessory bag slots."
+        },
+        {
+          "t": "h",
+          "text": "Fusion"
+        },
+        {
+          "t": "p",
+          "text": "Fusion turns shards you do not need into new ones. It happens at the Fusion House in Tangleburg or through [[KYSHA_NPC]] on the Abiphone. You pick shards and the menu previews what you can get, and the result is one new shard per fusion (two for special fusions). A fusion never gives you back one of the shards you put in."
+        },
+        {
+          "t": "list",
+          "items": [
+            "Elemental, Reptile and Amphibian shards need only 2 inputs per fusion.",
+            "All other shards need 5.",
+            "A Chameleon shard needs only 1 and gives you the next shards in ID order (the repo marks it as unconsumable).",
+            "Higher rarity inputs give higher rarity outputs, and a fusion also gives Hunting XP."
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Fuse the shards you have more of than you can use, not the ones you are still levelling. Fusion destroys the inputs."
+        }
+      ]
+    },
+    {
+      "id": "attributes_picks",
+      "title": "Which attributes first",
+      "summary": "What to chase early, mid and late, using what the game data lists.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "There are too many attributes to chase them all, and many are small utility bonuses for a specific activity. The best order is: first the ones that raise a stat you always use, then the ones that help the activity you do the most, then everything else for completion."
+        },
+        {
+          "t": "h",
+          "text": "Early"
+        },
+        {
+          "t": "list",
+          "items": [
+            "The three Elementals ([[ATTRIBUTE_SHARD_NATURE_ELEMENTAL;1|Grove]], [[ATTRIBUTE_SHARD_FOG_ELEMENTAL;1|Mist]] and [[ATTRIBUTE_SHARD_LIGHT_ELEMENTAL;1|Flash]]) give Health, Intelligence and Strength and need only 2 shards per fusion, so they are the cheapest way to learn the system.",
+            "Fortune shards for your main activity: Fortunate Farmer (+2.5 Farming Fortune), Fortunate Miner (+2.5 Mining Fortune), and the Block and Ore Box variants.",
+            "Speed from the Obsidian Defender shard and Mining Speed from the Miner Zombie shard.",
+            "Sea Creature Chance from the Bogged shard, if you fish."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Mid"
+        },
+        {
+          "t": "list",
+          "items": [
+            "The Uncommon Elementals, then the Rare ones, which give more of the same stat.",
+            "Damage-against-mob-type shards for the content you farm, such as the ruler line (+3% damage against one family of mobs).",
+            "Skill and HotM / Heart of the Forest XP shards if you are still levelling those, see [[#hotm]] and [[#foraging]]."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Late"
+        },
+        {
+          "t": "list",
+          "items": [
+            "[[ATTRIBUTE_SHARD_ACCESSORY_SIZE;1|Hideonring]] for up to 10 extra accessory slots (48 shards to max), see [[#accessories_power]].",
+            "[[ATTRIBUTE_SHARD_TUNING_BOX;1|Hideonbox]] for Tuning Points (needs Hunting 20).",
+            "Legendary shards, which max out with far fewer copies than the Commons."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Hunting also feeds other systems such as the Garden, Fishing and the Rift, so keep an eye on the attributes that match what you play, see [[#garden]] and [[#fishing]]."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Do not syphon all shards immediately. Some attributes are worth much more than others, so keep the rare shards in the box until you know which one you want to level."
+        }
+      ]
+    }
+  ]
+}

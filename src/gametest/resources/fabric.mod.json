@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "islet-test",
+  "version": "1",
+  "environment": "client",
+  "mixins": [
+    "islet-test.mixins.json"
+  ],
+  "entrypoints": {
+    "fabric-client-gametest": [
+      "dylan.islet.test.LooksTest",
+      "dylan.islet.test.MenusTest",
+      "dylan.islet.test.TexturesTest",
+      "dylan.islet.test.HudTest",
+      "dylan.islet.test.InventoryTest",
+      "dylan.islet.test.ItemsTest",
+      "dylan.islet.test.TalkTest",
+      "dylan.islet.test.CoopTest",
+      "dylan.islet.test.PadsTest",
+      "dylan.islet.test.WordsTest",
+      "dylan.islet.test.QuestsTest",
+      "dylan.islet.test.GuideTest",
+      "dylan.islet.test.SwingTest"
+    ],
+    "jei_mod_plugin": [
+      "dylan.islet.test.JeiHandle"
+    ]
+  }
+}

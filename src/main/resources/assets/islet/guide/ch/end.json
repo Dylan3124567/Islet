@@ -1,0 +1,170 @@
+{
+  "id": "end",
+  "part": "journey",
+  "title": "The End",
+  "summary": "A dark island of endermen, zealots and dragons. It is where mid-game combat turns into a real money engine, and the first place you meet Voidgloom Seraph.",
+  "icon": "EYE_OF_ENDER",
+  "level": [15, 40],
+  "pages": [
+    {
+      "id": "end_overview",
+      "title": "The End: what it is and when to go",
+      "summary": "The map of the island, what each zone is for, and how this chapter is laid out.",
+      "blocks": [
+        {"t": "p", "text": "The End is the third combat island, reached by the **/warp end** command once you have unlocked it. Its whole identity is the **Ender** mob family: plain Endermen that wander the whole island, Zealots that guard the Dragon's Nest, and the Ender Dragon itself, which you summon at the central altar."},
+        {"t": "p", "text": "You come here for three reasons: farming Endermen and Zealots for coins and [[ENDER_PEARL]] drops, summoning dragons for the best armour in the mid-game, and training for the [[#slayers_enderman|Voidgloom Seraph slayer]], whose bosses only spawn on this island."},
+        {"t": "hint", "kind": "info", "text": "The community wiki lists Combat 12 to enter the island, Combat 20 for the Zealot Bruiser Hideout and Combat 25 for the Void Sepulture. These numbers are not in the item repo, so treat them as what the wiki says and check the warp menu in game."},
+        {"t": "h", "text": "The zones"},
+        {"t": "list", "items": [
+          "**The open End** is the big outer island. Endermen spawn everywhere on it, and this is where you find your first levels of combat xp and [[ENDER_PEARL]] drops.",
+          "**Dragon's Nest** is the central arena. Zealots, Seers and [[OBSIDIAN_DEFENDER_MONSTER|Obsidian Defenders]] patrol around it, and the altar in the middle is where Summoning Eyes are placed.",
+          "**Zealot Bruiser Hideout** is the only place Zealot Bruisers spawn naturally. They are tougher, give more xp and drop a better pearl chance.",
+          "**Void Sepulture** is the Voidgloom area, a deeper tunnel region with Voidling Fanatics and Extremists. It is a late End stop, covered on [[#end_gear|the gear page]].",
+          "**Void Slate** is a small area with a few NPCs, including Tyzzo, and the shop that sells dragon related goods."
+        ]},
+        {"t": "h", "text": "Pages in this chapter"},
+        {"t": "list", "items": [
+          "[[#end_first|Where to go first]]: your first hour of endermen and zealots.",
+          "[[#end_npcs|NPCs]]: who to talk to and what the shop sells.",
+          "[[#end_dragon|The Ender Dragon fight]]: eyes, altar, loot and pets.",
+          "[[#end_gear|Gear and goals]]: Voidgloom link, obsidian and what to craft.",
+          "[[#end_money|Making money]] and [[#end_mistakes|mistakes and next steps]]."
+        ]},
+        {"t": "p", "text": "Before The End you should have finished [[#spiders_den]] or [[#dungeons]] basics, because the endermen hit harder than anything in the Den. Afterwards the natural continuations are [[#crimson]] for lava fishing and Kuudra, and the [[#slayers]] system for gear that cannot be bought."},
+        {"t": "items", "title": "Things this island is known for", "ids": ["EYE_OF_ENDER", "SUMMONING_EYE", "ASPECT_OF_THE_DRAGON", "DRAGON_CLAW", "DRAGON_SCALE", "ENDER_PEARL", "REMNANT_OF_THE_EYE", "OBSIDIAN"]}
+      ]
+    },
+    {
+      "id": "end_first",
+      "title": "Where to go first",
+      "summary": "A concrete plan for your first visit: arrive, kill endermen, then move to zealots.",
+      "blocks": [
+        {"t": "steps", "items": [
+          "Warp with **/warp end** or step through a [[DRAGON_NEST_PORTAL|Dragon's Nest portal]] on your island if you crafted one. You arrive near the outer island, away from the arena.",
+          "Fight plain Endermen first. They are the only thing you can farm safely at low combat level, and they have been the reliable source of [[ENDER_PEARL]] since early SkyBlock.",
+          "Keep mining and combat equipment separate. Endermites spawn when you mine End Stone without a [[STONK_PICKAXE|Stonk]] or throw pearls, and they hurt a weak player.",
+          "Once endermen are easy, walk toward the Dragon's Nest and fight Zealots. The community wiki gives them 2,000 health, and they drop a guaranteed pearl.",
+          "When Zealots feel boring, check the Hideout for Zealot Bruisers if your combat level lets you in."
+        ]},
+        {"t": "h", "text": "What endermen and zealots drop"},
+        {"t": "table", "head": ["Mob", "Level (repo)", "Main drops"], "rows": [
+          ["Enderman", "45 to 59", "[[ENDER_PEARL]] 100%, a small chance of an Ender armour piece or the [[ENDER_NECKLACE]] and [[ENCHANTED_ENDER_PEARL]]"],
+          ["Zealot", "73", "[[ENDER_PEARL]] 100%, [[ENCHANTED_ENDER_PEARL]] 2.5%, plus a tiny chance of a dye"],
+          ["Zealot Bruiser", "115", "[[ENDER_PEARL]] 100%, [[ENCHANTED_ENDER_PEARL]] 5%"],
+          ["Obsidian Defender", "44", "[[OBSIDIAN]] 100%, a rare [[ENDER_BELT]] and rarely the [[OBSIDIAN_CHESTPLATE]]"]
+        ]},
+        {"t": "p", "text": "Bruisers drop the enchanted pearl twice as often as plain Zealots, and they give much more combat xp per kill, which is the main reason players walk to the Hideout when their gear allows it."},
+        {"t": "p", "text": "Enderman armour pieces drop at 2.5% each, so one kill of the right mob can give you a piece that is worth keeping for the set bonus or selling. If your pieces drop one at a time, wear whatever you have, they are cheap on the Bazaar anyway."},
+        {"t": "hint", "kind": "tip", "text": "Do not stand in the middle of a crowd. Endermen teleport behind you, and clearing one group at a time with a sword that has Sharpness and a cheap lifesteal source such as a pet is safer than a big spawn pull."},
+        {"t": "hint", "kind": "warn", "text": "Your first End trip should not be to start a dragon fight. You need eight Summoning Eyes, and a dragon fight costs you a lot more than a normal trip. Read [[#end_dragon]] first."},
+        {"t": "p", "text": "Combat skill levels and the combat collection for pearls both progress fast here. Check [[#levels]] and [[#bestiary]] for the xp bonus that kills of every End mob feed into."}
+      ]
+    },
+    {
+      "id": "end_npcs",
+      "title": "NPCs of The End",
+      "summary": "The few people on the island and what each one is good for.",
+      "blocks": [
+        {"t": "p", "text": "The End has far fewer NPCs than the Hub, and only one of them matters for your progress. Coordinates are shown on each card."},
+        {"t": "npcs", "rows": [
+          {"id": "PEARL_DEALER_NPC", "mark": "worth", "why": "Sells the [[REMNANT_OF_THE_EYE]], cheap End Stone and Obsidian, and a Stonk for the mining side.", "wants": "Coins", "reward": "Remnant of the Eye for 200,000 coins, which keeps you alive on The End island only"},
+          {"id": "GREGORY_NPC", "mark": "flavor", "why": "Only appears while an Ender Dragon fight is running and sells basic arrows and a plain bow."},
+          {"id": "TYZZO_NPC", "mark": "flavor", "why": "Stands near the Void Slate. The repo has no dialog or shop for him, so I cannot confirm what he does today."},
+          {"id": "LONE_ADVENTURER_NPC", "mark": "flavor", "why": "No shop or reward in the repo, a lore character near the dragon fight area."},
+          {"id": "GUBER_NPC", "mark": "flavor", "why": "No shop or reward in the repo, a lore character on the outer island."}
+        ]},
+        {"t": "p", "text": "The [[PEARL_DEALER_NPC|Pearl Dealer]] shop is also the place to buy the [[STONK_PICKAXE|Stonk]] if you will mine End Stone, so Endermites do not spawn from your mining. See [[#goldmine]] and [[#dwarven]] for the mining progression this belongs to."},
+        {"t": "hint", "kind": "tip", "text": "The [[REMNANT_OF_THE_EYE]] is a cheap life saver for dragon fights and Voidgloom bosses, but it is consumed on use and does not work in the Void Sepulture according to the community wiki."}
+      ]
+    },
+    {
+      "id": "end_dragon",
+      "title": "The Ender Dragon fight",
+      "summary": "How summoning works, what you get, and whether it is worth it for you.",
+      "blocks": [
+        {"t": "p", "text": "At the centre of the Dragon's Nest there is an altar with eight empty slots. You place [[SUMMONING_EYE|Summoning Eyes]] into the slots, and when it has eight, an Ender Dragon spawns. Anyone who deals damage to it can get loot, and the amount of damage you do decides your reward weight."},
+        {"t": "h", "text": "Getting Summoning Eyes"},
+        {"t": "list", "items": [
+          "Zealots and Zealot Bruisers drop a [[SUMMONING_EYE]] very rarely. The community wiki gives roughly 1 in 420 for a normal Zealot and 1 in 380 for a Bruiser, which is why the eye hunt is a grind.",
+          "The Voidgloom Seraph slayer boss drops one at 1% in the repo drop tables for tiers II and IV, so a slayer grind is another route.",
+          "You can also buy them from other players on the Bazaar or the Auction House, which is usually the cheaper option if you only want to fight dragons."
+        ]},
+        {"t": "p", "text": "The rare drop chances in the table below are listed per Summoning Eye, so the more eyes that go into a fight, the better your odds at the rare items."},
+        {"t": "h", "text": "What you can get"},
+        {"t": "items", "title": "Dragon loot", "ids": ["ASPECT_OF_THE_DRAGON", "DRAGON_CLAW", "DRAGON_SCALE", "DRAGON_HORN", "ESSENCE_DRAGON", "OLD_FRAGMENT", "HOLY_FRAGMENT", "ENDER_DRAGON;4"]},
+        {"t": "p", "text": "Each dragon type drops its own armour and a fragment used to craft it. The [[OLD_DRAGON_HELMET|Old Dragon]] set is shown in the repo with a 30% drop chance per piece, and the other families (Protector, Young, Strong, Wise, Unstable, Holy and Superior) work the same way with their own fragments."},
+        {"t": "table", "head": ["Drop (Old Dragon)", "Chance"], "rows": [
+          ["[[ENDER_PEARL]] and [[ENCHANTED_ENDER_PEARL]]", "100%"],
+          ["[[OLD_FRAGMENT]]", "100%"],
+          ["An [[OLD_DRAGON_HELMET|Old Dragon]] armour piece each", "30%"],
+          ["[[DRAGON_CLAW]]", "2% per Summoning Eye"],
+          ["[[ASPECT_OF_THE_DRAGON]]", "3% per Summoning Eye"],
+          ["Ender Dragon pet, Legendary", "0.025% per Summoning Eye"]
+        ]},
+        {"t": "hint", "kind": "info", "text": "Table values are for the Old Dragon taken from the repo drop table. Other dragon types have different pools and chances, and the repo can lag the game, so check the item page for each of them."},
+        {"t": "p", "text": "The [[ENDER_DRAGON;4|Ender Dragon pet]] is mostly a damage pet for endgame, and it buffs the [[ASPECT_OF_THE_DRAGON]] sword. It is a lottery drop, so do not count on it."},
+        {"t": "hint", "kind": "warn", "text": "Never start a fight while someone else's fight is running at the altar, and never pull Zealots into the arena while you shoot the dragon. Their damage stacks and kills you in a few hits."},
+        {"t": "p", "text": "For the essence that dragon drops give you, see [[#essence]], and for pets in general, see [[#pets]]."}
+      ]
+    },
+    {
+      "id": "end_gear",
+      "title": "Gear, Voidgloom and obsidian",
+      "summary": "What to craft, where Voidgloom Seraph fits in, and what the obsidian chain is for.",
+      "blocks": [
+        {"t": "h", "text": "Voidgloom Seraph"},
+        {"t": "p", "text": "The Voidgloom Seraph slayer is the End's own boss ladder. Its bosses only exist in the End, they drop [[NULL_SPHERE]] (guaranteed) and a range of rare items, and its levels unlock much of the late mid-game gear you will see later in this chapter. The full tier table, costs and mechanics are on [[#slayers_enderman]]."},
+        {"t": "p", "text": "The Void Sepulture is the deeper Voidgloom area with its own mobs. A [[VOID_SEPULTURE_TRAVEL_SCROLL|travel scroll]] is available once you reach Voidgloom level 4, and the repo lists it as a Voidgloom reward."},
+        {"t": "h", "text": "Gear to aim for"},
+        {"t": "items", "title": "Early End gear", "ids": ["ENDER_BELT", "ENDER_NECKLACE", "OBSIDIAN_CHESTPLATE", "END_STONE_SWORD", "END_STONE_BOW", "ASPECT_OF_THE_VOID"]},
+        {"t": "items", "title": "Mid End gear", "ids": ["FINAL_DESTINATION_HELMET", "FINAL_DESTINATION_CHESTPLATE", "FINAL_DESTINATION_LEGGINGS", "FINAL_DESTINATION_BOOTS", "VOIDEDGE_KATANA", "JUJU_SHORTBOW", "TERMINATOR"]},
+        {"t": "list", "items": [
+          "[[ASPECT_OF_THE_VOID]] needs Voidgloom level 6 in the repo, and it is the standard teleport sword (right click to teleport a short hop).",
+          "The Final Destination armour needs Voidgloom level 4 and is built for fighting Ender mobs.",
+          "[[TERMINATOR]] needs Voidgloom level 7, and it is one of the strongest bows you can get for a long time.",
+          "Dragon armour sets are craftable from fragments the dragons drop. Choose the family that suits your build: Superior is the all round option, Strong is for melee, Wise for mana, Young for speed."
+        ]},
+        {"t": "h", "text": "Obsidian"},
+        {"t": "p", "text": "[[OBSIDIAN]] is common here. Obsidian Defenders drop it at 100%, and the Pearl Dealer sells it for 50 coins each. It crafts into [[ENCHANTED_OBSIDIAN]] and then the [[OBSIDIAN_TABLET]], and it also feeds the [[OBSIDIAN_GENERATOR_1|obsidian minion]] line. See [[#minions]] for how the generators compound."},
+        {"t": "p", "text": "The [[OBSIDIAN_CHESTPLATE]] is a rare Obsidian Defender drop at 0.5%, and it is a decent budget chestplate while you farm End Stone."},
+        {"t": "hint", "kind": "tip", "text": "Eyes and Voidgloom levels are linked: every slayer boss kill is another roll at the [[SUMMONING_EYE]], so you can fund your dragon trips from your slayer grind."}
+      ]
+    },
+    {
+      "id": "end_money",
+      "title": "Making money in The End",
+      "summary": "Realistic income, from the first coin to a stable setup.",
+      "blocks": [
+        {"t": "p", "text": "Your income here grows in stages. Start with plain pearls, move to zealots and bruisers once you can kill them quickly, and add dragons or slayers as your gear improves."},
+        {"t": "table", "head": ["Stage", "Activity", "Why it works"], "rows": [
+          ["Starting", "Enderman farming for [[ENDER_PEARL]]", "Pearls are safe to kill for and sell easily on the Bazaar. Low income, but no risk."],
+          ["Early", "Zealots and Bruisers for [[ENCHANTED_ENDER_PEARL]]", "The enchanted pearl is a 2.5% to 5% drop and adds up with a good kill rate."],
+          ["Mid", "Voidgloom slayer", "Guaranteed [[NULL_SPHERE]] plus rare items, see the table on [[#slayers_enderman]]."],
+          ["Mid", "Dragon fights", "Fragments, [[DRAGON_CLAW]], [[ASPECT_OF_THE_DRAGON]] and essence. Great with a group and several eyes."],
+          ["Late", "Kills for the End Stone Protector", "A boss that spawns after a large number of zealot kills in total, with its own drops. Needs a group."]
+        ]},
+        {"t": "p", "text": "The End Stone Protector spawns after the island has killed a large group of Zealots (the repo says 5,000 collectively) and it drops [[ENCHANTED_ENDSTONE]] and a shard, so it is a good reason to bring friends."},
+        {"t": "hint", "kind": "tip", "text": "Check the [[#economy]] chapter before you stockpile pearls. Prices swing, and selling to the Bazaar instantly is often better than waiting."},
+        {"t": "p", "text": "If you like fishing, you can also earn coins with the sea creatures from [[#fishing]], and in the long run farming with the [[#garden]] beats everything here, so treat The End as a way to fund gear."}
+      ]
+    },
+    {
+      "id": "end_mistakes",
+      "title": "Mistakes and what to do next",
+      "summary": "The things that cost new players coins and deaths on this island, and the step after it.",
+      "blocks": [
+        {"t": "hint", "kind": "warn", "text": "Do not mine End Stone with an ordinary pickaxe near your fights. Endermites spawn from it, and they will snipe you while you are focused on Endermen."},
+        {"t": "hint", "kind": "warn", "text": "Do not buy eyes at a high price just because you are impatient. Bazaar prices spike when a lot of players come to the altar at once. Wait for a quiet hour."},
+        {"t": "hint", "kind": "warn", "text": "Do not assume the Remnant of the Eye works everywhere. It is for the End island and is reported not to work in the Void Sepulture."},
+        {"t": "list", "items": [
+          "Do not stand still under the dragon when it flies low, it hits hard.",
+          "Do not start a slayer quest and then wander into the arena, the boss will not wait for you.",
+          "Do not sell a dragon armour piece before you check the fragment price. The sum of parts is often worth more than a finished piece."
+        ]},
+        {"t": "h", "text": "Next step"},
+        {"t": "p", "text": "When you are comfortable killing zealots and your Voidgloom level is at least 4, you are ready for harder content. Head to [[#crimson]] to start lava fishing and the Kuudra boss, or open the [[#slayers]] system to plan the rest of your slayer ladder. Both lead to better armour than anything dropped here."},
+        {"t": "p", "text": "If you have reached the mid-game and still need a general plan, [[#endgame]] shows how the islands fit together."}
+      ]
+    }
+  ]
+}

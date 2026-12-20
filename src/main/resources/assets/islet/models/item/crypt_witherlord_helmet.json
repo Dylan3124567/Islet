@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "islet:item/crypt_witherlord_helmet"
+ }
+}

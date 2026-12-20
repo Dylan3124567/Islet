@@ -1,0 +1,704 @@
+; power scrolls, compactors, eggs and what else comes in a row
+; a scroll with a gem pressed into it
+[power]
+A=f0dcae bone
+B=8a5228 leather
+C=f2b434 metal
+D=3ad0ff gem
+:look
+CBBBBBBBBBBBBBBC
+CBBBBBBBBBBBBBBC
+CBBBBBBBBBBBBBBC
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+CBBBBBBBBBBBBBBC
+CBBBBBBBBBBBBBBC
+CBBBBBBBBBBBBBBC
+@4,4
+..mmmm..
+.mDDDDm.
+mDDDDDDm
+mDDDDDDm
+mDDDDDDm
+mDDDDDDm
+.mDDDDm.
+..mmmm..
+@6,5
+rq
+q.
+[RUBY_POWER_SCROLL < power]
+D=f02a4a gem
+[JADE_POWER_SCROLL < power]
+D=3ad05a gem
+[TOPAZ_POWER_SCROLL < power]
+D=ffe03a gem
+[SAPPHIRE_POWER_SCROLL < power]
+D=2a8aff gem
+[AMBER_POWER_SCROLL < power]
+D=ff8a1a gem
+[AMETHYST_POWER_SCROLL < power]
+D=a03af0 gem
+[JASPER_POWER_SCROLL < power]
+D=ff4ab8 gem
+[OPAL_POWER_SCROLL < power]
+D=e0ecff gem
+; the ones with an ability are black
+[ability]
+A=3a3448 leather
+B=6a4ab0 metal
+C=c8ccd8 metal
+D=ff3a5a glow
+:look
+CBBBBBBBBBBBBBBC
+CBBBBBBBBBBBBBBC
+CBBBBBBBBBBBBBBC
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+CBBBBBBBBBBBBBBC
+CBBBBBBBBBBBBBBC
+CBBBBBBBBBBBBBBC
+[WITHER_SHIELD_SCROLL < ability]
+D=ffd03a glow
+:look
+@4,4
+DDDDDDDD
+DDDDDDDD
+DD.DD.DD
+DD.DD.DD
+DDDDDDDD
+.DDDDDD.
+..DDDD..
+...DD...
+[SHADOW_WARP_SCROLL < ability]
+D=c050ff glow
+:look
+@4,4
+..DDDD..
+.DD..DD.
+DD.....D
+DD.DDD..
+DD.D.DD.
+DD....DD
+.DD..DDD
+..DDDDD.
+[IMPLOSION_SCROLL < ability]
+D=ff6a1a glow
+E=ffe87a glow
+:look
+@4,4
+D..DD..D
+.DDDDDD.
+.DDEEDD.
+DDEEEEDD
+DDEEEEDD
+.DDEEDD.
+.DDDDDD.
+D..DD..D
+[ULTIMATE_WITHER_SCROLL < ability]
+B=f2b434 metal
+D=f0f0ff bone
+E=3ae0ff glow
+:look
+@4,4
+.DDDDDD.
+DDDDDDDD
+DEEDDEED
+DEEDDEED
+DDDaaDDD
+.DDDDDD.
+.DaDDaD.
+.DaDDaD.
+[FROGS_SPIRIT_SCROLL < power]
+B=3a7a4a leather
+D=5ad84a gem
+:look
+@3,3
+4444444444
+4444444444
+4444444444
+4444444444
+4444444444
+4444444444
+4444444444
+4444444444
+4444444444
+4444444444
+@4,4
+.DD..DD.
+DDDDDDDD
+DDDDDDDD
+DDDDDDDD
+DDDDDDDD
+DmmmmmmD
+DDDDDDDD
+.DDDDDD.
+@5,4
+W....W
+K....K
+; a press that fits in your pocket, the bolts have the color of its rarity
+[press]
+A=8a94ac metal
+B=5ad05a gem
+C=3a4054 metal
+:look
+.AAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+.AAAAAAAAAAAAAA.
+@3,3
+gggggggggg
+gggggggggg
+gggggggggg
+gggggggggg
+gggggggggg
+gggggggggg
+gggggggggg
+gggggggggg
+gggggggggg
+gggggggggg
+@1,1
+BB
+BB
+@13,1
+BB
+BB
+@1,13
+BB
+BB
+@13,13
+BB
+BB
+[PERSONAL_COMPACTOR_4000 < press]
+; four arrows push everything into one cube
+D=e8ecf8 metal
+:look
+@3,3
+..DDDDDD..
+D..DDDD..D
+DD..DD..DD
+DD.BBBB.DD
+DDDBBBBDDD
+DDDBBBBDDD
+DD.BBBB.DD
+DD..DD..DD
+D..DDDD..D
+..DDDDDD..
+[PERSONAL_COMPACTOR_5000 < PERSONAL_COMPACTOR_4000]
+B=3a7aff gem
+[PERSONAL_COMPACTOR_6000 < PERSONAL_COMPACTOR_4000]
+B=b040f0 gem
+[PERSONAL_COMPACTOR_7000 < PERSONAL_COMPACTOR_4000]
+B=ffb42a gem
+[PERSONAL_DELETOR_4000 < press]
+; the same box with a fire in it
+A=b06a5a metal
+D=ff7a1a glow
+E=ffe85a glow
+:look
+@3,3
+.....D....
+...D.DD...
+..DD.DDD..
+.DDDDDDDD.
+.DDEDDEDD.
+DDDEEEEDDD
+DDEEEEEEDD
+DDEEEEEEDD
+.DDEEEEDD.
+..DDDDDD..
+[PERSONAL_DELETOR_5000 < PERSONAL_DELETOR_4000]
+B=3a7aff gem
+[PERSONAL_DELETOR_6000 < PERSONAL_DELETOR_4000]
+B=b040f0 gem
+[PERSONAL_DELETOR_7000 < PERSONAL_DELETOR_4000]
+B=ffb42a gem
+[PERSONAL_COMPACTOR_FARMING_4000 < press]
+B=f4c83a gem
+:
+&wheat 4,4 flat
+[PERSONAL_COMPACTOR_MINING_4000 < press]
+B=5ad0ff gem
+:
+&pick 4,4 flat
+[PERSONAL_COMPACTOR_COMBAT_4000 < press]
+B=f04a4a gem
+:
+&sword 4,4 flat
+[PERSONAL_COMPACTOR_FORAGING_4000 < press]
+B=5ac03a gem
+:
+&tree 4,4 flat
+[PERSONAL_COMPACTOR_FISHING_4000 < press]
+B=3a8aff gem
+:
+&fish 4,4 flat
+[PERSONAL_COMPACTOR_HUSBANDRY_4000 < press]
+B=ffa0b8 gem
+:
+&paw 4,4 flat
+; eggs
+[shell]
+A=f0e8d8 bone
+B=4ad0c0 gem
+:look
+......AAAA......
+.....AAAAAA.....
+....AAAAAAAA....
+...AAAAAAAAAA...
+...AAAAAAAAAA...
+..AAAAAAAAAAAA..
+..AAAAAAAAAAAA..
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+..AAAAAAAAAAAA..
+..AAAAAAAAAAAA..
+...AAAAAAAAAA...
+.....AAAAAA.....
+[SUPER_EGG < shell]
+A=8ad8ff gem
+B=ffe86a glow
+:look
+@5,4
+.BBBBB
+BBB...
+BBBB..
+.BBBBB
+...BBB
+....BB
+BBBBB.
+[OMEGA_EGG < shell]
+A=3a2a5a gem
+B=ff4ae0 glow
+:look
+@4,4
+..BBBB..
+.BBBBBB.
+BB....BB
+BB....BB
+BB....BB
+.BB..BB.
+..B..B..
+BBB..BBB
+BBB..BBB
+[RED_CLAW_EGG < shell]
+; something wants out
+A=e02a38 gem
+B=2a0a10 leather
+:look
+@3,4
+b..b..b...
+bb.bb.bb..
+.bb.bb.bb.
+.bb..bb.bb
+..bb.bb.bb
+..bb..b..b
+...b..b..b
+; living metal, the mark is what it turns into
+[metal < shell]
+A=b4bed4 metal
+B=ff4a3a glow
+C=3a4258 metal
+[LM_EGG_CAP < metal]
+:look
+@4,5
+gggggggg
+gBBBBBBg
+gBBBBBBg
+gBBggBBg
+gBgggg.g
+gggggggg
+[LM_EGG_CHEST < metal]
+:look
+@3,5
+gggggggggg
+gBBgggBBgg
+gBBBBBBBBg
+gBBBBBBBBg
+ggBBBBBBgg
+.gBBBBBBg.
+.gBBBBBBg.
+.gggggggg.
+[LM_EGG_LEGS < metal]
+:look
+@4,5
+gggggggg
+gBBBBBBg
+gBBBBBBg
+gBBggBBg
+gBBggBBg
+gBBggBBg
+gBBggBBg
+gggggggg
+[LM_EGG_BOOTS < metal]
+:look
+@3,6
+gggggggggg
+gBBBggBBBg
+gBBBggBBBg
+gBBBggBBBg
+BBBBggBBBB
+BBBBggBBBB
+gggggggggg
+; somebody you can put down somewhere
+[figure]
+A=8a5a3a leather
+B=e8b088 fur
+C=3a8a4a cloth
+D=c8ccd8 bone
+:look
+....AAAAAAAA....
+...AAAAAAAAAA...
+...AAAAAAAAAA...
+...BBBBBBBBBB...
+...BBBBBBBBBB...
+...BBBBBBBBBB...
+...BBBBBBBBBB...
+....BBBBBBBB....
+..CCCCCCCCCCCC..
+.CCCCCCCCCCCCCC.
+.CCCCCCCCCCCCCC.
+.BB.CCCCCCCC.BB.
+....CCCCCCCC....
+..DDDDDDDDDDDD..
+.DDDDDDDDDDDDDD.
+.DDDDDDDDDDDDDD.
+@5,5
+K....K
+@7,6
+bb
+[ASSISTANT < figure]
+; jerry
+B=d89a70 fur
+A=5a8a3a cloth
+C=8a5a34 leather
+E=c07850 fur
+:look
+...AAAAAAAAAA...
+...AAAAAAAAAA...
+...BBBBBBBBBB...
+...BBBBBBBBBB...
+...BBBBBBBBBB...
+...BBBBBBBBBB...
+...BBBBBBBBBB...
+....BBBBBBBB....
+..CCCCCCCCCCCC..
+.CCCCCCCCCCCCCC.
+.CCCCCCCCCCCCCC.
+.CCCCCCCCCCCCCC.
+....CCCCCCCC....
+..DDDDDDDDDDDD..
+.DDDDDDDDDDDDDD.
+.DDDDDDDDDDDDDD.
+@4,3
+111..111
+@4,4
+WK....KW
+@7,4
+EE
+EE
+EE
+EE
+EE
+[SAM_ASSISTANT < figure]
+; a farmer with a straw hat
+A=f0c84a cloth
+C=3a6ad0 cloth
+:look
+.....AAAAAA.....
+....AAAAAAAA....
+....11111111....
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+...BBBBBBBBBB...
+...BBBBBBBBBB...
+...BBBBBBBBBB...
+....BBBBBBBB....
+..CCCCCCCCCCCC..
+.CCCCCCCCCCCCCC.
+.BB.CCCCCCCC.BB.
+....CCCCCCCC....
+..DDDDDDDDDDDD..
+.DDDDDDDDDDDDDD.
+.DDDDDDDDDDDDDD.
+@5,6
+K....K
+@7,7
+bb
+[ISLAND_NPC < figure]
+; could be anybody
+A=3ab0e8 cloth
+B=3ab0e8 cloth
+C=3ab0e8 cloth
+E=ffffff bone
+:look
+....AAAAAAAA....
+...AAAAAAAAAA...
+...AAAAAAAAAA...
+...AAAAAAAAAA...
+...AAAAAAAAAA...
+...AAAAAAAAAA...
+...AAAAAAAAAA...
+....AAAAAAAA....
+..AAAAAAAAAAAA..
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AA.AAAAAAAA.AA.
+....AAAAAAAA....
+..DDDDDDDDDDDD..
+.DDDDDDDDDDDDDD.
+.DDDDDDDDDDDDDD.
+@5,1
+.wwww.
+ww..ww
+....ww
+..www.
+......
+..ww..
+[TRAINING_DUMMY]
+; straw on a post, with a target on it
+A=e8c060 cloth
+B=8a5228 leather
+C=f0384a cloth
+D=f8f4f0 cloth
+:look
+.....AAAAAA.....
+....AAAAAAAA....
+....AAAAAAAA....
+....AAAAAAAA....
+.....BBBBBB.....
+AA.AAAAAAAAAA.AA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AA.AAAAAAAAAA.AA
+...AAAAAAAAAA...
+...AAAAAAAAAA...
+....BBBBBBBB....
+....AAAAAAAA....
+......BBB.......
+......BBB.......
+...BBBBBBBBB....
+@5,1
+K.K.K.
+.K...K
+@5,5
+.CCCC.
+CDDDDC
+CDCCDC
+CDCCDC
+CDDDDC
+.CCCC.
+; poles to climb on
+[TINY_SCAFFOLDING]
+A=e8c070 leather
+B=b87838 leather
+:look
+................
+................
+................
+................
+..AAAAAAAAAAAA..
+..AAAAAAAAAAAA..
+..AAAAAAAAAAAA..
+...BBB....BBB...
+...BBBB..BBBB...
+...BB.BBBB.BB...
+...BB..BB..BB...
+...BB.BBBB.BB...
+...BBBB..BBBB...
+...BBB....BBB...
+...BB......BB...
+................
+[MEDIUM_SCAFFOLDING]
+A=e8c070 leather
+B=b87838 leather
+C=c8ccd8 metal
+:look
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+..BB..BBBB..BB..
+..BBBBB..BBBBB..
+..BBB......BBB..
+..BBBBB..BBBBB..
+.CCCCCCCCCCCCCC.
+.CCCCCCCCCCCCCC.
+..BB..BBBB..BB..
+..BBBBB..BBBBB..
+..BBB......BBB..
+..BBBBB..BBBBB..
+..BB..BBBB..BB..
+..BB...BB...BB..
+................
+[LARGE_SCAFFOLDING]
+A=e8c070 leather
+B=b87838 leather
+C=f2b434 metal
+:look
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+.BBB.BBBBBB.BBB.
+.BBBBB....BBBBB.
+.BBB.BBBBBB.BBB.
+CCCCCCCCCCCCCCCC
+CCCCCCCCCCCCCCCC
+.BBB.BBBBBB.BBB.
+.BBBBB....BBBBB.
+.BBB.BBBBBB.BBB.
+CCCCCCCCCCCCCCCC
+CCCCCCCCCCCCCCCC
+.BBB.BBBBBB.BBB.
+.BBBBB....BBBBB.
+.BBB.BBBBBB.BBB.
+.BBB..BBBB..BBB.
+; books for the anvil
+[FUMING_POTATO_BOOK]
+A=b8783a leather
+B=f4ead0 bone
+C=f0c86a cloth
+D=e8f0f8 glow
+:look
+....DD...DD.....
+...DD...DD......
+....DD...DD.....
+.AAAAAAAAAAAAA..
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+BBBBBBBBBBBBBBB.
+BBBBBBBBBBBBBBB.
+.AAAAAAAAAAAAAA.
+@1,4
+1
+1
+1
+1
+1
+1
+1
+1
+1
+@4,5
+..CCCC..
+.CCCCCC.
+CCCCCCCC
+CCCCCCCC
+CCCCCCCC
+.CCCCCC.
+..CCC...
+@6,6
+h....
+...h.
+.h..h
+[JALAPENO_BOOK]
+A=3a8a3a leather
+B=f4ead0 bone
+C=f0302a gem
+D=8ad04a cloth
+:look
+................
+................
+.AAAAAAAAAAAAA..
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+BBBBBBBBBBBBBBB.
+BBBBBBBBBBBBBBB.
+.AAAAAAAAAAAAAA.
+@1,3
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+@4,3
+......D..
+.....DD..
+...CCCC..
+..CCCCC..
+..CCCC...
+.CCCCC...
+.CCCC....
+CCCC.....
+CC.......
+[QUALITY_MAP]
+; somebody tried
+A=f0e0b4 cloth
+B=3ab03a cloth
+C=f0302a cloth
+D=3a8aff cloth
+:look
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAA..
+AAAAAAAAAAAAA...
+@2,2
+.jj.....pp.
+j..j...p..p
+.jj.....pp.
+..j........
+..jjj..hhhh
+..j....h..h
+..j...hh.hh
+.j.j..h...h
+j...j.hhhhh

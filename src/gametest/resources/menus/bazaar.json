@@ -1,0 +1,1084 @@
+{
+ "title": "Bazaar",
+ "size": 90,
+ "slots": [
+  {
+   "slot": 0,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 1,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 2,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 3,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 4,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 5,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 6,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 7,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 8,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 9,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 10,
+   "stack": {
+    "id": "minecraft:wheat",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Farming",
+      "italic": false,
+      "color": "yellow"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Wheat, carrots, pumpkins and more.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Products: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "38",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to browse!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 11,
+   "stack": {
+    "id": "minecraft:cobblestone",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Mining",
+      "italic": false,
+      "color": "aqua"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Ores, gemstones and mining drops.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Products: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "27",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to browse!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 12,
+   "stack": {
+    "id": "minecraft:iron_sword",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Combat",
+      "italic": false,
+      "color": "red"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Drops from mobs and bosses.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Products: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "43",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to browse!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 13,
+   "stack": {
+    "id": "minecraft:jungle_sapling",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Woods & Fishes",
+      "italic": false,
+      "color": "dark_green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Logs, fish and the sea creatures.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Products: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "59",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to browse!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 14,
+   "stack": {
+    "id": "minecraft:enchanted_book",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Oddities",
+      "italic": false,
+      "color": "light_purple"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Books, runes and other rare things.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Products: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "21",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to browse!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 15,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 16,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 17,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 18,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 19,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 20,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 21,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 22,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 23,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 24,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 25,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 26,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 27,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 28,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 29,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 30,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 31,
+   "stack": {
+    "id": "minecraft:name_tag",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Bazaar Orders",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "View your active buy orders and",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "sell offers.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Open orders: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "3",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      [
+       {
+        "text": "Ready to claim: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "2",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to view!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 32,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 33,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 34,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 35,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 36,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 37,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 38,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 39,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 40,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 41,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 42,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 43,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 44,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 45,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 46,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 47,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 48,
+   "stack": {
+    "id": "minecraft:arrow",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Go Back",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      {
+       "text": "To SkyBlock Menu",
+       "italic": false,
+       "color": "gray"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 49,
+   "stack": {
+    "id": "minecraft:barrier",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Close",
+      "italic": false,
+      "color": "white"
+     }
+    }
+   }
+  },
+  {
+   "slot": 50,
+   "stack": {
+    "id": "minecraft:oak_sign",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Search",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Find a product by its name.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to search!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 51,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 52,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 53,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  }
+ ]
+}

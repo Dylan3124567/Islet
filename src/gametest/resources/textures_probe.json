@@ -1,0 +1,7562 @@
+{
+ "armor": [
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ABYSSAL_HELMET"
+    }
+   }
+  },
+  {
+   "id": "minecraft:leather_chestplate",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ABYSSAL_CHESTPLATE"
+    },
+    "minecraft:dyed_color": 943725
+   }
+  },
+  {
+   "id": "minecraft:leather_leggings",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ABYSSAL_LEGGINGS"
+    },
+    "minecraft:dyed_color": 943725
+   }
+  },
+  {
+   "id": "minecraft:leather_boots",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ABYSSAL_BOOTS"
+    },
+    "minecraft:dyed_color": 943725
+   }
+  },
+  {
+   "id": "minecraft:leather_helmet",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "BOUNCY_HELMET"
+    },
+    "minecraft:dyed_color": 11403055
+   }
+  },
+  {
+   "id": "minecraft:leather_chestplate",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "BOUNCY_CHESTPLATE"
+    },
+    "minecraft:dyed_color": 11403055
+   }
+  },
+  {
+   "id": "minecraft:leather_leggings",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "BOUNCY_LEGGINGS"
+    },
+    "minecraft:dyed_color": 11403055
+   }
+  },
+  {
+   "id": "minecraft:leather_boots",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "BOUNCY_BOOTS"
+    },
+    "minecraft:dyed_color": 11403055
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "CROPIE_HELMET"
+    }
+   }
+  },
+  {
+   "id": "minecraft:leather_chestplate",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "CROPIE_CHESTPLATE"
+    },
+    "minecraft:dyed_color": 8005888
+   }
+  },
+  {
+   "id": "minecraft:leather_leggings",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "CROPIE_LEGGINGS"
+    },
+    "minecraft:dyed_color": 9717023
+   }
+  },
+  {
+   "id": "minecraft:leather_boots",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "CROPIE_BOOTS"
+    },
+    "minecraft:dyed_color": 12281141
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "FERMENTO_HELMET"
+    }
+   }
+  },
+  {
+   "id": "minecraft:leather_chestplate",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "FERMENTO_CHESTPLATE"
+    },
+    "minecraft:dyed_color": 5802252
+   }
+  },
+  {
+   "id": "minecraft:leather_leggings",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "FERMENTO_LEGGINGS"
+    },
+    "minecraft:dyed_color": 6986779
+   }
+  },
+  {
+   "id": "minecraft:leather_boots",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "FERMENTO_BOOTS"
+    },
+    "minecraft:dyed_color": 8630331
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "GENERALS_ARMOR_OF_THE_RESISTANCE_HELMET"
+    }
+   }
+  },
+  {
+   "id": "minecraft:golden_chestplate",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "GENERALS_ARMOR_OF_THE_RESISTANCE_CHESTPLATE"
+    }
+   }
+  },
+  {
+   "id": "minecraft:leather_leggings",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "GENERALS_ARMOR_OF_THE_RESISTANCE_LEGGINGS"
+    },
+    "minecraft:dyed_color": 14597141
+   }
+  },
+  {
+   "id": "minecraft:leather_boots",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "GENERALS_ARMOR_OF_THE_RESISTANCE_BOOTS"
+    },
+    "minecraft:dyed_color": 10454537
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "HELIX_ARMOR_HELMET"
+    }
+   }
+  },
+  {
+   "id": "minecraft:leather_chestplate",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "HELIX_ARMOR_CHESTPLATE"
+    },
+    "minecraft:dyed_color": 14834198
+   }
+  },
+  {
+   "id": "minecraft:leather_leggings",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "HELIX_ARMOR_LEGGINGS"
+    },
+    "minecraft:dyed_color": 14834198
+   }
+  },
+  {
+   "id": "minecraft:leather_boots",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "HELIX_ARMOR_BOOTS"
+    },
+    "minecraft:dyed_color": 14834198
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "INFERNAL_TERROR_HELMET"
+    }
+   }
+  },
+  {
+   "id": "minecraft:leather_chestplate",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "INFERNAL_TERROR_CHESTPLATE"
+    },
+    "minecraft:dyed_color": 4064687
+   }
+  },
+  {
+   "id": "minecraft:leather_leggings",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "INFERNAL_TERROR_LEGGINGS"
+    },
+    "minecraft:dyed_color": 6104017
+   }
+  },
+  {
+   "id": "minecraft:leather_boots",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "INFERNAL_TERROR_BOOTS"
+    },
+    "minecraft:dyed_color": 8144108
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "NUTCRACKER_HELMET"
+    }
+   }
+  },
+  {
+   "id": "minecraft:leather_chestplate",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "NUTCRACKER_CHESTPLATE"
+    },
+    "minecraft:dyed_color": 16527164
+   }
+  },
+  {
+   "id": "minecraft:leather_leggings",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "NUTCRACKER_LEGGINGS"
+    },
+    "minecraft:dyed_color": 16775659
+   }
+  },
+  {
+   "id": "minecraft:leather_boots",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "NUTCRACKER_BOOTS"
+    },
+    "minecraft:dyed_color": 4600890
+   }
+  },
+  {
+   "id": "minecraft:diamond_helmet",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "PERFECT_HELMET_7"
+    }
+   }
+  },
+  {
+   "id": "minecraft:diamond_chestplate",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "PERFECT_CHESTPLATE_7"
+    }
+   }
+  },
+  {
+   "id": "minecraft:diamond_leggings",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "PERFECT_LEGGINGS_7"
+    }
+   }
+  },
+  {
+   "id": "minecraft:diamond_boots",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "PERFECT_BOOTS_7"
+    }
+   }
+  },
+  {
+   "id": "minecraft:leather_helmet",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "SALMON_HELMET"
+    },
+    "minecraft:dyed_color": 12663823
+   }
+  },
+  {
+   "id": "minecraft:leather_chestplate",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "SALMON_CHESTPLATE"
+    },
+    "minecraft:dyed_color": 11021174
+   }
+  },
+  {
+   "id": "minecraft:leather_leggings",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "SALMON_LEGGINGS"
+    },
+    "minecraft:dyed_color": 11021174
+   }
+  },
+  {
+   "id": "minecraft:leather_boots",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "SALMON_BOOTS_NEW"
+    },
+    "minecraft:dyed_color": 12663823
+   }
+  },
+  {
+   "id": "minecraft:chainmail_helmet",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "SORROW_HELMET"
+    }
+   }
+  },
+  {
+   "id": "minecraft:chainmail_chestplate",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "SORROW_CHESTPLATE"
+    }
+   }
+  },
+  {
+   "id": "minecraft:chainmail_leggings",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "SORROW_LEGGINGS"
+    }
+   }
+  },
+  {
+   "id": "minecraft:chainmail_boots",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "SORROW_BOOTS"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "STARRED_SHADOW_ASSASSIN_HELMET"
+    }
+   }
+  },
+  {
+   "id": "minecraft:leather_chestplate",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "STARRED_SHADOW_ASSASSIN_CHESTPLATE"
+    },
+    "minecraft:dyed_color": 0
+   }
+  },
+  {
+   "id": "minecraft:leather_leggings",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "STARRED_SHADOW_ASSASSIN_LEGGINGS"
+    },
+    "minecraft:dyed_color": 0
+   }
+  },
+  {
+   "id": "minecraft:leather_boots",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "STARRED_SHADOW_ASSASSIN_BOOTS"
+    },
+    "minecraft:dyed_color": 0
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "UNSTABLE_DRAGON_HELMET"
+    }
+   }
+  },
+  {
+   "id": "minecraft:leather_chestplate",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "UNSTABLE_DRAGON_CHESTPLATE"
+    },
+    "minecraft:dyed_color": 11670243
+   }
+  },
+  {
+   "id": "minecraft:leather_leggings",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "UNSTABLE_DRAGON_LEGGINGS"
+    },
+    "minecraft:dyed_color": 11670243
+   }
+  },
+  {
+   "id": "minecraft:leather_boots",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "UNSTABLE_DRAGON_BOOTS"
+    },
+    "minecraft:dyed_color": 11670243
+   }
+  }
+ ],
+ "heads": [
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ABYSSAL_HELMET"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ARACHNE_HELMET"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "BAT_PERSON_HELMET"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "BLAZE_HAT"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "BOSS"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "BURNING_HOLLOW_HELMET"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "CLOVER_HELMET"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "CRIMSON_HELMET"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "CRYSTALLIZED_HEART"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "DIAMOND_BONZO_HEAD"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "DIAMOND_SADAN_HEAD"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "DIVER_HELMET"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ENDERMAN_HAT"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "FERVOR_HELMET"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "FIERY_HOLLOW_HELMET"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "FISH_HAT"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "FROGGLES_GOLD"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "GHAST_HEAD"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "GOLD_NECRON_HEAD"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "GOLD_THORN_HEAD"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "HELIANTHUS_HELMET"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "HOLY_DRAGON_HELMET"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "HOT_HOLLOW_HELMET"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "INFERNAL_FERVOR_HELMET"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "KRAMPUS_HELMET"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "MASTIFF_HELMET"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "MENDER_CROWN"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "MOLE_HAT"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "NUTCRACKER_HELMET"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "PARTY_HAT_CRAB_ANIMATED",
+     "party_hat_color": "aqua"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "PARTY_HAT_CRAB_ANIMATED",
+     "party_hat_color": "pink"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "PARTY_HAT_CRAB",
+     "party_hat_color": "aqua"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "PARTY_HAT_CRAB",
+     "party_hat_color": "orange"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "PARTY_HAT_CRAB",
+     "party_hat_color": "yellow"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "PARTY_HAT_SLOTH",
+     "party_hat_emoji": "cute"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "PARTY_HAT_SLOTH",
+     "party_hat_emoji": "happy"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "POWER_WITHER_HELMET"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "PUMPKIN_HELMET"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RAMPART_HELMET"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "REVIVED_HEART"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "SEA_WALKER_HELMET"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "SHIMMERING_LIGHT_HOOD"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "SNORKELING_HELMET"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "SPIDER_HAT"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "SQUID_HAT"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "STARRED_PRIMORDIAL_HELMET"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "STARRED_WARDEN_HELMET"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "SUPERIOR_DRAGON_HELMET"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "THUNDER_HELMET"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "VAMPIRE_MASK"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "WARDEN_HELMET"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "WATER_HYDRA_HEAD"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "WITCH_MASK"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "WOLFHOUND_HELMET"
+    }
+   }
+  }
+ ],
+ "gear": [
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "AATROX_PHONE_NUMBER"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ANCIENT_CLAW"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "BAT_FIREWORK"
+    }
+   }
+  },
+  {
+   "id": "minecraft:fishing_rod",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "BINGO_ROD"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "BLUE_LARGE_BACKPACK"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "BRIDGE_EGG"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "CAMPAIGN_POSTER"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "CHILLED_PRISTINE_POTATO"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "CYAN_GREATER_BACKPACK"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "DEAD_CAT_DETECTOR"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "DRAGONTAIL_TRAVEL_SCROLL"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "DWARVEN_COMPACTOR"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ENCHANTED_ANCIENT_CLAW"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "EXPERIMENT_THE_FISH"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "FERTILIZER"
+    }
+   }
+  },
+  {
+   "id": "minecraft:iron_sword",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "FOREST_BIOME_STICK"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "FUNGAL_TIP_JAR"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "GLYPH_FIRMITAS"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "GREAT_SPOOK_REFORGING_MANUAL"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "GRIZZLY_BAIT"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "HOSTAGE_COMPASS"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ISLAND_NPC"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "KEY_C"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "LARVA_SILK"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "LIME_GREATER_BACKPACK"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "LOTUS_ATOLL_TRAVEL_SCROLL"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "MAGICAL_LAVA_BUCKET"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "MELON_JUICE"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "MITHRIL_POWDER_TIER_3"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "MYSTERIOUS_CROP"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "NOT_VERY_MOLDY_BREAD"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "OVERFLUX_CAPACITOR"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "PERSONAL_COMPACTOR_FISHING_4000"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "PET_ITEM_ALL_SKILLS_BOOST_RARE"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "PET_ITEM_EXP_SHARE"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "PET_ITEM_FORAGING_SKILL_BOOST_COMMON"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "PET_ITEM_IRON_CLAWS_RARE"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "PET_ITEM_SHARPENED_CLAWS_RARE"
+    }
+   }
+  },
+  {
+   "id": "minecraft:iron_sword",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "PLASTIC_SHOVEL"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "PURPLE_MEDIUM_BACKPACK"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RED_SMALL_BACKPACK"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RIFT_TROPHY_CHICKEN_N_EGG"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUBY_POWER_SCROLL"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "SCYTHE_BLADE"
+    }
+   }
+  },
+  {
+   "id": "minecraft:iron_sword",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "SILKWIRE_STICK"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "SKYBLOCK_MENU"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "SOUL_ESOWARD"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "SUPER_COMPACTOR_3000"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "THE_ART_OF_WAR"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "TORRHUS_SAFARI_ENTRANCE_TRAVEL_SCROLL"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "VERY_OFFICIAL_YELLOW_ROCK"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "VINYL_RODENT_REVOLUTION"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "WEDDING_RING_1"
+    }
+   }
+  },
+  {
+   "id": "minecraft:paper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "WILTED_BERBERIS_BUNCH"
+    }
+   }
+  }
+ ],
+ "books": [
+  {
+   "id": "minecraft:enchanted_book",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ENCHANTED_BOOK",
+     "enchantments": {
+      "absorb": 5
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:enchanted_book",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ENCHANTED_BOOK",
+     "enchantments": {
+      "bane_of_arthropods": 5
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:enchanted_book",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ENCHANTED_BOOK",
+     "enchantments": {
+      "caster": 5
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:enchanted_book",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ENCHANTED_BOOK",
+     "enchantments": {
+      "compact": 5
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:enchanted_book",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ENCHANTED_BOOK",
+     "enchantments": {
+      "dedication": 5
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:enchanted_book",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ENCHANTED_BOOK",
+     "enchantments": {
+      "enchanted_book": 5
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:enchanted_book",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ENCHANTED_BOOK",
+     "enchantments": {
+      "feather_falling": 5
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:enchanted_book",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ENCHANTED_BOOK",
+     "enchantments": {
+      "flame": 5
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:enchanted_book",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ENCHANTED_BOOK",
+     "enchantments": {
+      "great_spook": 5
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:enchanted_book",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ENCHANTED_BOOK",
+     "enchantments": {
+      "ice_cold": 5
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:enchanted_book",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ENCHANTED_BOOK",
+     "enchantments": {
+      "lethality": 5
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:enchanted_book",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ENCHANTED_BOOK",
+     "enchantments": {
+      "magmarizer": 5
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:enchanted_book",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ENCHANTED_BOOK",
+     "enchantments": {
+      "pesterminator": 5
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:enchanted_book",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ENCHANTED_BOOK",
+     "enchantments": {
+      "projectile_protection": 5
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:enchanted_book",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ENCHANTED_BOOK",
+     "enchantments": {
+      "quantum": 5
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:enchanted_book",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ENCHANTED_BOOK",
+     "enchantments": {
+      "replenish": 5
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:enchanted_book",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ENCHANTED_BOOK",
+     "enchantments": {
+      "silk_touch": 5
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:enchanted_book",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ENCHANTED_BOOK",
+     "enchantments": {
+      "spell_book_test": 5
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:enchanted_book",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ENCHANTED_BOOK",
+     "enchantments": {
+      "tabasco": 5
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:enchanted_book",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ENCHANTED_BOOK",
+     "enchantments": {
+      "titan_killer": 5
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:enchanted_book",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ENCHANTED_BOOK",
+     "enchantments": {
+      "turbo_cane": 5
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:enchanted_book",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ENCHANTED_BOOK",
+     "enchantments": {
+      "turbo_mushrooms": 5
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:enchanted_book",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ENCHANTED_BOOK",
+     "enchantments": {
+      "turbo_wheat": 5
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:enchanted_book",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ENCHANTED_BOOK",
+     "enchantments": {
+      "ultimate_fatal_tempo": 5
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:enchanted_book",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ENCHANTED_BOOK",
+     "enchantments": {
+      "ultimate_jerry": 5
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:enchanted_book",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ENCHANTED_BOOK",
+     "enchantments": {
+      "ultimate_refrigerate": 5
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:enchanted_book",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ENCHANTED_BOOK",
+     "enchantments": {
+      "ultimate_the_one": 5
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:potion",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "POTION",
+     "potion": "speed",
+     "potion_level": 1,
+     "splash": false
+    }
+   }
+  },
+  {
+   "id": "minecraft:potion",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "POTION",
+     "potion": "strength",
+     "potion_level": 1,
+     "splash": false
+    }
+   }
+  },
+  {
+   "id": "minecraft:potion",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "POTION",
+     "potion": "mana",
+     "potion_level": 1,
+     "splash": false
+    }
+   }
+  },
+  {
+   "id": "minecraft:potion",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "POTION",
+     "potion": "critical",
+     "potion_level": 1,
+     "splash": false
+    }
+   }
+  },
+  {
+   "id": "minecraft:potion",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "POTION",
+     "potion": "haste",
+     "potion_level": 1,
+     "splash": false
+    }
+   }
+  },
+  {
+   "id": "minecraft:potion",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "POTION",
+     "potion": "archery",
+     "potion_level": 1,
+     "splash": false
+    }
+   }
+  },
+  {
+   "id": "minecraft:potion",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "POTION",
+     "potion": "experience",
+     "potion_level": 1,
+     "splash": false
+    }
+   }
+  },
+  {
+   "id": "minecraft:potion",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "POTION",
+     "potion": "adrenaline",
+     "potion_level": 1,
+     "splash": false
+    }
+   }
+  },
+  {
+   "id": "minecraft:potion",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "POTION",
+     "potion": "stun",
+     "potion_level": 1,
+     "splash": false
+    }
+   }
+  },
+  {
+   "id": "minecraft:potion",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "POTION",
+     "potion": "speed",
+     "potion_level": 4,
+     "splash": true
+    }
+   }
+  },
+  {
+   "id": "minecraft:potion",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "POTION",
+     "potion": "strength",
+     "potion_level": 4,
+     "splash": true
+    }
+   }
+  },
+  {
+   "id": "minecraft:potion",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "POTION",
+     "potion": "mana",
+     "potion_level": 4,
+     "splash": true
+    }
+   }
+  },
+  {
+   "id": "minecraft:potion",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "POTION",
+     "potion": "critical",
+     "potion_level": 4,
+     "splash": true
+    }
+   }
+  },
+  {
+   "id": "minecraft:potion",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "POTION",
+     "potion": "haste",
+     "potion_level": 4,
+     "splash": true
+    }
+   }
+  },
+  {
+   "id": "minecraft:potion",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "POTION",
+     "potion": "archery",
+     "potion_level": 4,
+     "splash": true
+    }
+   }
+  },
+  {
+   "id": "minecraft:potion",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "POTION",
+     "potion": "experience",
+     "potion_level": 4,
+     "splash": true
+    }
+   }
+  },
+  {
+   "id": "minecraft:potion",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "POTION",
+     "potion": "adrenaline",
+     "potion_level": 4,
+     "splash": true
+    }
+   }
+  },
+  {
+   "id": "minecraft:potion",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "POTION",
+     "potion": "stun",
+     "potion_level": 4,
+     "splash": true
+    }
+   }
+  },
+  {
+   "id": "minecraft:potion",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "POTION",
+     "potion": "speed",
+     "potion_level": 5,
+     "splash": false
+    }
+   }
+  },
+  {
+   "id": "minecraft:potion",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "POTION",
+     "potion": "strength",
+     "potion_level": 5,
+     "splash": false
+    }
+   }
+  },
+  {
+   "id": "minecraft:potion",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "POTION",
+     "potion": "mana",
+     "potion_level": 5,
+     "splash": false
+    }
+   }
+  },
+  {
+   "id": "minecraft:potion",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "POTION",
+     "potion": "critical",
+     "potion_level": 5,
+     "splash": false
+    }
+   }
+  },
+  {
+   "id": "minecraft:potion",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "POTION",
+     "potion": "haste",
+     "potion_level": 5,
+     "splash": false
+    }
+   }
+  },
+  {
+   "id": "minecraft:potion",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "POTION",
+     "potion": "archery",
+     "potion_level": 5,
+     "splash": false
+    }
+   }
+  },
+  {
+   "id": "minecraft:potion",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "POTION",
+     "potion": "experience",
+     "potion_level": 5,
+     "splash": false
+    }
+   }
+  },
+  {
+   "id": "minecraft:potion",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "POTION",
+     "potion": "adrenaline",
+     "potion_level": 5,
+     "splash": false
+    }
+   }
+  },
+  {
+   "id": "minecraft:potion",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "POTION",
+     "potion": "stun",
+     "potion_level": 5,
+     "splash": false
+    }
+   }
+  }
+ ],
+ "shards": [
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "accessory_size": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "animal_resistance": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "arcane_fortune": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "atomized_mithril": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "battle_experience": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "berry_enjoyer": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "blazing_resistance": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "bucket_greed": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "catacombs_explorer": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "cheapstake": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "combat_trap": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "crimson_essence": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "cubic_fortune": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "diamond_frog": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "dragon_shortbow_improvement": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "echo_of_buckets": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "echo_of_ruler": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "elite": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "essence_of_fossils": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "fiesta_fortune": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "fishers_fortune": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "flying_fortune": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "foraging_wisdom": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "forest_strength": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "freezing_spread": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "fungy_luck": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "gold_box": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "groovy_radar": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "honey_luck": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "hunt_wisdom": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "hunters_suppress": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "kat_favorite": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "life_recovery": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "lily_tracker": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "magic_find": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "matriarch_cubs": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "moonglade_mastery": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "mythological_fortune": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "owl_friend": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "pickaxe_cooldown": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "queenly_echo": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "rekindle": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "shadow_elemental": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "slayer_progress": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "special_upgrades": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "star_bait": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "strong_legs": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "tiki_tracker": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "tough_claws": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "undead": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "unlimited_power": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "visitor_dung": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "why_not_more": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ATTRIBUTE_SHARD",
+     "attributes": {
+      "wood_elemental": 1
+     }
+    }
+   }
+  }
+ ],
+ "runes": [
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "ANTLERS": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "AXE_FADING_BLUE": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "AXE_FADING_GREEN": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "AXE_FADING_WHITE": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "AXE_SHATTER": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "AXE_SOUL_SLICE": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "BARK_TUNES": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "BITE": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "BLOOD_2": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "BLOOMING": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "CLOUDS": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "CROWNED": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "DARKNESS_WITHIN": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "DRAGON": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "ENCHANT": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "EXPLOSIFALL": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "FIERY_BURST": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "FIRE_SPIRAL": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "FLOWING_FALL": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "GEM": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "GOLDEN": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "GOLDEN_CARPET": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "GRAND_GARDENING": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "GRAND_LEAFING": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "GRAND_SEARING": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "HARMONY": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "HEARTSPLOSION": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "HOT": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "ICE": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "JERRY": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "LAVA": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "LAVATEARS": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "LIGHTNING": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "MEOW_MUSIC": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "MUSIC": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "ORNAMENTAL": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "PRANCING_PUMPKIN": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "PRIMAL_FEAR": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "RAINBOW": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "RAINBOW_CARPET": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "REDSTONE": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "SLIMY": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "SMITTEN": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "SMOKEY": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "SNOW": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "SOULTWIST": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "SPARKLING": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "SPIRIT": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "SUNNY_SPIRAL": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "SUPER_PUMPKIN": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "TIDAL": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "WAKE": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "WHITE_SPIRAL": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RUNE",
+     "runes": {
+      "ZAP": 1
+     }
+    }
+   }
+  }
+ ],
+ "blocks": [
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "TOWN_HALL_BARN_SKIN"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "PINWHEEL_HOUSE_BARN_SKIN"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "WINTER_BARN_BARN_SKIN"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "TAVERN_BARN_SKIN"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "PESTHUNTERS_LAIR_BARN_SKIN"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "CUBE_BARN_SKIN"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "WINDMILL_BARN_SKIN"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "BAMBOO_BARN_SKIN"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "COUNTS_MANOR_BARN_SKIN"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "COZY_COTTAGE_BARN_SKIN"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "SAFARI_BARN_SKIN"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "CASTLE_BARN_SKIN"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "COUNTRY_GREENHOUSE_SKIN"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ORCHARD_GREENHOUSE_SKIN"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "MOON_GREENHOUSE_SKIN"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "CRAFTING_PLUS"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "FURNACE_PLUS"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ENCHANTING_PLUS"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "BLACKSMITH_PLUS"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "HEPHAESTUS_ANVIL"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ZOG_ANVIL"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "EXPERIMENTATION_TABLE"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "PUMPKIN_CRAFTING_TABLE"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "CAULDRON"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "PORTABLE_WOOL_WEAVER"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "BEST_WEAPON_RACK"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "WOOD_CHEST"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "GOLD_CHEST"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "EMERALD_CHEST"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "REDSTONE_CHEST"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ENDSTONE_CHEST"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ENDER_PLUS"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "TELEPORT_PAD"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "LAUNCH_PAD"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "COLLECTION_DISPLAY"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "BINGO_DISPLAY"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "DAY_SAVER"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "NIGHT_SAVER"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "BEACON_2"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "BEACON_3"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "BEACON_5"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "PARKOUR_CONTROLLER"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "PARKOUR_TIMES"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "HASTE_BLOCK"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ANCIENT_ELEVATOR"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "WEATHER_NODE"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "INFINI_TORCH"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "LANTERN_OF_THE_DEAD"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "DIANAS_BOOKSHELF"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ICE_CUBE"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "PLUMBER_SPONGE"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "FAKE_EMERALD_ALTAR"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "SILENCE_BLOCK"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "BUZZYBEES_FANTABULOUS_DISCO_DESTINATION"
+    }
+   }
+  }
+ ],
+ "more_blocks": [
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "WINTER_HOMESTEAD_BARN_SKIN"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "AUTUMN_HUT_BARN_SKIN"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "TRADING_POST_BARN_SKIN"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "HIVE_BARN_SKIN"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "SPRING_BARN_BARN_SKIN"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "MINIATURE_GREENHOUSE_SKIN"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "ESTATE_GREENHOUSE_SKIN"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "BOTANICAL_GREENHOUSE_SKIN"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "BREWING_PLUS"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "REFORGE_ANVIL"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "CARPENTRY_BENCH"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "EGG_PAINTING_STATION"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "WEAPON_RACK"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "IRON_CHEST"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "DIAMOND_CHEST"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "LAPIS_CHEST"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "SKULL_CHEST"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "SOCIAL_DISPLAY"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "SOLAR_PANEL"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "BEACON_1"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "BEACON_4"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "PARKOUR_POINT"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "PERFECT_HOPPER"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "SHOWCASE_BLOCK"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "PORTABLE_CAMPFIRE"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "NECRONS_LADDER"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "PUMPKIN_LAUNCHER"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "VAMPIRIC_MELON"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "HEMOVIBE"
+    }
+   }
+  }
+ ],
+ "new": [
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "MELON_JUICE"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "RAY_OF_HELIOS"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "DARK_QUEENS_SOUL_DROP"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "PET_ITEM_BINGO_BOOSTER"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "DESIGNER_COFFEE_BEANS"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "CORNUCOPIA"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "CARROT_ZEST"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "SALTED_SUNFLOWER_SEEDS"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "CANE_KNOT"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "AGGOURDIAN"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "POIGNANT_LUCKY_CLOVER"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "BOTROOT"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "FLORAL_GELATIN"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "POIGNANT_CARROT_BAIT"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "GAME_BREAKER"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "INFINITE_SUPERBOOM_TNT"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "JACOBS_PARTICIPATION_MEDAL"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "WEATHER_STICK"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "BUCKET_OF_FROGSPAWN"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "MOUND_OF_SEAGRASS"
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "VIBRANT_CORAL"
+    }
+   }
+  }
+ ],
+ "buttons": [
+  {
+   "id": "minecraft:diamond_sword",
+   "count": 1,
+   "components": {
+    "minecraft:custom_name": {
+     "text": "Your Skills",
+     "italic": false
+    }
+   }
+  },
+  {
+   "id": "minecraft:painting",
+   "count": 1,
+   "components": {
+    "minecraft:custom_name": {
+     "text": "Collections",
+     "italic": false
+    }
+   }
+  },
+  {
+   "id": "minecraft:book",
+   "count": 1,
+   "components": {
+    "minecraft:custom_name": {
+     "text": "Recipe Book",
+     "italic": false
+    }
+   }
+  },
+  {
+   "id": "minecraft:emerald",
+   "count": 1,
+   "components": {
+    "minecraft:custom_name": {
+     "text": "Trades",
+     "italic": false
+    }
+   }
+  },
+  {
+   "id": "minecraft:writable_book",
+   "count": 1,
+   "components": {
+    "minecraft:custom_name": {
+     "text": "Quests & Chapters",
+     "italic": false
+    }
+   }
+  },
+  {
+   "id": "minecraft:clock",
+   "count": 1,
+   "components": {
+    "minecraft:custom_name": {
+     "text": "Calendar and Events",
+     "italic": false
+    }
+   }
+  },
+  {
+   "id": "minecraft:ender_chest",
+   "count": 1,
+   "components": {
+    "minecraft:custom_name": {
+     "text": "Storage",
+     "italic": false
+    }
+   }
+  },
+  {
+   "id": "minecraft:bone",
+   "count": 1,
+   "components": {
+    "minecraft:custom_name": {
+     "text": "Pets",
+     "italic": false
+    }
+   }
+  },
+  {
+   "id": "minecraft:redstone_torch",
+   "count": 1,
+   "components": {
+    "minecraft:custom_name": {
+     "text": "Settings",
+     "italic": false
+    }
+   }
+  },
+  {
+   "id": "minecraft:player_head",
+   "count": 1,
+   "components": {
+    "minecraft:custom_name": {
+     "text": "Fast Travel",
+     "italic": false
+    }
+   }
+  },
+  {
+   "id": "minecraft:name_tag",
+   "count": 1,
+   "components": {
+    "minecraft:custom_name": {
+     "text": "Profile Management",
+     "italic": false
+    }
+   }
+  },
+  {
+   "id": "minecraft:cookie",
+   "count": 1,
+   "components": {
+    "minecraft:custom_name": {
+     "text": "Booster Cookie",
+     "italic": false
+    }
+   }
+  },
+  {
+   "id": "minecraft:stone_pickaxe",
+   "count": 1,
+   "components": {
+    "minecraft:custom_name": {
+     "text": "Mining XI",
+     "italic": false
+    }
+   }
+  },
+  {
+   "id": "minecraft:golden_hoe",
+   "count": 1,
+   "components": {
+    "minecraft:custom_name": {
+     "text": "Farming Collections",
+     "italic": false
+    }
+   }
+  },
+  {
+   "id": "minecraft:stone_sword",
+   "count": 1,
+   "components": {
+    "minecraft:custom_name": {
+     "text": "Combat Recipes",
+     "italic": false
+    }
+   }
+  },
+  {
+   "id": "minecraft:hopper",
+   "count": 1,
+   "components": {
+    "minecraft:custom_name": {
+     "text": "Sort",
+     "italic": false
+    }
+   }
+  },
+  {
+   "id": "minecraft:oak_sign",
+   "count": 1,
+   "components": {
+    "minecraft:custom_name": {
+     "text": "Search",
+     "italic": false
+    }
+   }
+  },
+  {
+   "id": "minecraft:arrow",
+   "count": 1,
+   "components": {
+    "minecraft:custom_name": {
+     "text": "Go Back",
+     "italic": false
+    }
+   }
+  },
+  {
+   "id": "minecraft:barrier",
+   "count": 1,
+   "components": {
+    "minecraft:custom_name": {
+     "text": "Close",
+     "italic": false
+    }
+   }
+  },
+  {
+   "id": "minecraft:arrow",
+   "count": 1,
+   "components": {
+    "minecraft:custom_name": {
+     "text": "Next Page",
+     "italic": false
+    }
+   }
+  },
+  {
+   "id": "minecraft:golden_horse_armor",
+   "count": 1,
+   "components": {
+    "minecraft:custom_name": {
+     "text": "Auction House",
+     "italic": false
+    }
+   }
+  },
+  {
+   "id": "minecraft:chest",
+   "count": 1,
+   "components": {
+    "minecraft:custom_name": {
+     "text": "Deposit Coins",
+     "italic": false
+    }
+   }
+  },
+  {
+   "id": "minecraft:stone",
+   "count": 1,
+   "components": {
+    "minecraft:custom_name": {
+     "text": "Not A Button",
+     "italic": false
+    }
+   }
+  },
+  {
+   "id": "minecraft:nether_star",
+   "count": 1,
+   "components": {
+    "minecraft:custom_data": {
+     "id": "SKYBLOCK_MENU"
+    }
+   }
+  }
+ ],
+ "worn": [
+  [
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "BLAZE_HELMET"
+     }
+    }
+   },
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "BLAZE_BOOTS"
+     },
+     "minecraft:dyed_color": 16243251
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "BLAZE_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 16243251
+    }
+   },
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "BLAZE_LEGGINGS"
+     },
+     "minecraft:dyed_color": 16243251
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "SUPERIOR_DRAGON_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 15916817
+    }
+   },
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "SUPERIOR_DRAGON_HELMET"
+     }
+    }
+   },
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "SUPERIOR_DRAGON_LEGGINGS"
+     },
+     "minecraft:dyed_color": 15916817
+    }
+   },
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "SUPERIOR_DRAGON_BOOTS"
+     },
+     "minecraft:dyed_color": 15883544
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "HOLLOW_LEGGINGS"
+     },
+     "minecraft:dyed_color": 16774819
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "HOLLOW_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 16763661
+    }
+   },
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "HOLLOW_BOOTS"
+     },
+     "minecraft:dyed_color": 14942202
+    }
+   },
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "HOLLOW_HELMET"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_helmet",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "DUECES_BUILDER_CLAY"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:iron_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "ETALPTSEHC_NORI"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "STONE_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 14277081
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:chainmail_helmet",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "NETHERITE_HELMET"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_helmet",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "ANTI_BITE_SCARF"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_helmet",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "ANTI_BITE_SCARF_2"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "ARMOR_OF_THE_RESISTANCE_BOOTS"
+     },
+     "minecraft:dyed_color": 10454537
+    }
+   },
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "ARMOR_OF_THE_RESISTANCE_HELMET"
+     }
+    }
+   },
+   {
+    "id": "minecraft:golden_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "ARMOR_OF_THE_RESISTANCE_CHESTPLATE"
+     }
+    }
+   },
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "ARMOR_OF_THE_RESISTANCE_LEGGINGS"
+     },
+     "minecraft:dyed_color": 14597141
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "YOUNG_DRAGON_LEGGINGS"
+     },
+     "minecraft:dyed_color": 14542064
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "YOUNG_DRAGON_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 14542064
+    }
+   },
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "YOUNG_DRAGON_BOOTS"
+     },
+     "minecraft:dyed_color": 14542064
+    }
+   },
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "YOUNG_DRAGON_HELMET"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "OLD_DRAGON_BOOTS"
+     },
+     "minecraft:dyed_color": 15787690
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "OLD_DRAGON_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 15787690
+    }
+   },
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "OLD_DRAGON_LEGGINGS"
+     },
+     "minecraft:dyed_color": 15787690
+    }
+   },
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "OLD_DRAGON_HELMET"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "UNSTABLE_DRAGON_BOOTS"
+     },
+     "minecraft:dyed_color": 11670243
+    }
+   },
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "UNSTABLE_DRAGON_HELMET"
+     }
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "UNSTABLE_DRAGON_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 11670243
+    }
+   },
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "UNSTABLE_DRAGON_LEGGINGS"
+     },
+     "minecraft:dyed_color": 11670243
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "WISE_DRAGON_BOOTS"
+     },
+     "minecraft:dyed_color": 2748649
+    }
+   },
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "WISE_DRAGON_LEGGINGS"
+     },
+     "minecraft:dyed_color": 2748649
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "WISE_DRAGON_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 2748649
+    }
+   },
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "WISE_DRAGON_HELMET"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "SHADOW_ASSASSIN_BOOTS"
+     },
+     "minecraft:dyed_color": 0
+    }
+   },
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "SHADOW_ASSASSIN_LEGGINGS"
+     },
+     "minecraft:dyed_color": 0
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "SHADOW_ASSASSIN_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 0
+    }
+   },
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "SHADOW_ASSASSIN_HELMET"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "POWER_WITHER_BOOTS"
+     },
+     "minecraft:dyed_color": 15167036
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "POWER_WITHER_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 15155516
+    }
+   },
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "POWER_WITHER_LEGGINGS"
+     },
+     "minecraft:dyed_color": 15162428
+    }
+   },
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "POWER_WITHER_HELMET"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "WISE_WITHER_BOOTS"
+     },
+     "minecraft:dyed_color": 1889508
+    }
+   },
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "WISE_WITHER_LEGGINGS"
+     },
+     "minecraft:dyed_color": 1550532
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "WISE_WITHER_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 1545156
+    }
+   },
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "WISE_WITHER_HELMET"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "TANK_WITHER_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 4538684
+    }
+   },
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "TANK_WITHER_LEGGINGS"
+     },
+     "minecraft:dyed_color": 6643802
+    }
+   },
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "TANK_WITHER_HELMET"
+     }
+    }
+   },
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "TANK_WITHER_BOOTS"
+     },
+     "minecraft:dyed_color": 8946558
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "SPEED_WITHER_HELMET"
+     }
+    }
+   },
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "SPEED_WITHER_BOOTS"
+     },
+     "minecraft:dyed_color": 9005512
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "SPEED_WITHER_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 4854967
+    }
+   },
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "SPEED_WITHER_LEGGINGS"
+     },
+     "minecraft:dyed_color": 6107065
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:chainmail_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "END_BOOTS"
+     }
+    }
+   },
+   {
+    "id": "minecraft:chainmail_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "END_LEGGINGS"
+     }
+    }
+   },
+   {
+    "id": "minecraft:chainmail_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "END_CHESTPLATE"
+     }
+    }
+   },
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "END_HELMET"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "LAPIS_ARMOR_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 255
+    }
+   },
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "LAPIS_ARMOR_BOOTS"
+     },
+     "minecraft:dyed_color": 255
+    }
+   },
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "LAPIS_ARMOR_LEGGINGS"
+     },
+     "minecraft:dyed_color": 255
+    }
+   },
+   {
+    "id": "minecraft:leather_helmet",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "LAPIS_ARMOR_HELMET"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "GOLEM_ARMOR_HELMET"
+     }
+    }
+   },
+   {
+    "id": "minecraft:iron_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "GOLEM_ARMOR_BOOTS"
+     }
+    }
+   },
+   {
+    "id": "minecraft:iron_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "GOLEM_ARMOR_CHESTPLATE"
+     }
+    }
+   },
+   {
+    "id": "minecraft:iron_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "GOLEM_ARMOR_LEGGINGS"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:diamond_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "HARDENED_DIAMOND_CHESTPLATE"
+     }
+    }
+   },
+   {
+    "id": "minecraft:diamond_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "HARDENED_DIAMOND_BOOTS"
+     }
+    }
+   },
+   {
+    "id": "minecraft:diamond_helmet",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "HARDENED_DIAMOND_HELMET"
+     }
+    }
+   },
+   {
+    "id": "minecraft:diamond_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "HARDENED_DIAMOND_LEGGINGS"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "MINER_OUTFIT_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 8026468
+    }
+   },
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "MINER_OUTFIT_BOOTS"
+     },
+     "minecraft:dyed_color": 8026468
+    }
+   },
+   {
+    "id": "minecraft:leather_helmet",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "MINER_OUTFIT_HELMET"
+     },
+     "minecraft:dyed_color": 8026468
+    }
+   },
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "MINER_OUTFIT_LEGGINGS"
+     },
+     "minecraft:dyed_color": 8026468
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:chainmail_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "SORROW_BOOTS"
+     }
+    }
+   },
+   {
+    "id": "minecraft:chainmail_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "SORROW_LEGGINGS"
+     }
+    }
+   },
+   {
+    "id": "minecraft:chainmail_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "SORROW_CHESTPLATE"
+     }
+    }
+   },
+   {
+    "id": "minecraft:chainmail_helmet",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "SORROW_HELMET"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:golden_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "DIVAN_BOOTS"
+     }
+    }
+   },
+   {
+    "id": "minecraft:golden_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "DIVAN_LEGGINGS"
+     }
+    }
+   },
+   {
+    "id": "minecraft:golden_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "DIVAN_CHESTPLATE"
+     }
+    }
+   },
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "DIVAN_HELMET"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "MELON_HELMET"
+     }
+    }
+   },
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "MELON_BOOTS"
+     },
+     "minecraft:dyed_color": 10114304
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "MELON_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 16306310
+    }
+   },
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "MELON_LEGGINGS"
+     },
+     "minecraft:dyed_color": 13145914
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "FERMENTO_HELMET"
+     }
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "FERMENTO_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 5802252
+    }
+   },
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "FERMENTO_BOOTS"
+     },
+     "minecraft:dyed_color": 8630331
+    }
+   },
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "FERMENTO_LEGGINGS"
+     },
+     "minecraft:dyed_color": 6986779
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "CRIMSON_HELMET"
+     }
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "CRIMSON_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 16740108
+    }
+   },
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "CRIMSON_LEGGINGS"
+     },
+     "minecraft:dyed_color": 15098117
+    }
+   },
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "CRIMSON_BOOTS"
+     },
+     "minecraft:dyed_color": 15094528
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "AURORA_LEGGINGS"
+     },
+     "minecraft:dyed_color": 4151035
+    }
+   },
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "AURORA_BOOTS"
+     },
+     "minecraft:dyed_color": 6391036
+    }
+   },
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "AURORA_HELMET"
+     }
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "AURORA_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 2638321
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "TERROR_HELMET"
+     }
+    }
+   },
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "TERROR_LEGGINGS"
+     },
+     "minecraft:dyed_color": 6104017
+    }
+   },
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "TERROR_BOOTS"
+     },
+     "minecraft:dyed_color": 8144108
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "TERROR_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 4064687
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "FERVOR_LEGGINGS"
+     },
+     "minecraft:dyed_color": 1556361
+    }
+   },
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "FERVOR_HELMET"
+     }
+    }
+   },
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "FERVOR_BOOTS"
+     },
+     "minecraft:dyed_color": 501364
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "FERVOR_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 15746857
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "PROTECTOR_DRAGON_HELMET"
+     }
+    }
+   },
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "PROTECTOR_DRAGON_BOOTS"
+     },
+     "minecraft:dyed_color": 10065803
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "PROTECTOR_DRAGON_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 10065803
+    }
+   },
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "PROTECTOR_DRAGON_LEGGINGS"
+     },
+     "minecraft:dyed_color": 10065803
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "FINAL_DESTINATION_HELMET"
+     }
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "FINAL_DESTINATION_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 655377
+    }
+   },
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "FINAL_DESTINATION_LEGGINGS"
+     },
+     "minecraft:dyed_color": 16741887
+    }
+   },
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "FINAL_DESTINATION_BOOTS"
+     },
+     "minecraft:dyed_color": 655377
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:diamond_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "PERFECT_BOOTS_12"
+     }
+    }
+   },
+   {
+    "id": "minecraft:diamond_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "PERFECT_LEGGINGS_12"
+     }
+    }
+   },
+   {
+    "id": "minecraft:diamond_helmet",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "PERFECT_HELMET_12"
+     }
+    }
+   },
+   {
+    "id": "minecraft:diamond_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "PERFECT_CHESTPLATE_12"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "CROPIE_LEGGINGS"
+     },
+     "minecraft:dyed_color": 9717023
+    }
+   },
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "CROPIE_HELMET"
+     }
+    }
+   },
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "CROPIE_BOOTS"
+     },
+     "minecraft:dyed_color": 12281141
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "CROPIE_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 8005888
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "SQUASH_LEGGINGS"
+     },
+     "minecraft:dyed_color": 805398
+    }
+   },
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "SQUASH_HELMET"
+     }
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "SQUASH_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 213774
+    }
+   },
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "SQUASH_BOOTS"
+     },
+     "minecraft:dyed_color": 1267230
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "MAGMA_LORD_BOOTS"
+     },
+     "minecraft:dyed_color": 7278344
+    }
+   },
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "MAGMA_LORD_HELMET"
+     }
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "MAGMA_LORD_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 7278344
+    }
+   },
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "MAGMA_LORD_LEGGINGS"
+     },
+     "minecraft:dyed_color": 7278344
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "THUNDER_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 2416101
+    }
+   },
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "THUNDER_HELMET"
+     }
+    }
+   },
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "THUNDER_LEGGINGS"
+     },
+     "minecraft:dyed_color": 2416101
+    }
+   },
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "THUNDER_BOOTS"
+     },
+     "minecraft:dyed_color": 2416101
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "ARMOR_OF_YOG_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 13120000
+    }
+   },
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "ARMOR_OF_YOG_LEGGINGS"
+     },
+     "minecraft:dyed_color": 13120000
+    }
+   },
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "ARMOR_OF_YOG_BOOTS"
+     },
+     "minecraft:dyed_color": 13120000
+    }
+   },
+   {
+    "id": "minecraft:leather_helmet",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "ARMOR_OF_YOG_HELMET"
+     },
+     "minecraft:dyed_color": 13120000
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_helmet",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "HEAT_HELMET"
+     },
+     "minecraft:dyed_color": 11776947
+    }
+   },
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "HEAT_LEGGINGS"
+     },
+     "minecraft:dyed_color": 11776947
+    }
+   },
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "HEAT_BOOTS"
+     },
+     "minecraft:dyed_color": 11776947
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "HEAT_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 11776947
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "GLOSSY_MINERAL_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 5967278
+    }
+   },
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "GLOSSY_MINERAL_LEGGINGS"
+     },
+     "minecraft:dyed_color": 5967278
+    }
+   },
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "GLOSSY_MINERAL_HELMET"
+     }
+    }
+   },
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "GLOSSY_MINERAL_BOOTS"
+     },
+     "minecraft:dyed_color": 5967278
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "INFERNAL_CRIMSON_BOOTS"
+     },
+     "minecraft:dyed_color": 15094528
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "INFERNAL_CRIMSON_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 16740108
+    }
+   },
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "INFERNAL_CRIMSON_LEGGINGS"
+     },
+     "minecraft:dyed_color": 15098117
+    }
+   },
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "INFERNAL_CRIMSON_HELMET"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "INFERNAL_AURORA_HELMET"
+     }
+    }
+   },
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "INFERNAL_AURORA_BOOTS"
+     },
+     "minecraft:dyed_color": 6391036
+    }
+   },
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "INFERNAL_AURORA_LEGGINGS"
+     },
+     "minecraft:dyed_color": 4151035
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "INFERNAL_AURORA_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 2638321
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "INFERNAL_TERROR_LEGGINGS"
+     },
+     "minecraft:dyed_color": 6104017
+    }
+   },
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "INFERNAL_TERROR_BOOTS"
+     },
+     "minecraft:dyed_color": 8144108
+    }
+   },
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "INFERNAL_TERROR_HELMET"
+     }
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "INFERNAL_TERROR_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 4064687
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "INFERNAL_FERVOR_LEGGINGS"
+     },
+     "minecraft:dyed_color": 1556361
+    }
+   },
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "INFERNAL_FERVOR_HELMET"
+     }
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "INFERNAL_FERVOR_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 15746857
+    }
+   },
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "INFERNAL_FERVOR_BOOTS"
+     },
+     "minecraft:dyed_color": 501364
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "INFERNAL_HOLLOW_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 16763661
+    }
+   },
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "INFERNAL_HOLLOW_BOOTS"
+     },
+     "minecraft:dyed_color": 14942202
+    }
+   },
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "INFERNAL_HOLLOW_LEGGINGS"
+     },
+     "minecraft:dyed_color": 16774819
+    }
+   },
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "INFERNAL_HOLLOW_HELMET"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "STRONG_DRAGON_LEGGINGS"
+     },
+     "minecraft:dyed_color": 14717977
+    }
+   },
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "STRONG_DRAGON_HELMET"
+     }
+    }
+   },
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "STRONG_DRAGON_BOOTS"
+     },
+     "minecraft:dyed_color": 15782180
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "STRONG_DRAGON_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 14229057
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "ZOMBIE_SOLDIER_LEGGINGS"
+     },
+     "minecraft:dyed_color": 13664000
+    }
+   },
+   {
+    "id": "minecraft:leather_helmet",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "ZOMBIE_SOLDIER_HELMET"
+     },
+     "minecraft:dyed_color": 13664000
+    }
+   },
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "ZOMBIE_SOLDIER_BOOTS"
+     },
+     "minecraft:dyed_color": 13664000
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "ZOMBIE_SOLDIER_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 13664000
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "ARACHNE_BOOTS"
+     },
+     "minecraft:dyed_color": 9109504
+    }
+   },
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "ARACHNE_HELMET"
+     }
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "ARACHNE_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 9109504
+    }
+   },
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "ARACHNE_LEGGINGS"
+     },
+     "minecraft:dyed_color": 9109504
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "GREAT_SPOOK_LEGGINGS"
+     },
+     "minecraft:dyed_color": 10040217
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "GREAT_SPOOK_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 10040217
+    }
+   },
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "GREAT_SPOOK_BOOTS"
+     },
+     "minecraft:dyed_color": 10040217
+    }
+   },
+   {
+    "id": "minecraft:leather_helmet",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "GREAT_SPOOK_HELMET"
+     },
+     "minecraft:dyed_color": 10040217
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:golden_helmet",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "CROWN_OF_GREED"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_helmet",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "CRYPT_WITHERLORD_HELMET"
+     },
+     "minecraft:dyed_color": 4522241
+    }
+   },
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "CRYPT_WITHERLORD_LEGGINGS"
+     },
+     "minecraft:dyed_color": 4522241
+    }
+   },
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "CRYPT_WITHERLORD_BOOTS"
+     },
+     "minecraft:dyed_color": 4522241
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "CRYPT_WITHERLORD_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 4522241
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "CELESTE_LEGGINGS"
+     },
+     "minecraft:dyed_color": 16748234
+    }
+   },
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "CELESTE_BOOTS"
+     },
+     "minecraft:dyed_color": 16748214
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "CELESTE_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 16748254
+    }
+   },
+   {
+    "id": "minecraft:leather_helmet",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "CELESTE_HELMET"
+     },
+     "minecraft:dyed_color": 13930226
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "MINOS_HUNTER_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 16714250
+    }
+   },
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "MINOS_HUNTER_BOOTS"
+     },
+     "minecraft:dyed_color": 3165006
+    }
+   },
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "MINOS_HUNTER_HELMET"
+     }
+    }
+   },
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "MINOS_HUNTER_LEGGINGS"
+     },
+     "minecraft:dyed_color": 16714250
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_helmet",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "HEAVY_HELMET"
+     },
+     "minecraft:dyed_color": 16777215
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "HEAVY_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 8553090
+    }
+   },
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "HEAVY_LEGGINGS"
+     },
+     "minecraft:dyed_color": 8553090
+    }
+   },
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "HEAVY_BOOTS"
+     },
+     "minecraft:dyed_color": 16777215
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:diamond_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "DIAMOND_HUNTER_LEGGINGS"
+     }
+    }
+   },
+   {
+    "id": "minecraft:diamond_helmet",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "DIAMOND_HUNTER_HELMET"
+     }
+    }
+   },
+   {
+    "id": "minecraft:diamond_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "DIAMOND_HUNTER_BOOTS"
+     }
+    }
+   },
+   {
+    "id": "minecraft:diamond_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "DIAMOND_HUNTER_CHESTPLATE"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "FAIRY_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 16737970
+    }
+   },
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "FAIRY_BOOTS"
+     },
+     "minecraft:dyed_color": 16764133
+    }
+   },
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "FAIRY_LEGGINGS"
+     },
+     "minecraft:dyed_color": 16751052
+    }
+   },
+   {
+    "id": "minecraft:leather_helmet",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "FAIRY_HELMET"
+     },
+     "minecraft:dyed_color": 16724889
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:golden_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "GOLD_HUNTER_LEGGINGS"
+     }
+    }
+   },
+   {
+    "id": "minecraft:golden_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "GOLD_HUNTER_CHESTPLATE"
+     }
+    }
+   },
+   {
+    "id": "minecraft:golden_helmet",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "GOLD_HUNTER_HELMET"
+     }
+    }
+   },
+   {
+    "id": "minecraft:golden_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "GOLD_HUNTER_BOOTS"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "ZOMBIE_LORD_LEGGINGS"
+     },
+     "minecraft:dyed_color": 10158529
+    }
+   },
+   {
+    "id": "minecraft:golden_helmet",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "ZOMBIE_LORD_HELMET"
+     }
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "ZOMBIE_LORD_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 10158529
+    }
+   },
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "ZOMBIE_LORD_BOOTS"
+     },
+     "minecraft:dyed_color": 10158529
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "GLACITE_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 261368
+    }
+   },
+   {
+    "id": "minecraft:leather_helmet",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "GLACITE_HELMET"
+     }
+    }
+   },
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "GLACITE_LEGGINGS"
+     },
+     "minecraft:dyed_color": 261368
+    }
+   },
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "GLACITE_BOOTS"
+     },
+     "minecraft:dyed_color": 261368
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "EMPEROR_LEGGINGS"
+     },
+     "minecraft:dyed_color": 10030336
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "NECROMANCER_LORD_HELMET"
+     }
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "NECROMANCER_LORD_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 0
+    }
+   },
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "NECROMANCER_LORD_LEGGINGS"
+     },
+     "minecraft:dyed_color": 3604807
+    }
+   },
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "NECROMANCER_LORD_BOOTS"
+     },
+     "minecraft:dyed_color": 4195154
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "GHAST_HEAD"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "STARRED_REAPER_LEGGINGS"
+     },
+     "minecraft:dyed_color": 1776411
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "STARRED_REAPER_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 1776411
+    }
+   },
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "STARRED_REAPER_BOOTS"
+     },
+     "minecraft:dyed_color": 1776411
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "REAPER_BOOTS"
+     },
+     "minecraft:dyed_color": 1776411
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "REAPER_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 1776411
+    }
+   },
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "REAPER_LEGGINGS"
+     },
+     "minecraft:dyed_color": 1776411
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_helmet",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "ELEANOR_CAP"
+     },
+     "minecraft:dyed_color": 16766720
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "BURNING_AURORA_BOOTS"
+     },
+     "minecraft:dyed_color": 6391036
+    }
+   },
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "BURNING_AURORA_LEGGINGS"
+     },
+     "minecraft:dyed_color": 4151035
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "BURNING_AURORA_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 2638321
+    }
+   },
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "BURNING_AURORA_HELMET"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "HOT_AURORA_BOOTS"
+     },
+     "minecraft:dyed_color": 6391036
+    }
+   },
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "HOT_AURORA_HELMET"
+     }
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "HOT_AURORA_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 2638321
+    }
+   },
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "HOT_AURORA_LEGGINGS"
+     },
+     "minecraft:dyed_color": 4151035
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "FIERY_AURORA_BOOTS"
+     },
+     "minecraft:dyed_color": 6391036
+    }
+   },
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "FIERY_AURORA_LEGGINGS"
+     },
+     "minecraft:dyed_color": 4151035
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "FIERY_AURORA_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 2638321
+    }
+   },
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "FIERY_AURORA_HELMET"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "FLAMING_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 15558162
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "ELEGANT_TUXEDO_LEGGINGS"
+     },
+     "minecraft:dyed_color": 16711164
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "ELEGANT_TUXEDO_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 1644825
+    }
+   },
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "ELEGANT_TUXEDO_BOOTS"
+     },
+     "minecraft:dyed_color": 1644825
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "CHEAP_TUXEDO_LEGGINGS"
+     },
+     "minecraft:dyed_color": 13092807
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "CHEAP_TUXEDO_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 3684408
+    }
+   },
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "CHEAP_TUXEDO_BOOTS"
+     },
+     "minecraft:dyed_color": 3684408
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "HELIX_ARMOR_BOOTS"
+     },
+     "minecraft:dyed_color": 14834198
+    }
+   },
+   {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "HELIX_ARMOR_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 14834198
+    }
+   },
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "HELIX_ARMOR_HELMET"
+     }
+    }
+   },
+   {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "HELIX_ARMOR_LEGGINGS"
+     },
+     "minecraft:dyed_color": 14834198
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:golden_boots",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "DIVER_BOOTS"
+     }
+    }
+   },
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "DIVER_HELMET"
+     }
+    }
+   },
+   {
+    "id": "minecraft:golden_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "DIVER_LEGGINGS"
+     }
+    }
+   },
+   {
+    "id": "minecraft:golden_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "DIVER_CHESTPLATE"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "BONZO_MASK"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "SPIRIT_MASK"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "PIG_MASK"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "WITCH_MASK"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "TIKI_MASK"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "CREEPER_HAT"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "SQUID_HAT"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "CRYSTALLIZED_HEART"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "PRECURSOR_EYE"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "FROGGLES"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "KRAMPUS_HELMET"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "WARDEN_HELMET"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "MENDER_CROWN"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "VOODOO"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "FLEX_HELMET"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "DIAMOND_NECRON_HEAD"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "SUNFLOWER_HEAD"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "MEGA_LUCK"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "PARTY_HAT_CRAB"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "PARTY_HAT_CRAB",
+      "party_hat_color": "aqua"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "PARTY_HAT_SLOTH",
+      "party_hat_emoji": "happy"
+     }
+    }
+   }
+  ],
+  [
+   {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": {
+      "id": "SKELETON_HAT"
+     }
+    }
+   }
+  ]
+ ]
+}

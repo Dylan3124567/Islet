@@ -1,0 +1,147 @@
+{
+  "id": "crystal_hollows",
+  "part": "journey",
+  "title": "Crystal Hollows",
+  "summary": "A giant gemstone cave with five themed zones, rare pets and the Divan gear that defines mid-game mining. You mine gemstones here, and Gemstone Powder pays for most of your later Heart of the Mountain perks.",
+  "icon": "AMBER_CRYSTAL",
+  "level": [30, 70],
+  "pages": [
+    {
+      "id": "crystal_hollows_overview",
+      "title": "Crystal Hollows overview",
+      "summary": "What the Hollows are, how to enter, and what to aim for.",
+      "blocks": [
+        {"t": "p", "text": "The Crystal Hollows is a huge underground map that is made again for each lobby, so no two visits are exactly the same. It is split into five themed zones plus a central Crystal Nucleus. Every zone has its own rough gemstones, its own mobs and its own key items, and together they give you Gemstone Powder, [[DIVAN_ALLOY]] for the Divan set, two great mining pets and the gemstones that fill your gear slots (see [[#gemstones]])."},
+        {"t": "p", "text": "To enter you need Heart of the Mountain tier 4, which was raised from tier 3 in August 2024, and Mining level 12. After that you can buy a 6 hour pass from Gwendolyn for 10,000 coins. If you help Dulin in the Dwarven Mines, you get permanent access without the paid pass. Ender pearls cannot be used to enter even with a valid pass, so use the portal."},
+        {"t": "hint", "kind": "info", "text": "Entry details and prices came from a community wiki checked in December 2026. Hypixel raised the entry tier once already, so if the portal refuses you, the in-game message wins."},
+        {"t": "h", "text": "Why you come here"},
+        {"t": "list", "items": [
+          "**Gemstone Powder**, which pays for the large middle block of the tree in [[#hotm]].",
+          "**Gemstones**, which are the main stat source for armour and weapons in mid game.",
+          "**Divan armour and tools**, which come from [[DIVAN_ALLOY]] and Divan Fragments.",
+          "**Pets** such as [[SCATHA;4]] and [[BAL;4]], both strong mining pets.",
+          "**Crystal Nucleus runs**, a repeatable activity that pays out gemstone crystals and other rewards."
+        ]},
+        {"t": "h", "text": "Pages in this chapter"},
+        {"t": "list", "items": [
+          "[[#crystal_hollows_zones]] describes the five zones and their gemstones.",
+          "[[#crystal_hollows_mobs]] lists the mobs and what they drop.",
+          "[[#crystal_hollows_nucleus]] explains the Crystal Nucleus and how to use it.",
+          "[[#crystal_hollows_gear]] covers the gear, pets and goals.",
+          "[[#crystal_hollows_money]] has the money making and weather tips.",
+          "[[#crystal_hollows_npcs]] and [[#crystal_hollows_mistakes]] close the chapter."
+        ]}
+      ]
+    },
+    {
+      "id": "crystal_hollows_zones",
+      "title": "The five zones",
+      "summary": "Which gemstone is where, and what to do in each.",
+      "blocks": [
+        {"t": "p", "text": "Every zone also holds Ruby, so rubies are the easiest gemstone to farm and the easiest to sell. The other gemstone is tied to the zone, as the table shows. Each zone has one location where you do a task to unlock a Gemstone Crystal, and the crystals are needed later for Perfect gemstones."},
+        {"t": "table", "head": ["Zone", "Gemstone", "Special place", "Crystal"], "rows": [
+          ["Jungle", "Amethyst", "Jungle Temple, needs a Jungle Key", "[[AMETHYST_CRYSTAL]]"],
+          ["Mithril Deposits", "Jade", "Mines of Divan, needs a Metal Detector", "[[JADE_CRYSTAL]]"],
+          ["Precursor Remnants", "Sapphire", "Lost Precursor City, needs Automaton Parts or a Precursor Apparatus", "[[SAPPHIRE_CRYSTAL]]"],
+          ["Goblin Holdout", "Amber", "Goblin Queen's Den, give a Goblin Egg to King Yolkar without being caught", "[[AMBER_CRYSTAL]]"],
+          ["Magma Fields", "Topaz", "Khazad-dum, defeat Bal", "[[TOPAZ_CRYSTAL]]"]
+        ]},
+        {"t": "p", "text": "Fairy Grottos are small rooms that appear at random and give Jasper and butterflies. About 3 appear in a lobby, so keep an eye out."},
+        {"t": "h", "text": "Zone by zone"},
+        {"t": "list", "items": [
+          "**Jungle** is the temple level. Defeat Key Guardians for the [[JUNGLE_KEY]], then do the parkour in the temple.",
+          "**Mithril Deposits** is the place for Corleonite and Treasurite. The Mines of Divan has Pure Gold floors where Metal Detector chests appear, and Divan armour pieces start here.",
+          "**Goblin Holdout** holds Goblin Eggs in several colours, and the Queen's Den is where you hand an egg to King Yolkar.",
+          "**Precursor Remnants** has Automatons that drop the parts you need for the Lost Precursor City.",
+          "**Magma Fields** is the hot area. Here Bal can spawn, and Khazad-dum is the Topaz crystal task."
+        ]},
+        {"t": "p", "text": "The Heat stat appears in the Hollows because some zones are hot. Gear and the Keep It Cool perk give Heat Resistance, and the Bal pet lowers your heat when you kill mobs. I could not confirm the exact heat rules, so check the in-game tooltip before relying on them."},
+        {"t": "hint", "kind": "tip", "text": "Do not run across the map without a plan. Pick one zone, mine its gemstone, do its task, then use an [[ASCENSION_ROPE]] to leave. The map is large and walking costs time."}
+      ]
+    },
+    {
+      "id": "crystal_hollows_mobs",
+      "title": "Mobs, bosses and drops",
+      "summary": "What to kill and why.",
+      "blocks": [
+        {"t": "table", "head": ["Zone", "Mobs", "Notable drops"], "rows": [
+          ["Jungle", "Kalhuiki mobs, Sludge, Key Guardian, Thyst, Abyssal Miner", "[[JUNGLE_KEY]], Sludge Juice"],
+          ["Mithril Deposits", "Grunts, Executives, Boss Corleone", "[[CORLEONITE]], [[TREASURITE]]"],
+          ["Goblin Holdout", "Goblins, Water Worms", "Goblin Eggs: [[GOBLIN_EGG_BLUE]], [[GOBLIN_EGG_RED]], [[GOBLIN_EGG_YELLOW]], [[GOBLIN_EGG_GREEN]]"],
+          ["Precursor Remnants", "Automaton, Flaming Worm", "[[PRECURSOR_APPARATUS]], Automaton Parts"],
+          ["Magma Fields", "Yog, Bal, Lava Blaze, Lava Pigman", "[[MAGMA_CORE]], [[ETERNAL_FLAME_RING]], [[YOGGIE]]"]
+        ]},
+        {"t": "p", "text": "Two bosses are the reason many players come: [[SCATHA_MONSTER|Scatha]], a worm that can spawn almost anywhere and drops the Scatha pet, and Bal, which can spawn in any area and drops the Bal pet. The pets are rare, so do not plan around them. Treat them as a bonus and farm for gemstones in the meantime."},
+        {"t": "p", "text": "Mining also pulls out mobs such as Stoneworm and the Miner Zombie and Miner Skeleton, which come to you while you work. For [[ATTRIBUTE_SHARD_GLOSSY_FORTUNE;1|the Scatha shard]] and other shards, see [[#attributes]]."},
+        {"t": "items", "title": "Notable drops", "ids": ["SCATHA;4", "BAL;4", "ARMOR_OF_YOG_HELMET", "MAGMA_CORE", "ETERNAL_FLAME_RING", "YOGGIE", "PRECURSOR_APPARATUS"]}
+      ]
+    },
+    {
+      "id": "crystal_hollows_nucleus",
+      "title": "The Crystal Nucleus",
+      "summary": "The central structure and the runs that pay out.",
+      "blocks": [
+        {"t": "p", "text": "The Crystal Nucleus sits in the middle of the map. To unlock it you collect five gemstone crystals, one from each zone task, and place them. Each run gives rewards, and you can repeat it as long as the lobby lives. Rewards include Divan's Alloy, Gemstone Crystals and some enchanted books such as Fortune IV and Lapidary I. Hypixel changes loot tables over time, so treat this list as the typical result."},
+        {"t": "p", "text": "Crystals you place in the Nucleus are used up for that purpose, so one you want for a Perfect gemstone in the Forge must not be placed. The Miner's Blessing perk in the Heart of the Mountain gives one extra drop when you finish a run, so it is a good perk for anyone who does many runs."},
+        {"t": "p", "text": "A Nucleus run also pays Heart of the Mountain experience, about 800 per run, which is double a Hollows Commission. Doing runs is therefore one of the best ways to reach tier 7."},
+        {"t": "hint", "kind": "warn", "text": "Do not place a crystal you meant to forge into a Perfect gemstone. A placed crystal cannot be used in the Forge."},
+        {"t": "p", "text": "Lobby life matters. A Hollows lobby opens on day 0, locks to new players on day 19 and closes on day 35, and after day 19 it also shuts if fewer than 4 players remain. Do not start a long run late in a lobby's life."}
+      ]
+    },
+    {
+      "id": "crystal_hollows_gear",
+      "title": "Gear, pets and goals",
+      "summary": "What to build for.",
+      "blocks": [
+        {"t": "p", "text": "Your target in the Hollows is Divan. The Divan set, [[DIVAN_HELMET]], [[DIVAN_CHESTPLATE]], [[DIVAN_LEGGINGS]] and [[DIVAN_BOOTS]], needs Heart of the Mountain tier 6 and gives Health, Defense, Mining Speed, Mining Fortune and Heat Resistance with five gemstone slots on each piece. [[DIVAN_DRILL]] is the matching tool. [[DIVAN_PENDANT]] is the accessory."},
+        {"t": "items", "title": "Gear to aim for", "ids": ["DIVAN_HELMET", "DIVAN_CHESTPLATE", "DIVAN_LEGGINGS", "DIVAN_BOOTS", "DIVAN_DRILL", "DIVAN_PENDANT", "GEMSTONE_GAUNTLET", "SCATHA;4", "BAL;4"]},
+        {"t": "p", "text": "Drills for gemstones: the Gemstone Drill line ([[GEMSTONE_DRILL_1]] to [[GEMSTONE_DRILL_4]]) is built for gemstones and adds extra Gemstone Powder and bonus Mining Speed when you mine gemstones. [[GEMSTONE_GAUNTLET]] needs the Gemstone collection at level XI and fills its slots from mob kills."},
+        {"t": "p", "text": "The Gemstone Chamber, made at the Forge for 100 Worm Membrane, a Gemstone Mixture and 25,000 coins, is used in the Gemstone Grinder to unlock the gemstone slots on Divan items. See [[#gemstones_slots]] for how slots work."},
+        {"t": "recipe", "id": "GEMSTONE_CHAMBER"},
+        {"t": "p", "text": "The best pet for gemstone mining is [[SCATHA;4]], which adds Gemstone Fortune to drills and more Gemstone Powder. [[BAL;4]] is better in the hot zone. Until you have either, a pet from [[#pets]] that gives Mining Fortune is fine."}
+      ]
+    },
+    {
+      "id": "crystal_hollows_money",
+      "title": "Making money and getting Powder",
+      "summary": "How to turn a Hollows session into coins.",
+      "blocks": [
+        {"t": "p", "text": "Gemstones are the money. Rough gemstones from mining are sold on the Bazaar or merged into higher tiers (see [[#gemstones_quality]]). Mining Fortune multiplies how many you get, which is why every Hollows upgrade is about Fortune and Speed."},
+        {"t": "list", "items": [
+          "Mine the gemstone that is cheapest to sell for the highest return, and check current Bazaar prices for each type before you pick a zone.",
+          "Treasure chests are the main source of Gemstone Powder. Dug chests and structure chests both count. The Great Explorer perk raises your chances and lowers the locks.",
+          "Metal Detector chests in the Mines of Divan are worth a visit when you pass.",
+          "Weather: Breeze gives +100 Mining Speed and +25 Mining Fortune for 20 minutes each hour, and Rockfall every third event gives +250 Mining Speed, +50 Mining Fortune and more Gemstone Powder. Do not waste Rockfall on travel.",
+          "Mithril Powder no longer drops from chests in the Hollows since August 2024, so earn it in the Mines."
+        ]},
+        {"t": "hint", "kind": "tip", "text": "Daily Powder and Daily Grind give a big one-time bonus each day. Mine one block in every mining island you visit before you leave."}
+      ]
+    },
+    {
+      "id": "crystal_hollows_npcs",
+      "title": "NPCs at the Nucleus",
+      "summary": "Who to talk to.",
+      "blocks": [
+        {"t": "npcs", "rows": [
+          {"id": "GWENDOLYN_NPC", "mark": "required", "why": "Her pass is how you enter if you do not have Dulin's access.", "wants": "10,000 coins", "reward": "6 hours in the Hollows"},
+          {"id": "DULIN_NPC", "mark": "required", "why": "His quest removes the need for a pass for good, so do it once and forget about it.", "reward": "Permanent access"},
+          {"id": "EMISSARY_SISKO_NPC", "mark": "required", "why": "He gives Hollows Commissions, which pay 400 experience each.", "reward": "Powder and Heart of the Mountain experience"},
+          {"id": "GEMMA_NPC", "mark": "worth", "why": "A shop at the Nucleus where Diamond Essence can be turned into items."},
+          {"id": "GEONATHAN_GREATFORGE_NPC", "mark": "worth", "why": "Drill upgrades without the trip back to the Mines."},
+          {"id": "CHUNK_NPC", "mark": "flavor", "why": "A small shop that I could not confirm the contents of, so do not plan around it."}
+        ]}
+      ]
+    },
+    {
+      "id": "crystal_hollows_mistakes",
+      "title": "Mistakes and the next step",
+      "summary": "Common mistakes and where to go.",
+      "blocks": [
+        {"t": "hint", "kind": "warn", "text": "Do not forget the pass timer. A 6 hour pass ends even in the middle of a run, and Dulin's free access is worth doing before you spend coins on a second one."},
+        {"t": "hint", "kind": "warn", "text": "Do not place crystals you intended to forge, and do not sell Perfect-grade ingredients before you check the Forge recipe."},
+        {"t": "hint", "kind": "warn", "text": "Do not spend all your Gemstone Powder on one perk. Perks like Powder Buff and Speedy Mineman give the best return first. See [[#hotm_first_perks]]."},
+        {"t": "p", "text": "Next step: at tier 7, finish Dulin's Beyond the Wall quest and move on to [[#glacite]]. Pair this chapter with [[#hotm]], [[#gemstones]] and [[#dwarven]]. If you are interested in fighting, [[#crimson]] is another place with strong mining-related gear."}
+      ]
+    }
+  ]
+}

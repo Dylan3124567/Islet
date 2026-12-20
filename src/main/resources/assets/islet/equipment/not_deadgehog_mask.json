@@ -1,0 +1,9 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "islet:not_deadgehog_mask"
+   }
+  ]
+ }
+}

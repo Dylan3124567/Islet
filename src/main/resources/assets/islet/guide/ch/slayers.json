@@ -1,0 +1,305 @@
+{
+  "id": "slayers",
+  "part": "systems",
+  "title": "Slayers",
+  "summary": "Boss quests from Maddox: six slayer lines with tiers, levels, rare drops and gear that you cannot buy. Costs, xp, drops and requirements, plus what to do first.",
+  "icon": "REVENANT_FLESH",
+  "pages": [
+    {
+      "id": "slayers_overview",
+      "title": "How slayers work",
+      "summary": "The loop, the six lines, and how this chapter is laid out.",
+      "blocks": [
+        {"t": "p", "text": "A slayer is a combat quest that ends in a boss. You pay coins to [[MADDOX_THE_SLAYER_NPC|Maddox the Slayer]], kill ordinary mobs of one type until a progress bar fills, and then the boss spawns for you alone. Beating it gives slayer xp, drops for that boss, and a little combat xp. Slayer **levels** (not the combat skill) unlock gear and bonuses."},
+        {"t": "p", "text": "Maddox stands in the basement of the Hub tavern. You can also start quests remotely with the [[AATROX_BATPHONE|Maddox Batphone]] once your Sven level is high enough, or with the Abiphone (see [[#abiphone]]). Only one quest can be active at a time."},
+        {"t": "h", "text": "The six lines"},
+        {"t": "table", "head": ["Slayer", "Boss", "Highest tier (repo)", "Where"], "rows": [
+          ["Zombie", "[[REVENANT_HORROR_1_BOSS|Revenant Horror]]", "V", "Graveyard and Ruins in the [[#hub]]"],
+          ["Spider", "[[TARANTULA_BROODFATHER_1_BOSS|Tarantula Broodfather]]", "V", "Spider's Den, see [[#spiders_den]]"],
+          ["Wolf", "[[SVEN_PACKMASTER_1_BOSS|Sven Packmaster]]", "IV", "Ruins in the [[#hub]]"],
+          ["Enderman", "[[VOIDGLOOM_SERAPH_1_BOSS|Voidgloom Seraph]]", "IV", "[[#end]]"],
+          ["Blaze", "[[INFERNO_DEMONLORD_1_BOSS|Inferno Demonlord]]", "IV", "[[#crimson]] and the Smoldering Tomb"],
+          ["Vampire", "[[RIFTSTALKER_BLOODFIEND_1_BOSS|Riftstalker Bloodfiend]]", "V", "The [[#rift]]"]
+        ]},
+        {"t": "hint", "kind": "info", "text": "The community wiki says the unlock order is: Zombie first, then Spider after Revenant Horror II, Wolf after Tarantula II, Enderman after Sven IV, Blaze after Voidgloom III, and Vampire after Sven II. The Tier II to V quests ask for Combat 5, 10, 15 and 25, and Tier V also asks for slayer level 7 on that line. These numbers are not in the repo, so check Maddox's menu."},
+        {"t": "h", "text": "Pages in this chapter"},
+        {"t": "list", "items": [
+          "[[#slayers_levels|Costs, xp and levels]]: the exact tables.",
+          "[[#slayers_zombie|Revenant Horror]], [[#slayers_spider|Tarantula Broodfather]], [[#slayers_wolf|Sven Packmaster]], [[#slayers_enderman|Voidgloom Seraph]], [[#slayers_blaze|Inferno Demonlord]] and [[#slayers_vampire|Riftstalker Bloodfiend]]: bosses, mechanics, drops and gear.",
+          "[[#slayers_plan|What to do first]]: order, RNG meter, mistakes and money."
+        ]},
+        {"t": "p", "text": "Slayers also tie into other chapters. [[#end]] and [[#crimson]] both depend on them for travel scrolls and armour, and the [[#bestiary]] counts the kills."}
+      ]
+    },
+    {
+      "id": "slayers_levels",
+      "title": "Costs, xp and levels",
+      "summary": "Exact tables from the game data.",
+      "blocks": [
+        {"t": "p", "text": "Each boss tier has a coin cost, gives a fixed amount of slayer xp, and spawns after you kill a set amount of mobs. Tiers go from I to IV or V depending on the line."},
+        {"t": "h", "text": "Coin cost per tier"},
+        {"t": "gen", "what": "slayercost"},
+        {"t": "h", "text": "Slayer xp per level"},
+        {"t": "gen", "what": "slayerxp"},
+        {"t": "h", "text": "Slayer xp per boss kill"},
+        {"t": "table", "head": ["Tier", "Zombie, Spider, Wolf, Enderman, Blaze", "Vampire"], "rows": [
+          ["I", "5", "10"],
+          ["II", "25", "25"],
+          ["III", "100", "60"],
+          ["IV", "500", "120"],
+          ["V", "1,500", "150"]
+        ]},
+        {"t": "p", "text": "The Vampire line only has 5 levels, the others have 9. Zombie and Spider reach level 9 at 1,000,000 xp, and the Wolf, Enderman and Blaze ladders need the same top threshold."},
+        {"t": "p", "text": "The wiki says reaching level 9 from nothing costs roughly 70,000,000 to 100,000,000 coins depending on whether you use Tier V. That number is a snapshot, so treat it as a ballpark."},
+        {"t": "hint", "kind": "tip", "text": "Tier IV gives 500 xp for 1 boss and Tier III gives 100, so a higher tier is more xp per kill, and usually also more xp per coin. Use the highest tier you can win reliably."},
+        {"t": "h", "text": "Boss levels from the repo"},
+        {"t": "table", "head": ["Boss", "Tier", "Level"], "rows": [
+          ["Revenant Horror", "I / III / IV / V", "5 / 137 / 217 / 377"],
+          ["Tarantula Broodfather", "I / IV / V", "26 / 251 / 372"],
+          ["Sven Packmaster", "I / IV", "38 / 258"],
+          ["Voidgloom Seraph", "II / IV", "393 / 655"],
+          ["Inferno Demonlord", "II / IV", "551 / 825"]
+        ]},
+        {"t": "p", "text": "Those levels are the mob level shown on the boss, and they also tell you how hard it is relative to your gear. The Blaze and Enderman lines are far above the Zombie and Spider ones."},
+        {"t": "hint", "kind": "info", "text": "Higher slayer levels also give a stat bonus, discounts and some minion and mixin rewards according to the community wiki. I could not confirm exact numbers for each level from the repo."}
+      ]
+    },
+    {
+      "id": "slayers_zombie",
+      "title": "Revenant Horror (Zombie)",
+      "summary": "The first slayer, the one almost everyone starts with.",
+      "blocks": [
+        {"t": "p", "text": "Revenant Horror is the first slayer most players do. You hunt zombies in the Hub's graveyard and ruins, and the boss drops [[REVENANT_FLESH]] every time. It is cheap, it teaches the loop, and its gear carries you for a long time."},
+        {"t": "h", "text": "Mechanics (tier III to V)"},
+        {"t": "list", "items": [
+          "**Life Drain** takes health every few seconds.",
+          "**Pestilence** deals area damage every second and shreds your armour by 25%.",
+          "**Enrage** makes the boss hit harder for a short while.",
+          "At Tier V it also uses **Redemption** (heals fast and is immune to magic), **Explosive Assault** (throws TNT) and **Thermonuclear** (a big charged explosion)."
+        ]},
+        {"t": "h", "text": "Drops (Tier V, from the repo)"},
+        {"t": "table", "head": ["Item", "Chance"], "rows": [
+          ["[[REVENANT_FLESH]]", "100%, 32 to 64"],
+          ["[[REVENANT_VISCERA]]", "10%"],
+          ["[[FOUL_FLESH]]", "10%"],
+          ["[[REVENANT_CATALYST]]", "0.5%"],
+          ["[[UNDEAD_CATALYST]]", "1%"],
+          ["[[ATTRIBUTE_SHARD_UNDEAD_ESSENCE;1|Revenant Shard]]", "1%"],
+          ["[[SMITE;6]]", "0.25%"],
+          ["[[SCYTHE_BLADE]]", "0.2%"],
+          ["[[BEHEADED_HORROR]]", "0.1%"],
+          ["[[SEVERED_HAND]]", "0.075%"],
+          ["[[WARDEN_HEART]]", "0.02%"]
+        ]},
+        {"t": "h", "text": "Gear and level requirements"},
+        {"t": "p", "text": "The numbers below are the **slayer level** you need on this line to use the item. [[REVENANT_SWORD]] needs level 3, [[REVENANT_BOOTS]] level 4 and [[REVENANT_CHESTPLATE]] level 5. The [[REAPER_SWORD]] and [[REVIVED_HEART]] need level 6, and level 7 unlocks the [[REAPER_MASK]], [[REAPER_SCYTHE]] and [[ZOMBIE_ARTIFACT]]. [[WARDEN_HELMET]] needs level 8."},
+        {"t": "items", "title": "Zombie gear", "ids": ["WAND_OF_HEALING", "ZOMBIE_RING", "REVENANT_SWORD", "WAND_OF_MENDING", "REVENANT_CHESTPLATE", "REAPER_SWORD", "REAPER_MASK", "REAPER_SCYTHE", "WARDEN_HELMET", "ZOMBIE_ARTIFACT", "VOODOO_DOLL", "DEVOUR_RING"]},
+        {"t": "p", "text": "Minibosses (Revenant Sycophant, Champion, Deformed and Atoned) can spawn while you grind from Tier III on. They are worth killing since they drop their own loot and count toward your quest."},
+        {"t": "hint", "kind": "tip", "text": "The Reaper Mask and Warden Heart are rare chase items. Do not buy pricey ones until you have a few boss kills of your own, because RNG decides everything. See [[#slayers_plan]]."}
+      ]
+    },
+    {
+      "id": "slayers_spider",
+      "title": "Tarantula Broodfather (Spider)",
+      "summary": "A webbing boss with eggs and a backstab, fought in Spider's Den.",
+      "blocks": [
+        {"t": "p", "text": "Tarantula Broodfather asks you to kill spiders in [[#spiders_den|Spider's Den]]. The boss drops [[TARANTULA_WEB]] every time, and the line is the easiest source of Bane of Arthropods, strong armour pieces and a few rare trinkets."},
+        {"t": "h", "text": "Mechanics"},
+        {"t": "list", "items": [
+          "**Backstab**: the boss sometimes leaps behind you, and attacks from behind deal extra damage, from +20% at Tier I to +80% at Tier V.",
+          "**Noxious Paralysis** slows you and cuts your vitality. At Tier V it also disables absorption.",
+          "**Web of Lies** covers the floor in webbing that disables teleports, heals the boss and spawns egg sacs in the air. Destroy the sacs before they hatch.",
+          "**Bat Barrage** releases bats at higher tiers."
+        ]},
+        {"t": "h", "text": "Drops (Tier IV, from the repo)"},
+        {"t": "table", "head": ["Item", "Chance"], "rows": [
+          ["[[TARANTULA_WEB]]", "100%"],
+          ["[[TOXIC_ARROW_POISON]] x32", "5%"],
+          ["[[SPIDER_CATALYST]]", "1%"],
+          ["[[TARANTULA_CATALYST]]", "0.5%"],
+          ["[[BANE_OF_ARTHROPODS;6]]", "0.25%"],
+          ["[[FLY_SWATTER]]", "0.25%"],
+          ["[[TARANTULA_TALISMAN]]", "0.25%"],
+          ["[[VIAL_OF_VENOM]]", "0.1%"],
+          ["[[DIGESTED_MOSQUITO]]", "0.1%"]
+        ]},
+        {"t": "h", "text": "Gear and level requirements"},
+        {"t": "p", "text": "[[TARANTULA_SILK]] needs level 2, [[RECLUSE_FANG]] and the [[SCORPION_BOW]] level 3, the [[TARANTULA_BOOTS]] and [[TARANTULA_LEGGINGS]] level 4, and the helmet and chestplate level 5. At level 6 you can use the [[SCORPION_FOIL]] and [[TARANTULA_FANG]], and at level 7 the [[MOSQUITO_BOW]] and the Primordial armour. [[STING]] and [[THE_PRIMORDIAL]] need level 8."},
+        {"t": "items", "title": "Spider gear", "ids": ["SPIDER_RING", "TARANTULA_SILK", "RECLUSE_FANG", "TARANTULA_HELMET", "TARANTULA_CHESTPLATE", "TARANTULA_LEGGINGS", "TARANTULA_BOOTS", "SCORPION_FOIL", "MOSQUITO_BOW", "PRIMORDIAL_HELMET", "STING", "THE_PRIMORDIAL"]},
+        {"t": "hint", "kind": "warn", "text": "Bring a plan for the egg sacs. If they hatch, the extra spiders hit you while the boss heals, and you lose the fight on time."}
+      ]
+    },
+    {
+      "id": "slayers_wolf",
+      "title": "Sven Packmaster (Wolf)",
+      "summary": "A pack boss with pups and a charge.",
+      "blocks": [
+        {"t": "p", "text": "Sven Packmaster fights you in the wolf area of the Ruins. The line goes to Tier IV and its boss drops [[WOLF_TOOTH]] every time. It is also the line that unlocks your [[AATROX_BATPHONE|Maddox Batphone]] (Wolf level 3), so it is useful earlier than the gear suggests."},
+        {"t": "h", "text": "Mechanics"},
+        {"t": "list", "items": [
+          "**Maul** hits you with area damage every second.",
+          "**Bloodfrenzy** grows the boss's damage and speed when it is hit, and killing pups gives a bigger bonus.",
+          "**Ferocious Charge** stops and then lunges at you.",
+          "At 50% health the boss calls **Alpha Pups**: 1 at Tier I, 4 at Tier IV."
+        ]},
+        {"t": "h", "text": "Drops (Tier IV, from the repo)"},
+        {"t": "table", "head": ["Item", "Chance"], "rows": [
+          ["[[WOLF_TOOTH]]", "100%"],
+          ["[[HAMSTER_WHEEL]] x3", "5%"],
+          ["[[FURBALL]]", "1%"],
+          ["[[CRITICAL;6]]", "0.25%"],
+          ["[[BUTCHER;6]]", "0.25%"],
+          ["[[RED_CLAW_EGG]]", "0.2%"],
+          ["[[SLAYENT_RING]]", "0.15%"],
+          ["[[OVERFLUX_CAPACITOR]]", "0.1%"],
+          ["[[BOWL_OF_FRESH_AIR]]", "0.1%"]
+        ]},
+        {"t": "p", "text": "At level 1 you can use the [[RED_CLAW_TALISMAN]], at level 2 the [[RADIANT_POWER_ORB]], and at level 3 the [[SHAMAN_SWORD]] and the batphone. Level 4 opens the [[MASTIFF_HELMET|Mastiff armour]] and the [[MANA_FLUX_POWER_ORB]], level 5 the [[RED_CLAW_ARTIFACT]] and [[WEIRD_TUBA]], level 6 the Pack armour and [[OVERFLUX_POWER_ORB]], and level 7 the [[HUNTER_RING]] and [[PLASMAFLUX_POWER_ORB]]."},
+        {"t": "items", "title": "Wolf gear", "ids": ["RED_CLAW_TALISMAN", "RADIANT_POWER_ORB", "SHAMAN_SWORD", "AATROX_BATPHONE", "MASTIFF_CHESTPLATE", "MANA_FLUX_POWER_ORB", "HELMET_OF_THE_PACK", "OVERFLUX_POWER_ORB", "HUNTER_RING", "PLASMAFLUX_POWER_ORB"]},
+        {"t": "p", "text": "The Alpha and Follower minibosses spawn from wolves while you do a Tier IV quest. The repo lists the Sven Alpha at level 238 and about 714 combat xp."},
+        {"t": "hint", "kind": "tip", "text": "Power orbs are what make this line valuable for dungeon and group play. See [[#accessories]] for how they stack with power stones."}
+      ]
+    },
+    {
+      "id": "slayers_enderman",
+      "title": "Voidgloom Seraph (Enderman)",
+      "summary": "The End's own boss, with shields, glyphs and heads.",
+      "blocks": [
+        {"t": "p", "text": "Voidgloom Seraph is fought in [[#end]] against endermen. The boss drops [[NULL_SPHERE]] at 100%, and the line unlocks a lot of the best gear in the middle of the game."},
+        {"t": "h", "text": "Mechanics (Tier IV)"},
+        {"t": "list", "items": [
+          "**Malevolent Hitshield** at 100%, 66% and 33% health: an immunity shield that you remove by hitting it, whatever the damage. Your ferocity is lowered while it is not active.",
+          "**Yang Glyphs** from 66% health: the boss throws glyphs down and you must stand next to them.",
+          "**Nukekubi Fixations** from 33% health: weird heads spawn, and you clear them by looking at them or take damage."
+        ]},
+        {"t": "h", "text": "Drops (Tier IV, from the repo)"},
+        {"t": "table", "head": ["Item", "Chance"], "rows": [
+          ["[[NULL_SPHERE]]", "100%, 32 to 64"],
+          ["[[NULL_ATOM]]", "5%"],
+          ["[[TWILIGHT_ARROW_POISON]] x64", "5%"],
+          ["[[MANA_STEAL;1]]", "2.5%"],
+          ["[[TRANSMISSION_TUNER]]", "2.5%"],
+          ["[[SMARTY_PANTS;1]]", "2%"],
+          ["[[SUMMONING_EYE]]", "1%"],
+          ["[[HAZMAT_ENDERMAN]]", "1%"],
+          ["[[ETHERWARP_MERGER]]", "0.5%"],
+          ["[[POCKET_ESPRESSO_MACHINE]]", "0.5%"],
+          ["[[BIG_BRAIN;3]]", "0.25%"],
+          ["[[HANDY_BLOOD_CHALICE]]", "0.25%"],
+          ["[[SINFUL_DICE]]", "0.25%"],
+          ["[[ENDSTONE_IDOL]]", "0.075%"],
+          ["[[JUDGEMENT_CORE]]", "0.075%"],
+          ["[[EXCEEDINGLY_RARE_ENDER_ARTIFACT_UPGRADER]]", "0.05%"]
+        ]},
+        {"t": "h", "text": "Gear by level"},
+        {"t": "table", "head": ["Level", "Items"], "rows": [
+          ["1", "[[VOIDWALKER_KATANA]]"],
+          ["2", "[[SOULFLOW]], [[SOULFLOW_PILE]], [[LESSER_SOULFLOW_ENGINE]], [[NULL_OVOID]]"],
+          ["3", "[[VOIDEDGE_KATANA]], [[SOUL_ESOWARD]]"],
+          ["4", "[[FINAL_DESTINATION_HELMET|Final Destination armour]], [[VOID_SEPULTURE_TRAVEL_SCROLL]], [[VOIDLING_GENERATOR_1|Voidling Minion]]"],
+          ["5", "[[VORPAL_KATANA]], [[JUJU_SHORTBOW]], [[SOULFLOW_ENGINE]], [[SOULFLOW_BATTERY]], [[GLOOMLOCK_GRIMOIRE]]"],
+          ["6", "[[ASPECT_OF_THE_VOID]], [[ATOMSPLIT_KATANA]], [[GYROKINETIC_WAND]], [[SINSEEKER_SCYTHE]]"],
+          ["7", "[[TERMINATOR]], [[ETHERWARP_CONDUIT]], [[ENDER_RELIC]], [[SOULFLOW_SUPERCELL]]"]
+        ]},
+        {"t": "hint", "kind": "info", "text": "This table is the **slayer level** you need on the Enderman line, from the repo's slayer requirements. The community wiki says the Blaze slayer opens after Voidgloom III."},
+        {"t": "hint", "kind": "tip", "text": "Dragons take Summoning Eyes and so does the Voidgloom boss, so every boss kill is another chance at [[SUMMONING_EYE]]. See [[#end_dragon]]."}
+      ]
+    },
+    {
+      "id": "slayers_blaze",
+      "title": "Inferno Demonlord (Blaze)",
+      "summary": "A fire boss with an attunement mechanic and no safe tiles.",
+      "blocks": [
+        {"t": "p", "text": "Inferno Demonlord is the Blaze slayer. You kill blazes in the Smoldering Tomb of [[#crimson]], and the boss drops [[DERELICT_ASHE]] at 100%. It is the hardest of the older lines because of its fire damage and its dagger mechanic."},
+        {"t": "h", "text": "Mechanics (Tier IV)"},
+        {"t": "list", "items": [
+          "**Immolate** deals true damage every second: 100 plus 50% of your max health.",
+          "**Hellion Shield** means the boss only takes damage when your **dagger attunement** matches its current shield. You swap by right clicking the dagger.",
+          "**Demonsplit** at 66% and 33% health splits it into 2 powerful demons.",
+          "**Fire Pillars** from 66% health: destroy them or die.",
+          "**DDR Apocalypse** from 33% health: dangerous fire pits that you must dodge."
+        ]},
+        {"t": "h", "text": "Drops (Tier IV, from the repo)"},
+        {"t": "table", "head": ["Item", "Chance"], "rows": [
+          ["[[DERELICT_ASHE]]", "100%, 64 to 96"],
+          ["[[ENCHANTED_BLAZE_POWDER]] x16", "5%"],
+          ["[[ARROW_BUNDLE_MAGMA]]", "5%"],
+          ["[[CRUDE_GABAGOOL_DISTILLATE]] x32", "5%"],
+          ["[[LAVATEARS_RUNE;1]]", "2.5%"],
+          ["[[MANA_DISINTEGRATOR]]", "2.5%"],
+          ["[[KELVIN_INVERTER]]", "2.5%"],
+          ["[[SCORCHED_POWER_CRYSTAL]]", "2.5%"],
+          ["[[ATTRIBUTE_SHARD_ATTACK_SPEED;1|Inferno Demonlord Shard]]", "2%"],
+          ["[[ULTIMATE_REITERATE;1]]", "2%"],
+          ["[[SCORCHED_BOOKS]]", "1%"],
+          ["[[SMOLDERING;6]]", "0.25%"],
+          ["[[SUBZERO_INVERTER]]", "0.1%"],
+          ["[[SHARPNESS;7]]", "0.05%"]
+        ]},
+        {"t": "h", "text": "Gear by level"},
+        {"t": "table", "head": ["Level", "Items"], "rows": [
+          ["2", "[[MAWDUST_DAGGER|Twilight Dagger]]"],
+          ["3", "[[BURSTSTOPPER_TALISMAN]], [[INFERNO_GENERATOR_1|Inferno Minion]]"],
+          ["4", "[[BURSTFIRE_DAGGER]], [[BURSTMAW_DAGGER]], [[DEMONLORD_GAUNTLET]], [[SMOLDERING_CHAMBERS_TRAVEL_SCROLL]], [[TELEPORTER_PILL]]"],
+          ["5", "[[DESTRUCTION_CLOAK]]"],
+          ["6", "[[HEARTFIRE_DAGGER]], [[HEARTMAW_DAGGER]], [[ALERT_FLARE]], [[BLAZETEKK_HAM_RADIO]]"],
+          ["7", "[[ANNIHILATION_CLOAK]], [[BURSTSTOPPER_ARTIFACT]], [[SOS_FLARE]]"]
+        ]},
+        {"t": "hint", "kind": "warn", "text": "Do not take Tier IV without one of the Blaze daggers. The boss only takes damage while your attunement matches its shield."},
+        {"t": "p", "text": "The island itself is covered in [[#crimson]]."}
+      ]
+    },
+    {
+      "id": "slayers_vampire",
+      "title": "Riftstalker Bloodfiend (Vampire)",
+      "summary": "The Rift slayer: short, with a different rule set.",
+      "blocks": [
+        {"t": "p", "text": "Riftstalker Bloodfiend is the Vampire slayer, fought only in the [[#rift]]. The line has 5 tiers and 5 levels, and it works differently: its quests use their own xp values (10, 25, 60, 120, 150 per tier), the community wiki says it skips the combat level checks, and it has no minibosses."},
+        {"t": "p", "text": "You can start it with [[MADDOX_THE_SLAYER_RIFT_NPC|Maddox in the Rift]]. The boss drops [[COVEN_SEAL]] at 100%, 64 to 128 at Tier V."},
+        {"t": "p", "text": "Tier V is described as having 8 abilities over 7 phases, so expect a long, scripted fight rather than a stat check."},
+        {"t": "h", "text": "Drops (Tier V, from the repo)"},
+        {"t": "table", "head": ["Item", "Chance"], "rows": [
+          ["[[COVEN_SEAL]]", "100%"],
+          ["[[ENCHANTED_BOOK_BUNDLE_QUANTUM]]", "10%"],
+          ["[[SOULTWIST_RUNE;1]]", "10%"],
+          ["[[BUBBA_BLISTER]]", "7.5%"],
+          ["[[CHOCOLATE_CHIP]]", "7.5%"],
+          ["[[MCGRUBBER_BURGER]]", "2.5%"],
+          ["[[ENCHANTED_BOOK_BUNDLE_THE_ONE]]", "1.75%"],
+          ["[[UNFANGED_VAMPIRE_PART]]", "1%"]
+        ]},
+        {"t": "hint", "kind": "info", "text": "The drop table is the repo's. Most items here are for the Rift and for bundles of books, so read [[#rift]] before you spend coins on this line."}
+      ]
+    },
+    {
+      "id": "slayers_plan",
+      "title": "What to do first and what to avoid",
+      "summary": "A sensible order, the RNG meter, minibosses and common mistakes.",
+      "blocks": [
+        {"t": "steps", "items": [
+          "Visit [[MADDOX_THE_SLAYER_NPC|Maddox]] at the Hub tavern and start a **Revenant Horror** quest at the lowest tier you can win. The cost is small and the xp is quick.",
+          "Work up the Zombie tiers, and when Tarantula opens, move the Spider quests in so you do not wait on gear.",
+          "Get to Wolf level 3 for the batphone, so you can start quests without walking to the tavern.",
+          "Use the best armour you have for a tier, not the best you have ever owned. Levels cost coins, so a death costs real xp.",
+          "Move to Voidgloom in [[#end]] when you can beat Tier III reliably, then to Inferno Demonlord in [[#crimson]]."
+        ]},
+        {"t": "h", "text": "Minibosses"},
+        {"t": "p", "text": "From Tier III on, killing normal mobs for your quest can spawn a stronger variant such as a [[REVENANT_SYCOPHANT_MINIBOSS|Revenant Sycophant]] or a [[MUTANT_TARANTULA_MINIBOSS|Mutant Tarantula]]. The wiki says the chance is about 20% once you have progressed 19% of the quest, and that Tier IV and V roll stronger ones too. They despawn after 60 seconds if you ignore them."},
+        {"t": "h", "text": "RNG meter"},
+        {"t": "p", "text": "Each line has an **RNG meter** that unlocks after your first Tier III kill. Slayer xp from Tier III to V fills it, and when it is full, your next boss guarantees the drop you selected, as long as your slayer level and boss tier meet the drop's requirement. Select a drop that you want and the meter will end the grind for you."},
+        {"t": "h", "text": "Other bonuses"},
+        {"t": "list", "items": [
+          "Each kill also gives a few Bits, from 2 at Tier I to 15 at Tier V (wiki). See [[#cookies_bits]].",
+          "Beating a boss gives a short heal, which grows with the tier and your level.",
+          "[[ATTRIBUTE_SHARD_SLAYER_DISCOUNT;1|Paragon Shard]] drops at 0.1% to 0.2% from many bosses and lowers the cost of your future quests.",
+          "Auto-Slayer at Zombie, Spider or Wolf level 6 (wiki) lets you restart quests automatically, which is a big time saver."
+        ]},
+        {"t": "hint", "kind": "warn", "text": "Do not start a quest and walk away. If you die to the boss, the quest fails and the coins are gone."},
+        {"t": "hint", "kind": "warn", "text": "Do not pay a lot for a rare drop just because it exists. Some of them, like the [[WARDEN_HEART]], drop at 0.02%. Selling your own is a much better use."},
+        {"t": "hint", "kind": "tip", "text": "Slayer levels are cheap to buy early and expensive late, so aim for the levels that unlock gear you actually want, such as Enderman level 7 for the [[TERMINATOR]], before chasing the top levels."},
+        {"t": "h", "text": "Next step"},
+        {"t": "p", "text": "Go back to [[#end]] or [[#crimson]] with your new gear, or read [[#endgame]] for the long term plan. For armour reforges see [[#reforges]]."}
+      ]
+    }
+  ]
+}

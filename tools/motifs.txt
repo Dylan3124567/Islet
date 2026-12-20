@@ -1,0 +1,1811 @@
+; little pictures up to 8x8 that get put on shards, books, bottles and scrolls
+; whoever uses one can change its colours
+
+; animals
+[croc]
+A=5a9a3a leather
+....45..
+...4K433
+.3345443
+45444332
+W2W2W321
+.W.W.W21
+.1222211
+[snake]
+A=5fb03a leather
+C=e0303a cloth
+..345...
+.45K43..
+jk4443..
+...3442.
+..35432.
+.3542.22
+45433322
+.2222211
+[cobra]
+A=d8a03a leather
+B=f4dca0 cloth
+..3443..
+.355432.
+35K44K32
+45544322
+23dedc21
+.2edcd2.
+..2dc2..
+..1221..
+[lizard]
+A=6ab04a leather
+.34.....
+34K3.3..
+.3443...
+3.3443..
+...3443.
+..3.343.
+.....33.
+...332..
+[turtle]
+A=8a6a3a bone
+B=6fb04a leather
+...de...
+.d3542c.
+d354432c
+.543432.
+.434321.
+c343321b
+.c2321b.
+...cb...
+[dragon]
+A=8a3ad8 leather
+B=e8dcc0 bone
+C=c02a3a leather
+..b...b.
+..ec.ec.
+.355432.
+35K54322
+45443321
+.2g33221
+.W.W221.
+...2111.
+[spider]
+A=6a5464 fur
+C=ff3a3a glow
+3..22..2
+.345432.
+..4jj2..
+245kj322
+..4432..
+.354321.
+3.2432.2
+2..21..1
+[web]
+A=eef0f8 cloth
+5..4..3
+.5.4.3.
+..554..
+455.433
+..443..
+.4.3.2.
+4..3..2
+
+; birds
+[bird]
+A=4a7ae0 fur
+B=f4ece0 fur
+C=f2a02a bone
+..344...
+.3K443..
+jj44443.
+.3ed4433
+..edd332
+..ddc322
+...h..32
+...h...2
+[hawk]
+A=8a5a34 fur
+B=f0e4cc fur
+C=f2b62c bone
+..3554..
+.355432.
+4W544322
+kKj54322
+kj345321
+ij.feed.
+.i.fedc.
+...edcb.
+[owl]
+A=8a6a48 fur
+B=f0e4d0 fur
+C=ffc83a gem
+3......2
+45433432
+3edddec2
+3kKddkK2
+2ddkhdc2
+.2dhgc1.
+.321321.
+..3..2..
+[toucan]
+A=2a2a3a fur
+B=fbf4e0 fur
+C=f28a1c bone
+....344.
+.jjjK443
+jkkjd433
+hihidd33
+.ghdd332
+...dd322
+.....332
+......32
+[dodo]
+A=8a8a96 fur
+B=f4f0e8 fur
+C=d8b04a bone
+.345....
+k3K43...
+jj343...
+h..35.e.
+..35543d
+.3454322
+..24321.
+...j.i..
+[heron]
+A=7aa0c8 fur
+C=f0a830 bone
+.45.....
+jkK4....
+...4....
+..35.35.
+..355432
+...34321
+....j.1.
+...jj...
+[hummingbird]
+A=2ab87a fur
+B=d8f4ff cloth
+C=f03a6a fur
+...ff.ff
+....dee.
+j.34dd..
+.jK443..
+..jj443.
+..jj.34.
+.....34.
+......3.
+[feather]
+A=e8eef4 cloth
+B=a08a6a bone
+.....455
+...45543
+..55434.
+.554343.
+.54343..
+.4432...
+b32.....
+a.......
+[wing]
+A=f4f6fa fur
+......55
+...45543
+..555432
+.554322.
+5543222.
+443.21..
+43.32...
+3.2.....
+
+; beasts
+[panda]
+A=f4f2ee fur
+B=2a2830 fur
+bb....ba
+cb5544ba
+.455443.
+4bW54Wb3
+4bb44ba3
+34444332
+.24bb32.
+..2332..
+[bear]
+A=8a5a34 fur
+B=d8b088 fur
+45....32
+45355332
+.355443.
+35K54K32
+344KK332
+.2feed2.
+..2dc2..
+[badger]
+A=f4f2ee fur
+B=3a3640 fur
+.b....b.
+.5b54b4.
+45b54b32
+45W54W32
+.4b44b3.
+.344332.
+..2KK2..
+...21...
+[rabbit]
+A=c8a078 fur
+B=ffffff fur
+C=f08aa0 cloth
+.45..43.
+.4k..j2.
+.45..32.
+.355432.
+35K44K32
+344kj332
+.2feed2.
+..2222..
+[fox]
+A=f07a24 fur
+B=fff4e8 fur
+4......3
+45.44.32
+45544332
+45K44K32
+f544443e
+fe5443ed
+.ee43dd.
+...KK...
+[cat]
+A=f0a848 fur
+C=8ae04a gem
+4......2
+45....32
+45534432
+35544332
+4kK54kK2
+443KK332
+.344332.
+..2222..
+[mouse]
+A=9a94a0 fur
+C=f4a0b0 cloth
+45....32
+4k5..4i2
+.455432.
+.4K44K2.
+.344332.
+i.2jj2.h
+..3432..
+...21...
+[boar]
+A=8a5a44 fur
+C=f0a0a0 leather
+4......2
+45433432
+.355432.
+35K44K32
+W4kjjj3W
+W2kKKi2W
+.2jjii2.
+..2222..
+[bull]
+A=8a4a2a fur
+B=f0e8d4 bone
+C=f0c0a8 leather
+e......c
+ed3543dc
+.d3543c.
+35544332
+.4K44K3.
+.354432.
+..kjji..
+..jKKi..
+[goat]
+A=f0ece4 fur
+B=8a7a64 bone
+C=e0a8a0 cloth
+ed....dc
+.ed..dc.
+4.3553.2
+35554332
+.5K44K3.
+..5443..
+..2ji2..
+...21...
+[wolf]
+A=a8acb8 fur
+B=eef0f4 fur
+4......2
+45....32
+35544332
+.5K44K3.
+34feed32
+.2eKKc2.
+..eddc..
+...dc...
+[bat]
+A=5a3a5a fur
+C=ff3a4a glow
+..4..3..
+4.3543.2
+45j43j32
+35444322
+34322321
+2.3432.1
+...21...
+[phantom]
+A=4a6ab0 leather
+C=8aff4a glow
+...45...
+..k54j..
+.355432.
+35544332
+45.43.32
+3..32..2
+...32...
+...21...
+[paw]
+A=8a5a34 fur
+.54.43..
+.54.43.3
+5......2
+4.5443..
+.554332.
+.444332.
+.43..21.
+
+; things that swim or hop
+[frog]
+A=6ac03a leather
+B=e8f0b0 cloth
+.54..43.
+5WK54KW3
+45554432
+35444332
+2KKKKKK2
+2feeddc2
+.2eddc2.
+32.32.21
+[axolotl]
+A=f8a8c8 leather
+C=e0407a cloth
+k......i
+.j3543i.
+k355432i
+.5K54K3.
+k554433i
+.34KK32.
+..2332..
+[fish]
+A=6a9ad8 leather
+B=e8f0f8 leather
+...45...
+.3554..3
+35544433
+5K454332
+45443321
+.feed2.2
+...2...1
+[tropical]
+A=f28a2a leather
+B=ffffff leather
+...45...
+..4f54.3
+.45e4432
+5K5e4f32
+545e4e21
+.44e3321
+..3e2..1
+...2....
+[eel]
+A=4a8a6a leather
+B=c8e8a0 leather
+.355....
+4K53....
+e55442..
+...3543.
+.32.353.
+3543432.
+2e43321.
+...221..
+[crab]
+A=e0502a bone
+45....43
+3.K..K.2
+45.33.32
+.355432.
+35544322
+.233221.
+3.2..2.1
+2......1
+[shrimp]
+A=f28a6a leather
+3..443..
+.355442.
+..K54432
+.3543.32
+3.4...32
+.3.3.342
+..345432
+...222..
+[squid]
+A=3a4a8a leather
+..3543..
+.355432.
+.554432.
+.WK54KW.
+.244321.
+3.3432.2
+3.3.2.2.
+.3.3.2.1
+[ray]
+A=6a8aa8 leather
+...54...
+..5543..
+.5K54K3.
+45544332
+35443322
+.2.43.1.
+...3....
+....2...
+[anglerfish]
+A=3a5a7a leather
+C=fff06a glow
+..l.....
+.j.443..
+.k35443.
+.35K4322
+W5544321
+KWKW4321
+WKKK221.
+.W2221..
+[hydra]
+A=3a6ac8 leather
+45.54.43
+K4.K4.3K
+.4.43.2.
+.453432.
+..35432.
+.3545321
+35443221
+.22221..
+[nessie]
+A=4a9a6a leather
+B=5ab0f0 gem
+.45.....
+K543....
+..44....
+..45.43.
+.3554432
+35443322
+fddefdde
+ddceddcd
+[shark]
+A=6a86a8 leather
+B=f0f4f8 leather
+...45...
+..453...
+.3543...
+3554432.
+5K544322
+feWeW321
+.eddd21.
+
+; creepy crawlies
+[snail]
+A=c8b06a leather
+B=a0522d bone
+.....4.3
+.edc.K.K
+dfcbe.32
+eebcd332
+dcddc342
+.ccb3432
+35444322
+22222221
+[worm]
+A=e08a8a leather
+..333...
+.35543..
+35K..43.
+.32...32
+......32
+.34..322
+35433322
+.222221.
+[ant]
+A=a83a1e bone
+3.3.....
+.33..43.
+4K543543
+35433432
+.2232221
+..3.2.2.
+.3..2..1
+[bee]
+A=ffc82a fur
+B=3a2a20 fur
+C=e0f4ff cloth
+...kl.kl
+...jkjk.
+..jkjj..
+.54b5b4.
+5K4b4b3b
+443b3b2.
+.22a2a1.
+[beetle]
+A=3a9a6a gem
+B=2a2a34 bone
+b..cb..a
+.bcdcba.
+..4223..
+c452143a
+.552143.
+b542133a
+.441132.
+b..21..a
+[ladybug]
+A=e8302a gem
+B=26222c bone
+b.cbbb.a
+.bWbbWa.
+.3cbba2.
+45522443
+5K5114K3
+44411332
+.K3112K.
+..2221..
+[stag]
+A=7a4a2a bone
+B=5a3420 bone
+4.3..3.2
+43....32
+.43..32.
+..3543..
+c.5543.b
+.452142.
+b341132a
+..2111..
+[moth]
+A=c8b48a fur
+B=5a4a3a fur
+C=5a7af0 gem
+..b..b..
+54.cb.43
+554cb443
+5k4cb4k3
+344cb332
+.34cb32.
+454cb343
+32.bb.21
+[dragonfly]
+A=2ab8d8 gem
+B=d8f8ff gem
+...KK...
+ff.54.ee
+.ee53dd.
+...54...
+ee.43.dd
+..e32d..
+...32...
+...21...
+[fly]
+A=4a4a5a fur
+B=d8e8f0 gem
+C=e0302a gem
+..4..3..
+.kj43jj.
+.jj54ii.
+..3542..
+f.3432.e
+fe3432ed
+ee.32.dd
+.e.21.d.
+[mosquito]
+A=7a5a5a fur
+B=e8f0f8 gem
+..ff.fe.
+...eed..
+.355432.
+.K4.3432
+3.3.2.32
+3.2.2..2
+2..2.1..
+[mantis]
+A=8ad04a leather
+5K..K4..
+.5543...
+..54....
+54.43...
+.4554332
+...45432
+...3.2.2
+..3..2..
+[isopod]
+A=9a8ab0 bone
+4.3543.3
+.455432.
+3.2111.2
+.455432.
+3.2111.2
+.344332.
+2.1111.1
+..2321..
+[cricket]
+A=7aa03a leather
+4....43.
+.3..4.2.
+.35543.3
+5K554322
+45544321
+.2333221
+.3.2...1
+3.2.....
+[mite]
+A=b08a5a leather
+C=2a2028 bone
+.3.43.2.
+4.3543.2
+.355432.
+35j44j32
+45544322
+.344322.
+3.2322.1
+3......1
+[firefly]
+A=6a4a34 bone
+B=3a2a24 bone
+C=e0ff5a glow
+..b..b..
+...cb...
+..b54b..
+.cb43ba.
+.cb32ba.
+..kllk..
+..llWk..
+...kj...
+
+; monsters
+[shulker]
+A=9a6a9a bone
+.355432.
+35544332
+45554322
+22222221
+.KWKKWK.
+11111111
+35433221
+.222211.
+[skull]
+A=e8e4d4 bone
+.355543.
+35554432
+45544332
+4KK54KK2
+3KK44KK2
+.34KK32.
+..5342..
+..3221..
+[zombie]
+A=6a9a4a leather
+B=3a5a2a leather
+.cbbbbb.
+bc5443ba
+b554432a
+5KK54KK3
+45443332
+443aa332
+.3aaaa2.
+..2221..
+[creeper]
+A=5fc83a cloth
+45345443
+54543434
+3KK54KK3
+5KK43KK2
+344KK332
+43KKKK23
+34KKKK32
+42K32K21
+[ghost]
+A=dce8f4 cloth
+..3554..
+.355543.
+35554432
+4KK54KK2
+45544332
+344KK332
+35443322
+3.32.2.1
+[slime]
+A=6ad03a gem
+.355543.
+35W54432
+45544332
+4KK54KK2
+4KK44KK2
+4443K321
+34433221
+.222211.
+[eye]
+A=8a5ab0 leather
+B=fff4f0 cloth
+C=3ad0a0 gem
+..3333..
+.3ffff3.
+3ffjkff3
+3fjKKjf3
+3fiKKif3
+3ffiiff3
+.3ffff3.
+..3333..
+[ender]
+A=26202e cloth
+C=e06aff glow
+.344332.
+34544332
+35433322
+klj43jlk
+33333222
+33332221
+.222211.
+[demon]
+A=c82a2a leather
+B=f0e0c0 bone
+C=ffd23a glow
+e......c
+ed....dc
+.d3543c.
+.355432.
+3jk54kj2
+35443322
+.2WKKW2.
+..2221..
+[knight]
+A=b8c0cc metal
+C=d83a3a fur
+...jj...
+..3jj3..
+.245242.
+24542423
+2KKKKKK3
+342K4432
+242K4232
+.233222.
+[tiki]
+A=b87a44 leather
+C=3ac06a cloth
+j.l..k.i
+.kjlkji.
+35544432
+4KK54KK2
+35433432
+34WWWW32
+.2WKKW2.
+..2221..
+[goblin]
+A=5a9a3a leather
+C=f0d04a gem
+..3543..
+4.5543.2
+45544332
+.jK54Kj.
+.454432.
+..3223..
+..WKKW..
+...21...
+[mimic]
+A=b07a34 leather
+B=5a5a64 metal
+C=f2c83a metal
+.344432.
+45544332
+35444332
+cccjkbbb
+WKWKKWKW
+KKKKKKKK
+45444322
+22222211
+[mafia]
+A=e0c8a8 fur
+B=3a3444 cloth
+C=c82a3a cloth
+..ddcb..
+..dccb..
+..dccb..
+..kkji..
+ddccccbb
+.5K54K3.
+.454432.
+..2WW1..
+[fairy]
+A=f4c8a0 leather
+B=c8f0ff gem
+C=e05ab0 cloth
+fe....ed
+ffe54eed
+.fe54de.
+..e43d..
+.fekjdd.
+fe.kj.dd
+...ji...
+...4.3..
+[ghast]
+A=f0eef2 cloth
+B=b0a8b8 cloth
+35554443
+45544432
+4KK54KK2
+4b4544b2
+344KK332
+33333222
+3.32.2.2
+3...2..1
+[dino]
+A=e0d4b0 bone
+..3554..
+.35K5443
+35554432
+W3W34322
+.W.3432.
+.23332..
+W.W32...
+322.....
+[golem]
+A=d8d0c4 bone
+B=5a8a3a cloth
+C=e0302a glow
+.455443.
+45554432
+4bccbbb2
+5jK54Kj2
+45533332
+44543332
+.344322.
+...21...
+[tentacle]
+A=b0402a leather
+B=f0a070 leather
+.345....
+45.43...
+4...43..
+....f43.
+...f543.
+..f543..
+.f54432.
+35443222
+[clown]
+A=f4ece4 cloth
+B=e05a2a fur
+C=e02a3a cloth
+.cc..bb.
+cbc54bba
+b554443b
+.5K54K3.
+.45kj43.
+.k4443j.
+.3kjji2.
+..2332..
+[smile]
+A=f8c83a cloth
+..3554..
+.355543.
+35K54K32
+45K54K32
+45544332
+4K4443K2
+.2KKKK2.
+..2221..
+
+; weather and elements
+[flame]
+A=f0641a glow
+B=ffd23a glow
+...3....
+...33.3.
+.3.343..
+.3345433
+34e44d32
+34ddedd2
+3ddeffd2
+.2deed2.
+[drop]
+A=3a9af0 gem
+...43...
+...43...
+..4432..
+.454332.
+45443322
+44433221
+.433221.
+..2211..
+[flake]
+A=e0f6ff gem
+5..5..4
+.5.4.4.
+..554..
+5554443
+..443..
+.4.4.3.
+4..4..3
+[wind]
+A=e4f4f4 cloth
+..455...
+.4...5..
+.....4..
+555443..
+........
+45554432
+......32
+...4532.
+[bolt]
+A=ffe03a glow
+....543.
+...543..
+..543...
+.4444432
+...4432.
+..443...
+.432....
+.3......
+[sun]
+A=ffc82a glow
+4..43..3
+.4....3.
+..4544..
+4.5543.2
+4.4432.2
+..3332..
+.3....2.
+3..32..2
+[moon]
+A=f4ecc0 bone
+..354...
+.355....
+354.....
+554.....
+543....3
+4543..33
+.344332.
+..2222..
+[star]
+A=ffd84a glow
+...43...
+...43...
+44544332
+.354432.
+..4432..
+.443322.
+.42..21.
+3......1
+[leaf]
+A=5ac03a cloth
+......54
+...45543
+..455532
+.3553442
+.353432.
+.534332.
+.22221..
+2.......
+[tree]
+A=4aa83a cloth
+B=7a5230 leather
+..3543..
+.355432.
+35543432
+45434322
+.243321.
+..2cb2..
+...cb...
+..bcba..
+[mountain]
+A=8a8e9a bone
+B=ffffff cloth
+...fe...
+..ffdd..
+..5e32..
+.554322.
+.5453221
+55432321
+45433211
+22222111
+[gem]
+A=4ad8e0 gem
+..5444..
+.554433.
+55444332
+44433221
+.433221.
+..3321..
+...21...
+[cluster]
+A=c05af0 gem
+B=5ad0f0 gem
+...4....
+..45.e..
+.e453fd.
+.f443ed.
+de4433d4
+ed443d45
+dd433d43
+.d333343
+[bramble]
+A=5a7a34 leather
+B=e0506a cloth
+4.e..3..
+.43..32.
+e.35.2.d
+..35432.
+.e3432..
+...43.d.
+..342...
+.e.32d..
+[storm]
+A=a8b8c8 cloth
+35555443
+.222222.
+.3455433
+..22221.
+..35432.
+...221..
+...342..
+....2...
+[wave]
+A=3a8ae0 gem
+B=e8f8ff cloth
+....fef.
+...44..e
+..443...
+.3443..e
+33434.42
+34444322
+33432211
+.222221.
+[bubbles]
+A=a8e8ff gem
+.54.....
+5W.4....
+4..3.54.
+.43.5W.4
+....4..3
+.54..43.
+5W.3....
+.43.....
+[volcano]
+A=5a4448 bone
+C=ff7a1c glow
+...l....
+.j.lk.j.
+..4lk2..
+..4kj2..
+.354j32.
+.454k232
+355kj322
+32222211
+[lotus]
+A=f49ac8 cloth
+B=4a9a4a leather
+...55...
+.5.54.4.
+.554543.
+55454343
+45454332
+34443322
+bc3322ba
+.cbbba..
+
+; gear
+[sword]
+A=dce4ee metal
+B=c8963a metal
+C=6a4428 leather
+......55
+.....5W4
+....5W4.
+c..5W4..
+.c5W4...
+..db....
+.k.ba...
+kj......
+[bow]
+A=9a6434 leather
+C=f4f4f4 cloth
+3554....
+j..453..
+.j...42.
+..j...4.
+...j..42
+....j..3
+.....j.3
+......j2
+[arrow]
+A=dce4ee metal
+B=9a6434 leather
+C=e03a3a cloth
+....5554
+.....544
+.....d33
+....d..3
+...c....
+k.c.....
+kj......
+jii.....
+[shield]
+A=4a7ad0 metal
+B=f2c83a metal
+eeeeeddc
+e554433b
+e5eedc3b
+e4efdc2b
+d44ec32b
+.c3322b.
+..c32b..
+...ba...
+[heart]
+A=f03048 gem
+.55..43.
+5W554432
+5W544432
+45544332
+.444332.
+..4332..
+...21...
+[coin]
+A=f8c42c metal
+..5544..
+.555443.
+55311343
+55154233
+45144233
+44322332
+.443322.
+..2221..
+[tome]
+A=7a3a2a leather
+B=fbf4e0 cloth
+C=8a7a6a cloth
+fff..fed
+fiifeiid
+ffeeedec
+fiifeiic
+feefeedc
+fiiedhhc
+22ffed22
+.122211.
+[fist]
+A=f0c8a0 leather
+.4.4.3..
+4545432.
+45454322
+35544432
+35543432
+.354322.
+..3432..
+..2221..
+[boot]
+A=a0622c leather
+B=4a2e1c leather
+.5543...
+.5443...
+.3543...
+.35432..
+.355443.
+35544332
+ccccbbba
+[pick]
+A=c0c8d4 metal
+B=8a5a34 leather
+.5554...
+...5543.
+....c543
+...c.243
+..c...42
+.b.....3
+b......2
+[axe]
+A=c0c8d4 metal
+B=8a5a34 leather
+..54....
+.5544...
+.55443c.
+..543c..
+...4c...
+...c....
+..c.....
+.b......
+[hoe]
+A=c0c8d4 metal
+B=8a5a34 leather
+.5554...
+5..44c..
+...3c...
+...c....
+..c.....
+.c......
+b.......
+[hook]
+A=d0d8e4 metal
+C=e03a3a cloth
+....kk..
+....li..
+....5...
+....4...
+5...4...
+54..4...
+.5432...
+..32....
+[scythe]
+A=d0d8e4 metal
+B=6a4428 leather
+..55554.
+.5543234
+54...c.3
+4....c..
+....c...
+....c...
+...c....
+...b....
+[rocket]
+A=e8ecf4 metal
+B=e03a3a metal
+C=ffb02a glow
+.....cb.
+....5cbb
+...5W4b.
+.c5543..
+.cb43...
+.kcbb...
+kl..b...
+k.......
+[anvil]
+A=6a7080 metal
+45555443
+.3444332
+..35432.
+...342..
+...332..
+..35432.
+.3554432
+.2222221
+[magnet]
+A=e0302a metal
+B=e8ecf4 metal
+.35543..
+3554443.
+454..343
+45....32
+44....32
+ef....ed
+ed....dc
+[target]
+A=e0302a cloth
+B=fbf4ec cloth
+.344332.
+4ffffed2
+4f3332e2
+4f3ff2d2
+3f3fe2d2
+3e2222d2
+2eeddcc2
+.222211.
+[gear]
+A=b8c0cc metal
+...54...
+.5.54.4.
+.555443.
+555..432
+544..332
+.443322.
+.4.32.2.
+...21...
+[gavel]
+A=8a5a34 leather
+B=f2c83a metal
+.f5444f.
+.e4433d.
+.d3322c.
+....3...
+....43..
+.....43.
+55544.43
+3332222.
+[key]
+A=f2c83a metal
+.554....
+5..43...
+4..32...
+.4542...
+...54...
+....53.4
+.....432
+....3..2
+[chest]
+A=b07a34 leather
+B=5a5a64 metal
+C=f2c83a metal
+.344332.
+45544432
+35444332
+cccklbbb
+344jk332
+45443322
+22222221
+
+; plants and food
+[wheat]
+A=f0c83a cloth
+B=8a9a3a cloth
+...5....
+.5.5.4..
+.45543..
+..5443..
+.45432..
+..343...
+...3....
+..d3....
+[carrot]
+A=f2842a leather
+B=5ac03a cloth
+.....e.f
+....fedd
+..455d..
+.35443d.
+.4543...
+3543....
+342.....
+2.......
+[potato]
+A=d8a860 leather
+B=8a5a2c leather
+..3554..
+.355443.
+45W4c432
+35544432
+455c4332
+34443c2.
+.23321..
+[melon]
+B=3a9a3a leather
+C=f03a44 cloth
+e......c
+elkkjjic
+ekKkjKic
+dkkkjiic
+.djKjic.
+..djic..
+...cb...
+[pumpkin]
+A=f28a1c leather
+B=5a8a34 leather
+...dc...
+...c....
+.354532.
+35K45K32
+454KK332
+4K5443K2
+34KKKK32
+.222221.
+[cactus]
+A=4aa83a leather
+B=b0623a bone
+...54...
+.4.53.4.
+.5.54.3.
+.4353.3.
+...54432
+...53.2.
+...43...
+..eddc..
+[cane]
+A=8ad05a cloth
+B=c8f08a cloth
+.5...4..
+.5f..4..
+.3.5.3f.
+f5.4f4..
+.4.2.4..
+.3.5.2..
+.5f4.4..
+.4.3.3..
+[cocoa]
+A=b0622c leather
+B=5a9a3a cloth
+....d...
+...dc...
+..354...
+.35543..
+.45432..
+.35432..
+.34322..
+..221...
+[mushroom]
+A=e0302a cloth
+B=f4ead4 cloth
+..3554..
+.5W54443
+355544W2
+5W454432
+23222221
+..feed..
+..fedc..
+..eddc..
+[wart]
+A=c8283a leather
+B=8a1a2a leather
+..54....
+.5543.54
+.3543553
+..2..342
+.54.d32.
+5543d2..
+.232c...
+...cb...
+[rose]
+A=e8304a cloth
+B=4a9a3a cloth
+..354...
+.355432.
+.353432.
+.343321.
+..222...
+.d.d..d.
+..cdee..
+...c....
+[sunflower]
+A=ffcf2a cloth
+B=6a3e1e cloth
+..5.5..
+.55454.
+55dcb43
+.5cdb4.
+54cbb33
+.44433.
+..4.3..
+[pepper]
+A=e0281e leather
+B=4a9a3a leather
+......ed
+.....ed.
+...355d.
+..3553..
+..3543..
+.3543...
+3543....
+32......
+[clover]
+A=3ac04a cloth
+B=2a7a34 cloth
+..4543..
+..5542..
+.453243.
+55442554
+45334443
+.33d332.
+...dc...
+..c.....
+[cheese]
+A=f8cc4a cloth
+B=c88a1c cloth
+....354.
+..355443
+.3554443
+55555544
+4c554432
+455cb442
+4c443322
+22222221
+[cookie]
+A=d89a54 leather
+B=5a3018 leather
+..3554..
+.35c543.
+355444c2
+4c454432
+35444332
+354cc3c2
+.344332.
+..2221..
+[egg]
+A=f4ecd8 bone
+...55...
+..5543..
+.5W5443.
+.555443.
+5W544432
+45444332
+.443322.
+..2221..
+
+; signs and odds
+[crown]
+A=f8c42c metal
+C=e0304a gem
+5..55..3
+55.54.43
+5W544432
+5k4lk3j2
+45444322
+22222211
+[brain]
+A=f49ab0 leather
+..3554..
+.354532.
+35435432
+45354332
+34432432
+.243232.
+...22...
+...2....
+[fangs]
+A=a82a3a leather
+C=f03a3a gem
+45544332
+23322221
+WW2222WW
+WW....WW
+W......W
+W......W
+k......j
+[hourglass]
+A=d8ecf4 gem
+B=b07a34 leather
+C=f8d06a cloth
+eeddddcc
+.5lllk3.
+.35lk32.
+..3lk2..
+..3k43..
+.35k.32.
+.4klkj2.
+ddccccbb
+[rainbow]
+A=f03a3a cloth
+B=f8a02a cloth
+C=f8e03a cloth
+D=4ac84a cloth
+E=4a8af0 cloth
+..4443..
+.4eeee3.
+4ekkkke3
+4ekqqke3
+4ekwwke3
+WWW..WWW
+WW....WW
+[plus]
+A=f03a4a gem
+..43..
+..43..
+454332
+433321
+..32..
+..21..
+[blind]
+A=d8c8e8 leather
+5......4
+45....43
+.455443.
+3.4543.2
+..3..2..
+[jump]
+A=8aff6a glow
+...44...
+..4433..
+.44..32.
+44.43.22
+..4433..
+.43..32.
+43....21
+[cube]
+A=f0d04a cloth
+B=e05a3a cloth
+C=3a8ae0 cloth
+...54...
+.555443.
+e554443k
+fee43kkj
+eeedkkji
+eddcjjii
+.dccjii.
+...ci...
+[spool]
+A=e04a7a cloth
+B=b07a44 leather
+deeddc..
+.5543...
+.3322...
+.5543..4
+.3322.3.
+.55432..
+deedcb..
+[bone]
+A=ece6d4 bone
+....54..
+....5553
+...35432
+..354.2.
+.354....
+45432...
+45542...
+..32....
+[gift]
+A=3aa84a cloth
+C=e8303a cloth
+.kk..jj.
+.j.lk.i.
+455kj433
+455lj332
+222ih221
+.44kj32.
+.44kj32.
+.33ji22.
+[soul]
+A=6af0f0 glow
+...43...
+..4.....
+..43....
+.45432..
+.4K4K32.
+.454432.
+..3321..
+...21...
+[note]
+A=ff6ad0 glow
+...55554
+...52224
+...5...4
+...4...3
+.554.543
+555.543.
+.32..22.
+[anchor]
+A=c0c8d4 metal
+..454..
+..4.3..
+..453..
+.35432.
+5..4..3
+54.4.32
+.54432.
+..322..
+
+; places
+[house]
+A=c83a2a leather
+B=e8d4b0 leather
+...43...
+..3542..
+.355432.
+35544322
+.feeedd.
+.feKKdc.
+.eeKKdc.
+.ddKKcb.
+[castle]
+A=b0b4c0 bone
+5.5..4.3
+554..432
+344..332
+45554432
+35544332
+454KK332
+443KK322
+322KK221
+[tower]
+A=8a5ab0 cloth
+B=d8cce0 bone
+C=ffd84a glow
+...5....
+..453...
+..353...
+.35432..
+35443322
+..fec...
+..fkc...
+..edb...
+[portal]
+A=3a2a4a bone
+B=c06aff glow
+45433432
+3dfeede2
+4efWffe2
+3dffefd2
+3eeefee1
+2dfeede2
+3eddfed1
+22121111
+[cave]
+A=8a8e9a bone
+C=ffb03a glow
+...3554.
+.355443.
+35544432
+454KKK32
+35KKKKK2
+34KKkKK2
+2KKklkK1
+2KKKKKK1
+[palm]
+A=4ab04a cloth
+B=8a5a30 leather
+C=f0d890 cloth
+.355.43.
+4..554.2
+.35d443.
+4..d..32
+..d.....
+..c.....
+..c.....
+.lkkjji.
+[tent]
+A=4a8ad0 cloth
+B=8a5a30 leather
+...d....
+...43...
+..3532..
+..4432..
+.35KK32.
+.44KK32.
+35KKKK32
+22222221
+[museum]
+A=f0ead8 bone
+B=c8a860 metal
+...54...
+..5544..
+55554443
+eeeddddc
+.5.54.3.
+.5.54.3.
+.4.43.2.
+33332222
+[tomb]
+A=8a8e96 bone
+B=5a8a3a cloth
+..3543..
+.355432.
+.45KK32.
+.4KKKK2.
+.45KK32.
+.44KK32.
+.443332.
+ceccecbc
+[canyon]
+A=d0703a bone
+B=f0b878 bone
+C=5ab0f0 gem
+55....43
+fee..edc
+454..332
+ee....dc
+554kj332
+eedkjccb
+32klkj21
+[spring]
+A=5ac0e8 gem
+B=a88a6a bone
+C=f4f8ff cloth
+.l...k..
+..k...j.
+.k...j..
+d445433c
+e544332c
+de4433cb
+.cccbbb.
+[trap]
+A=b0b8c4 metal
+C=e0b060 leather
+5.5..4.4
+55554443
+4......2
+4..lk..2
+3..ki..2
+3......2
+44433322
+4.3..2.2
+[train]
+A=c83a3a metal
+B=3a3a44 metal
+C=f8e08a glow
+.c......
+.c..443.
+.54.4k3.
+4554kk32
+45544332
+34443321
+bKcbKKb.
+.K..KK..

@@ -1,0 +1,1584 @@
+; buttons and things that only show up in menus
+[storage]
+A=b4702c leather
+B=f2b434 metal
+C=4a2410 leather
+:look
+.BBAAAAAAAAAABB.
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+gggggggggggggggg
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+@3,3
+----------
+@3,10
+----------
+@6,5
+BBBB
+BBBB
+BBBB
+.BB.
+@7,6
+XX
+XX
+[sacks]
+; a big sack of grain and a small purse
+A=d09a52 cloth
+B=b8402e leather
+C=f6c040 metal
+D=8a4ae0 cloth
+E=f4c860 gem
+:look
+...AA..AA.......
+...AAAAAAA......
+....AAAAA.......
+...BBBBBBB......
+..AAAAAAAAA.....
+.AAAAAAAAAAA....
+AAAAAAAAAAAAA...
+AAAAAAAAAAAAAA..
+AAAAAAAAAAAAAA..
+AAAAAAAAAAAAAA..
+AAAAAAAAAAAAAA..
+AAAAAAAAAAAAAA..
+AAAAAAAAAAAAAA..
+.AAAAAAAAAAAA...
+..AAAAAAAAAA....
+................
+@7,6
+..mm.mm..
+..mrqqpm.
+...mklm..
+..mrqpnm.
+.mrqqponm
+.mqqppoom
+.mqpppoom
+.mpppoonm
+.mnpoonnm
+..mmmmmm.
+[pets]
+; a paw
+A=c87a3a fur
+B=f8b0b8 leather
+....00....00....
+...0540..0540...
+..05ed30054d30..
+..04dc3004dc30..
+0004cb2004cb2000
+0540020000200430
+05ed00000000ed30
+04dc30544330dc30
+0430054444430320
+.000544fee443000
+...054fdddd4430.
+...04fddddddc30.
+...04eddccddc20.
+...034dc44cc320.
+....0333333330..
+.....0000000....
+[wardrobe]
+A=3a7af4 cloth
+B=f4b42c metal
+C=b0743a leather
+......ggg.......
+......g.hg......
+........gg......
+.......gg.......
+..000ggkkgg000..
+.05540gggg04430.
+0555544004444330
+0555555444444320
+0554055444403320
+0440054444300330
+.00.05444430.00.
+....0eddccb0....
+....05444330....
+....05443320....
+....00000000....
+................
+[skills]
+; a sword, and the star you get for it
+A=d0d8e4 metal
+B=c8963a metal
+C=6a4428 leather
+D=8aff4a glow
+............000.
+...........0540.
+..........054330
+.........054330.
+..mm....054330..
+..mpm..054330...
+mmqpmm054330....
+mqWppo54330.....
+.mppom4330......
+.mpnomabaa......
+mpnmmnmdb.......
+mmm.mmhgab......
+...ajgg..aa.....
+..0ihg..........
+.0hg0...........
+.000............
+[collections]
+A=a8743c leather
+B=f03a3a gem
+C=3ac85a gem
+D=3a9af8 gem
+E=ffc22c metal
+.00000000000000.
+0555444444443330
+0500000000000020
+040XedXkjXqpX030
+040edcckjiqpo030
+040dcbbjihpon030
+0444444433333320
+0300000000000020
+030XwvXedXkjX020
+030wvuudcbjih020
+030vuttcbbihh020
+0333333322222210
+0000000000000000
+.020........020.
+.000........000.
+................
+[home]
+; the island everybody starts on
+A=5fbf3a cloth
+B=8a5a30 leather
+C=7ad048 cloth
+D=9aa2b0 bone
+:look
+.....AAAAAA.....
+...AAAAAAAAAA...
+..AAAAAAAAAAAA..
+..AAAAAAAAAAAA..
+..AAAAAAAAAAAA..
+...AAAAAAAAAA...
+....AAAddAAA....
+......eedb......
+.......dc.......
+CCCCCCCCCCCCCCCC
+CCCCCCCCCCCCCCCC
+BBBBBBBBBBBBBBBB
+.BBBBBBBBBBBBBB.
+..BBBBBBBBBBB...
+....BBBBBBB.....
+......BBB.......
+@2,11
+h..h....h..
+@3,12
+pq....qp
+no....on
+[hub]
+; the village gate
+A=a8acba bone
+B=e04434 cloth
+C=8a5a30 leather
+.a..........a...
+.afed.......afed
+.aedcb......aedc
+.a..........a...
+0.0.0......0.0.0
+05430......05430
+054210.00.005421
+05K2105443205K21
+04K31044332104K2
+043313000014321.
+05421gkjhg105421
+0433gkjjihg04331
+0542gjjihhg05421
+0432gkjgihg04321
+0332gjiihhg03221
+0000000000000000
+[auction]
+A=a8642e leather
+B=f6b828 metal
+......000.......
+.....0543000....
+....0554fdb30...
+...0554fedb210..
+..0554fedb3210..
+.0554fedb32100..
+.054fedb32210...
+..0fedb32210....
+..0edb322104....
+...0b32210430...
+....02210.0430..
+.....000...0430.
+.0000000000.0430
+055544443321.042
+0433333222110.0.
+.000000000000...
+[bazaar]
+; a market stall
+A=d83a3a cloth
+B=f8f4ec cloth
+C=8a5a34 leather
+D=f0c02a metal
+.00000000000000.
+0544ee44ee44dd30
+0544ee44ee44dd30
+0444ed44ed43dc20
+0433dc33dc33cb20
+.00.aa.00.aa.00.
+..gi........hg..
+..gi.qo.....hg..
+..giqppo.qp.hg..
+gggihpomqpomhggg
+gkjjjjjjjjjjjihg
+gjiiiiiiiiiiihhg
+gggggggggggggggg
+.gih.gihhg.ghhg.
+.gih.gihhg.ghhg.
+.ggg.ggggg.gggg.
+[bank]
+A=f4a8b8 leather
+B=f0b830 metal
+.......bbb......
+......aeeca.....
+......adfba.....
+...00..aaa......
+..0430000000....
+..0444444444000.
+.05444400004330.
+0544444444443330
+0K44444444443300
+444444444443330.
+d34444444443330.
+d34444444443330.
+.0444444443320..
+..033333333330..
+..043000043000..
+..0000..0000....
+[quests]
+; a pinned notice with an exclamation mark
+A=ecd9a8 cloth
+B=d83a3a gem
+C=8a5a34 leather
+gggggggaaggggggg
+gkjjjjaedajjjjig
+gj0000accb0000hg
+gj0544baab4430hg
+gj054444444440hg
+gj05444ed44440hg
+gj05444ed44440hg
+gj04444ed44330hg
+gj04444ed44330hg
+gj04444dc44330hg
+gj044444444430hg
+gj04444dc44330hg
+gj04333cb33220hg
+gj000000000000hg
+ghhhhhhhhhhhhhgg
+gggggggggggggggg
+[chat]
+; what you say and what they say back
+A=8a4ae0 gem
+B=35b5a0 gem
+C=f4fffb cloth
+:look
+.AAAAAAAAA......
+AAAAAAAAAAA.....
+AAAAAAAAAAA.....
+AAAAAAAAAAA.....
+AAAAAAAAAAA.....
+AAAAABBBBBBBBBB.
+AAAABBBBBBBBBBBB
+.AAABBBBBBBBBBBB
+.AA.BBBBBBBBBBBB
+.A..BBBBBBBBBBBB
+....BBBBBBBBBBBB
+....BBBBBBBBBBBB
+.....BBBBBBBBBB.
+...........BBB..
+............BB..
+................
+@6,8
+ll.ll.ll
+kk.kk.kk
+[camera]
+; for the pictures in the co-op chat
+A=7a4ad0 gem
+B=d8c8ff metal
+C=1c1030 metal
+D=48d8c0 gem
+E=ffe890 gem
+:look
+................
+................
+.....BBBBB......
+....BBBBBBB..EE.
+.AAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAAA
+AAAAABBBBBBAAAAA
+BBBBBBCCCCBBBBBB
+BBBBBCDDDDCBBBBB
+BBBBBCDDDDCBBBBB
+BBBBBCDDDDCBBBBB
+BBBBBBCCCCBBBBBB
+AAAAABBBBBBAAAAA
+.AAAAAAAAAAAAAA.
+................
+................
+[guide]
+A=2f6af4 leather
+B=fff0d0 cloth
+C=f03a3a cloth
+D=ffc42c metal
+..000000000000..
+.05555444443300.
+.0554mmmm4330d0.
+.054mrqqpm330e0.
+.054mqmmqm330d0.
+.0544m4mqm330e0.
+.05444mqpm330d0.
+.05444mpm4320e0.
+.054444m44320d0.
+.04444mqm4320e0.
+.044443m33220d0.
+.00000000000ded0
+.0eedededededd0.
+.0333333322220g.
+..00000000000gg.
+..............g.
+[warp]
+; the portal in the middle of a ring of purple
+A=3a2a4a bone
+B=b04af8 glow
+C=ffd0ff glow
+...0000000000...
+..054444444330..
+.05400000004330.
+05440ccdcb004320
+0440cdeeddcb0320
+044cdeeffedcb320
+043cdefkkfedb320
+043ddefkkfedb320
+043ddeefffedb320
+043cdeeffeddb320
+043bcdeeeddcb220
+0430bccddccb0220
+.03300bbbb003220
+.04333000033220.
+..033333332220..
+...0000000000...
+[equipment]
+A=ffc02c metal
+B=a03aff gem
+..0000....0000..
+.0540......0430.
+.040........030.
+050..........030
+040..........030
+0540........0430
+.0540......0430.
+..0540.00.0430..
+...0554aa4430...
+....0afeeda0....
+...0afeeddca0...
+...0afWeddca0...
+...0aeeddcba0...
+....0aedcba0....
+.....0aaaa0.....
+......0000......
+[calendar]
+A=f4f0e4 cloth
+B=d83a3a cloth
+C=8a8e9a metal
+...gg.....gg....
+...kh.....kh....
+.aaihaaaaaihaaa.
+.afihdddddihcba.
+.aeeddddddccbba.
+.aaaaaaaaaaaaaa.
+.05544444444430.
+.054224224224330
+.054444444444330
+.0542242ed224330
+.054444dccb44330
+.0542242cb224330
+.044444444443330
+.043333333333220
+.00000000000000.
+................
+[bestiary < weapon]
+A=6a3a2a fur
+C=c89a4a metal
+D=f0c030 glow
+@3,5
+1rq11qr1
+1qKppKq1
+.1p11p1.
+KKKKKKKK
+WKWWKWKW
+KWKKWKWK
+KKKKKKKK
+[forge]
+A=66728c metal
+C=ff7a1c glow
+................
+....gggggg......
+...gkkkjjig.....
+..ghkkjjjihg....
+0000gggggggg0000
+0555544444443330
+.055544444433320
+..0005444433000.
+.....054430.....
+.....044330.....
+....05443320....
+...0544333220...
+..055444333220..
+..044433332210..
+..000000000000..
+................
+; from here on only in menus
+[sort]
+A=c08844 leather
+C=f4b42c metal
+................
+00000000..gggg..
+05554430..gkig..
+04433320..gkig..
+00000000..gkig..
+..........gjig..
+000000....gjig..
+055430....gjig..
+044320.gggjiggg.
+000000.gkjjiihg.
+........gkjihg..
+0000.....gjhg...
+0530......gg....
+0420............
+0000............
+................
+[filter]
+A=c8ccd6 metal
+B=4ab4ff gem
+0000000000000000
+0fededfdedfeddc0
+0edededededdcdc0
+.05544444444440.
+..054444444330..
+...0544444330...
+....05444330....
+.....05430......
+.....05430......
+.....05430......
+.....05430......
+.....0430.......
+.....030..a.....
+.....00..aea....
+........aedca...
+.........aaa....
+[search]
+A=e0b040 metal
+B=a8e4ff gem
+C=8a4a24 leather
+....000000......
+..0055544400....
+.055aaaaaa430...
+.05affeeeda30...
+05afWeeeedda30..
+05affeeeedda20..
+04afeeeeddca20..
+04aeeeedddca20..
+04aeedddddca20..
+.04adddddca20...
+.043aaaaaa220...
+..003322220gg...
+....000000gkjg..
+..........gjjig.
+...........gjihg
+............gggg
+[back]
+A=c8ccd6 metal
+................
+.......00.......
+......050.......
+.....0540.......
+....05440.......
+...05444000000..
+..0544444444430.
+.05444444444430.
+.04444444444330.
+..0444444444330.
+...04443333330..
+....0443000000..
+.....0430.......
+......030.......
+.......00.......
+................
+[next]
+A=5ac83a metal
+................
+.......00.......
+.......050......
+.......0540.....
+.......05440....
+..000000544400..
+.05444444444430.
+.054444444444440
+.044444444444330
+.0444444444433..
+..0333333443330.
+..00000044330...
+.......0430.....
+.......030......
+.......00.......
+................
+[previous]
+A=e8a02a metal
+................
+.......00.......
+......050.......
+.....0540.......
+....05440.......
+...05444000000..
+..0544444444430.
+.05444444444430.
+.04444444444330.
+..0444444444330.
+...04443333330..
+....0443000000..
+.....0430.......
+......030.......
+.......00.......
+................
+[close]
+A=d8303a gem
+B=ffffff cloth
+...0000000000...
+..054444444430..
+.05444444444430.
+0544444444444430
+0544ee4444ee4320
+0544eee44eee3320
+05444eeeeee43320
+044444eeee443320
+044444eeee433320
+04444eeeeee33320
+0444eed44eed3220
+0444ed4443ed3220
+0444444433333220
+.03333333332220.
+..033333222210..
+...0000000000...
+[confirm]
+A=3ab84a gem
+B=ffffff cloth
+...0000000000...
+..054444444430..
+.05444444444430.
+0544444444444430
+05444444444ee320
+0544444444eee320
+054444444eee3320
+04ee4444eee43320
+04eee44eee433320
+044eeeeee4333320
+0444eeed43333220
+04444ed443333220
+0444444433333220
+.03333333332220.
+..033333222210..
+...0000000000...
+[info]
+A=f4b42c metal
+B=2a7af8 gem
+.....000000.....
+...0055554400...
+..055aaaaaa430..
+.055affeeeea430.
+.05affeWWedda30.
+05affeeWWeddca30
+05afeeeeeeddca20
+04afeeWWWeddca20
+04aeeeeWWddccb20
+04aeeeeWWddccb20
+04aeeedWWddcbb20
+.04aeeWWWWdcb20.
+.043addddccb220.
+..0433aaaa3220..
+...0033222200...
+.....000000.....
+[recipes < weapon]
+A=2f8a3c leather
+D=a8743c leather
+@3,5
+omonom
+nqpqpn
+mpoonm
+oqpopn
+npqonm
+mnmnmm
+[profile]
+A=f0bc90 leather
+B=6a4024 leather
+C=2aa8b4 cloth
+....aaaaaaa.....
+...aeedddcca....
+..affeddedcba...
+..aeddccddcba...
+..adcaabbaaba...
+..ab5554443aa...
+..a55444433a....
+..04WK44WK320...
+..04444334320...
+..05444334320...
+...044aaa320....
+...0544433g0....
+..gg0433200ggg..
+.glkg03210gkjhg.
+glkjjg000gkjihhg
+gkjjjjgggjjiihhg
+[travel]
+; the world with a pin where you go
+A=2f8ae8 gem
+B=58b83a cloth
+C=f03a34 gem
+D=ffffff bone
+:look
+.....AAAAAA.....
+...AAAAAAAAAA...
+..AAAAAAAAAAAA..
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+..AAAAAAAAAAAA..
+...AAAAAAAAAA...
+.....AAAAAA.....
+@1,1
+...eed..........
+..eeedd.........
+.deeedc.........
+.deedc..........
+ddddcc..........
+.dccb...........
+..cb............
+...cccb.........
+...cdccbb......
+...dcccb.......
+....ccbb.......
+....cbb.........
+....bb..........
+@7,0
+.gggggg.
+gjlkkjig
+gkkrrjig
+gkrrqqig
+gjrrqpig
+gjjqpiig
+.gjjiig.
+.gjjihg.
+..gihg..
+..gihg..
+...gg...
+[accessories]
+A=f4b42c metal
+C=2ae0b0 gem
+......gggg......
+....ggkkjjgg....
+...gkkkjjiihg...
+...gkkjjjiihg...
+...ggkjjiihgg...
+..05ggjiihgg30..
+.0554gggggg4330.
+.05400000000430.
+0550........0430
+0540........0330
+0540........0320
+0440........0320
+.0440......0320.
+.04430000033220.
+..004433332200..
+....00000000....
+[quiver]
+A=9a5a2c leather
+B=f6b828 metal
+C=f4f4f8 cloth
+D=e0303a cloth
+........gg.mm...
+.......gllgrqm..
+....gg.gkjgqpom.
+...gllggjhgponm.
+...gkjjghg0nnm..
+....gjihaaaam...
+.....ghaefdcba..
+......aefdcba...
+.....0aeddcba0..
+....0554aab210..
+....0544332210..
+...05543322100..
+...0aaa322100...
+...aeddca210....
+...0aaccba0.....
+....000000......
+[potions]
+A=d83af0 gem
+B=b8d4e4 gem
+C=a8743c leather
+D=3ad8f0 gem
+....gg..........
+....hg..........
+...feda....gg...
+...e~ca....hg...
+..ae~~ca..feda..
+.ae~~~~ca.e~ca..
+.f54443c.ae~~ca.
+.e544332ae~~~~ca
+.e44433feqppoonc
+.ae4433eqpppoonc
+..aa222eqppooonc
+....aaaepppoonnc
+.......aepoonnca
+........aaaaaaa.
+................
+................
+[clock]
+A=f6b828 metal
+B=f6eed8 cloth
+C=3a2a30 metal
+.....000000.....
+...0055544300...
+..0554aaaa3320..
+.054aafeeeaa320.
+.05afeeheeedc320
+054afeeheeeeda20
+04aefeeheeeeda10
+04afeeeheeeheca0
+04aefeehhhhhdca0
+04aeeeeeeeeedca0
+03aeeeeeeeeddb10
+.04aeeeeeeddca10
+.033aaedddcaa10.
+..03322aaaa110..
+...0022211100...
+.....000000.....
+[trophy]
+A=ffc22c metal
+B=8a5028 leather
+C=f03a4a gem
+...0000000000...
+.00555544443300.
+0505555444433030
+0405555444433020
+0405554444333020
+0305554444332020
+.03055444433020.
+..000544433000..
+.....054430.....
+......0430......
+......0430......
+.....054430.....
+....0aaaaaa0....
+...0afeeddca0...
+...0aeddccba0...
+...0000000000...
+@6,2
+gkjg
+gjhg
+.gg.
+[bits]
+A=2ad8f8 gem
+......000.......
+.....05540......
+....0555430.....
+...055554330....
+...0555543300...
+..005555433430..
+.05405554334330.
+05540555433W4330
+0555455543355330
+0554445543344320
+.054444433443320
+.05444443334320.
+..0444433333220.
+..044433322220..
+...0333222220...
+....00000000....
+[purse]
+; a bag that cant hold it all
+A=b0703a leather
+B=ffc82a metal
+C=e03a3a cloth
+....aa..aa......
+...afdaaeca.aa..
+..aaecafeeaaeca.
+.aeeaafeedbadca.
+.adcaeeaaeeaaa..
+..aa0aedccba0a..
+...0430aaa0330..
+....0ghhhhg0....
+....0gijihg0....
+...0554443330...
+..055444444330..
+.05544aeda43330.
+.0544aefdca3320.
+.0444aeddca3320.
+..0433accb3320..
+...0000000000...
+[minion]
+A=b8c0d4 bone
+B=3460d0 cloth
+C=9a6030 leather
+................
+....00000000....
+...0554444320...
+...0545443320...
+...0544443320...
+...05WK44WK20...
+...0444444320...
+...0444aa4220...
+....0aaaaaa0.02.
+...0afeeddca0431
+..04aeedddca0420
+..043adddcb0kj0.
+..033accccb0ih..
+...004430220g...
+....0540430.....
+....000.0000....
+[rift]
+A=8a2cf8 glow
+B=3a1a5a bone
+C=ffb8ff glow
+.............000
+...........00550
+..........054430
+........00554430
+.......0554k430.
+......0554lk430.
+.....0554lkj30..
+....0545lkj420..
+...0544lkkj320..
+..0544klkj420...
+..054klkj4320...
+.0544kkj4320....
+.0544444320.....
+0544443210......
+044332100.......
+.00000..........
+[trade]
+A=2ab84a gem
+C=f4b42c metal
+................
+.........00.....
+000000000540....
+0555555554430...
+05444444444330..
+0433333333320...
+000000000320....
+.........00.....
+.....gg.........
+....gkggggggggg.
+...gkkkkkjjjjiig
+..gkjjjjjjiiiihg
+...giihhhhhhhhhg
+....ghggggggggg.
+.....gg.........
+................
+[leaderboard]
+A=f8b828 metal
+B=c8d0e0 metal
+C=cc7034 metal
+.....4..5..3....
+.....54.5.32....
+.....0554320....
+.....0443210....
+.....0000000....
+....055544430...
+....0544K3210...
+aaaa054KK3210...
+affe0544K3210...
+aedd0544K3210ggg
+aedc0443K3210lkg
+aedc044KKK210kjg
+aedc04333320jig.
+addc04333220jhg.
+accb03322210ihg.
+aaaa00000000gggg
+[fishing]
+[farming]
+[mining]
+[foraging]
+A=c8d0dc metal
+B=8a5a34 leather
+....000.........
+...05540...aaa..
+..0555430.aeeda.
+..055544330edca.
+.055544433edca..
+.05554443edca00.
+.0554443edca3430
+..05433edca04320
+..0330edca.0220.
+...00aeca...00..
+....aeca........
+...aeca.........
+..aeca..........
+.aeca...........
+aeca............
+aaa.............
+[combat < blade]
+[enchanting]
+A=3c3458 bone
+B=d82a3c cloth
+C=5af0ff gem
+D=fff4d8 cloth
+....mmm..mmm....
+...mrrqmmrqpm...
+...mrqqpmqppm...
+....mmmqpmmm....
+..aaaaammaaaaa..
+.afeeeedddddcca.
+akjeeeeddddccjia
+aihddddddccccgha
+0aaaaaaaaaaaaaa0
+0555444444443330
+0544kj4444kj3320
+0444ih4444ih3320
+0444444444333220
+0433333333322210
+.00000000000000.
+................
+[alchemy < flask]
+A=e03ac0 gem
+[lock]
+A=f2b434 metal
+B=b8c4dc metal
+:look
+.....BBBBBB.....
+....BBBBBBBB....
+...BBBB..BBBB...
+...BBB....BBB...
+...BBB....BBB...
+...BBB....BBB...
+.AAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+.AAAAAAAAAAAAAA.
+@6,8
+1001
+0000
+.00.
+.00.
+.00.
+[gift]
+A=2aa84a cloth
+C=f43a4a cloth
+...ggg...ggg....
+..gkkjg.gkjig...
+..gjggjgjgghg...
+...gggkkjggg....
+...0555gkjg44430
+..0555gkjg443320
+.0555gkjg4433220
+0000000000003g20
+0555gkjg44303g10
+0554gkjg44303g10
+0kkkkjjjiih0hg10
+0jjiikjihhg0hg10
+0544gkjg43302g10
+0444gjig33202g0.
+0433gjhg3220g0..
+000000000000....
+[trades < trade]
+[levels]
+; a hexagon with an arrow up
+A=3a8af0 gem
+B=ffffff cloth
+.......00.......
+.....005400.....
+...0055444300...
+.00554444443300.
+0555544ee4433330
+054444eeee443320
+05444eeeeee43320
+0444eeeeeeee3320
+04444eeeeee43320
+044444eeee433320
+044444eeee333220
+044444eedd333220
+0444444444333220
+.00333333332200.
+...0033332200...
+.....000000.....
+[loadouts]
+; a suit of armor, ready to put on
+A=c4d0e8 metal
+B=3a6af0 metal
+C=f4b430 metal
+D=e8383a cloth
+:look
+.....DDDDDD.....
+....ADDDDDDA....
+....AAAAAAAA....
+....AAAAAAAA....
+....00000000....
+....AA0AA0AA....
+.BBB.AAAAAA.BBB.
+BBBBB.AAAA.BBBBB
+BBBBBBBBBBBBBBBB
+BBBBBBBBBBBBBBBB
+BBB.BBBBBBBB.BBB
+.BB.BBBBBBBB.BB.
+....BBBBBBBB....
+....CCCCCCCC....
+....BBBBBBBB....
+....BBBBBBBB....
+@7,9
+CC
+CC
+[potionbag]
+A=b0643a leather
+B=ff4a8a gem
+C=5af04a gem
+D=f6b828 metal
+E=4ac0ff gem
+..00...00...00..
+.aWfa.gWkg.sWxs.
+affeagkkjgsxxws.
+afedagkjigsxwvs.
+aeddagjjhgswwus.
+0000000000000000
+0555544444443330
+0544444mm4433320
+000000mrqm000000
+05555mrqqpm43330
+05544mqppom43320
+054444mpom433320
+0444444mm4333220
+.04444333332220.
+..000000000000..
+................
+[fishingbag]
+; a net bag with a fish in it
+A=2f84e0 cloth
+B=ff9428 gem
+C=d0a870 leather
+.....ggggg......
+....gkjhhig.....
+....gjg..ghg....
+..000kg00gi000..
+.0gkkjjjiihhhg0.
+..ggggggggggggg.
+..0554433332210.
+.055a4434aaa3210
+055aea4aafeeda10
+0544aeaefeKeedb0
+0455aedeeeeedcb0
+044aeda4adddcb10
+0543aa343aaa2110
+.04343332322110.
+..033322222110..
+...0000000000...
+[settings < gear]
+[hunting]
+A=94a2c0 metal
+B=f04a3a gem
+................
+..00..00..00....
+.0540054005400..
+.05400540054030.
+005550555055530.
+0555444444433330
+0540000000000320
+0530.aaaaaa.0320
+0530aeeddcca0320
+0520.aaaaaa.0220
+0540000000000320
+0444433333332220
+0.0430.0430.0320
+...00...00...00.
+................
+................
+[runecrafting]
+A=8a8aa0 bone
+C=ff4ad8 glow
+....00000000....
+..005555444400..
+.05554gggg44430.
+.0554gkkkkg4330.
+05544gkggkkg4330
+05544gkg4gkg3330
+05444gkggkkg3320
+05444gkkkkg43320
+04444gkgkkg43320
+04444gkg4gkg3220
+04444gkg4gkkg220
+.0443gg433gg220.
+.04433333332220.
+..003333322200..
+....00000000....
+................
+[taming]
+; an egg in a nest
+A=f8ecd4 bone
+B=9a6030 leather
+C=34c0a4 bone
+......0000......
+.....055440.....
+....0554jj30....
+...0554kjih20...
+...05jj44ih320..
+...0kji5443320..
+..0545i4443320..
+..0554444jj210..
+..05454lkji320..
+.ab444kjjihh2ba.
+afda343332221dca
+adfeabaaa2aadeca
+afecddafeadcdcba
+.adfeacddcaedba.
+..aacbdbbbacaa..
+....aaaaaaaa....
+[social]
+A=eaaa7a leather
+B=6a3a1c fur
+C=f0802a fur
+......gggggggggg
+......gkkjjjiihg
+......gkjjjiihhg
+......gj555544hg
+......05K555K430
+......0544334430
+aaaaaaaaaa434320
+afeeeedcba333320
+aeeddddcba000000
+ae555544ca......
+0544444430......
+05WK44KW30......
+0444334430......
+0443KK3330......
+0333333320......
+0000000000......
+[boss]
+; a demons skull
+A=efe6d0 bone
+B=2a0a14 leather
+C=d02c3c metal
+D=ff4a1a glow
+:look
+.CC..........CC.
+CC............CC
+CC............CC
+CCC..AAAAAA..CCC
+CCCCAAAAAAAACCCC
+.CCAAAAAAAAAACC.
+...AAAAAAAAAA...
+...AAAAAAAAAA...
+...AAAAAAAAAA...
+...AAAAAAAAAA...
+...AAAAAAAAAA...
+....AAAAAAAA....
+....AAAAAAAA....
+....AAAAAAAA....
+....AAAAAAAA....
+.....AAAAAA.....
+@4,6
+bb....bb
+bbb..bbb
+bqo..oqb
+apn..npa
+.a....a.
+@7,10
+aa
+@5,13
+a.aa.a
+a.aa.a
+@4,12
+011111
+@10,12
+10
+[deposit]
+; coins go in
+A=b4702c leather
+B=f2b434 metal
+C=4ad04a gem
+:look
+.....CCCCCC.....
+.....CCCCCC.....
+.....CCCCCC.....
+..CCCCCCCCCCCC..
+...CCCCCCCCCC...
+....CCCCCCCC....
+.....CCCCCC.....
+......CCCC......
+BB00000CC00000BB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+@7,10
+BB
+BB
+BB
+@3,12
+----
+@9,12
+----
+[withdraw < deposit]
+C=f0485a gem
+:look
+.......CC.......
+......CCCC......
+.....CCCCCC.....
+....CCCCCCCC....
+...CCCCCCCCCC...
+..CCCCCCCCCCCC..
+.....CCCCCC.....
+.....CCCCCC.....
+BB000CCCCCC000BB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+@7,10
+BB
+BB
+BB
+@3,12
+----
+@9,12
+----
+[graph]
+A=f4f0e4 cloth
+B=3ab84a metal
+C=f0b83a metal
+D=d8503a metal
+0000000000000000
+0555555555555540
+05444444444aaa30
+05444444444aea30
+05444444444ada30
+0544444ggg4ada30
+0544444gkg4ada30
+0544444gjg4aca30
+054mmm4gjg4aca30
+054mpm4gjg4aca30
+054mom4gig4aca30
+054mom4gig4aba30
+054mnm4ghg4aba30
+0500000000000030
+0433333333333320
+0000000000000000
+[order]
+A=fff0d0 cloth
+B=a8703a leather
+C=2ab85a cloth
+D=ffc42c metal
+..00000000000...
+.055555544430...
+.05aaaa54cc30...
+.055555444430...
+.05aaa54ccc30...
+.055554444330...
+.05aaaaa4cc30...
+.055544444330...
+.054444mmmmmm...
+.05aaamrrqqqpm..
+.04444mrqmmqpom.
+.04aaamqqmpppom.
+.04433mqpmmppom.
+.0a3a3mqpppoonm.
+..0.0.0mpoonnm..
+........mmmmm...
+[museum]
+A=fff0d8 bone
+B=3a5ad0 cloth
+C=e03a4a cloth
+D=ffc02c metal
+......0000......
+....00555400....
+..00555mm44300..
+00555mqpom443300
+0000000000000000
+0554444444443320
+.00000000000000.
+.050g050g050g30.
+.0540j0540j0430.
+.0540j0540j0430.
+.0540i0540i0430.
+.0430g0430g0320.
+.05430543054330.
+0555555444443330
+0444433333322210
+0000000000000000
+[menu < goldgear]
+[ender]
+A=1f4a48 leather
+B=0f2c30 metal
+C=0a1c20 leather
+D=3df0b0 glow
+E=a24af0 glow
+:look
+.BBAAAAAAAAAABB.
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+gggggggggggggggg
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+@5,4
+.DDDD.
+DDDDDD
+DDDDDD
+DDDDDD
+.DDDD.
+@7,5
+XX
+XX
+XX
+[essence]
+; what dungeons pay with, the withers are still looking out of it
+A=6a5ab0 gem
+B=b8f4ff glow
+:look
+.......AA.......
+......AAAA......
+......AAAA......
+.....AAAAAA.....
+....AAAAAAAA....
+...AAAAAAAAAA...
+..AAAAAAAAAAAA..
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+..AAAAAAAAAAAA..
+....AAAAAAAA....
+@3,7
+.bcd..dcb.
+.cef..fec.
+.ccd..dcc.
+..........
+...dffd...
+...cddc...
+[emblem]
+; a badge on a ribbon
+A=f4b430 metal
+B=e8384a cloth
+C=3a7af0 gem
+:look
+.....AAAAAA.....
+...AAAAAAAAAA...
+..AAAAAAAAAAAA..
+..AAAAAAAAAAAA..
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+..AAAAAAAAAAAA..
+..AAAAAAAAAAAA..
+..BBAAAAAAAABB..
+.BBBBBAAAABBBBB.
+.BBBBBB..BBBBBB.
+BBBBBB....BBBBBB
+.BBBB......BBBB.
+...B........B...
+@4,2
+..gggg..
+.gCCCCg.
+gCCCCCCg
+gCCCCCCg
+gCCCCCCg
+gCCCCCCg
+.gCCCCg.
+..gggg..
+@7,4
+55
+55
+[story]
+; an open book with a bookmark
+A=f4ead0 bone
+B=9a2a3a leather
+C=f4b430 metal
+D=6a6a8a cloth
+:look
+................
+.AAAAAA..AAAAAA.
+BAAAAAAAAAAAAAAB
+BAAAAAAAAAAAAAAB
+BAAAAAAAAAAAAAAB
+BAAAAAAAAAAAAAAB
+BAAAAAAAAAAAAAAB
+BAAAAAAAAAAAAAAB
+BAAAAAAAAAAAAAAB
+BAAAAAAAAAAAAAAB
+BAAAAAAAAAAAAAAB
+BAAAAAAAAAAAAAAB
+BAAAAAAAAAAAAAAB
+BBBBBBBBBBBBBBBB
+BBBBBBB..BBBBBBB
+................
+@7,2
+12
+12
+12
+12
+12
+12
+12
+12
+12
+12
+12
+@2,3
+pppp
+....
+ppp.
+....
+pppp
+....
+pp..
+....
+ppp.
+@10,3
+pppp
+....
+pppp
+....
+ppp.
+@11,8
+kj
+ji
+kj
+ji
+kj
+i.
+[rewards]
+; an open chest full of gold
+A=b4702c leather
+B=f4b434 metal
+C=ffd030 gem
+D=f0384a gem
+E=3ae0ff gem
+:look
+.BBAAAAAAAAAABB.
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBB0000000000BBB
+.000CCCCCCCC000.
+.0CCCCCCCCCCCC0.
+.CCCCCCCCCCCCCC.
+.CCCCCCCCCCCCCC.
+0000000000000000
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+@4,5
+.i..i.i.
+i.hi..hi
+.hi.hi.i
+@3,5
+DD
+DD
+@10,6
+EE
+EE
+@6,8
+BBBB
+BBBB
+.BB.
+@3,12
+----------
+[misc]
+; a crate with a bit of everything in it
+A=c08844 leather
+B=8a94a8 metal
+C=e8484a gem
+D=4aa0ff gem
+E=6ad04a gem
+:look
+...CCCC.........
+..CCCCCC..DDDD..
+..CCCCCC.DDDDDD.
+..CCCCCCEEDDDDD.
+..CCCCCEEEEDDDD.
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+@3,7
+0000000000
+@3,11
+0000000000
+[heart]
+; the heart of the mountain
+A=3ae0c0 gem
+B=7a8494 bone
+:look
+..AAAA....AAAA..
+.AAAAAA..AAAAAA.
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+..AAAAAAAAAAAA..
+...AAAAAAAAAA...
+....AAAAAAAA....
+.....AAAAAA.....
+......AAAA......
+.......AA.......
+................
+@2,2
+55..
+5...
+@6,3
+..2...
+.21...
+21....
+.21...
+..21..
+...2..

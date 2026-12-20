@@ -1,0 +1,1072 @@
+; things hypixel left looking like something else
+[RUSTY_SPOON]
+:hand
+A=a8704a metal speck
+...........000..
+..........05530.
+.........0554430
+.........0544420
+.........0444320
+.........0433200
+........0432200.
+.......0430.....
+......0430......
+.....0430.......
+....0430........
+...0430.........
+..0430..........
+.0540...........
+0430............
+.00.............
+[NIGHTMARE_NULLIFIER]
+; a big mug of coffee that needs coffee
+A=ece8f8 cloth
+B=6a3818 leather
+C=8a4af0 gem
+................
+................
+...00000000.....
+.00aeedccba00...
+05aedddcccba3000
+055aaaaaaaa30540
+0555554444430030
+05gggg4gggg30.30
+05gkjg4gkjg30.30
+05hgWg4hgWg30030
+0544444444330330
+0544400044332000
+.044444443320...
+.04333333320....
+..000000000.....
+................
+[MATRIARCH_PARFUM]
+; a perfume bottle with a pump
+A=ff8a7a gem
+B=f2b42c metal
+C=d83a6a cloth
+..ggg...........
+.gkjigaaaaaa....
+gkkjihgfeedca...
+gkjjihgaaaca....
+.gjihg..aeca....
+..ggg..aaaaaa...
+......aafeddaa..
+.......0aaaa0...
+.....00544430...
+...00554444330..
+..0555W444433320
+..055W5444433320
+..05544444433210
+..04444443333210
+...04433332210..
+....0000000000..
+[TRIO_CONTACTS_ADDON]
+A=3a6ad8 leather
+D=f0c83a metal
+................
+..22222220......
+..254444430.....
+..2433333330....
+..24322223330...
+..242111111230..
+..231111111230..
+..231qqqqqq330..
+..231qpqqpq430..
+..231ppoopp430..
+..231qpqqpq430..
+..231qqqqqq430..
+..233344444520..
+..222333333210..
+..000000000000..
+................
+[stew]
+A=9a6030 leather
+B=b0442a cloth
+................
+................
+................
+....aaaaaaaa....
+..aaeededdccaa..
+.aeedeeddddccca.
+0aeeeededddccba0
+05aadddddccbaa30
+0554aaaaaaaa3320
+0545544444333210
+.05444544333210.
+.04444443333210.
+..044433332210..
+...0033222100...
+.....000000.....
+................
+[WARTS_STEW < stew]
+B=a82438 cloth
+C=f0d8c0 cloth
+@4,5
+.gg..
+gkjg.gg
+.ihhgjig
+..h..ih
+[MARSH_SPORE_SOUP]
+A=3a4a50 metal
+B=5a7a4a cloth
+C=26323a metal
+D=b8a8e8 gem
+................
+................
+................
+................
+...2222222220...
+.221dpppeppp120.
+.2deffoeeeoddb0.
+21eeedddddddcb30
+g1bccbcppbbbbb1g
+.i1bbbcobbbbb1g.
+.gh111bbbb111jg.
+..gjjkkkkkkjjg..
+...gkjjjjjiig...
+....gggggggg....
+................
+................
+[AGARICUS_SOUP < stew]
+B=d8a86a cloth
+C=d83a3a cloth
+@4,4
+..ggg.
+.gkWjg
+gkjjWhg
+.gWihg
+[leafy]
+A=c83a3a leather
+B=8a5a34 leather
+.......0........
+......050..0....
+..0..0540.040...
+..040054300430..
+..054044330430..
+...0554430430...
+.00.05443330000.
+0554004343305430
+.044430430044330
+..0444b4304430..
+...00bab00330...
+.....0ba00......
+......ba........
+......ba........
+.....bcb........
+......aa........
+[DEAD_BUSH_OF_LOVE]
+; it dried out around her heart
+A=a86a38 leather
+B=ff3a6e gem
+..0..........0..
+.040..0..0..030.
+..0400400300300.
+.0.04aaa0aaa030.
+040.affeaeedca0.
+.040afWeeeddca30
+..04afeeedddca0.
+000.0aeeddcca030
+0540.0aedcca0320
+.0540.0acca0320.
+..05400aa00320..
+...05405403320..
+....054543320...
+.....0544320....
+.....0543320....
+......00000.....
+[TRUE_ESSENCE]
+A=3ae0c8 glow
+B=f4f4ff cloth
+.......00.......
+......0540......
+.....055430.....
+.....054430.....
+....05544330....
+...05544aa330...
+...0544aeda30...
+..0554aefdca30..
+..0544aeddca30..
+..0544adccba30..
+..05444acba330..
+..044444aa3320..
+...0444333320...
+....03333220....
+.....000000.....
+................
+[RUSTYS_MINECART]
+A=c8703a metal
+B=6a5a5e metal
+C=ffc02a gem
+................
+.....gg..gg.....
+...ggkjggkig....
+..00gkjihjihg00.
+.0540ghhghgg0430
+0555444444333320
+0000000000000010
+.05444444433210.
+.05434444333210.
+.04444434333210.
+.04444443332210.
+..033333322210..
+..000000000000..
+.aeda......aeda.
+.adca......adca.
+..aa........aa..
+[LUCKY_HOOF]
+; a horse shoe
+A=b4bccc metal
+B=4ad84a gem
+................
+....00000000....
+..005555444400..
+.05544444443330.
+.05443000033330.
+05440..aa..04320
+0540.aeaaea.0320
+0540.addaca.0320
+0540..aeca..0320
+0544.addaca.4320
+.0540.aaaa.0320.
+.0540..b...0320.
+.05430....04320.
+.05440....04320.
+..0000....0000..
+................
+[ETERNAL_HOOF < LUCKY_HOOF]
+A=f8b82a metal
+B=c86af8 glow
+@1,1
+W
+@14,2
+W
+[PET_ITEM_TIER_BOOST]
+; an arrow on a dog tag
+A=d8283a cloth
+B=f6b82c metal
+C=8a3af0 gem
+.000........000.
+05540......04430
+0544300000033320
+.05444444333220.
+..000.afda.000..
+....aaeddcaa....
+...afeeddddca...
+..afedglgddcba..
+.afedgllkgdccba.
+.aedgkkkjjgccba.
+.aeddgkkjgdccba.
+.aeddgkjigdcbba.
+.aedcgjjigccbba.
+..addcggggcbba..
+...aaccccbbaa...
+.....aaaaaa.....
+[PET_ITEM_EXP_SHARE < PET_ITEM_TIER_BOOST]
+; two orbs on a silver tag
+A=2a5ad8 cloth
+B=c8d0e0 metal
+C=4ae03a glow
+@4,7
+eddddddc
+ddgggddc
+dglkjgdc
+dgkjgggc
+ddgglkjg
+ddcgkjhg
+dccdgggc
+[PET_ITEM_SADDLE]
+A=b0642c leather
+B=f03a44 cloth
+C=ffc02c metal
+................
+.000........000.
+05540......05430
+055540....054430
+0555540000554330
+.05555544444330.
+..0555444444330.
+.aa05444444330a.
+affea04444330dca
+aeeeda044330ddca
+aeeedda0540dddca
+gkgkgkg0430gkgkg
+.g.g.g.0430.g.g.
+......gkkkjg....
+......gj..ig....
+......gggggg....
+[FRAMED_VOLCANIC_STONEFISH]
+A=8a5a34 leather
+B=f0e0b8 cloth
+0000000000000000
+0555555555555530
+0500000000000030
+050ddddddddddc30
+050ddddddddddc30
+050ddddddddddc30
+050ddddddddddc30
+050ddddddddddc30
+050ddddddddddc30
+050ddddddddddc30
+050ddddddddddc30
+050ccccccccccc30
+0500000000000030
+0433333333333320
+0000000000000000
+................
+&fish 4,4 A=8a3a2a B=ff8a2a
+[MITHRIL_TECH]
+; a board with a mithril core
+A=14806c leather
+B=7affe4 glow
+C=ffca3a metal
+.g.g.g..g.g.g...
+0i0i0i00i0i0i00.
+0555555544444330
+g5jj4444444j433g
+0i54aaaaaa4j4330
+04j4aeeeda4i4330
+g4j4aefdca4i43ig
+0444aeddca443330
+04i4addcca4j4330
+g4i4accbba4j43ig
+0444aaaaaa443320
+04jj4444444ii320
+0433333333333220
+0000000000000000
+.i.i.i..i.i.i...
+.g.g.g..g.g.g...
+[DIRTY_RUG]
+A=b8443a cloth
+B=f0bc4a cloth
+C=6a4a30 leather
+................
+.00000000000000.
+f05555544444430e
+005aeeeeddddc300
+e05ea4444443c30d
+005e44aeea44c300
+e05e4aefdda4c30d
+005d4efaadd4c300
+e04d4edaacc4b30c
+004d4addcca3b300
+d04d43addbihb30c
+004da3333hjih200
+d04ccihbbbhhb20b
+0033jh3322222200
+.00000000000000.
+................
+[MOODY_GRAPPLESHOT]
+:hand
+A=5a6a9c metal
+B=ff7a22 glow
+C=9a5a2c leather
+...........0000.
+........000540..
+.......0540050..
+........00.0430.
+..........054030
+.........054300.
+....0000054330..
+...05554054330..
+..0554444433300.
+.055aaaa4333200.
+.054afeda432220.
+.044aedca322200.
+..044aaa32000...
+...gg0000.......
+..gkig..........
+..ggg...........
+[FLYCATCHER_UPGRADE]
+; a hungry plant
+A=3aa83a leather
+B=e8306a gem
+C=f8f4d8 bone
+..000......000..
+.0554g.gg.g4430.
+0554ggkggkgg4330
+054gaagaagaag320
+054aeedeeddca320
+054aeedddddca320
+.054aeddddca320.
+.0554aaaaaa4320.
+..055444443320..
+...00g4gg3g20...
+....00330000....
+.gg...0430..00..
+0540..0430.0430.
+.05430043004320.
+..0044043043200.
+....0000000.....
+[OVERFLUX_CAPACITOR]
+A=3c4880 metal
+B=2ae0ff glow
+C=ffbc30 metal
+.....gggggg.....
+....gkjjiihg....
+...000000000....
+...05aaaaaa20...
+...05afeedb20...
+...04aeffdb20...
+...04aedWda20...
+...05adWWda20...
+...04aWWdda20...
+...04aeWdda20...
+...04adccba20...
+...04aaaaaa20...
+...0000000000...
+....gkjjiihg....
+.....gh..gh.....
+.....gg..gg.....
+[HAMSTER_WHEEL]
+A=b8c4d8 metal
+B=e0903c fur
+C=fff0dc fur
+D=d83a5a metal
+....00000000....
+..005555444300..
+.05500000000430.
+.050..4..4..030.
+0540..3..3..0430
+050...3..3...030
+050......3...030
+050..aaaafaaa030
+040.afeeeeefda30
+040aeeeedeeKed30
+0400dddkkkdkkh30
+.040cccjjjjccg20
+.0330aa.00aa320.
+..003333333220..
+..mm00000000mm..
+.mpom......mnnm.
+[FROZEN_WATER_PUNGI]
+; a snake flute made of ice
+A=8ad8f8 gem
+B=f0c83a metal
+.............00.
+............0540
+...........0540.
+..........0430..
+.....00000430...
+....05544430....
+...0554444330...
+...0544443330...
+...04444433220..
+...aaccbb320a...
+..0430aab0aa....
+.0530.0430......
+0540.0530.......
+0K0.0540........
+040.0K0.........
+00..040.........
+[CADUCOUS_LEGUME]
+A=8ab04a leather
+B=c83a5a gem
+................
+............00..
+...........0540.
+..........05430.
+.......000ab430.
+.....00544dcb30.
+....0544ab44330.
+...0544aedb3320.
+..054ab4dcb320..
+..04aedb33320...
+.054adcb3320....
+.0544bb3320.....
+.044433320......
+.0543320........
+0430000.........
+.00.............
+[CADUCOUS_FEEDER]
+; a bowl with two charges of carrot candy
+A=5a7a3a leather
+B=f0842a gem
+C=f0c83a metal
+...........00...
+....a....0440...
+...aea.a0430....
+..aedda0aea.....
+..aeddcaedda....
+.aeeddcbedcca...
+.aeddccbdccba...
+0000000000000000
+0555544444444330
+0544444444433320
+.04444gkig433220
+.0444gkjihg3320.
+..0344gihg3220..
+...0333gg3220...
+....00222200....
+......0000......
+[AGARIMOO_TONGUE]
+A=e85a6a leather
+B=c83a3a cloth
+................
+.00.............
+05540...........
+0555400.........
+.05544400.......
+..0554434400....
+..05544344430...
+...055443444430.
+....05544344430.
+.....0544434430.
+......0544433430
+.......054444330
+........0444320.
+.........033330.
+..........0000..
+................
+[BARRY_PEN]
+A=2c4a9c metal
+B=ffc43a metal
+C=dfe6f2 metal
+............00..
+...........0550.
+..........055320
+.........0553210
+........a553210.
+.......0ff3210..
+......055dc10...
+.....05532ba....
+....0553210.....
+...af53210......
+...gfd210.......
+..gljcb0........
+..gjiga.........
+.gjgg...........
+..g.............
+................
+[bucket]
+A=b4bccc metal
+B=f0702a glow
+..000......000..
+.05400000000430.
+.04aaaaaaaaaa30.
+.0afeeffeeddda0.
+0afeWeedddedcca0
+0aaeeeddddccbaa0
+055aaedcaaaaa330
+05554aeda4433320
+.0000aeca000000.
+.055544aa443320.
+.05444444443320.
+..054444443320..
+..000000000000..
+..054444443320..
+...0443333220...
+....00000000....
+[MAGICAL_LAVA_BUCKET < bucket]
+C=ffe04a glow
+@4,4
+k..j
+.j..k
+[MAGICAL_WATER_BUCKET < bucket]
+B=3a8af8 gem
+C=b0f0ff glow
+@4,4
+k..j
+.j..k
+[MAGICAL_MILK_BUCKET < bucket]
+B=f8f4ec cloth
+C=ffb8e8 glow
+@4,4
+k..j
+.j..k
+[RIFT_BUCKET < bucket]
+A=6a5a8a metal
+B=b04af8 glow
+[FRESH_SPRING_WATER < bucket]
+A=a8703a leather
+B=5ac8f8 gem
+C=5ab84a cloth
+@10,3
+.gg
+gkig
+.hhg
+[LIL_PAD]
+; smiles back
+A=5ac84a cloth
+B=f8a8d0 cloth
+................
+................
+..........ab....
+.........aeda...
+....00000addb...
+..005555444b00..
+.05544444443330.
+0554444444403320
+0554K444K403.20.
+0544K444K4333320
+0444444444443320
+04444K4K44433320
+.04444K44433330.
+..033333333220..
+...0000000000...
+................
+[REMOTE_TIME_CHAMBER_REMOTE]
+A=4a5a88 metal
+B=3ae0ff glow
+C=ff3a4a gem
+D=ffc83a gem
+..........00....
+.........0gg0...
+.........0hg0...
+..00000000430...
+.05555444444330.
+.05aaaaaaaa4330.
+.05affeeeda3320.
+.05afeeedca3320.
+.04aeeddcca3320.
+.04aeddccca3320.
+.04aaaaaaaa3220.
+.04444444433220.
+.04gk4mq4443220.
+.04hg4nm4333220.
+.03333333332220.
+..000000000000..
+[LARVA_HOOK]
+:hand
+A=c8d0dc metal
+B=7a4a26 leather
+C=f0dcb0 cloth
+.......00000....
+.....00554430...
+....0554443320..
+....054300004320
+....0430...04330
+....000....05430
+..........054430
+......gg0544330.
+......gkjg4330..
+......gjihg30...
+.....aagihg.....
+....aefaagg.....
+...aeedbag......
+..aeedba........
+.aedcba.........
+.aaaa...........
+[BLOODBADGE]
+A=e0202e gem
+B=ffbe34 metal
+C=f6ead6 bone
+.....aaaaaa.....
+...aafeeeddaa...
+..afeggggggdca..
+.afegkkk0jjihca.
+.aegkkk050jiiha.
+aeggkkk0540jiiba
+aedgkk055430jhba
+aedgkj05W4320hba
+aecgjj0544320hba
+adcgjj0444320gba
+.acgjii043200ga.
+.acbghii000hgba.
+..acbgggggggba..
+...aaccbbbbaa...
+...0440aa0330...
+...000....000...
+[COVEN_SEAL]
+; a red wax seal on old paper
+A=e0cc98 cloth
+B=d82a44 gem
+..000000000.....
+.05554444430....
+.0533333343300..
+.05544444443320.
+..0533343333320.
+..05544444443320
+..05333aaaa33320
+..0554aeeddaa220
+...05aefeeddca20
+...0aefeaadddca0
+...0aeeafdacdca0
+...0aeeaadacdcba
+....adeeaaddccba
+.....adddddccba.
+......aaccbbaa..
+........aaaa....
+[HORSEZOOKA]
+:hand
+A=7a9a4a metal
+B=b86a34 fur
+C=3c281e leather
+................
+..........0.....
+..........50....
+.........0550...
+........055320..
+.......05532110.
+......0553210...
+.....0553210....
+....0553210.....
+..05553210......
+..5553210.......
+.0553210........
+0553221.........
+.032110.........
+..010...........
+...0............
+@7,0
+.gaa.gaa.
+ggaeaaea.
+giaeedcaa
+gjaeKedca
+ghaeeeddca
+.gaeedaaca
+.gaeeca.aa
+[TURBOMAX_VACUUM]
+:hand
+A=f03444 metal
+B=3c4466 leather
+C=7af4ff glow
+.............aa.
+............aedb
+...........aedb.
+..........aedb..
+....0000.aeda...
+...055440edb....
+..054444330.....
+.0544ggg430.....
+.054gkjhg330....
+.044gjihg320....
+.0444ggg4320....
+..044443320.....
+..a0333320a.....
+.aca0000aca.....
+.aba....aba.....
+..a......a......
+[TALBOTS_THEODOLITE]
+A=f2b42c metal
+B=8a5a34 leather
+C=5ac8f8 gem
+..........0000..
+.......0005jjh0.
+.....005540kjig0
+...00554430jihg0
+.0055443330ihg0.
+0gh44433320000..
+0hg3332200......
+.0002000........
+.....05430......
+....0544330.....
+....0000000.....
+...aeb.ae.aeb...
+..aeb..ae..aeb..
+..ab...ae...ab..
+.aeb...ae...aeb.
+.aa....aa....aa.
+[MINION_EXPANDER]
+A=f4b42c metal
+B=3a6ae8 gem
+C=9af0ff gem
+......0000......
+.....055430.....
+....05544330....
+...0000430000...
+..00aaa43aaa00..
+.050afeeddca040.
+0554aeggggca4330
+05544eglkjd44320
+05444dgkjhc44320
+0444adggggca3320
+.040addccbba030.
+..00aaa43aaa00..
+...0000430000...
+....04433320....
+.....043320.....
+......0000......
+[MYSTERIOUS_MEAT]
+A=c84a4a leather
+B=f4ead8 bone
+................
+...........aa...
+..........aeda..
+..........addaa.
+....000000adeca.
+...0555440dacda.
+..0554444330aa..
+.055444444430...
+.054444544430...
+05444544443320..
+05444444544320..
+04445444444320..
+0444444443320...
+.043333333220...
+..0022222200....
+....000000......
+[CHILLED_PRISTINE_POTATO]
+A=d8b070 leather speck
+B=8ad8f8 gem
+.......b........
+....b..d..b.....
+.....000000.....
+...005544430....
+..0554e4444300..
+.05444444e44430.
+.0544e444444430b
+054444444e443320
+0544e44444443320
+b4444444e433320d
+.d444e44433322d.
+.bdd4444333dd0b.
+..0bdd43ddd3b0..
+....0bd0db0b....
+.....b..b.......
+................
+[SPOOKY_PIE]
+A=d8944a leather
+B=f0781a cloth
+................
+................
+.....000000.....
+...0054545400...
+..054eeeeee4530.
+.05eKKeeedKKd30.
+05eeKKeeedKKdd30
+04eeeeeeeeeedd30
+05eKeKeeeKdKdd20
+04edKKKKKKKddd20
+0535dddddddd3430
+.03543434343430.
+.03323232323220.
+..022222222220..
+...0000000000...
+................
+[sliced]
+A=e83a3a gem
+B=3a9a3a leather
+C=f4f4d8 cloth
+................
+..0.............
+.0500...........
+.055400.........
+055K54400.......
+05554K544300....
+0h554455K443300.
+0hh544K44444K430
+aeghh44544K44430
+aedghhh444443hha
+.aedcghhhhhhhgca
+.aeddccgggggccba
+..aaddddccccbba.
+....aaaccbbaaa..
+.......aaaa.....
+................
+[WARNING_FLARE]
+A=e83c34 cloth
+B=fff0e0 cloth
+C=ff9a2a glow
+D=fff4b0 glow
+...........gg...
+.........ggkjg..
+........gkqqkjg.
+........jqrrqkg.
+.......0kqrrqjg.
+......0540kqkjg.
+.....055440kjg..
+....05544430g...
+...0fe444330....
+..05efe4330.....
+.05544dedc0.....
+0fe4443dc0......
+0efe44330.......
+04ded330........
+.04dc30.........
+..0000..........
+[ALERT_FLARE < WARNING_FLARE]
+A=f0a020 cloth
+B=6a4a2a leather
+C=ffd02a glow
+D=fffbe0 glow
+[SOS_FLARE < WARNING_FLARE]
+A=3a4468 cloth
+B=ffc02a metal
+C=ff3a4a glow
+D=ffd8c0 glow
+[rocket]
+A=f03a3a cloth
+B=fff4e0 cloth
+C=9a6434 leather
+.......00.......
+......0540......
+.....055430.....
+....05554330....
+...0555444330...
+..000000000000..
+...05fe443cb0...
+...0fe544cb20...
+...0e544dc320...
+...0544ed3320...
+.00044ed433c000.
+05404ed433cb0430
+0540000000000320
+000..0gjhg0..000
+......gjhg......
+......gjhg......
+[FIREWORK_ROCKET < rocket]
+[RANDOM_FIREWORK < rocket]
+A=5a4af0 cloth
+B=8a7aff cloth
+@6,6
+WWW.
+...W
+..W.
+....
+..W.
+[BAT_FIREWORK < rocket]
+A=4a3a5a cloth
+B=8a7a9a cloth
+&bat 4,4
+[FESTIVE_FRISBEE]
+A=3aa84a cloth
+B=d83a3a cloth
+................
+................
+................
+.....000000.....
+...0055444300...
+.005544ee443300.
+054444eedd443330
+0544eeaaaacc3330
+0444edaaaabc3320
+04444dccbb433320
+.003333cb333200.
+...0033222200...
+.....000000.....
+................
+................
+................
+[FROSTY_SNOW_BALL]
+A=e8f4ff cloth
+B=8ac8f8 gem
+................
+...b........b...
+.....000000.....
+...0055544400...
+..055444444430..
+..054e44444430..
+.05444444e44330.
+.05444444444330.
+.054e4444443330.
+.0444444e433320.
+..044444333320..
+..034433333220..
+...0022222200...
+b....000000...b.
+......b..b......
+................
+[FERTILIZER]
+; a sack of the good stuff
+A=e8d4a4 cloth weave
+B=3ab83a leather
+C=7a4a26 leather
+....00....00....
+...0550000540...
+...0554544430...
+....0ijjihg0....
+...00gggggg00...
+..055444444330..
+.05554455444330.
+.0554455aa44330.
+0554455aeda44330
+055445aeeca44320
+05544aeedca43320
+054444adca443320
+054444aba4433220
+0444a44443333220
+.0444333333gkjg.
+..00000000gkjihg
+[WHOLESALE_WHEAT]
+; a bale
+A=f0c040 leather
+B=c83a2c leather
+................
+....00000000000.
+...054fe544fe330
+..054fe544fe3210
+.054fe544fe43210
+0000000000003210
+054fe544fe403210
+045ed454ed302210
+054ed545ed303210
+044dc444dc402310
+054dc454dc303110
+045dc445dc302210
+044dc444dc303210
+034cb343cb20210.
+033cb333cb2010..
+0000000000000...
+[AUTO_SMELTER]
+; a furnace block with coals in it
+A=9a9ca8 bone
+B=ff8a1c glow
+................
+....00000000000.
+...0555454443330
+..05545444433210
+.055544454332210
+0000000000002110
+0555455445302210
+0544444444301210
+0443333333302110
+0500000000302210
+040abccba0301210
+040bdeedb0302110
+040deffed030220.
+040effffe03010..
+0333333333300...
+000000000000....
+[SUPER_FURNACE < AUTO_SMELTER]
+A=7284b4 metal
+B=3ab0ff glow
+C=d8e0f0 metal
+@1,6
+kji....jih
+ji......ih
+i........h
+@1,14
+jiihhhhhhg
+[HYPER_FURNACE < AUTO_SMELTER]
+A=7a48b8 metal
+B=ff4ae0 glow
+C=ffc02a metal
+D=7af0ff gem
+@1,6
+kji....jih
+ji......ih
+i........h
+@1,14
+jiihhhhhhg
+@7,1
+.mmm
+mrqpm
+.mom
+[COMPACTOR]
+; a press
+A=8c98b4 metal
+B=f4b42c metal
+C=d4dcec metal
+D=a8703a leather
+.00000000000000.
+0555544444443330
+0544444443333320
+0aaaaaaaaaaaaaa0
+0afeededcdcdcba0
+0aaaaaaaaaaaaaa0
+.050.055430.030.
+.040.054320.030.
+.04gggggggggg20.
+.04gkkjjjiihg20.
+.04ghhhhhhggg20.
+.040mqqppoom020.
+.040mpponnnm020.
+0000000000000000
+0555444444333320
+0000000000000000
+[SUPER_COMPACTOR_3000 < COMPACTOR]
+A=e83a3a metal
+D=3ae0ff gem
+[DWARVEN_COMPACTOR < COMPACTOR]
+A=2aa88a metal
+D=6affc0 gem

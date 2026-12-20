@@ -1,0 +1,114 @@
+{
+  "id": "bestiary",
+  "part": "systems",
+  "title": "Bestiary",
+  "summary": "A kill counter for every mob family that pays Strength, Magic Find, coins and SkyBlock XP as you go, and a free checklist of where to hunt.",
+  "icon": "BRAMASS_BEASTSLAYER_NPC",
+  "pages": [
+    {
+      "id": "bestiary_overview",
+      "title": "How the Bestiary works",
+      "summary": "Every kill counts toward a family, and every family has tiers.",
+      "blocks": [
+        {"t": "p", "text": "The Bestiary tracks how many mobs you have killed, grouped by **family** (all the Crypt Ghouls, all the Emerald Slimes and so on). Each family has tiers. Every time you reach a tier you get a reward, and when you have enough tiers across many families you also unlock milestones."},
+        {"t": "p", "text": "You start it by talking to [[BRAMASS_BEASTSLAYER_NPC]] in Spider's Den. After that, every kill adds to your count, and you can open the Bestiary from the Quest Log in the [[SKYBLOCK_MENU]] to see your progress per island."},
+        {"t": "npcs", "rows": [
+          {"id": "BRAMASS_BEASTSLAYER_NPC", "mark": "required", "why": "Talking to him switches the Bestiary on. Kills before that are not counted, so do it early, ideally before you start grinding mobs.", "reward": "Access to the Bestiary."}
+        ]},
+        {"t": "h", "text": "What counts as a kill"},
+        {"t": "list", "items": [
+          "You get credit if you help to kill a mob, you do not have to land the last hit.",
+          "Dungeon and Kuudra mobs share credit with everyone in the same run.",
+          "Mobs that you own, such as sea creatures you fished up, always count for you, even if you did not hit them."
+        ]},
+        {"t": "p", "text": "The community wiki says the Bestiary tracks around 360 mobs. In the game data they are grouped under places: islands, events like the Spooky Festival and Mythological creatures, plus boss groups like Kuudra and the Catacombs."},
+        {"t": "hint", "kind": "tip", "text": "Switch the Bestiary on before you do anything else that involves killing, like your first trip to [[#spiders_den]]. A tier is a lasting bonus, and every kill you made before Bramass is lost for good."},
+        {"t": "h", "text": "Pages in this chapter"},
+        {"t": "list", "items": [
+          "[[#bestiary_brackets]] shows the kill brackets and the generated table.",
+          "[[#bestiary_rewards]] lists what each tier and milestone pays.",
+          "[[#bestiary_areas]] shows which areas have which families."
+        ]}
+      ]
+    },
+    {
+      "id": "bestiary_brackets",
+      "title": "Brackets and tiers",
+      "summary": "How many kills a tier needs.",
+      "blocks": [
+        {"t": "p", "text": "Every family belongs to one of 8 **brackets**. A bracket is a list of cumulative kill counts for the 25 tiers. Bracket 1 is for the most common mobs and needs the most kills. Bracket 8 is for rare bosses and needs the fewest. Many families do not use all 25 tiers, they stop at a lower cap that is shown in the menu."},
+        {"t": "table", "head": ["Bracket", "Kills for the first tier", "Kills for the last tier (25)"], "rows": [
+          ["1", "20", "1,000,000"],
+          ["2", "5", "250,000"],
+          ["3", "4", "100,000"],
+          ["4", "2", "25,000"],
+          ["5", "1", "10,000"],
+          ["6", "1", "7,500"],
+          ["7", "1", "3,000"],
+          ["8", "1", "200"]
+        ]},
+        {"t": "p", "text": "The full table of kill counts for every tier is generated from the game data below. Pick the bracket from the left, and read across."},
+        {"t": "gen", "what": "bestiary"},
+        {"t": "p", "text": "Hunting mobs and critters use their own brackets, based on the rarity of their shard, from Common to Legendary."},
+        {"t": "hint", "kind": "info", "text": "You almost never need the top tiers. The first ten tiers of a family are cheap, and they give the stats that matter early on. See [[#bestiary_rewards]]."}
+      ]
+    },
+    {
+      "id": "bestiary_rewards",
+      "title": "What the Bestiary pays",
+      "summary": "Per tier rewards and milestones.",
+      "blocks": [
+        {"t": "p", "text": "Most families give the same shape of reward per tier. These are examples from the community wiki for one standard family, so use them as a guide, and trust the menu for the exact numbers of the family in front of you."},
+        {"t": "table", "head": ["Tier", "Reward"], "rows": [
+          ["I", "+3 Strength, +3 Magic Find, +2 percent coins from the mob, a little XP orb bonus and 1 SkyBlock XP"],
+          ["X", "+30 Strength, +30 Magic Find, +20 percent coins, and 10 SkyBlock XP"],
+          ["XXV", "+75 Strength, +75 Magic Find, +50 percent coins, and 25 SkyBlock XP"]
+        ]},
+        {"t": "p", "text": "Farming and Hunting families pay in their own stat instead: Farming Fortune and Hunting Fortune, with a bonus to Hunting XP on top, see [[#levels_skills]]."},
+        {"t": "h", "text": "Milestones"},
+        {"t": "p", "text": "Each time your total number of tiers crosses a milestone line, you get +1 Health. Every fifth milestone pays Combat XP, which grows with each reward, and every tenth milestone pays 10 SkyBlock XP. Rewards wait until you claim them, so they never expire."},
+        {"t": "list", "items": [
+          "A tier of a family you will grind anyway is free stats, so check the Bestiary before you change areas.",
+          "The Strength and Magic Find from the tiers apply in every place, not only against that mob.",
+          "Milestone Combat XP does not use Combat Wisdom, but pet XP bonuses can affect it according to the wiki, which the page itself marks as unconfirmed."
+        ]},
+        {"t": "hint", "kind": "tip", "text": "Magic Find from the Bestiary helps your Slayer and dungeon drops. Early tiers on many families are worth more than the late tiers on one family. See [[#slayers]] and [[#dungeons]]."}
+      ]
+    },
+    {
+      "id": "bestiary_areas",
+      "title": "Where the families live",
+      "summary": "How many families each area has.",
+      "blocks": [
+        {"t": "p", "text": "The game data groups the Bestiary by area. This table shows how many families each area has in the current data, so you can see where the cheapest tiers are."},
+        {"t": "table", "head": ["Area", "Families"], "rows": [
+          ["Catacombs", "35"],
+          ["Moonglade Marsh", "35"],
+          ["Torrhus Canyon", "30"],
+          ["Crimson Isle", "20"],
+          ["Garden", "17"],
+          ["Dwarven Mines", "14"],
+          ["Kuudra", "13"],
+          ["Spider's Den", "12"],
+          ["Mythological Creatures", "12"],
+          ["Lotus Atoll", "11"],
+          ["Crystal Hollows", "10"],
+          ["The End", "9"],
+          ["Private Island", "8"],
+          ["Hub", "7"],
+          ["Spooky Festival", "7"],
+          ["Farming Islands", "6"],
+          ["Deep Caverns", "6"],
+          ["Jerry", "4"],
+          ["The Park", "2"]
+        ]},
+        {"t": "list", "items": [
+          "Early game: the Hub and Farming Islands, see [[#hub]] and [[#farming]]. The kill brackets there are easy.",
+          "Mid game: Spider's Den and the Dwarven Mines, see [[#spiders_den]] and [[#dwarven]].",
+          "Late game: the Catacombs, Kuudra and the two Galatea islands, see [[#dungeons]], [[#crimson]] and [[#foraging]]."
+        ]},
+        {"t": "p", "text": "If you only want to farm a few tiers of Strength and Magic Find, start with the families you already kill in the area you are currently in, then step outward over time. For a rough picture of how much XP this gives, see [[#levels_skyblock]]."}
+      ]
+    }
+  ]
+}

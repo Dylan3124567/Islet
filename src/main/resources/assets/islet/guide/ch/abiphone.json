@@ -1,0 +1,112 @@
+{
+  "id": "abiphone",
+  "part": "systems",
+  "title": "The Abiphone",
+  "summary": "A phone that lets you call NPCs from anywhere. Models, contact slots, the best contacts, and how to add all of them for the XP.",
+  "icon": "ABIPHONE_FLIP_DRAGON",
+  "pages": [
+    {
+      "id": "abiphone_overview",
+      "title": "What the Abiphone does",
+      "summary": "Buy a phone, add NPCs, call them from anywhere.",
+      "blocks": [
+        {"t": "p", "text": "An Abiphone is an item that stores NPCs as **contacts**. Once an NPC is in your phone, you can call them with a right click, or with a command like /call agatha, and use their services without walking to them. That means a Slayer quest from the middle of a mine, or a vote for the mayor while you farm."},
+        {"t": "p", "text": "Each unique contact you add also gives 10 SkyBlock XP, once, so a full phone is worth a real chunk of [[#levels_skyblock|levels]]."},
+        {"t": "h", "text": "Where to get one"},
+        {"t": "list", "items": [
+          "The basic model is sold by [[ALDA_NPC]] in the Hub, at a store called Abiphones & Co, for 100,000 coins.",
+          "Every better model is sold by Udel on the Crimson Isle, see [[#crimson]]. The prices are shown in the shop and move slightly over time.",
+          "Bingo profiles receive the special [[ABINGOPHONE]] for free."
+        ]},
+        {"t": "npcs", "rows": [
+          {"id": "ALDA_NPC", "mark": "required", "why": "Her shop is where the first Abiphone is sold. You cannot start the system without it.", "wants": "100,000 coins.", "reward": "An [[ABIPHONE_BASIC]]."},
+          {"id": "UDEL_NPC", "mark": "worth", "why": "He sells the better models, the ones with more slots and extra features.", "reward": "Better phones."},
+          {"id": "CLERK_SERAPHINE_NPC", "mark": "worth", "why": "Easy to add, and one call is the fastest way to vote in an election, see [[#mayors_overview]]."}
+        ]},
+        {"t": "h", "text": "Pages in this chapter"},
+        {"t": "list", "items": [
+          "[[#abiphone_models]] compares the models.",
+          "[[#abiphone_contacts]] explains adding contacts and lists the ones that are worth it.",
+          "[[#abiphone_extras]] covers Do Not Disturb, slot upgrades, cases and games."
+        ]}
+      ]
+    },
+    {
+      "id": "abiphone_models",
+      "title": "Models compared",
+      "summary": "How many contacts each phone holds and which features it adds.",
+      "blocks": [
+        {"t": "p", "text": "The model decides how many contacts you can hold, and which extras you get. The table lists the main steps from the community wiki. Names are the in game ones. Several colour variants exist for the same tier, with the same numbers or very close, so check the tooltip before you buy."},
+        {"t": "table", "head": ["Model", "Contacts", "Features"], "rows": [
+          ["[[ABIPHONE_BASIC]]", "6", "Contacts directory"],
+          ["[[ABIPHONE_X_PLUS]]", "7", "Contacts directory"],
+          ["[[ABIPHONE_XI_ULTRA]]", "8", "Contacts directory"],
+          ["[[ABIPHONE_XII_MEGA]]", "9", "Directory and Do Not Disturb"],
+          ["[[ABIPHONE_XIII_PRO]]", "10", "Adds Snake"],
+          ["[[ABIPHONE_XIV_ENORMOUS]]", "11", "Adds Tic Tac Toe"],
+          ["[[ABIPHONE_FLIP_DRAGON]]", "12", "Adds ringtones"],
+          ["[[ABIPHONE_FLIP_PLUS_FLOWER]]", "13", "Adds speed dial"],
+          ["[[ABINGOPHONE]]", "20", "Bingo reward, with directory and Do Not Disturb"]
+        ]},
+        {"t": "p", "text": "The Snake and Tic Tac Toe games, ringtones and speed dial are fun but do not change your power. The features that matter are the contact slots and Do Not Disturb."},
+        {"t": "h", "text": "Which one should you buy"},
+        {"t": "list", "items": [
+          "**Early game:** the basic phone from Alda is enough. It holds 6 contacts, which is enough for the useful ones.",
+          "**Mid game:** go for the XII tier or higher, because you will want Do Not Disturb as soon as your phone has a few chatty contacts.",
+          "**Late game:** buy the largest one you can afford if you want every contact for XP. Otherwise stay with the one you have, and add slots with a contacts trio, see [[#abiphone_extras]]."
+        ]},
+        {"t": "hint", "kind": "tip", "text": "A better phone is mostly a luxury. Spending tens of millions of coins to add a few contact slots makes sense only if you have run out of every other upgrade that helps you earn coins. See [[#economy]]."}
+      ]
+    },
+    {
+      "id": "abiphone_contacts",
+      "title": "Contacts: who to add",
+      "summary": "How to add a contact, and which ones deserve a slot.",
+      "blocks": [
+        {"t": "p", "text": "To add a contact, right click the NPC while holding your Abiphone. Some NPCs ask for a requirement first, such as an item, coins or a level in a skill. The game data has 87 contacts. The phone's own directory lists the location, the requirement and a difficulty for each one, and you can filter it by what you are missing."},
+        {"t": "p", "text": "You cannot add the visitors of the Garden. If you lose a contact, some of them can be added again through Ziri."},
+        {"t": "npcs", "rows": [
+          {"id": "MADDOX_THE_SLAYER_NPC", "mark": "worth", "why": "He lets you start Slayer quests from anywhere, which is the single most useful call in the game for a Slayer grinder.", "wants": "A Maddox Batphone item.", "reward": "Slayer quests by phone, see [[#slayers]]."},
+          {"id": "CLERK_SERAPHINE_NPC", "mark": "worth", "why": "You can vote in the mayor election from anywhere in the game.", "wants": "Nothing.", "reward": "Voting by phone."},
+          {"id": "PROFESSOR_WYND_NPC", "mark": "worth", "why": "He warns you about weather events, which matters for some farming and fishing setups.", "wants": "A Weather Wand."},
+          {"id": "MORT_NPC", "mark": "worth", "why": "You can queue for dungeons from outside of the Hub, see [[#dungeons]].", "wants": "A Saving Grace and a Spirit Bone."},
+          {"id": "SIRIUS_NPC", "mark": "worth", "why": "He is the Dark Auction host, and the contact gives a small refund on winning bids, see [[#events_darkauction]].", "wants": "Sirius' Personal Phone Number."},
+          {"id": "QUEEN_MISMYLA_NPC", "mark": "worth", "why": "She is the commission giver of the Dwarven Mines, and the phone saves the walk back to her, see [[#dwarven]].", "wants": "A Royal Pigeon."},
+          {"id": "JACOB_NPC", "mark": "worth", "why": "He starts the farming contests and lets you check the schedule. Required before you can add Anita.", "wants": "10 Jacob's Tickets."},
+          {"id": "ANITA_NPC", "mark": "worth", "why": "She sells the farming upgrades you buy with tickets, see [[#events_jacob]].", "wants": "Jacob's contact and 1 Gold Medal."}
+        ]},
+        {"t": "h", "text": "Free contacts to fill your phone"},
+        {"t": "p", "text": "A good number of NPCs ask for nothing. They are worth adding at the start, one for each time you pass them, to gather the XP. In the game data these include Alda, Agatha, Aranya, Bingo, Clerk Seraphine, Igrupan, Kaus, Pablo, Plumber Joe, Rollim, Rusty, Sirih, Suus, Taylor, Tony and Duncan."},
+        {"t": "h", "text": "Contacts with harder requirements"},
+        {"t": "list", "items": [
+          "The Blacksmith asks for 32,000,000 coins, and Jax for 10,000,000 coins or the Target Practice course.",
+          "Zog asks for 5 maxed legendary pets, see [[#pets]].",
+          "Vulcan asks for a completed Infernal Kuudra run, see [[#crimson]].",
+          "Bartender asks for a high Spider Slayer level, see [[#slayers]].",
+          "Several in the Dwarven Mines and Galatea want item drops or shards that you can only get through that content."
+        ]},
+        {"t": "hint", "kind": "warn", "text": "A requirement item is usually used up when you add the contact. Read the tooltip, and do not hand in a rare item by accident."}
+      ]
+    },
+    {
+      "id": "abiphone_extras",
+      "title": "Do Not Disturb, slots and cases",
+      "summary": "Making the phone quieter and bigger.",
+      "blocks": [
+        {"t": "p", "text": "Contacts call you now and then to offer quests, and the more you have the more your chat fills. From the XII model on you can use **Do Not Disturb**, which silences chosen NPCs one by one. Do that once for every contact you only added for the XP."},
+        {"t": "h", "text": "More slots"},
+        {"t": "list", "items": [
+          "The [[TRIO_CONTACTS_ADDON]] (sometimes called the contacts trio) adds 3 slots each and can be bought many times, for a total of up to 75 slots.",
+          "An Abicase such as the [[ABICASE_SUMSUNG_1]] adds 1 slot, and the Sumsung GG adds 2.",
+          "Relays in the 9f network can add up to 2 more slots.",
+          "Elizabeth in the Hub is a contact that asks you to hand in a trio as her requirement."
+        ]},
+        {"t": "npcs", "rows": [
+          {"id": "ELIZABETH_NPC", "mark": "worth", "why": "She is a Hub contact whose requirement is a contacts trio, so she is the first place to spend one.", "wants": "An Abiphone Contacts Trio."}
+        ]},
+        {"t": "hint", "kind": "info", "text": "Names of the slot upgrades are from the community wiki. Hypixel renames and rebalances items often, so check the shop text."},
+        {"t": "p", "text": "Further reading: [[#mayors_plan]] for using the phone to vote, [[#levels_skyblock]] for what the XP does, and [[#endgame]] for how players fill the last empty slots."}
+      ]
+    }
+  ]
+}

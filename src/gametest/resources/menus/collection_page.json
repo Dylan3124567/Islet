@@ -1,0 +1,1223 @@
+{
+ "title": "Farming Collections",
+ "size": 90,
+ "slots": [
+  {
+   "slot": 0,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 1,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 2,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 3,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 4,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 5,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 6,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 7,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 8,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 9,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 10,
+   "stack": {
+    "id": "minecraft:wheat",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Wheat",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "View your Wheat collection",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "rewards and recipes.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Progress to Wheat IX: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "37.2%",
+        "italic": false,
+        "color": "yellow"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to view!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 11,
+   "stack": {
+    "id": "minecraft:carrot",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Carrot",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "View your Carrot collection",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "rewards and recipes.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Progress to Carrot VIII: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "72.8%",
+        "italic": false,
+        "color": "yellow"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to view!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 12,
+   "stack": {
+    "id": "minecraft:potato",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Potato",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "View your Potato collection",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "rewards and recipes.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Progress to Potato VII: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "55.0%",
+        "italic": false,
+        "color": "yellow"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to view!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 13,
+   "stack": {
+    "id": "minecraft:pumpkin",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Pumpkin",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "View your Pumpkin collection",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "rewards and recipes.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Progress to Pumpkin VI: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "21.3%",
+        "italic": false,
+        "color": "yellow"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to view!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 14,
+   "stack": {
+    "id": "minecraft:melon_slice",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Melon",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "View your Melon collection",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "rewards and recipes.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Progress to Melon V: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "91.0%",
+        "italic": false,
+        "color": "yellow"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to view!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 15,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 16,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 17,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 18,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 19,
+   "stack": {
+    "id": "minecraft:red_mushroom",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Mushroom",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "View your Mushroom collection",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "rewards and recipes.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Progress to Mushroom IV: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "44.4%",
+        "italic": false,
+        "color": "yellow"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to view!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 20,
+   "stack": {
+    "id": "minecraft:cocoa_beans",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Cocoa Beans",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "View your Cocoa Beans collection",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "rewards and recipes.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Progress to Cocoa Beans III: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "12.5%",
+        "italic": false,
+        "color": "yellow"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to view!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 21,
+   "stack": {
+    "id": "minecraft:cactus",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Cactus",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "View your Cactus collection",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "rewards and recipes.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Progress to Cactus II: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "8.0%",
+        "italic": false,
+        "color": "yellow"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to view!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 22,
+   "stack": {
+    "id": "minecraft:sugar_cane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Sugar Cane",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "View your Sugar Cane collection",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "rewards and recipes.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Progress to Sugar Cane VIII: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "60.1%",
+        "italic": false,
+        "color": "yellow"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to view!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 23,
+   "stack": {
+    "id": "minecraft:nether_wart",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Nether Wart",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "View your Nether Wart collection",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "rewards and recipes.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Progress to Nether Wart V: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "33.3%",
+        "italic": false,
+        "color": "yellow"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to view!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 24,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 25,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 26,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 27,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 28,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 29,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 30,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 31,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 32,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 33,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 34,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 35,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 36,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 37,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 38,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 39,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 40,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 41,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 42,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 43,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 44,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 45,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 46,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 47,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 48,
+   "stack": {
+    "id": "minecraft:arrow",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Go Back",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      {
+       "text": "To Collections",
+       "italic": false,
+       "color": "gray"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 49,
+   "stack": {
+    "id": "minecraft:barrier",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Close",
+      "italic": false,
+      "color": "white"
+     }
+    }
+   }
+  },
+  {
+   "slot": 50,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 51,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 52,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 53,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  }
+ ]
+}

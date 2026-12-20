@@ -1,0 +1,1025 @@
+; heads of the bosses in diamond and gold, and things that are no head at all
+[STATUE]
+; every statue stands on a small base and wears the same colors
+A=46dcd8 gem
+B=1d9ca8 gem
+C=c8fffa gem
+D=ffffff glow
+E=24566a metal
+:part
+box E -5.5,-0.6,-5.5 11,2,11
+
+[DIAMOND_BONZO_HEAD < STATUE]
+; the clown
+:look
+@0,1
+.BBBB......BBBB.
+BBBBBB....BBBBBB
+BBBBBB....BBBBBB
+BBBBBB....BBBBBB
+BBBBB......BBBBB
+.BBB........BBB.
+@3,1
+..AAAAAA..
+.AAAAAAAA.
+AAAAAAAAAA
+AAAAAAAAAA
+AAAAAAAAAA
+AAAAAAAAAA
+AAAAAAAAAA
+AAAAAAAAAA
+AAAAAAAAAA
+AAAAAAAAAA
+AAAAAAAAAA
+.AAAAAAAA.
+@4,5
+.b....b.
+XX....XX
+Xq....qX
+@7,7
+CC
+CC
+@4,9
+b......b
+XXXXXXXX
+.XrrrrX.
+..XXXX..
+@3,13
+EEEEEEEEEE
+EEEEEEEEEE
+:face
+33333333
+3bb33bb3
+3KK33KK3
+3Kq33qK3
+33333333
+b333333b
+KKrrrrKK
+3KKKKKK3
+:side
+dd333333
+dddd3333
+ddddd333
+dddd3333
+ddd33333
+33333333
+33333333
+22222222
+:part
+box C -1.5,-5,-7.6 3,3,3
+box B 4,-8.6,-2.6 5,5,6
+box B 6,-9.6,-1.6 3,3,4 light=0.5
+box B -9,-8.6,-2.6 5,5,6
+box B -9,-9.6,-1.6 3,3,4 light=0.5
+box E -5.5,-0.6,-5.5 11,2,11
+
+[DIAMOND_LIVID_HEAD < STATUE]
+; spiky hair and a cloth over the mouth
+:look
+@1,0
+..B..BB..BB.B.
+.BBB.BBBBBB.BB
+BBBBBBBBBBBBB.
+.BBBBBBBBBBBBB
+BBBBBBBBBBBBBB
+BBBBBBBBBBBBB.
+.BB........BBB
+.B..........B.
+@3,4
+A..AA.AA.A
+AAAAAAAAAA
+AAAAAAAAAA
+AAAAAAAAAA
+@3,6
+XXXX..XXXX
+XqrX..XrqX
+@3,9
+CCCCCCCCCC
+CCCCCCCCCC
+CCCCCCCCCC
+.CCCCCCCC.
+@3,8
+aaaaaaaaaa
+@3,13
+EEEEEEEEEE
+EEEEEEEEEE
+:face
+dddddddd
+d3dd3dd3
+33333333
+KKK33KKK
+Kqr33rqK
+jjjjjjjj
+jjjjjjjj
+jjjjjjjj
+:side
+dddddddd
+dddddddd
+dddddd33
+ddddd333
+dddd3333
+jjjjjjjj
+jjjjjjjj
+iiiiiiii
+:nape
+dddddddd
+dddddddd
+dddddddd
+dddddddd
+d3dddd3d
+jjjjjjjj
+jjjjjjjj
+iiiiiiii
+:part
+horn B 0,-8.4,-4 thick=3,1 long=2 n=3 turn=50,0,0 bend=-30,0,0
+horn B 3,-8.4,-3 thick=3,1 long=2 n=3 turn=30,0,30 bend=-20,0,0 both
+horn B 1.6,-8.4,0 thick=3,1 long=2 n=3 turn=-10,0,12 bend=-10,0,0 both
+horn B 0,-8.4,3 thick=3,1 long=2 n=3 turn=-40,0,0 bend=-10,0,0
+horn B 4.6,-7,2 thick=3,1 long=2 n=3 turn=-50,0,50 bend=-10,0,0 both
+horn C 1,-2,5 thick=2,1 long=3 n=3 turn=-130,14,0 bend=-10,0,0
+horn C -1,-2,5 thick=2,1 long=3 n=2 turn=-140,-14,0 bend=-10,0,0
+box E -5.5,-0.6,-5.5 11,2,11
+
+[DIAMOND_NECRON_HEAD < STATUE]
+; the wither lord, all teeth and crown
+:look
+@1,0
+BB..BB..BB..BB
+BBB.BBBBBB.BBB
+BBBBBBBBBBBBBB
+.BBBBBBBBBBBB.
+@2,3
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+.AAAAAAAAAA.
+.AAAAAAAAAA.
+@3,6
+XXXX..XXXX
+rrrX..Xrrr
+XXXX..XXXX
+@3,10
+XXXXXXXXXX
+XrXrXXrXrX
+XXXXXXXXXX
+@7,2
+CC
+CC
+@3,13
+EEEEEEEEEE
+EEEEEEEEEE
+:face
+33dccd33
+333cc333
+33333333
+KKK33KKK
+rrK33Krr
+33333333
+KrKrrKrK
+3KKKKKK3
+:side
+3d3dd3d3
+33d33d33
+33333333
+333333dd
+33333ddd
+333333dd
+33333333
+22222222
+:part
+box B -5.5,-9.6,-5.5 11,2,11
+horn B 4.2,-9,-4 thick=2,1 long=2 n=3 turn=6,0,14 both
+horn B 1.6,-9,-4.4 thick=2,1 long=2 n=2 turn=6,0,4 both
+horn B 4.6,-9,0 thick=2,1 long=2 n=2 turn=0,0,16 both
+horn B 4.2,-9,4 thick=2,1 long=2 n=3 turn=-6,0,14 both
+horn B 0,-9,4.4 thick=2,1 long=2 n=2 turn=-6,0,0
+box C -1,-10.4,-6.2 2,3,2
+box A -4,-2,-6 8,2,2
+north 0,0 K_K__K_K
+box E -5.5,-0.6,-5.5 11,2,11
+
+[DIAMOND_PROFESSOR_HEAD < STATUE]
+; round glasses, a big moustache and wild hair
+:look
+@0,2
+BB............BB
+BBB..........BBB
+BBBB........BBBB
+BBBB........BBBB
+.BBB........BBB.
+.BB..........BB.
+@3,1
+..AAAAAA..
+.AAAAAAAA.
+AAAAAAAAAA
+AAAAAAAAAA
+AAAAAAAAAA
+AAAAAAAAAA
+AAAAAAAAAA
+AAAAAAAAAA
+AAAAAAAAAA
+AAAAAAAAAA
+AAAAAAAAAA
+.AAAAAAAA.
+@3,5
+.EE....EE.
+ErqE..EqrE
+EqrEEEErqE
+.EE....EE.
+@3,9
+.CCC..CCC.
+CCCCCCCCCC
+CC.CCCC.CC
+@6,11
+XXXX
+@3,13
+EEEEEEEEEE
+EEEEEEEEEE
+:face
+33333333
+33333333
+tuut3uut
+urquuqru
+uqru3urq
+3uut3uu3
+jjjjjjjj
+j33KK33j
+:side
+d3333333
+dd333333
+ddd33333
+dddd3uuu
+dddd3333
+ddd33333
+dd333333
+22222222
+:nape
+33333333
+3dddddd3
+dddddddd
+dddddddd
+dddddddd
+3dddddd3
+33333333
+22222222
+:part
+box C -4.5,-3.4,-6.6 4,2,2
+box C 0.5,-3.4,-6.6 4,2,2
+box C -5.5,-4.4,-6.4 1,2,1 both
+box A -1,-5,-6.6 2,2,2
+horn B 4.6,-6,1 thick=4,1.6 long=2 n=3 turn=-10,0,70 bend=0,0,-24 both
+horn B 4.6,-3.4,1 thick=3,1.4 long=2 n=3 turn=-10,0,96 bend=0,0,-14 both
+horn B 0,-7,4.6 thick=5,2 long=2 n=3 turn=-70,0,0 bend=20,0,0
+box E -5.5,-0.6,-5.5 11,2,11
+
+[DIAMOND_SADAN_HEAD < STATUE]
+; bald, angry and a beard down to the floor
+:look
+@3,0
+..AAAAAA..
+.AAAAAAAA.
+AAAAAAAAAA
+AAAAAAAAAA
+AAAAAAAAAA
+AAAAAAAAAA
+AAAAAAAAAA
+AAAAAAAAAA
+@2,4
+BBBB....BBBB
+.BBBB..BBBB.
+@4,6
+Xrq..qrX
+@7,5
+AA
+AA
+AA
+AA
+@2,8
+CCCCCCCCCCCC
+CCCCCCCCCCCC
+CCCCCCCCCCCC
+.CCCCCCCCCC.
+..CCCCCCCC..
+...CCCCCC...
+@5,9
+XXXXXX
+@3,13
+EEE....EEE
+EEEEEEEEEE
+:face
+33333333
+33333333
+ddd33ddd
+Kdd33ddK
+3rq33qr3
+jjj33jjj
+jjKKKKjj
+jjjjjjjj
+:side
+33333333
+33333333
+33333333
+3333333d
+333333dd
+33jjjjjj
+3jjjjjjj
+jjjjjjjj
+:part
+box A -1,-5.4,-6.8 2,3,2
+box B -5,-6.4,-6.4 4,1,2 turn=0,0,-6
+box B 1,-6.4,-6.4 4,1,2 turn=0,0,6
+box C -5,-2.6,-6.2 10,3,2
+box C -4,0.4,-6.2 8,3,2
+box C -2.5,3.4,-6.2 5,2,2 light=-0.3
+north 1,0 33333
+box E -5.5,-0.6,-5.5 11,2,11
+
+[DIAMOND_SCARF_HEAD < STATUE]
+; somebody who is always a little cold
+:look
+@2,0
+...BBBBBB...
+.BBBBBBBBBB.
+BBBBBBBBBBBB
+BBBBBBBBBBBB
+BBBBBBBBBBBB
+BB........BB
+BB........BB
+BB........BB
+@4,3
+AAAAAAAA
+AAAAAAAA
+AAAAAAAA
+AAAAAAAA
+AAAAAAAA
+AAAAAAAA
+@4,3
+cc.cc.cc
+@4,6
+XX....XX
+rq....qr
+@1,9
+CCCCCCCCCCCCCC
+CCCCCCCCCCCCCC
+CCCCCCCCCCCCCC
+.CCCCCCCCCCCC.
+@11,12
+CCCC
+.CCC
+.C.C
+@1,10
+.3..3..3..3.
+@3,13
+EEEEEEEE
+EEEEEEEE
+:face
+dddddddd
+dd3dd3dd
+33333333
+3KK33KK3
+3rq33qr3
+33333333
+jjjjjjjj
+j3jj3jj3
+:side
+dddddddd
+dddddddd
+dddddd33
+ddddd333
+ddddd333
+dddd3333
+jjjjjjjj
+3jj3jj3j
+:nape
+dddddddd
+dddddddd
+dddddddd
+dddddddd
+dddddddd
+dddddddd
+jjjjjjjj
+j3jj3jj3
+:top
+dddddddd
+dddddddd
+dddddddd
+dddddddd
+dddddddd
+dddddddd
+dddddddd
+dddddddd
+:part
+box B -4.6,-9.4,-4.8 9,2,9
+box B 0.6,-8.6,-5.8 4,2,1
+box C -5.8,-3,-5.8 11,3,12 grow=0.3
+north 0,0 _3__3__3__3
+south 0,0 _3__3__3__3
+west 0,0 _3__3__3__3_
+east 0,0 _3__3__3__3_
+horn C 3.4,-1,-6 thick=3,1.2 long=2 n=4 turn=176,0,-8 bend=-4,0,0
+horn C 3,-1.6,6 thick=3,1.2 long=2 n=5 turn=-150,0,0 bend=-8,0,0
+box E -5.5,0,-5.5 11,1,11
+
+[DIAMOND_THORN_HEAD < STATUE]
+; everything on it has a spike
+:look
+@0,0
+C...C......C...C
+CC..CC....CC..CC
+.CC.CCC..CCC.CC.
+.CCCCCCCCCCCCCC.
+@2,3
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+.AAAAAAAAAA.
+@3,6
+XXX....XXX
+.Xrq..qrX.
+@1,8
+BB..........BB
+BBB........BBB
+BBBBBBBBBBBBBB
+.BBBBBBBBBBBB.
+..BBBBBBBBBB..
+@5,10
+XXXXXX
+@3,13
+EEEEEEEEEE
+EEEEEEEEEE
+:face
+jjjjjjjj
+j3jjjj3j
+33333333
+KKK33KKK
+3rq33qr3
+dd3333dd
+dddKKddd
+dddddddd
+:side
+jjjjjjjj
+3j3jj3j3
+33333333
+33333333
+333333dd
+33333ddd
+33dddddd
+dddddddd
+:part
+horn C 0,-8.4,-4 thick=2,0.8 long=3 n=2 turn=10,0,0
+horn C 2.4,-8.4,-4 thick=2,0.8 long=3 n=3 turn=10,0,14 both
+horn C 4.4,-8.4,-2 thick=2,0.8 long=3 n=3 turn=0,0,34 both
+horn C 4.4,-8.4,2 thick=2,0.8 long=3 n=3 turn=-20,0,34 both
+horn C 0,-8.4,3 thick=2,0.8 long=3 n=3 turn=-30,0,0
+horn B 0,-0.6,-5 thick=3,0.8 long=2 n=3 turn=176,0,0 bend=6,0,0
+horn B 2.6,-0.6,-5 thick=2.4,0.8 long=2 n=2 turn=176,0,-10 bend=6,0,0 both
+horn B 4.8,-2.4,-1 thick=2,0.8 long=2 n=3 turn=0,0,110 bend=0,0,-16 both
+box A -1,-4.6,-6.4 2,2,2
+box E -5.5,-0.6,-5.5 11,2,11
+
+[GOLD_BONZO_HEAD < DIAMOND_BONZO_HEAD]
+A=ffc02a metal
+B=d87a18 metal
+C=fff0b4 metal
+D=ffffff glow
+E=7a4418 metal
+
+[GOLD_LIVID_HEAD < DIAMOND_LIVID_HEAD]
+A=ffc02a metal
+B=d87a18 metal
+C=fff0b4 metal
+D=ffffff glow
+E=7a4418 metal
+
+[GOLD_NECRON_HEAD < DIAMOND_NECRON_HEAD]
+A=ffc02a metal
+B=d87a18 metal
+C=fff0b4 metal
+D=ffffff glow
+E=7a4418 metal
+
+[GOLD_PROFESSOR_HEAD < DIAMOND_PROFESSOR_HEAD]
+A=ffc02a metal
+B=d87a18 metal
+C=fff0b4 metal
+D=ffffff glow
+E=7a4418 metal
+
+[GOLD_SADAN_HEAD < DIAMOND_SADAN_HEAD]
+A=ffc02a metal
+B=d87a18 metal
+C=fff0b4 metal
+D=ffffff glow
+E=7a4418 metal
+
+[GOLD_SCARF_HEAD < DIAMOND_SCARF_HEAD]
+A=ffc02a metal
+B=d87a18 metal
+C=fff0b4 metal
+D=ffffff glow
+E=7a4418 metal
+
+[GOLD_THORN_HEAD < DIAMOND_THORN_HEAD]
+A=ffc02a metal
+B=d87a18 metal
+C=fff0b4 metal
+D=ffffff glow
+E=7a4418 metal
+
+[EMPEROR_HEAD]
+; the skeleton of a king who went down with his ship
+A=e4dcb8 bone
+B=c8242e cloth
+C=f2b42e metal
+D=6affc8 glow
+E=2a8a7a cloth
+:look
+@2,3
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+.AAAAAAAAAA.
+..AAAAAAAA..
+@3,0
+.BBB..BBB.
+BBBBBBBBBB
+@1,0
+C.....CC.....C
+CC...CCCC...CC
+CCC.CCCCCC.CCC
+CCCCCCCCCCCCCC
+CCCCCCCCCCCCCC
+@7,2
+qp
+@3,4
+d
+@12,4
+d
+@3,6
+XXXX..XXXX
+XrqX..XqrX
+XXX....XXX
+@7,9
+XX
+@4,10
+XWXWWXWX
+@2,11
+EE.EEEEEE.EE
+EEEEEEEEEEEE
+.EE.EEEE.EE.
+.E..E.EE..E.
+@1,9
+E
+EE
+@13,9
+.E
+EE
+:face
+33333333
+33333333
+KKK33KKK
+Krq33qrK
+KKK33KKK
+333KK333
+WKWKKWKW
+v3vvvv3v
+:side
+33333333
+33133333
+33313333
+33133333
+33333333
+333vv333
+33vvv333
+2vv22vv2
+:nape
+33333333
+33313333
+33133333
+33313333
+33333333
+3vv33vv3
+vvv33vvv
+2vv22vv2
+:part
+box C -5.5,-10,-5.5 11,3,11
+up 1,1 ddddddddd/ddddddddd/ddddddddd/ddddddddd/ddddddddd/ddddddddd/ddddddddd/ddddddddd/ddddddddd
+north 1,1 d.d.p.d.d
+box B -4.4,-11.4,-4.4 9,2,9
+box C -5.5,-12.4,-5.5 1,3,1 both
+box C -1.5,-13,-5.5 3,4,1
+north 1,1 q/p
+box C -5.5,-12.4,4.5 1,3,1 both
+box C -0.5,-12.4,4.5 1,3,1
+box C -0.5,-14,-0.5 1,3,1
+box D -1,-15.4,-1 2,2,2
+horn E 0,-0.4,-5 thick=3,1 long=2 n=4 turn=176,0,0 bend=6,0,6
+horn E 2.6,-0.4,-5 thick=2,1 long=2 n=3 turn=176,0,-6 bend=6,0,0 both
+box A -3.5,-1.2,-5.8 7,1,2
+
+[AGARICUS_CAP_CAP]
+; a cap that is also a cap
+A=e8262e leather
+B=fff6ea leather
+C=8ac48a leather
+D=ffe04a glow
+E=d8c8a8 leather
+:look
+@0,0
+.....AAAAAA.....
+...AAAAAAAAAA...
+..AAAAAAAAAAAA..
+.AAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+.AAAAAAAAAAAAAA.
+@1,8
+EEEEEEEEEEEEEE
+@3,9
+CCCCCCCCCC
+CCCCCCCCCC
+CCCCCCCCCC
+CCCCCCCCCC
+.CCCCCCCC.
+@5,1
+.ff.
+ffee
+.ee.
+@10,2
+.fe
+ffe
+.ed
+@1,4
+fe
+ee
+e
+@6,4
+fee
+eed
+@13,5
+.ed
+.dd
+@4,9
+XX....XX
+WX....XW
+@6,12
+KKKK
+:face
+33333333
+33333333
+jjjjjjjj
+jKKjjKKj
+jWKjjKWj
+jjjjjjjj
+jjKKKKjj
+iiiiiiii
+:side
+33333333
+33333333
+jjjjjjjj
+jjjjjjjj
+jjjjjjjj
+jjjjjjjj
+jjjjjjjj
+iiiiiiii
+:nape
+33333333
+33333333
+jjjjjjjj
+jjjjjjjj
+jjjjjjjj
+jjjjjjjj
+jjjjjjjj
+iiiiiiii
+:part
+box A -7.5,-9.4,-7.5 15,3,15
+north 1,1 ee........dd/e.......ddd
+west 2,0 eee....ee/eee....ee
+east 3,0 ee.....eee/ee.....eee
+south 2,1 ee.....ee/e......ee
+box A -6,-12,-6 12,3,12
+up 2,2 .eee..../.eee..ee/......ee/ee....../ee..eee./....eee./....eee.
+north 2,1 ee....ee
+box A -4,-13.4,-4 8,2,8
+up 2,2 .ee./eeee/.ee.
+box E -6.5,-6.6,-6.5 13,1,13
+
+[SUNFLOWER_HEAD]
+; turns around when the sun moves
+A=ffc81e cloth
+B=7a4a1c leather
+C=f29a14 cloth
+D=ffe86a glow
+E=4ea02e cloth
+:look
+@0,0
+....AA.AA.AA....
+.AA.AAAAAAAA.AA.
+.AAAAAAAAAAAAAA.
+..AAAAAAAAAAAA..
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+.AAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+.AAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+..AAAAAAAAAAAA..
+.AAAAAAAAAAAAAA.
+.AA.AAAAAAAA.AA.
+....AA.AA.AA....
+@3,3
+..BBBBBB..
+.BBBBBBBB.
+BBBBBBBBBB
+BBBBBBBBBB
+BBBBBBBBBB
+BBBBBBBBBB
+BBBBBBBBBB
+BBBBBBBBBB
+.BBBBBBBB.
+..BBBBBB..
+@4,6
+KW....KW
+KK....KK
+@5,9
+K....K
+.KKKK.
+:face
+3dddddd3
+dedeeded
+dKKddKKd
+eKWddKWe
+dddddddd
+dKddddKd
+ddKKKKdd
+3dddddd3
+:side
+vvv33333
+vvvv3333
+vvv33333
+vvvv3333
+vvv33333
+vvvv3333
+vvv33333
+uuu22222
+:nape
+vvvvvvvv
+vvwwwwvv
+vwwvvwwv
+vwvvvvwv
+vwvvvvwv
+vwwvvwwv
+vvwwwwvv
+uuuuuuuu
+:part
+box C -7,-11,-4.4 14,14,1
+north 0,0 __jj__jjjj__jj/_jjjjjjjjjjjj_/jjjjjjjjjjjjjj/jjjjjjjjjjjjjj/_jjjjjjjjjjjj_/_jjjjjjjjjjjj_/jjjjjjjjjjjjjj/jjjjjjjjjjjjjj/jjjjjjjjjjjjjj/_jjjjjjjjjjjj_/_jjjjjjjjjjjj_/jjjjjjjjjjjjjj/jjjjjjjjjjjjjj/__jj__jjjj__jj
+horn A 0,-8,-5.4 thick=3,1 long=3 n=1 turn=16,0,0
+horn A 3,-7.4,-5.4 thick=3,1 long=3 n=1 turn=16,0,36 both
+horn A 5,-5,-5.4 thick=3,1 long=3 n=1 turn=16,0,72 both
+horn A 5,-2,-5.4 thick=3,1 long=3 n=1 turn=16,0,108 both
+horn A 3,0,-5.4 thick=3,1 long=3 n=1 turn=16,0,144 light=-0.4 both
+horn A 0,0.4,-5.4 thick=3,1 long=3 n=1 turn=16,0,180 light=-0.4
+horn E 3,-1,4 thick=4,1 long=3 n=3 turn=-110,40,0 bend=-12,0,0 both
+
+[FALLEN_STAR_HAT]
+; it was still warm when somebody picked it up
+A=5a5664 leather speck
+B=3a3644 leather
+C=8a8698 leather
+D=fff0a0 glow
+E=ff9a3a glow
+:look
+@0,1
+EE..............
+vEEE............
+.vwEEE..........
+..vwwEEE........
+@2,4
+..AAAAAAAA..
+.AAAAAAAAAA.
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+.AAAAAAAAAA.
+..AAAAAAAA..
+...AAAAAA...
+@4,2
+....q...
+...qrq..
+...qrq..
+qqqrrrqq
+.qrrrrrq
+..qrrrq.
+..prrrp.
+.pqrprqp
+.pp...pp
+@3,11
+bb
+b
+@10,12
+.bb
+bb
+:face
+333qr333
+33qqrq33
+qqrrrrqq
+3qrrrrq3
+33qrrq33
+3qrqqrq3
+3pp33pp3
+33333333
+:side
+3bb33333
+3bbb3v33
+33bv3vv3
+333333v3
+33v33333
+3vv33bb3
+33333bb3
+22222222
+:nape
+33333333
+3bb33v33
+3bb3vv33
+33333v33
+3v333333
+3vv33bb3
+3333bbb3
+22222222
+:part
+box D -1,-12,-5.6 2,3,2
+box D -2,-9.6,-5.8 4,2,2
+box D -6,-7.6,-6 12,2,2
+box D -4,-5.6,-6 8,2,2
+box D -3,-3.6,-6 6,1,2
+box D -4.6,-2.6,-5.8 3,2,2
+box D 1.6,-2.6,-5.8 3,2,2
+box A -5.4,-9.4,-3 11,3,8
+box C 2,-11,0 3,2,3 turn=0,20,0
+box B -4.4,-10.4,0.6 3,2,3 turn=0,-14,0
+horn E 1.4,-8,4.6 thick=3,0.8 long=2 n=4 turn=-60,0,0 bend=-4,0,0 tip=D both
+horn E 0,-4,4.8 thick=3,0.8 long=2 n=4 turn=-76,0,0 bend=-4,0,0 tip=D
+
+[ENCHANTED_JACK_O_LANTERN]
+; somebody put a whole lot of candles in there
+A=e0901c metal ribs
+B=8a5a14 leather
+C=b86a10 metal
+D=ffec8a glow
+E=5ab83a cloth
+:look
+@7,0
+EE
+.EE
+@1,2
+...AAAAAAAA...
+.AAAAAAAAAAAA.
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+.AAAAAAAAAAAA.
+...AAAAAAAA...
+@2,5
+.XXX....XXX.
+XXqXX..XXqXX
+XqrqX..XqrqX
+XXXXX..XXXXX
+@7,9
+XX
+@2,10
+XXXXXXXXXXXX
+XqXqqXXqqXqX
+XrqrrqqrrqrX
+.XXqqrrqqXX.
+...XXXXXX...
+
+:part
+box A -5.5,-8.6,-5.5 11,9,11
+north 1,1 XXX...XXX/XqX...XqX/qrq...qrq/XXX.X.XXX/XXXXXXXXX/qXqXqXqXq/rqrqrqrqr/.XqqqqqX.
+west 1,3 _X___X_/XqX_XqX/XrX_XrX/_X___X_
+east 2,3 _X___X_/XqX_XqX/XrX_XrX/_X___X_
+box C -4,-9.6,-4 8,1,8
+horn B 0,-9.4,0 thick=2,1.4 long=2 n=2 turn=0,0,10 bend=0,0,16
+horn E 1,-9.8,1 thick=3,1 long=2 n=4 turn=-10,0,70 bend=0,0,20
+box D 7,-11,-3 1,1,1 turn=20,30,0 on=halo
+box D -8,-7,3 1,1,1 turn=0,30,20 on=halo
+box D 2,-5,8 1,1,1 turn=30,0,30 on=halo
+
+[MEGA_LUCK]
+; a cactus in bloom brings a lot of luck, or so they say
+A=6ac83a leather ribs
+B=2e7a24 leather
+C=ff6ab4 cloth
+D=ffe04a glow
+E=f0f4c8 leather
+:look
+@2,3
+.AAAAAAAAAA.
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+.AAAAAAAAAA.
+..AAAAAAAA..
+@4,0
+.CC..CC.
+CCCCCCCC
+CCCqqCCC
+.CCqpCC.
+CCCCCCCC
+.CC..CC.
+@4,7
+KK....KK
+KW....WK
+@3,9
+i........i
+@6,11
+K..K
+.KK.
+@1,5
+x
+.
+.
+x
+@14,6
+x
+.
+.
+x
+@4,13
+x
+@10,12
+x
+:face
+33b33b33
+33b33b33
+3KK33KK3
+3KW33WK3
+j3b33b3j
+33K33K33
+33bKKb33
+33b33b33
+:side
+3x3b33b3
+33b33b3x
+33bx3b33
+x3b33b33
+33b33bx3
+3xb33b33
+33b3xb33
+22b22b22
+:nape
+33b3xb33
+3xb33b33
+33b33bx3
+33bx3b33
+x3b33b33
+33b33b3x
+3xb33b33
+22b22b22
+:part
+box A -5.4,-8.8,-5.4 2,10,2
+box A 3.4,-8.8,-5.4 2,10,2
+box A -5.4,-8.8,3.4 2,10,2
+box A 3.4,-8.8,3.4 2,10,2
+box D -1.5,-11.4,-1.5 3,2,3
+horn C 0,-9.4,-1.6 thick=4,2.4 long=3 n=2 turn=56,0,0 bend=-20,0,0
+horn C 0,-9.4,1.6 thick=4,2.4 long=3 n=2 turn=-56,0,0 bend=20,0,0
+horn C 1.6,-9.4,0 thick=4,2.4 long=3 n=2 turn=0,0,56 bend=0,0,-20 both
+horn C 1.2,-9.4,-1.2 thick=3,2 long=3 n=2 turn=40,0,40 bend=0,0,-10 light=-0.5 both
+horn C 1.2,-9.4,1.2 thick=3,2 long=3 n=2 turn=-40,0,40 bend=0,0,-10 light=-0.5 both
+horn E 5,-4,0 thick=0.8,0.5 long=2 n=1 turn=0,0,90 both
+horn E 4.8,-7,-3 thick=0.8,0.5 long=2 n=1 turn=0,0,80 both
+horn E 2,-6.4,5 thick=0.8,0.5 long=2 n=1 turn=-90,0,0 both

@@ -1,0 +1,1892 @@
+; things you look through, hearts and the last helmets
+[GOGGLES]
+; a band around the head with two big lenses
+:look
+@0,5
+BBBBBBBBBBBBBBBB
+BBBBBBBBBBBBBBBB
+BBBBBBBBBBBBBBBB
+@0,3
+.AAAAAA..AAAAAA.
+AAAAAAAA.AAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAA.AAAAAAA
+.AAAAAA..AAAAAA.
+@2,5
+CCCC....CCCC
+CCCC....CCCC
+CCCC....CCCC
+CCCC....CCCC
+:face
+________
+dddddddd
+33333333
+33333333
+33333333
+________
+________
+________
+:side
+________
+dddddddd
+dddddddd
+dddddddd
+________
+________
+________
+________
+:nape
+________
+dddddddd
+dddddddd
+dddddddd
+________
+________
+________
+________
+:top
+________
+________
+________
+________
+________
+________
+________
+________
+
+[DARK_GOGGLES < GOGGLES]
+; you see things in the dark that arent there
+A=4a2e7a metal
+B=2a1a3a leather
+C=5a3ae0 gem
+D=c86aff glow
+E=ffc83a metal
+:look
+@2,5
+qrpo....oprq
+rqpn....npqr
+qpon....nopq
+pnnn....nnnp
+@6,2
+EEEE
+@7,11
+.E
+E.
+@0,1
+A..............A
+AA............AA
+@3,13
+:part
+box A -5,-7,-7.4 5,5,3
+north 0,0 2_____/_____/_____/_____/_____
+north 1,1 rqp/qpo/pon
+box A 0.2,-7,-7.4 5,5,3
+north 1,1 rqp/qpo/pon
+box E -0.8,-5.4,-7 2,2,2
+box B -5.3,-7.2,-5.3 11,3,11
+horn A 4.6,-7,-5 thick=2.4,0.8 long=2 n=4 turn=-40,0,34 bend=-6,0,0 tip=E both
+box E 5.2,-6.8,-2 1,2,2 both
+
+[SHADOW_GOGGLES < GOGGLES]
+; made for the deepest part of the caves
+A=6a7690 metal
+B=1c2444 leather
+C=1a3a6a gem
+D=3ae8ff glow
+E=2a4a9a metal
+:look
+@2,5
+qqpo....opqq
+qrqp....pqrq
+pqpo....opqp
+nnnn....nnnn
+@5,1
+EEEEEE
+EEEEEE
+@7,1
+qq
+pp
+@0,11
+EE............EE
+.E............E.
+:part
+box A -5,-7,-7 5,5,2
+north 1,1 qrq/pqp/opo
+box A 0.2,-7,-7 5,5,2
+north 1,1 qrq/pqp/opo
+box E -0.8,-5.2,-6.8 2,1,2
+box B -5.3,-7.2,-5.3 11,3,11
+box E -2,-10,-6.4 4,3,3
+north 1,1 qq/pp
+box E -3,-9.4,-3 6,1,8
+box A 5,-7.6,-2 2,4,4 both
+west 1,1 pq/op
+east 1,1 pq/op
+
+[WITHER_GOGGLES < GOGGLES]
+; two eyes of a wither, they still blink
+A=3a3a42 metal
+B=1e1c24 leather
+C=14121a leather
+D=dff0ff glow
+E=6a5a9a gem
+:look
+@2,5
+gggg....gggg
+rrrq....qrrr
+qrrq....qrrq
+gggg....gggg
+@6,0
+A..A
+AAAA
+AAAA
+.AA.
+@7,2
+qq
+@0,11
+A..............A
+:part
+box A -5.2,-7.4,-7.4 5,5,3
+north 1,1 ggg/rrq/qqp
+box A 0.4,-7.4,-7.4 5,5,3
+north 1,1 ggg/qrr/pqq
+box A -0.8,-6,-7 2,2,2
+box B -5.3,-7.2,-5.3 11,3,11
+box A -2,-11,-5.6 4,4,4
+north 0,1 rggr/K__K/_KK_
+horn A 4.4,-8,-3 thick=2,1 long=2 n=3 turn=-6,0,24 bend=0,0,-10 tip=E both
+
+[FROGGLES]
+; frog goggles, they even blink in sync
+A=6ac02e leather
+B=4a8a1e leather
+C=e8f0b0 leather
+D=ffe83a gem
+E=2a5a14 leather
+:look
+@0,1
+.AAAAA....AAAAA.
+AAAAAAA..AAAAAAA
+AAAAAAA..AAAAAAA
+AAAAAAA..AAAAAAA
+AAAAAAA..AAAAAAA
+.AAAAA....AAAAA.
+@1,6
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+CCCCCCCCCCCCCC
+CCCCCCCCCCCCCC
+.CCCCCCCCCCCC.
+..CCCCCCCCCC..
+@1,9
+EEEEEEEEEEEEEE
+E............E
+@1,2
+.DDD......DDD.
+DDDDD....DDDDD
+DDDDD....DDDDD
+.DDD......DDD.
+@2,3
+KKK......KKK
+KWK......KWK
+@6,7
+v..v
+:face
+33333333
+33333333
+33e33e33
+33333333
+aeeeeeea
+jaeeeeaj
+jjjjjjjj
+jjjjjjjj
+:side
+33333333
+33d33333
+33333333
+333333dd
+333333ea
+33333jjj
+3333jjjj
+22222jjj
+:nape
+33333333
+3dd33dd3
+33333333
+33dd3333
+33333d33
+33333333
+33333333
+22222222
+:part
+box A -6,-12.4,-5 4,5,5
+north 0,1 pppp/pKKp/pKWp
+west 0,1 _____/_pK__/_pp__
+box A 2,-12.4,-5 4,5,5
+north 0,1 pppp/pKKp/pWKp
+east 0,1 _____/__Kp_/__pp_
+box A -5.4,-8.2,-5.8 11,5,3
+north 3,2 v___v
+box C -5,-2.8,-5.8 10,3,2
+box B -5.3,-6,-5 11,2,10
+
+[FROGGLES_SILVER < FROGGLES]
+A=d4dce8 metal
+B=8a94a8 metal
+C=f6fafe metal
+D=5ad8ff gem
+E=5a647a metal
+
+[FROGGLES_GOLD < FROGGLES]
+A=ffc42a metal
+B=c07a14 metal
+C=fff0b0 metal
+D=ff5a3a gem
+E=8a4a0a metal
+
+[FROGGLES_DIAMOND < FROGGLES]
+A=4ae4dc gem
+B=1e9aa4 gem
+C=d8fffa gem
+D=f07aff gem
+E=0e5a72 gem
+
+[RETRO_ENCABULATING_VISOR]
+; nobody knows what it does but it looks fast
+A=dcd8e4 metal
+B=ff4a9a cloth
+C=3ae0d8 gem
+D=fff26a glow
+E=8a3af0 gem
+:look
+@1,1
+...AAAAAAAA...
+.AABBAAAABBAA.
+AAABBAAAABBAAA
+AAABBAAAABBAAA
+@0,5
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+.AAAAAAAAAAAAAA.
+..AAAAAAAAAAAA..
+@1,6
+CCCCCCCCCCCCCC
+CCCCCCCCCCCCCC
+CCCCCCCCCCCCCC
+CCCCCCCCCCCCCC
+.CCCCCCCCCCCC.
+@1,6
+lkpqrqpvuuvwwv
+kjopqpoutvwvut
+kkjopottuvvuts
+jjikoottuuttss
+@2,6
+WW
+W
+@0,3
+p
+@15,3
+p
+:face
+jdd33ddj
+33333333
+lkkpqvwv
+kkpqpvvu
+jkoppuut
+33333333
+________
+________
+:side
+3jdd33dd
+33333333
+33jj33kl
+33ii33jk
+33jj33ij
+33333333
+________
+________
+:nape
+3dd33dd3
+3dd33dd3
+33333333
+33333333
+33333333
+33333333
+________
+________
+:top
+3dd33dd3
+3dd33dd3
+3dd33dd3
+3dd33dd3
+3dd33dd3
+3dd33dd3
+3dd33dd3
+3dd33dd3
+:part
+box A -5.6,-7,-7.6 11,5,4
+north 1,1 lkkpqpvwv/kkpqpvvwv/jkoppouvu
+west 1,1 __k/__j/__i
+box A 5,-7.4,-3 2,5,5 both
+west 1,1 ppp/pKp/ppp
+east 1,1 ppp/pKp/ppp
+horn A 6,-7.4,0 thick=0.8,0.8 long=3 n=3 turn=0,0,10
+box D 5.8,-17.4,-1 2,2,2
+box B -3.4,-9.6,-4 2,1,8
+box B 1.4,-9.6,-4 2,1,8
+
+[PRECURSOR_EYE]
+; one eye out of old metal, it shoots back
+A=3a3440 metal
+B=e0902a metal
+C=8a4a14 metal
+D=ffb43a glow
+E=ff6a1a glow
+:look
+@1,1
+....AAAAAA....
+..AAAAAAAAAA..
+.AAAAAAAAAAAA.
+.AAAAAAAAAAAA.
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+.AAAAAAAAAAAA.
+.AAAAAAAAAAAA.
+..AAAAAAAAAA..
+....AAAAAA....
+@3,3
+..BBBBBB..
+.BBBBBBBB.
+BBBBBBBBBB
+BBBBBBBBBB
+BBBBBBBBBB
+BBBBBBBBBB
+BBBBBBBBBB
+BBBBBBBBBB
+.BBBBBBBB.
+..BBBBBB..
+@5,5
+..oo..
+.oqqo.
+oqrrqo
+oqrrqo
+.oqqo.
+..oo..
+@7,6
+KK
+KK
+KK
+KK
+@2,2
+p
+@13,2
+p
+@2,13
+p
+@13,13
+p
+:face
+3cddddc3
+cdppppdc
+dpqqqqpd
+dpqKKqpd
+dpqKKqpd
+dpqqqqpd
+cdppppdc
+3cddddc3
+:side
+33333333
+dddddddd
+33333333
+3ppp33pp
+33333333
+dddddddd
+33333333
+22222222
+:nape
+33333333
+dddddddd
+33dddd33
+33dppd33
+33dppd33
+33dddd33
+dddddddd
+22222222
+:part
+box B -4,-8,-6.6 8,8,2
+north 0,0 _d_____d/dcppppcd/_pqrrqp_/_prKKrp_/_prKKrp_/_pqrrqp_/dcppppcd/_d____d_
+box A -5.5,-9.6,-5.4 11,2,11
+box A 4.6,-6,-3 2,5,6 both
+west 1,1 pppp/oooo/pppp
+east 1,1 pppp/oooo/pppp
+box B -1,-11.6,-3 2,3,7
+box D -0.5,-11,-3.6 1,1,1
+box A -5.5,-0.4,-5.4 11,1,11
+
+[WATCHER_EYE]
+; it watched over the whole blood room
+A=1e4a48 leather
+B=e4f0d4 leather
+C=2c6a5a leather
+D=8affa0 glow
+E=b8323a cloth
+:look
+@1,1
+....AAAAAA....
+..AAAAAAAAAA..
+.AAAAAAAAAAAA.
+.AAAAAAAAAAAA.
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+.AAAAAAAAAAAA.
+.AAAAAAAAAAAA.
+..AAAAAAAAAA..
+....AAAAAA....
+@1,5
+...BBBBBBBB...
+.BBBBBBBBBBBB.
+BBBBBBBBBBBBBB
+BBBBBBBBBBBBBB
+.BBBBBBBBBBBB.
+...BBBBBBBB...
+@5,5
+.oppo.
+opqqpo
+pqrrqp
+pqrrqp
+opqqpo
+.oppo.
+@7,6
+KK
+KK
+KK
+KK
+@2,7
+v.
+.v
+@12,7
+.v
+v.
+@3,2
+jj
+@11,12
+jj
+:face
+33333333
+jjjjjjjj
+djopqojd
+dopKKqpd
+vpqKKqpv
+djopqojd
+jjjjjjjj
+33333333
+:side
+33333333
+33v33333
+3v33v33j
+33v3v3jd
+3v33333d
+33v33v3j
+33333v33
+22222222
+:nape
+33v33333
+333v33v3
+33v33v33
+3v33v333
+33v333v3
+333v3v33
+33v33333
+22222222
+:part
+box B -3.5,-6.6,-7 7,5,3
+north 0,0 _opqpo_/opqKqpo/pqrKrqp/opqKqpo/_opqpo_
+box A -5.4,-8.8,-6.8 11,3,12
+box A -5.4,-1.6,-6.4 11,2,11
+horn E 1,-5,5 thick=1.6,1 long=2 n=5 turn=-100,10,0 bend=-12,0,0 both
+horn E 0,-2,5 thick=1.6,1 long=2 n=4 turn=-110,0,0 bend=-12,0,0
+
+[SNIPER]
+; white and quiet, one lens is for far away
+A=f0f2f6 metal
+B=1c1e26 metal
+C=8a94a4 metal
+D=8aff3a glow
+E=b8c0cc metal
+:look
+@2,1
+...AAAAAA...
+.AAAAAAAAAA.
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+.AAAAAAAAAA.
+..AAA..AAA..
+@1,5
+BBBBBBBBBBBBBB
+BBBBBBBBBBBBBB
+BBBBBBBBBBBBBB
+BBBBBBBBBBBBBB
+@3,6
+qrqp
+pqpo
+@9,4
+.BBB.
+BBBBB
+BBBBB
+BBBBB
+BBBBB
+.BBB.
+@10,5
+.qq.
+qKrq
+qrKq
+.qq.
+@6,11
+1.11.1
+@7,10
+11
+:face
+33333333
+33333333
+dddddddd
+qqqddqKq
+dqddddqd
+33333333
+33d33d33
+3d3dd3d3
+:side
+33333333
+33333333
+dddddddd
+dddddddd
+dddddddd
+33333333
+33vv3333
+22222222
+:nape
+33333333
+33333333
+dddddddd
+dddddddd
+dddddddd
+33333333
+33333333
+22222222
+:part
+box B 0.6,-7,-9 4,4,5
+north 0,0 dqqd/qKrq/qrKq/dqqd
+box C 0.6,-7,-8 4,4,1 grow=0.25
+box B -4.4,-6.2,-6 4,3,2
+north 0,0 ____/_qrq/____
+box B 4.8,-6,-2 1,4,4 both
+horn C -5.6,-6,1 thick=0.9,0.9 long=3 n=3 turn=-10,0,0
+box D -6.2,-15.4,1.8 1,1,1
+box A -1,-9.8,-4.6 2,1,10
+
+[SPEED_RACER]
+; number one, at least on the helmet
+A=e8303a metal
+B=f6f6fa metal
+C=ffc82a metal
+D=8ae8ff gem
+E=2a2e3e leather
+:look
+@1,2
+....AAAAAA....
+..AAAAAAAAAA..
+.AAAAAAAAAAAA.
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+.AAAAAAAAAAAA.
+..AAAAAAAAAA..
+@7,2
+BB
+BB
+BB
+BB
+@5,2
+C....C
+C....C
+C....C
+@1,6
+EEEEEEEEEEEE
+EEEEEEEEEEEE
+EEEEEEEEEEEE
+EEEEEEEEEEEE
+@1,7
+DDDDDDDDDDD
+DDDDDDDDDDD
+@2,7
+WWW
+W
+@8,11
+BBBBBB
+BBBBB
+@13,5
+BB
+BB
+:face
+33pddp33
+33iddi33
+vvvvvvvv
+rrrqqppo
+qqqppooo
+vvvvvvvv
+3dddddd3
+33dddd33
+:side
+33333333
+33333333
+33ddd3vv
+3djjd3vp
+3djjd3vo
+33ddd3vv
+33333333
+jjjjjjjj
+:nape
+33iddi33
+33iddi33
+33iddi33
+33iddi33
+33333333
+33333333
+33333333
+jjjjjjjj
+:top
+33iddi33
+33iddi33
+33iddi33
+33iddi33
+33iddi33
+33iddi33
+33iddi33
+33iddi33
+:part
+box E -5,-6.8,-6.2 10,5,3
+north 1,1 rrrrqqpp/qqqqpppo/ppppoooo
+box B -4,-2,-7 8,2,3
+box A -5.5,-9,-6.6 11,1,3
+box C -0.5,-11,0 1,3,6
+box A -5.4,-11.6,5 11,1,3
+box E -4,-10.8,5 1,3,2
+box E 3,-10.8,5 1,3,2
+
+[RACING]
+; it goes faster because its red
+A=b81a2a metal
+B=f2f2f6 metal
+C=1c1a24 leather
+D=ff5a3a glow
+E=4a9ae8 gem
+:look
+@1,1
+....AAAAAA....
+..AAAAAAAAAA..
+.AAAAAAAAAAAA.
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+.AAAAAAAAAAAA.
+..AAAAAAAAAA..
+@5,1
+BB..BB
+BB..BB
+BB..BB
+BB..BB
+BB..BB
+@2,6
+CCCCCCCCCCCC
+CCCCCCCCCCCC
+CCCCCCCCCCCC
+.CCCCCCCCCC.
+@3,7
+wwvvvuuttt
+vvuuuttts
+@3,6
+WW
+@5,11
+CCCCCC
+.C..C.
+@0,10
+no............on
+:face
+3d3333d3
+hhhhhhhh
+hxwwvvvh
+hwvvvuuh
+hvvuuuth
+hhhhhhhh
+33hiih33
+3dhhhhd3
+:side
+33333333
+33333hhh
+ddddd3hw
+33333dhv
+ddddd3hu
+33333hhh
+333333h3
+22222222
+:nape
+3d3333d3
+3d3333d3
+3d3333d3
+3d3333d3
+33333333
+33qqqq33
+33oooo33
+22222222
+:top
+3d3333d3
+3d3333d3
+3d3333d3
+3d3333d3
+3d3333d3
+3d3333d3
+3d3333d3
+3d3333d3
+:part
+box C -5,-7,-6.2 10,5,3
+north 1,1 xwwvvvuu/wwvvvuut/vvvuuttt
+box A -3,-2.2,-7.4 6,2,3
+north 1,1 KK_KK_
+box A -0.5,-10.6,-4 1,2,10
+box C 5,-5,0 2,4,6 both
+box D 5.4,-4.4,5.6 1,3,1 both
+horn B 3,-9,2 thick=2,1 long=2 n=3 turn=-60,0,0 both
+
+[CRYSTALLIZED_HEART]
+; its cold and it still beats
+A=4ad0c8 gem
+B=1a7a84 gem
+C=c8fff6 gem
+D=9afff0 glow
+E=2aa4a8 gem
+:look
+@0,1
+..AAAAA..AAAAA..
+.AAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+.AAAAAAAAAAAAAA.
+..AAAAAAAAAAAA..
+...AAAAAAAAAA...
+....AAAAAAAA....
+.....AAAAAA.....
+......AAAA......
+.......AA.......
+@2,3
+.llk...
+lWl.k..
+ll.k...
+k.k....
+.k.....
+@8,2
+b..kk
+.b..k.
+.bb....
+b..b..b
+..b..bb
+.bbbb..
+bb..b..
+b..b...
+..bb...
+@7,7
+pq
+qp
+.p
+:face
+33b33lk3
+3b33lk33
+333b33j3
+b33bpq33
+3bb3qp3b
+333b33b3
+3l33bb33
+l33333b3
+:side
+33lk33b3
+3lk33b33
+33333b33
+b33b3333
+3bb333l3
+333b3lk3
+33b33k33
+2b222222
+:nape
+3b33b333
+33bb33lk
+3333b3k3
+lk333bb3
+k33b3333
+33b33b33
+3b333lk3
+22222222
+:part
+box A -5.4,-11,-4 5,5,8
+box A 0.4,-11,-4 5,5,8
+box C -5.4,-11,-4.4 2,2,2
+box A -1.4,-13.4,-1.4 3,5,3 turn=0,30,0
+box C 2.4,-13,0 2,4,2 turn=0,10,14
+box D -1.4,-5.4,-6 3,3,2 turn=0,0,0
+horn C 4.6,-3,2 thick=2,1 long=2 n=2 turn=0,0,70 both
+horn C 0,-4,4.6 thick=2,1 long=2 n=2 turn=-80,0,0
+
+[REVIVED_HEART < CRYSTALLIZED_HEART]
+; somebody sewed it back together
+A=a01e28 leather
+B=4a0a18 leather
+C=e8c8a0 cloth
+D=ff6a4a glow
+E=e84a4a leather
+:look
+@0,1
+..AAAAA..AAAAA..
+.AAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+.AAAAAAAAAAAAAA.
+..AAAAAAAAAAAA..
+...AAAAAAAAAA...
+....AAAAAAAA....
+.....AAAAAA.....
+......AAAA......
+.......AA.......
+@2,3
+.xw
+xw
+w
+@6,3
+....1
+1..1.
+.11..
+.1...
+1..1.
+.1..1
+..11.
+..1..
+.1..
+@8,4
+...k.
+.k..k
+k..k.
+..k..
+.k...
+@10,9
+q.
+pq
+.p
+@3,7
+p.
+.q
+:face
+33b33333
+jj3bb333
+3j33b33j
+33jjb3j3
+333bjj33
+3q3b33jj
+3pq3b333
+33p33333
+:side
+33333333
+33b333b3
+3bq33b33
+33pb3b33
+3333b333
+33b33b33
+3b333333
+22222222
+:nape
+33333b33
+3j3jb333
+333b3j33
+33b3j333
+3jb3333j
+333bb333
+33333b33
+22222222
+:part
+box A -5.4,-11,-4 5,5,8
+box A 0.4,-11,-4 5,5,8
+box E -5.4,-11,-4.4 2,2,2
+horn E -1.6,-10,-1 thick=3,2 long=2 n=3 turn=0,0,-10 bend=0,0,-14
+horn B 2.4,-10,1 thick=3,2 long=2 n=3 turn=0,0,16 bend=0,0,16
+box C -1,-6,-5.6 4,1,1 turn=0,0,0
+box C 0,-4,-5.6 4,1,1
+box D -2.6,-4.6,-5.6 2,3,1
+horn B 4.8,-4,2 thick=1.4,1 long=2 n=4 turn=0,0,110 bend=0,0,30 both
+
+[ZOMBIE_HEART < CRYSTALLIZED_HEART]
+; smells like a zombie
+A=d8646a leather
+B=7a3a4a leather
+C=6ab85a leather
+D=ff9a8a glow
+E=f0a0a0 leather
+:look
+@0,1
+..AAAAA..AAAAA..
+.AAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+.AAAAAAAAAAAAAA.
+..AAAAAAAAAAAA..
+...AAAAAAAAAA...
+....AAAAAAAA....
+.....AAAAAA.....
+......AAAA......
+.......AA.......
+@2,3
+.xw
+xw
+w
+@10,2
+.jjj
+jjjjj
+jjjjjj
+.jjjjj
+..ijjj
+...ii
+@4,10
+jjj
+ijjj
+.ii
+@5,4
+b.....
+.b..b.
+.bbb..
+..b...
+.b....
+b.b...
+...b..
+@11,4
+g
+.g
+:face
+33b3jjj3
+3b33jjjj
+3bb33jj3
+33b33333
+3bb3b333
+b33bb333
+jj33bb33
+jjj33333
+:side
+33333333
+3jj33b33
+jjjj33b3
+3jj33b33
+33333bb3
+3b33b333
+33bb3333
+22222222
+:nape
+33333333
+33b33jj3
+3b33jjjj
+33bb3jj3
+3333b333
+jj33bb33
+jjj33333
+22222222
+:part
+box A -5.4,-11,-4 5,5,8
+box C 0.4,-11,-4 5,5,8
+box E -5.4,-11,-4.4 2,2,2
+horn B -1.6,-10,-1 thick=3,2 long=2 n=3 turn=0,0,-10 bend=0,0,-14
+horn E 2.4,-10,1 thick=3,2 long=2 n=3 turn=0,0,16 bend=0,0,16
+box C -4.8,-3.6,-5.6 4,3,2
+horn B 4.8,-4,2 thick=1.4,1 long=2 n=4 turn=0,0,110 bend=0,0,30 both
+
+[MENDER]
+; white porcelain with a heart, it keeps everybody alive
+A=f6eedc bone
+B=e8b83a metal
+C=ff3a6a gem
+D=3aff9a glow
+E=2a3a34 leather
+:look
+@2,3
+..AAAAAAAA..
+.AAAAAAAAAA.
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+.AAAAAAAAAA.
+..AAAAAAAA..
+@4,0
+.CC..CC.
+CCCCCCCC
+CCCCCCCC
+.CCCCCC.
+..CCCC..
+...CC...
+@5,1
+l
+@2,7
+EEEEEEEEEEEE
+EEEEEEEEEEEE
+EEEEEEEEEEEE
+.E.E.EE.E.E.
+@3,8
+.qrq..qrq.
+.pqp..pqp.
+@0,7
+B.
+BB
+BB
+B.
+@14,7
+.B
+BB
+BB
+.B
+:face
+33333333
+33333333
+tttttttt
+tqqttqqt
+tqpttpqt
+tttttttt
+3t3tt3t3
+33333333
+:side
+33333333
+33333333
+333333tt
+33j3j3tt
+3jjjjj3t
+33jjj333
+333j3333
+dddddddd
+:nape
+33333333
+33333333
+33333333
+33j3j333
+3jjjjj33
+33jjj333
+333j3333
+dddddddd
+:part
+box C -3,-13,-1 2,2,2
+box C 1,-13,-1 2,2,2
+box C -3,-12,-1 6,2,2
+box C -2,-10.4,-1 4,1,2
+box C -1,-9.6,-1 2,1,2
+box B -1.5,-9.4,-1.5 3,1,3
+box B 5,-6,-1.5 1,4,4 both
+west 1,1 jj/jj
+east 1,1 jj/jj
+box B -5.5,-9,-5.5 11,1,11
+box B -5.5,-0.6,-5.5 11,1,11
+
+[MENDER_FEDORA < MENDER]
+A=4ab8d8 cloth
+B=2a6a9a cloth
+C=ff3a6a gem
+D=3aff9a glow
+E=1a3444 leather
+:look
+.
+@4,0
+..AA..AA..
+.AAAAAAAA.
+.AAAAAAAA.
+.AAAAAAAA.
+.AAAAAAAA.
+@4,0
+.AA..AA.
+AAAAAAAA
+AAAAAAAA
+AAAAAAAA
+AAAAAAAA
+@4,4
+BBBBBBBB
+@0,5
+AAAAAAAAAAAAAAAA
+.AAAAAAAAAAAAAA.
+@2,7
+EEEEEEEEEEEE
+EEEEEEEEEEEE
+EEEEEEEEEEEE
+EEEEEEEEEEEE
+EEEEEEEEEEEE
+.EEEEEEEEEE.
+..EEEEEEEE..
+...EEEEEE...
+@3,8
+.qrq..qrq.
+.pqp..pqp.
+@9,2
+CC.CC
+CCCCC
+.CCC.
+..C..
+@10,2
+l
+:face
+33333333
+bbbbbbbb
+tttttttt
+tqqttqqt
+tqpttpqt
+tttttttt
+uuuuuuuu
+uuuuuuuu
+:side
+33333333
+bbbbbbbb
+uuuuuutt
+uuuuuutt
+uuuuuuut
+uuuuuuuu
+uuuuuuuu
+tttttttt
+:nape
+33333333
+bbbbbbbb
+uuuuuuuu
+uuuuuuuu
+uuuuuuuu
+uuuuuuuu
+uuuuuuuu
+tttttttt
+:part new
+box A -7,-8.4,-7.4 14,1,15
+box A -4.5,-12.4,-4.5 9,4,9
+up 1,1 _______/__111__/__1_1__/__1_1__/__1_1__/__111__/_______
+box B -4.5,-9.8,-4.5 9,1,9 grow=0.2
+box C 2,-11.6,-5.4 2,2,1
+box C 4,-11.6,-5.4 1,2,1 light=-0.5
+box C 2.5,-10,-5.4 2,1,1
+
+[MENDER_CROWN < MENDER]
+A=ffc42a metal
+B=b8741a metal
+C=ff3a6a gem
+D=3aff9a glow
+E=3a2414 leather
+:look
+.
+@1,1
+A...A....A...A
+AA.AAA..AAA.AA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+.AAAAAAAAAAAA.
+@1,0
+n...n....n...n
+@6,1
+CC.CC
+CCCCC
+CCCCC
+.CCC.
+..C..
+@6,1
+.
+l
+@2,6
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+.AAAAAAAAAA.
+..AAAAAAAA..
+@2,7
+EEEEEEEEEEEE
+EEEEEEEEEEEE
+EEEEEEEEEEEE
+.E.E.EE.E.E.
+@3,8
+.qrq..qrq.
+.pqp..pqp.
+:part new
+box A -5.5,-10.6,-5.5 11,3,11
+up 1,1 _________/_________/_________/_________/_________/_________/_________/_________/_________
+north 1,1 j._._._.j
+box A -5.5,-13,-5.5 2,3,1
+box A 3.5,-13,-5.5 2,3,1
+box A -5.5,-13,4.5 2,3,1
+box A 3.5,-13,4.5 2,3,1
+box A -1,-12.6,4.5 2,2,1
+box A -5.5,-12.6,-1 1,2,2
+box A 4.5,-12.6,-1 1,2,2
+box C -3,-14,-6 2,2,2
+box C 1,-14,-6 2,2,2
+box C -3,-13,-6 6,2,2
+box C -2,-11.4,-6 4,1,2
+box C -1,-10.6,-6 2,1,2
+box B 5,-6,-1.5 1,4,4 both
+
+[CLOVER < HELM]
+; luck you can wear
+A=1c8a4a metal
+B=f2c03a metal
+C=0e4a2c metal
+D=ffe87a glow
+E=5ae07a gem
+:look
+@2,4
+...AAAAAA...
+.AAAAAAAAAA.
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+.AAAA..AAAA.
+..AAA..AAA..
+@3,9
+XqpXXXXpqX
+XXXXXXXXXX
+...XXXX...
+....XX....
+@2,8
+ba........ba
+@2,12
+b..........a
+@4,0
+.xw..wv.
+xwwsswvv
+wwvssvvu
+.ssqpss.
+.ssppss.
+wvvssvuu
+vvussuut
+.vu..ut.
+:face
+33dddd33
+33333333
+dddddddd
+1qp11pq1
+11111111
+33111133
+3d1111d3
+d331133d
+:side
+33333333
+33xx3xx3
+dddddddd
+33xx3xx3
+333d3311
+33333333
+3d3d3d3d
+22222222
+:nape
+33333333
+3xx33xx3
+3xxxxxx3
+33xddx33
+3xxxxxx3
+3xx33xx3
+333dd333
+22222222
+:part
+box E -4,-13.4,-6 3,3,1
+box E 1,-13.4,-6 3,3,1
+box E -4,-10.4,-6 3,3,1
+box E 1,-10.4,-6 3,3,1
+box E -2,-11.4,-6 4,2,1 light=-0.4
+box B -1,-11,-6.6 2,2,1
+box B -5.5,-6.6,-5.7 11,1,11
+box E 4.9,-10,0 1,4,4 turn=0,20,14 both
+
+[HIGH_CLASS_ARCHFIEND]
+; very polite, for a demon
+A=2a2630 metal
+B=e02a4a cloth
+C=f4f0f4 bone
+D=ff5a7a glow
+E=6a1428 leather
+:look
+@0,0
+C..............C
+CC............CC
+CC............CC
+CCC..........CCC
+.CCC........CCC.
+@2,2
+..AAAAAAAA..
+.AAAAAAAAAA.
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+.AAAAAAAAAA.
+..AAAAAAAA..
+@6,2
+BBBB
+BBBB
+.BB.
+.BB.
+@3,6
+CCCC..CCCC
+CXXC..CXXC
+CqpC..CpqC
+.CC....CC.
+@7,9
+BB
+@4,11
+CWCCCCWC
+XWXXXXWX
+@0,13
+BB............BB
+BBBB........BBBB
+.BBBBB....BBBBB.
+:face
+33dddd33
+333dd333
+jjj33jjj
+jKKjjKKj
+jqpjjpqj
+3jj33jj3
+3jWjjWj3
+33KKKK33
+:side
+33333333
+3d333333
+33d33j33
+333d3jj3
+3333djj3
+33333j33
+33333333
+dddddddd
+:nape
+33dddd33
+333dd333
+33jddj33
+3jjddjj3
+33jddj33
+333dd333
+33dddd33
+dddddddd
+:part
+horn C 3.8,-8,-2 thick=3,1 long=3 n=5 turn=-10,0,50 bend=-10,0,-18 tip=B both
+box B -1,-9.8,-5.4 2,2,11
+box C -3,-3,-6 6,2,2
+north 1,1 KKKK
+box B 4.8,-4,-5 1,6,10 turn=0,0,10 both
+box B -5.6,-4,4.8 11,5,1 turn=8,0,0
+horn E 0,-9.4,3 thick=2,1 long=2 n=3 turn=-50,0,0 tip=B
+
+[KRAMPUS]
+; comes the night before
+A=7a1a20 fur
+B=58141c fur
+C=d8c0a0 bone
+D=ffb83a glow
+E=b83a3a leather
+:look
+@0,0
+.CC..........CC.
+CCC..........CCC
+CC............CC
+CC............CC
+CCC..........CCC
+.CCC........CCC.
+@2,3
+..AAAAAAAA..
+.AAAAAAAAAA.
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+.AAAAAAAAAA.
+.AAAAAAAAAA.
+..AAAAAAAA..
+....AAAA....
+@3,6
+BBBB..BBBB
+BqpB..BpqB
+BBB....BBB
+@7,7
+EE
+EE
+KK
+@4,11
+XXXXXXXX
+XWXWWXWX
+.XssssX.
+@7,13
+tt
+ut
+t.
+:face
+bb3bb3bb
+3b3333b3
+bbb33bbb
+bqp33pqb
+333vv333
+33KvvK33
+KWKKKKWK
+33KKKK33
+:side
+bbbbbbbb
+b3bb3bb3
+3b33b33b
+b33b33b3
+33b33b33
+3b33b333
+b33b3333
+22222222
+:nape
+bbbbbbbb
+bb3bb3bb
+b3bb3bb3
+3bb33bb3
+b33bb33b
+3b3bb3b3
+b33b3b33
+22222222
+:part
+horn C 3.6,-8,-2 thick=3,1.4 long=3 n=7 turn=-30,0,40 bend=-30,0,4 both
+box E -1.5,-4.6,-7.4 3,3,3
+north 0,2 K_K
+box E -1,-1,-7 2,5,1 turn=-14,0,0
+horn B 0,-0.6,-4.6 thick=3,1 long=2 n=3 turn=170,0,0 bend=10,0,0
+horn B 2.2,-0.6,-4.6 thick=2,1 long=2 n=2 turn=170,0,0 bend=10,0,0 both
+horn A 4.8,-5,0 thick=2.4,1 long=3 n=2 turn=0,0,100 both
+box B -4.4,-9.6,-4 9,2,8
+
+[TAURUS < HELM]
+; a bull, but as a star sign
+A=8a2418 metal
+B=f2b43a metal
+C=f0e2c0 bone
+D=ffa03a glow
+E=3a1a18 leather
+:look
+@0,0
+CC............CC
+CC............CC
+CCC..........CCC
+.CCC........CCC.
+..CC........CC..
+@7,2
+BB
+BB
+BB
+@2,5
+BBBBBBBBBBBB
+@3,7
+XXXXXXXXXX
+XrqpXXpqrX
+XXXX..XXXX
+.XXX..XXX.
+@7,9
+BB
+BB
+BB
+@6,12
+B..B
+.BB.
+:face
+333dd333
+333dd333
+dddddddd
+1qq11qq1
+111dd111
+331dd133
+33pddp33
+333jj333
+:side
+33333333
+3p3333p3
+dddddddd
+33p33333
+3p333p33
+333p3333
+33333333
+dddddddd
+:nape
+333dd333
+333dd333
+dddddddd
+33p33p33
+3p3pp3p3
+33p33p33
+33333333
+dddddddd
+:part
+horn C 4.6,-7,-1 thick=3.4,1 long=3 n=6 turn=-4,0,74 bend=-8,0,-22 tip=B both
+box B 4.6,-8.4,-2.6 1,4,4 grow=0.1 both
+box A -2,-5,-7 4,5,3
+north 0,3 K__K
+box B -1.5,-0.6,-7.4 3,2,1
+north 1,0 K
+box B -0.5,-10,-5.4 1,3,11
+horn E 0,-8.6,3 thick=3,1 long=3 n=3 turn=-50,0,0 bend=-20,0,0
+
+[SEA_ARCHER]
+; a guardian that learned to aim
+A=8a7aa0 leather scale
+B=4a3e68 leather
+C=b8e0d8 leather
+D=ffe03a glow
+E=e8843a leather
+:look
+@0,2
+E..............E
+EE............EE
+EEE..........EEE
+.EE..........EE.
+@5,0
+E.EE.E
+EEEEEE
+@0,9
+EE............EE
+EEE..........EEE
+.E............E.
+@2,2
+..AAAAAAAA..
+.AAAAAAAAAA.
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+.AAAAAAAAAA.
+..AAAAAAAA..
+...AAAAAA...
+@3,5
+.XXX..XXX.
+XqrpXXprqX
+XqqpXXpqqX
+.XXX..XXX.
+@4,10
+XXXXXXXX
+WXWXXWXW
+.XXXXXX.
+:face
+33333333
+3bbbbbb3
+bKKbbKKb
+KqqbbqqK
+KqpbbpqK
+3KK33KK3
+WKWKKWKW
+KWKWWKWK
+:side
+33333333
+3j33j33j
+33j33j33
+3j33j333
+33j33j33
+3333333W
+3333333K
+22222222
+:nape
+33333333
+33vvvv33
+3v3333v3
+33vvvv33
+3v3333v3
+33vvvv33
+33333333
+22222222
+:part
+horn E 0,-8.4,-3 thick=2,0.8 long=3 n=2 turn=-8,0,0
+horn E 0,-8.4,0 thick=2,0.8 long=3 n=3 turn=-24,0,0
+horn E 0,-8.2,3 thick=2,0.8 long=3 n=2 turn=-44,0,0
+horn E 4.6,-7,-1 thick=2,0.8 long=3 n=2 turn=-10,0,54 both
+horn E 4.8,-3,-1 thick=2,0.8 long=3 n=2 turn=-10,0,94 both
+horn E 4,-6,4.4 thick=2,0.8 long=3 n=2 turn=-70,0,30 both
+box A -3,-2,-6.4 6,2,3
+north 0,0 W_W_W_
+
+[SHIMMERING_LIGHT_HOOD < HOOD]
+; lights swim in it like stars
+A=2a2a5e cloth
+B=1c1a44 cloth
+C=8a9aff gem
+D=6ac8ff glow
+E=e8c05a metal
+:look
+@4,7
+XrqXXqrX
+.qp..pq.
+@3,3
+..EEEEEE..
+.E......E.
+E........E
+E........E
+@1,5
+p
+@13,4
+q
+@2,9
+q
+@13,9
+p
+@1,12
+.q
+@14,12
+p
+@8,1
+r
+@5,2
+o
+@11,13
+q
+@4,13
+o
+:face
+v333333v
+3bbbbbb3
+bbbbbbbb
+Kqqbbqqb
+KqpbbpqK
+bbbbbbbb
+3bbbbbb3
+v333333v
+:side
+33333333
+3q333o33
+33333333
+3333p333
+3o333333
+33333q33
+3p333333
+vvvvvvvv
+:nape
+33333333
+33o33q33
+33333333
+3q333333
+3333pq33
+33o33333
+33333o33
+vvvvvvvv
+:part
+box A -5.6,-9.6,-6.2 11,2,11
+up 1,1 q________/____o____/_________/__p____q_/_________/o____q___/_________/___p____o
+box A -5.6,-7.6,-6.2 2,8,11
+box A 3.6,-7.6,-6.2 2,8,11
+box E -5.6,-8,-6.8 11,1,1
+box E -5.7,-7.2,-6.8 1,7,1
+box E 4.5,-7.2,-6.8 1,7,1
+horn A 0,-8.8,4 thick=5,1 long=3 n=4 turn=-60,0,0 bend=-14,0,0 tip=C
+box D 7,-11,-3 1,1,1 turn=20,30,0 on=halo
+box D -8,-7,3 1,1,1 turn=0,30,20 on=halo
+box D -2,-13,-7 1,1,1 turn=30,0,30 on=halo
+box D 3,-4,8 1,1,1 turn=10,40,0 on=halo
+
+[WARDEN STARRED_WARDEN < HELM]
+; the heaviest helmet anybody ever forged
+A=c8c4cc metal
+B=8a3ae0 gem
+C=6a6674 metal
+D=f0e8ff glow
+E=f4f2f8 metal
+:look
+@3,0
+..EE..EE..
+..EEE.EEE.
+.EEEEEEEE.
+@3,0
+..........
+@7,2
+BB
+BB
+@2,6
+CCCCCCCCCCCC
+@3,8
+Xqqpoopqq
+@2,11
+CC........CC
+CC........CC
+@0,5
+EE............EE
+EE............EE
+.E............E.
+:face
+33e33e33
+333dd333
+jjjjjjjj
+1qq11qq1
+11111111
+33111133
+3j1111j3
+33311333
+:side
+33333333
+3ee33ee3
+jjjjjjjj
+3e3333e3
+3e33e311
+33333333
+3j3j3j3j
+22222222
+:nape
+33e33e33
+33e33e33
+jjjjjjjj
+33dddd33
+33dccd33
+333dd333
+33333333
+22222222
+:part
+box E -1,-11,-5.4 2,4,11
+box B -1,-8.8,-6.2 2,3,1
+box C -5.5,-6.8,-5.8 11,1,11
+horn E 4.6,-8,-1 thick=3,1 long=3 n=4 turn=-20,0,40 bend=-8,0,-14 tip=B both
+box A -5.4,-4,-5.9 4,5,2
+box A 1.4,-4,-5.9 4,5,2
+box C 4.9,-5,-2 1,4,5 both
+
+[CROWN_OF_AVARICE CROWN_OF_AVARICE_CELEBRATION]
+; a crown that eats coins, the thing under it is still hungry
+A=ffb82a metal
+B=26222c leather
+C=d82a3a cloth
+D=ffe87a glow
+E=c4c8d4 metal
+:look
+@3,6
+BBBBBBBBBB
+BBBBBBBBBB
+BBBBBBBBBB
+BBBBBBBBBB
+BBBBBBBBBB
+BBBBBBBBBB
+BBBBBBBBBB
+.BBBBBBBB.
+..BBBBBB..
+@1,0
+A....AAAA....A
+AA..AAAAAA..AA
+AAA.AAAAAA.AAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+@6,2
+.CC.
+CCCC
+.CC.
+@2,5
+E..E....E..E
+@3,8
+.qrq..qrq.
+..qp..pq..
+@4,11
+p.o..o.p
+poqppqop
+.p.oo.p.
+@0,7
+CC
+CC
+.CC
+.CC
+CC.
+C..
+@13,7
+.CC
+.CC
+CC.
+CC.
+.CC
+..C
+:face
+33333333
+v33jj33v
+33333333
+Kqqbbqqb
+bdqbbqdb
+pddddddp
+dpopopod
+ddpdpddd
+:side
+33333333
+3v33v33v
+33333333
+dddddddd
+dddddddd
+dddddddd
+dddddddd
+cccccccc
+:nape
+33333333
+v33jj33v
+33jjjj33
+ddjjjjdd
+ddjddjdd
+djjddjjd
+djddddjd
+cccccccc
+:part
+box A -5.6,-9.6,-5.6 11,4,11
+up 1,1 ddddddddd/ddddddddd/ddddddddd/ddddddddd/ddddddddd/ddddddddd/ddddddddd/ddddddddd/ddddddddd
+north 1,1 v__jjj__v/___iji___
+box A -2,-13,-5.8 4,4,1
+north 1,1 jj/jj
+box E -1,-14.4,-5.8 2,2,1
+box A -5.6,-12,-5.6 1,3,1 both
+box A -5.6,-12,4.4 1,3,1 both
+box A -5.6,-11.4,-1 1,2,2 both
+box A -1.5,-12,4.4 3,3,1
+box C 4.8,-6,-1 1,7,3 turn=0,0,-8 both
+box C 5,-6,3 1,5,2 turn=0,0,-14 light=-0.4 both

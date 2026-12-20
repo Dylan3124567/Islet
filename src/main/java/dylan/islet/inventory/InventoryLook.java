@@ -1,0 +1,83 @@
+package dylan.islet.inventory;
+
+import dylan.islet.Skyblock;
+import net.minecraft.client.Minecraft;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.screens.inventory.InventoryScreen;
+import net.minecraft.world.inventory.InventoryMenu;
+import net.minecraft.world.inventory.Slot;
+
+//the skyblock inventory. the slots stay the real ones, we only move them and draw around them
+public class InventoryLook {
+    private static final int OFF = -10000;
+    private static final int[][] CRAFT = {{154, 28}, {98, 18}, {116, 18}, {98, 36}, {116, 36}}; //vanilla spots of the grid and its result
+    private static final int[] OFFHAND = {77, 62};
+    private static final int TITLE_X = 97; //where vanilla puts the word Crafting
+
+    //only when skyblock is on, its wanted, and the grid has nothing in it we would hide
+    public static boolean active(InventoryMenu menu) {
+        if (!Skyblock.on() || !Inventories.inventory.revamp || !Inventories.inventory.bigCrafting) return false;
+        for (int i = 0; i < 5; i++) {
+            if (menu.slots.get(i).hasItem()) return false;
+        }
+        return true;
+    }
+
+    //puts the slots and the size where the current look wants them, vanilla when its off
+    public static void place(InventoryScreen screen, boolean wanted) {
+        boolean active = wanted && active(screen.getMenu());
+        var slots = screen.getMenu().slots;
+        for (int i = 0; i < 5; i++) {
+            slots.get(i).x = active ? OFF : CRAFT[i][0];
+            slots.get(i).y = active ? OFF : CRAFT[i][1];
+        }
+        for (int i = 0; i < 4; i++) {
+            int[] spot = active ? Frame.armor(i) : new int[] {8, 8 + i * 18};
+            slots.get(InventoryMenu.ARMOR_SLOT_START + i).x = spot[0];
+            slots.get(InventoryMenu.ARMOR_SLOT_START + i).y = spot[1];
+        }
+        for (int i = 0; i < 36; i++) {
+            int[] spot = active ? Frame.bag(i) : new int[] {8 + i % 9 * 18, i < 27 ? 84 + i / 9 * 18 : 142};
+            Slot slot = slots.get(InventoryMenu.INV_SLOT_START + i);
+            slot.x = spot[0];
+            slot.y = spot[1];
+        }
+        int[] offhand = active ? Frame.offhand() : OFFHAND;
+        Slot shield = slots.get(InventoryMenu.SHIELD_SLOT);
+        shield.x = offhand[0];
+        shield.y = offhand[1];
+        screen.titleLabelX = active ? OFF : TITLE_X;
+        resize(screen, active ? Frame.W : 176, active ? Frame.H : 166);
+    }
+
+    private static void resize(InventoryScreen screen, int width, int height) {
+        if (screen.imageWidth == width && screen.imageHeight == height) return;
+        screen.imageWidth = width;
+        screen.imageHeight = height;
+        screen.leftPos = (screen.width - width) / 2;
+        screen.topPos = (screen.height - height) / 2;
+    }
+
+    public static void background(InventoryScreen screen, GuiGraphicsExtractor g) {
+        place(screen, true); //this draws before the slots do, the old grid would flash for a frame
+        Frame.background(g, Minecraft.getInstance().font, screen.leftPos, screen.topPos, 0xFF8B8B8B);
+    }
+
+    //items and pictures on top of the slot frames
+    public static void slots(InventoryScreen screen, GuiGraphicsExtractor g, int mouseX, int mouseY) {
+        if (active(screen.getMenu())) Frame.gear(g, Minecraft.getInstance().font, screen.leftPos, screen.topPos, mouseX, mouseY, false);
+    }
+
+    public static void tooltip(InventoryScreen screen, GuiGraphicsExtractor g, int mouseX, int mouseY) {
+        if (!active(screen.getMenu()) || screen.hoveredSlot != null || !screen.getMenu().getCarried().isEmpty()) return;
+        var spot = Frame.at(screen.leftPos, screen.topPos, mouseX, mouseY, false);
+        if (spot != null) Frame.tooltip(g, Minecraft.getInstance().font, spot, mouseX, mouseY);
+    }
+
+    //a press on the grid, the equipment or the pet
+    public static boolean click(InventoryScreen screen, double mouseX, double mouseY) {
+        if (!active(screen.getMenu()) || screen.hoveredSlot != null) return false;
+        var spot = Frame.at(screen.leftPos, screen.topPos, mouseX, mouseY, false);
+        return spot != null && Frame.click(spot);
+    }
+}

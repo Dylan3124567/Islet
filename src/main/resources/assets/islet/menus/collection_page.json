@@ -1,0 +1,1 @@
+{"title": "^.+ Collections$", "inventory": "fit", "bar": true, "width": 300, "blocks": [{"type": "cards", "slots": "0-44", "dense": true, "skipBar": true, "columns": 2, "fill": true, "bars": true, "visible": 5, "title": "islet.menus.collections.pick"}], "band": {"icon": "islet:icon/collections", "color": "green", "percent": true}}

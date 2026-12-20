@@ -1,0 +1,24 @@
+[
+ {
+  "id": "garden_visitors",
+  "name": "Garden Visitors",
+  "category": "daily",
+  "island": "garden",
+  "npc": "",
+  "story": "Visitors turn up in The Garden over and over with requests for items and crops.",
+  "npcs": [],
+  "place": "The Garden",
+  "requires": [],
+  "steps": [
+   {
+    "text": "Wait for a visitor to arrive at the desk",
+    "npc": ""
+   },
+   {
+    "text": "Give the visitor what they ask for",
+    "npc": ""
+   }
+  ],
+  "rewards": []
+ }
+]

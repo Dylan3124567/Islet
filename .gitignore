@@ -1,0 +1,16 @@
+.gradle/
+build/
+run/
+.idea/
+*.iml
+/config/
+/logs/
+/mods/
+/json
+/islet-*.jar
+/textures.html
+/before-after.png
+/pictures/*
+!/pictures/menus.png
+!/pictures/items.png
+!/pictures/guide.png

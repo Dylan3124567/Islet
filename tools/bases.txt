@@ -1,0 +1,704 @@
+; shapes a lot of items start from
+
+; bottles. A is whats in it, B the glass, C the cork, D the metal on better ones
+[flask]
+B=b8d4e4 gem
+C=a8743c leather
+D=d07c3c metal
+................
+......kjig......
+......jihg......
+.....ffedcb.....
+......f~~c......
+....bbe~~caa....
+..bbf~~~~~~caa..
+.bf~~~~~~~~~~ca.
+.f544444444432a.
+.f444333333321a.
+.e443333333221a.
+.e433333333211a.
+.c433333322134a.
+.bc32222211342a.
+..aa211113422a..
+....aaaaaaaa....
+[flask2 < flask]
+@5,3
+qqpoon
+.p~~n.
+@4,15
+monnnm
+@2,6
+f
+[flask3 < flask2]
+D=f6bc34 metal
+@6,0
+.54.
+5432
+3221
+@4,2
+.qpponn.
+@5,4
+qp~~on
+@3,14
+monnnnnnmm
+.mmmmmmmm.
+@0,10
+on
+n.
+@14,10
+nm
+.m
+[jug]
+B=b8d4e4 gem
+C=a8743c leather
+D=d07c3c metal
+................
+.....kjjihg.....
+.....jiihgg.....
+....ffeddccb....
+.....f~~~~c.....
+..bbbe~~~~caaa..
+.be~~~~~~~~~~ca.
+.f~~~~~~~~~~~ca.
+.f544444444432a.
+.f444333333321a.
+.e443333333221a.
+.e443333332211a.
+.e433333322134a.
+.c433332221341a.
+.ac22222211342a.
+..aaaaaaaaaaaa..
+[jug2 < jug]
+@4,3
+qqppooon
+.p~~~~n.
+@1,14
+qo
+.n
+@13,14
+on
+m.
+[jug3 < jug2]
+D=f6bc34 metal
+@5,0
+.5443.
+543322
+322211
+@4,2
+.qpoon.
+@1,5
+.qppp
+qo
+@10,5
+pooo.
+...on
+@1,14
+qpooooooooonnm
+.nnnnnnnnnnnm.
+[decanter]
+B=c4dcec gem
+C=a8743c leather
+D=d07c3c metal
+......kjig......
+......jihg......
+.....ffedcb.....
+......f~~c......
+.....bf~~ca.....
+....bf~~~~ca....
+...bf~~~~~~ca...
+..bf54444443ca..
+.bf5443333332ca.
+bf544333333322ca
+b54443333333221a
+.b443333332211a.
+..b4333332134a..
+...b32221134a...
+....a111112a....
+.....aaaaaa.....
+[decanter2 < decanter]
+@5,2
+qqpoon
+.p~~n.
+@4,14
+monnnnnm
+[decanter3 < decanter2]
+D=f6bc34 metal
+@6,0
+.54.
+4321
+@4,2
+qqppoonm
+@0,9
+qo..........on
+on..........nm
+@4,14
+onnnnnnm
+monnnnmm
+[urn]
+B=c8c8dc gem
+C=a8743c leather
+D=d07c3c metal
+................
+....kjjihhgg....
+....jiihhggg....
+...ffeeddccbb...
+.be.f~~~~~~c.ca.
+b.ae~~~~~~~~ca.a
+b.be~~~~~~~~ca.a
+b.e5444444443c.a
+bf544433333322ca
+.be4433333322ca.
+..e4333333322a..
+..e4333333221a..
+..e4333332211a..
+..bc332221134a..
+...ac2211134a...
+....aaaaaaaa....
+[urn2 < urn]
+@3,3
+qqpppooonm
+@4,14
+oonnnnnm
+[urn3 < urn2]
+D=f6bc34 metal
+@5,0
+.4433.
+543322
+322211
+@0,4
+.on......onm
+o.........on.m
+n............m
+n............m
+nn..........mm
+@1,4
+qo
+@13,4
+on
+@0,5
+qo
+p.
+o.
+on
+@14,5
+on
+.n
+.n
+nm
+[splash]
+B=b8d4e4 gem
+C=d8c8a0 cloth
+D=d07c3c metal
+..........ffedb.
+..........fedcb.
+.........kjihg..
+.........jhghg..
+....bbbbbe~~ca..
+..bbf~~~~~~~~ca.
+.bf~~~~~~~~~~ca.
+.f544444444432a.
+.f444333333321a.
+.e443333333221a.
+.e433333333211a.
+.c433333322134a.
+.bc32222211342a.
+..aa211113422a..
+....aaaaaaaa....
+................
+[splash2 < splash]
+@10,0
+qqpoo
+pooon
+@4,14
+onnnnnnm
+[splash3 < splash2]
+D=f6bc34 metal
+@9,2
+qpoon
+onnnm
+@3,13
+qponnnnnnm
+.nnnnnnnm.
+
+; books. A cover, B pages, C whats on the cover
+[book]
+B=f4ead0 cloth
+C=c8ccd8 metal
+...0000000000000
+..0ffeffefefee20
+.0eefededdecc020
+0000000000000d20
+0425554444431b20
+0315444444331c20
+0324444443321b20
+0324444433321c20
+0314444433321b20
+0324444333321c20
+0324443333221b20
+0314433333221c20
+032433333222ab20
+032333332221a120
+022222222110000.
+0000000000000...
+[weapon < book]
+@10,4
+ji
+.i
+@10,14
+hg
+@3,4
+kj
+j
+@3,13
+i
+hh
+@11,8
+kjihg
+ihhgg
+[armor < book]
+C=d8a848 metal
+@0,5
+gkih
+@0,9
+gkih
+@0,13
+gihg
+@11,4
+j
+ih
+@11,13
+.g
+hg
+[bow < book]
+C=e8e4da cloth
+@9,1
+..kj
+.kj
+kj
+ji
+ii
+@9,12
+ih
+ii
+hh
+g.h
+[tool < book]
+C=8a5a30 leather
+@0,5
+gjjjjjjjjjjihhgg
+@0,12
+gijjjkkjjjihhgg
+gghhhiihhhhgg
+[farm < book]
+C=5ab83a cloth
+@0,3
+hjiih.....iji
+jkhi......hih
+ih
+@0,11
+h
+ij.........h
+hjih.....hih
+ghihh..hjihg
+.hg.....hhg
+[sea < book]
+C=d8c090 leather
+@0,4
+jijijijijijih
+@0,14
+hihihihihihhg
+@11,8
+.kjg
+kg.j
+.hhg
+[tome]
+B=f8b0f0 glow
+C=f2b834 metal
+D=ff4ae0 gem
+..gggggggggggg..
+.gkjjjjjjjjjjig.
+.gj154444444ihg.
+.gj143333333ihg.
+.gj143333333ihg.
+.gi143333333hhg.
+gqpi43333333qpog
+gponi3333333ponm
+gonmi3333333onmg
+.gi143333333hgg.
+.gi143333333hgg.
+.gi132222222hgg.
+.gkjjjjjjjjiihg.
+.gffefefefefefg.
+.geddcdcdcdcddg.
+..gggggggggggg..
+
+; papers
+[scroll]
+A=f0d8a0 cloth
+B=b88a4a leather
+C=a82a3a cloth
+.aaaaaaaaaaaaaa.
+affeeeedddddddca
+aeeddddddddcccba
+adccccccccbbbbba
+..023333333320..
+..054444444430..
+..055444444430..
+..055444444330..
+..054444444330..
+..054444443320..
+..044444433320..
+..043333333220..
+.aaaaaaaaaaaaaa.
+affeeeedddddddca
+adddccccccccbbba
+.aaaaaaaaaaaaaa.
+[paper]
+A=f4eeda cloth
+...0000000000...
+...0555554440...
+...05555444400..
+...05554444430..
+...05544444430..
+...05444444430..
+...05444444330..
+...05444443330..
+...04444443330..
+...04444433330..
+...04444433320..
+...04444333000..
+...04443330540..
+...0333322040...
+...000000000....
+................
+[ticket]
+A=f0c04a cloth
+................
+................
+................
+00000000000.0000
+05555544440.0440
+05554444444.4430
+.0544444443.430.
+..054444443.40..
+..054444433.30..
+.0544444433.330.
+05444443333.3320
+04333333332.2220
+00000000000.0000
+................
+................
+................
+; a fish with room for a costume
+[fish]
+A=6a9ad8 leather
+B=e8f0f8 leather
+................
+................
+......00000.....
+.....0242420....
+....055555430.00
+..00555554430540
+.055W55444320543
+0555554443332430
+0555544434322420
+0544444343212310
+.0de444432213320
+..0eeed4d3200320
+...00eeddc0.0230
+.....024200..000
+......000.......
+................
+; music
+[blade]
+A=c8d0dc metal
+B=c8963a metal
+C=6a4428 leather
+D=e0404a gem
+.............000
+............0453
+...........04530
+..........04530.
+.........04530..
+........04530...
+.aa....04530....
+.ada..04530.....
+..ada04530......
+...adb530.......
+....aeba........
+...ghadba.......
+..ghg.aada......
+mpgg...aaa......
+mnm.............
+mm..............
+[hatchet]
+A=c0c8d4 metal
+B=8a5a34 leather
+....000.........
+...05540...aaa..
+..0555430.aeeda.
+..055544330edca.
+.055544433edca..
+.05554443edca00.
+.0554443edca3430
+..05433edca04320
+..0330edca.0220.
+...00aeca...00..
+....aeca........
+...aeca.........
+..aeca..........
+.aeca...........
+aeca............
+aaa.............
+[spade]
+A=c0c8d4 metal
+B=8a5a34 leather
+..........0000..
+.........054430.
+........0544430.
+........0444330.
+........0443330.
+.........c3330..
+........cba00...
+.......cba......
+......cba.......
+.....cba........
+....cba.........
+...cba..........
+..cba...........
+.cba............
+cba.............
+aa..............
+[mallet]
+A=c0c8d4 metal
+B=8a5a34 leather
+................
+......000.......
+.....05540......
+....0555440.....
+...055554440....
+...0455544430...
+....0455444430..
+.....0445444330.
+.....a0444443320
+....aeca04433320
+...aeca..0433220
+..aeca....02220.
+.aeca......000..
+aeca............
+aaa.............
+................
+[biomestick]
+A=8a5a34 leather
+................
+................
+................
+................
+................
+................
+................
+................
+......0540......
+.....05430......
+....05430.......
+...05430........
+..05430.........
+.05430..........
+05430...........
+0330............
+; backpacks, every size has more pockets. things.py makes all the colors
+[small_pack]
+A=c8873e cloth
+B=7a4420 leather
+C=f2b434 metal
+:look
+................
+.....BBBBBB.....
+.....BB..BB.....
+...AAAAAAAAAA...
+..AAAAAAAAAAAA..
+..AAAAAAAAAAAA..
+..AAAAAAAAAAAA..
+..AAAAAAAAAAAA..
+..011111111110..
+..AAAAAAAAAAAA..
+..AAAAAAAAAAAA..
+..AAAAAAAAAAAA..
+..AAAAAAAAAAAA..
+...AAAAAAAAAA...
+................
+................
+@4,3
+ee....ee
+ed....ed
+dc....dc
+dc....dc
+dc....dc
+lk....lk
+ji....ji
+[medium_pack < small_pack]
+:look
+................
+.....BBBBBB.....
+.....BB..BB.....
+...AAAAAAAAAA...
+..AAAAAAAAAAAA..
+..AAAAAAAAAAAA..
+..AAAAAAAAAAAA..
+..011111111110..
+..AAAAAAAAAAAA..
+..AAAAAAAAAAAA..
+..AAAAAAAAAAAA..
+..AAAAAAAAAAAA..
+..AAAAAAAAAAAA..
+..AAAAAAAAAAAA..
+...AAAAAAAAAA...
+................
+@4,3
+ee....ee
+ed....ed
+dc....dc
+dc....dc
+lk....lk
+ji....ji
+@5,10
+000000
+0AAAA0
+0AAAA0
+0AAAA0
+000000
+[large_pack < small_pack]
+:look
+.....BBBBBB.....
+.....BB..BB.....
+...AAAAAAAAAA...
+..AAAAAAAAAAAA..
+..AAAAAAAAAAAA..
+..AAAAAAAAAAAA..
+..011111111110..
+..AAAAAAAAAAAA..
+..AAAAAAAAAAAA..
+AA0AAAAAAAAAA0AA
+AA0AAAAAAAAAA0AA
+AA0AAAAAAAAAA0AA
+AA0AAAAAAAAAA0AA
+AA0AAAAAAAAAA0AA
+..AAAAAAAAAAAA..
+...AAAAAAAAAA...
+@4,2
+ee....ee
+ed....ed
+dc....dc
+dc....dc
+lk....lk
+ji....ji
+@4,9
+00000000
+0AAAAAA0
+011cc110
+0AAkkAA0
+0AAAAAA0
+00000000
+[greater_pack < small_pack]
+D=e8e0d0 cloth
+:look
+..DDDDDDDDDDDD..
+.DDDDDDDDDDDDDD.
+.DDDDDDDDDDDDDD.
+..DDDDDDDDDDDD..
+..AAAAAAAAAAAA..
+..AAAAAAAAAAAA..
+..AAAAAAAAAAAA..
+..011111111110..
+..AAAAAAAAAAAA..
+AA0AAAAAAAAAA0AA
+AA0AAAAAAAAAA0AA
+AA0AAAAAAAAAA0AA
+AA0AAAAAAAAAA0AA
+AA0AAAAAAAAAA0AA
+..AAAAAAAAAAAA..
+...AAAAAAAAAA...
+@4,0
+dc....dc
+ed....ed
+dc....dc
+cb....cb
+ed....ed
+dc....dc
+dc....dc
+lk....lk
+ji....ji
+@4,10
+00000000
+011cc110
+0AAkkAA0
+0AAAAAA0
+00000000
+[jumbo_pack < small_pack]
+D=e8e0d0 cloth
+E=c8ccd8 metal
+:look
+..DDDDDDDDDDDD..
+.DDDDDDDDDDDDDD.
+.DDDDDDDDDDDDDD.
+.AAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+0111111111111110
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+.AAAAAAAAAAAAAA.
+@3,0
+dc......dc
+ed......ed
+dc......dc
+ed......ed
+dc......dc
+dc......dc
+dc......dc
+lk......lk
+ji......ji
+@1,10
+0000.0000.0000
+0AA0.0AA0.0AA0
+0cc0.0cc0.0cc0
+0AA0.0AA0.0AA0
+0000.0000.0000
+; eight teeth and a round hole
+[gear]
+A=aebad4 metal
+:look
+......AAAA......
+..AA..AAAA..AA..
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+..AAAAAAAAAAAA..
+..AAAAAAAAAAAA..
+AAAAAAA..AAAAAAA
+AAAAAA....AAAAAA
+AAAAAA....AAAAAA
+AAAAAAA..AAAAAAA
+..AAAAAAAAAAAA..
+..AAAAAAAAAAAA..
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+..AA..AAAA..AA..
+......AAAA......
+; the same one in gold with a gem in it
+[goldgear < gear]
+A=f4b430 metal
+B=2aa4ff gem
+:look
+@5,5
+.0BB0.
+0BBBB0
+BBBBBB
+BBBBBB
+0BBBB0
+.0BB0.

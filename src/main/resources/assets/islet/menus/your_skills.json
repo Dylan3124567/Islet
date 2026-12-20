@@ -1,0 +1,1 @@
+{"title": "^Your Skills$", "inventory": "fit", "bar": true, "rest": {"type": "cards", "columns": 3, "bars": true, "fill": true, "center": true}, "width": 380, "blocks": [], "band": {"icon": "islet:icon/skills", "color": "blue", "line": "(?i)average:?\\s*([\\d.,]+)"}}

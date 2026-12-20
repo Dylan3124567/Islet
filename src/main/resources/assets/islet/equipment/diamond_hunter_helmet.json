@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "islet:diamond_hunter"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "islet:diamond_hunter"
+   }
+  ]
+ }
+}

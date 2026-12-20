@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "islet:infernal_fervor"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "islet:infernal_fervor"
+   }
+  ]
+ }
+}

@@ -1,0 +1,141 @@
+{
+  "id": "hotm",
+  "part": "systems",
+  "title": "Heart of the Mountain",
+  "summary": "The perk tree that powers all of SkyBlock mining: 10 tiers, three Powders, around 40 perks and a Core. Learn what to buy first and what to leave for later.",
+  "icon": "MITHRIL_ORE",
+  "pages": [
+    {
+      "id": "hotm_overview",
+      "title": "How Heart of the Mountain works",
+      "summary": "Tiers, Powder, tokens and the tree in one page.",
+      "blocks": [
+        {"t": "p", "text": "Heart of the Mountain, often shortened to HotM, is a skill-tree menu you open from your SkyBlock Menu. It has two separate kinds of progress that people mix up. The first is your **tier**, from 1 to 10, which you raise with Heart of the Mountain experience and which unlocks features and gear. The second is your **Powder**, which you spend on perks inside the tree to make each perk stronger."},
+        {"t": "list", "items": [
+          "**Tier** decides what you may use. Tier 2 unlocks pickaxe abilities, tier 3 the Forge, tier 4 the Crystal Hollows and tier 7 the Glacite Tunnels, and most mining gear says 'Requires Heart of the Mountain Tier X' in its tooltip.",
+          "**Heart of the Mountain experience** raises your tier. It comes from Commissions, Crystal Nucleus runs, Mineshaft visits and fossil donations (see [[#hotm_tiers]]).",
+          "**Powder** comes in three kinds, Mithril, Gemstone and Glacite, and is spent on perk levels (see [[#hotm_powders]]).",
+          "**Tokens of the Mountain** are gained when your tier goes up, and most perks need one to unlock them. I could not confirm the exact count per tier beyond the wiki table below."
+        ]},
+        {"t": "p", "text": "The tree itself is a map of perks arranged in rows. The lower rows use Mithril Powder, the middle rows Gemstone Powder and the top rows Glacite Powder. Because the rows line up with the three islands ([[#dwarven]], [[#crystal_hollows]] and [[#glacite]]), you can follow the tree as a story."},
+        {"t": "h", "text": "Pages in this chapter"},
+        {"t": "list", "items": [
+          "[[#hotm_tiers]]: the experience table and what each tier gives.",
+          "[[#hotm_powders]]: how to earn each Powder, and the daily bonuses.",
+          "[[#hotm_perks]]: the full perk table, generated from the repo.",
+          "[[#hotm_first_perks]]: what to pick first, early, middle and late.",
+          "[[#hotm_core]]: the Core of the Mountain, loadouts and resetting.",
+          "[[#hotm_faq]]: questions and mistakes."
+        ]}
+      ]
+    },
+    {
+      "id": "hotm_tiers",
+      "title": "Tiers and experience",
+      "summary": "How much experience each tier needs.",
+      "blocks": [
+        {"t": "p", "text": "The numbers below come from a community wiki, because the repo only stores the perks. Experience is the total you need to hold to be that tier. Tokens are what you gain for reaching it."},
+        {"t": "table", "head": ["Tier", "Total experience", "Tokens", "What it unlocks"], "rows": [
+          ["1", "0", "1", "Start of the tree"],
+          ["2", "3,000", "2", "Pickaxe abilities such as Mining Speed Boost and Pickobulus"],
+          ["3", "12,000", "2", "The Forge"],
+          ["4", "37,000", "2", "Crystal Hollows"],
+          ["5", "97,000", "2", "The Core of the Mountain achievement"],
+          ["6", "197,000", "2", "Tunnel Vision and Maniac Miner"],
+          ["7", "347,000", "3", "Glacite Tunnels, together with a quest"],
+          ["8", "557,000", "2", "Mineshaft perks"],
+          ["9", "847,000", "2", "Dwarven Metal Fortune and more Mineshaft perks"],
+          ["10", "1,247,000", "2", "Gemstone Infusion, Sheer Force"]
+        ]},
+        {"t": "p", "text": "Sources of experience: a Dwarven Mines Commission gives 100 at tier 1, 200 at tier 2 and 400 at tier 3 and up. A Crystal Hollows Commission gives 400, a Glacite Tunnels Commission gives 750, a Crystal Nucleus run gives 800, and a first-time fossil donation gives 5,000. Finishing every fossil adds a 15,000 bonus. A Mineshaft visit gives about 500."},
+        {"t": "p", "text": "That means a player at tier 3 should do Dwarven Commissions daily, a player at tier 5 should switch to Hollows runs, and a player at tier 8 and above should do Tunnel Commissions and fossils, because the same effort gives much more experience there."},
+        {"t": "hint", "kind": "info", "text": "Wiki numbers for experience and tokens were read in December 2026 and may have been tuned since. If the in-game tooltip differs, trust the tooltip."},
+        {"t": "items", "title": "Gear gated by tier", "ids": ["MITHRIL_PICKAXE", "MITHRIL_DRILL_2", "PICKONIMBUS", "TITANIUM_DRILL_1", "DIVAN_HELMET", "DIVAN_DRILL", "PERFECTLY_CUT_FUEL_TANK", "AMBER_POLISHED_DRILL_ENGINE"]}
+      ]
+    },
+    {
+      "id": "hotm_powders",
+      "title": "Powders",
+      "summary": "Three currencies, three islands.",
+      "blocks": [
+        {"t": "table", "head": ["Powder", "Main places", "Best sources"], "rows": [
+          ["Mithril Powder", "[[#dwarven]]", "Mining Mithril, Commissions, Puzzler and Fetchur (2,500 each daily), Powder Ghasts, Fallen Stars"],
+          ["Gemstone Powder", "[[#crystal_hollows]]", "Mining gemstones, treasure chests, Hollows Commissions"],
+          ["Glacite Powder", "[[#glacite]]", "Leaving Mineshafts, corpses, fossils and Glacite mining"]
+        ]},
+        {"t": "p", "text": "Some boosts apply to all three: the Powder Buff perk adds a percentage to every source, and Sky Mall, a perk that gives a random buff each day, can include more Powder. Drills and pets add more, for example the [[MITHRIL_DRILL_2]] line, the [[GEMSTONE_DRILL_4]] line and the pets [[MITHRIL_GOLEM;4]] and [[SCATHA;4]]."},
+        {"t": "p", "text": "Two perks give a one-time boost each day. Daily Powder gives 500 Powder multiplied by your tier for the first ore you mine. Daily Grind gives the same amount for your first Commission on each mining island. At tier 10 that is 5,000 each, per island, per day, for almost no effort."},
+        {"t": "hint", "kind": "tip", "text": "Your daily routine should be: first Commission on each island, first ore on each island, Puzzler, Fetchur and the Fossil Muncher. It takes a few minutes and is worth more than most mining sessions."}
+      ]
+    },
+    {
+      "id": "hotm_perks",
+      "title": "All perks",
+      "summary": "The full list with costs and stats.",
+      "blocks": [
+        {"t": "p", "text": "This table is built from the repo's own layout file, so the numbers match the game data. Costs are the Powder needed for a given level, and they rise steeply, so the last levels of any perk are much dearer than the first."},
+        {"t": "gen", "what": "hotm"}
+      ]
+    },
+    {
+      "id": "hotm_first_perks",
+      "title": "What to pick first",
+      "summary": "A buying order for early, middle and late.",
+      "blocks": [
+        {"t": "p", "text": "Powder is limited, and the right order matters more than the total. A rule of thumb: first buy things that raise Powder income, then speed and fortune, then comfort. This ordering is my recommendation, built from what the perks do, not an official guide."},
+        {"t": "h", "text": "Early, Mithril Powder"},
+        {"t": "steps", "items": [
+          "Mining Speed, as you cannot do anything without it.",
+          "Mining Fortune, which raises every drop.",
+          "Titanium Insanium, which converts some Mithril into Titanium for better prices and progress.",
+          "Efficient Miner, which adds Mining Spread for faster clearing.",
+          "The two free abilities, Mining Speed Boost and Pickobulus.",
+          "Luck of the Cave and Quick Forge, once the rest are comfortable."
+        ]},
+        {"t": "h", "text": "Middle, Gemstone Powder"},
+        {"t": "steps", "items": [
+          "Powder Buff, since every point multiplies every other Powder you earn after it.",
+          "Daily Powder, it costs nothing.",
+          "Speedy Mineman and Fortunate Mineman for general Speed and Fortune.",
+          "Professional and Gem Lover if you mine gemstones as your main activity.",
+          "Front Loaded, which triples Gemstone Powder and boosts stats for your first 2,500 gems each day.",
+          "Keep It Cool before the hot zones, and Great Explorer if you open many chests."
+        ]},
+        {"t": "h", "text": "Late, Glacite Powder"},
+        {"t": "steps", "items": [
+          "Daily Grind and then Warm Heart, because Cold is your limit in a shaft.",
+          "Strong Arm, Eager Adventurer and Rags to Riches for stats, then Steady Hand.",
+          "Surveyor and No Stone Unturned, to open more shafts and find more Scrap.",
+          "Mining Master for Pristine, and Gemstone Infusion and Sheer Force at the top."
+        ]},
+        {"t": "hint", "kind": "warn", "text": "Do not max the cheap early perks to the last level. A perk costs about its level to a power, so the last 10 levels can cost more than the first 40. Stop where the stat gain per Powder falls off and move on."}
+      ]
+    },
+    {
+      "id": "hotm_core",
+      "title": "Core of the Mountain, loadouts and resetting",
+      "summary": "The centre of the tree and what is permanent.",
+      "blocks": [
+        {"t": "p", "text": "The Core of the Mountain sits in the middle of the tree and has 10 levels. It was called Peak of the Mountain in earlier versions and was renamed with reduced costs. Its upgrade costs in the repo run from 50,000 up to 1,250,000 Powder, and the type of Powder changes as the Core grows: Mithril for the first levels, Gemstone for the middle and Glacite for the last."},
+        {"t": "p", "text": "Powder spent on the Core of the Mountain is not refunded when you reset the tree, so buy it last and only when you are sure. Every other perk can be reset and rebought, which makes experiments safe."},
+        {"t": "p", "text": "You can save loadouts and switch between them. The switch has a 10 minute cooldown that changing lobbies clears, so set one loadout for gemstones and another for Dwarven metals instead of buying both at once."},
+        {"t": "hint", "kind": "info", "text": "Reset costs and exact loadout count were not confirmed. Open the menu in game to see them."}
+      ]
+    },
+    {
+      "id": "hotm_faq",
+      "title": "Questions and mistakes",
+      "summary": "Short answers.",
+      "blocks": [
+        {"t": "list", "items": [
+          "**Why can I not use my new Drill?** Its tooltip names a tier, and your tier must be at least that.",
+          "**Does Powder reset?** You can reset perks and get Powder back, but not what you spent on the Core.",
+          "**Which pickaxe ability should I use?** Mining Speed Boost for general mining, Pickobulus for clearing ore, Maniac Miner for stacking Fortune, Sheer Force for Spread. Their cooldowns are cut by fuel tanks and Sky Mall.",
+          "**Where do I spend gemstones?** Not in the tree. They go into gear, see [[#gemstones]].",
+          "**Is the order of islands fixed?** Mostly. Your tier gates [[#crystal_hollows]] at 4 and [[#glacite]] at 7."
+        ]},
+        {"t": "p", "text": "To go on, follow the journey from [[#dwarven]] to [[#crystal_hollows]] to [[#glacite]], and learn how gemstone slots work in [[#gemstones_slots]]."}
+      ]
+    }
+  ]
+}

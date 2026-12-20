@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:item/handheld",
+ "textures": {
+  "layer0": "islet:item/deep_ocean_biome_stick"
+ }
+}

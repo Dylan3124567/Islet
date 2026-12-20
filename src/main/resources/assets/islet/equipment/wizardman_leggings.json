@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "islet:wizardman"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "islet:wizardman"
+   }
+  ]
+ }
+}

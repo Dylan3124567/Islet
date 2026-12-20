@@ -1,0 +1,186 @@
+{
+  "id": "dwarven",
+  "part": "journey",
+  "title": "Dwarven Mines",
+  "summary": "Your first real mining island: Mithril, Titanium, Commissions, the Forge and your first Drill. Everything that makes the rest of mining possible starts here.",
+  "icon": "MITHRIL_ORE",
+  "level": [20, 45],
+  "pages": [
+    {
+      "id": "dwarven_overview",
+      "title": "Dwarven Mines overview",
+      "summary": "What the island is, how to get in, and the order to do things.",
+      "blocks": [
+        {"t": "p", "text": "The Dwarven Mines are the island where SkyBlock mining stops being 'break stone, sell cobblestone' and becomes a system. You get two new ores, [[MITHRIL_ORE]] and [[TITANIUM_ORE]], a new currency called Powder, daily Commissions, the Forge that turns raw metal into tools, and the Drills that eventually replace your pickaxe. Almost everything in [[#hotm]] pays out here first."},
+        {"t": "p", "text": "To enter you need Mining level 12 and you must finish Rhys's quest called There are Dwarves?. Rhys is in the Deep Caverns, and once the quest is done the Lift Operator lets you ride down. If you reach the Deep Caverns first, see [[#goldmine]] and the other early mining chapters for how to get there."},
+        {"t": "hint", "kind": "info", "text": "The entry requirements here were checked against a community wiki in December 2026. If the game refuses you at the lift, the message it shows is the real answer, because Hypixel has changed these gates before."},
+        {"t": "npcs", "rows": [
+          {"id": "RHYS_NPC", "mark": "required", "why": "His quest is what opens the Dwarven Mines at all.", "wants": "Finish the There are Dwarves? quest he gives you", "reward": "Access to the island through the lift"},
+          {"id": "LIFT_OPERATOR_NPC", "mark": "required", "why": "He runs the lift between the Deep Caverns and the Mines, so every trip passes him."}
+        ]},
+        {"t": "h", "text": "What you do here, in order"},
+        {"t": "steps", "items": [
+          "Ride the lift down, then do your first Commissions with the Emissaries (see [[#dwarven_commissions]]).",
+          "Mine Mithril and Titanium, and spend the Mithril Powder you earn on Heart of the Mountain perks (see [[#hotm_first_perks]]).",
+          "Reach Heart of the Mountain tier 3 and unlock the Forge, then craft your first Mithril Drill (see [[#dwarven_forge]]).",
+          "Keep doing daily Commissions, Fetchur and the Puzzler until you reach tier 4, which is the gate for the [[#crystal_hollows]].",
+          "Keep tier 7 in mind: it plus a quest unlocks the road to the Glacite Tunnels, covered in [[#glacite]]."
+        ]},
+        {"t": "h", "text": "Pages in this chapter"},
+        {"t": "list", "items": [
+          "[[#dwarven_areas]] explains the map and where each ore is.",
+          "[[#dwarven_commissions]] is the daily loop that feeds your tree.",
+          "[[#dwarven_forge]] covers Refined metals, Drills, fuel and engines.",
+          "[[#dwarven_events]] lists the random events worth reacting to.",
+          "[[#dwarven_gear]] gives the gear steps from your first pickaxe to the Divan set.",
+          "[[#dwarven_npcs]] sorts every NPC into required, worth it and flavour.",
+          "[[#dwarven_mistakes]] collects the costly mistakes and the next step."
+        ]}
+      ]
+    },
+    {
+      "id": "dwarven_areas",
+      "title": "The map and its ores",
+      "summary": "Where to stand and what to break.",
+      "blocks": [
+        {"t": "p", "text": "You arrive in the Dwarven Village, which is the hub of the island: the Emissaries, the bank, shops and most quest givers are here. From the village, one path leads left over the Palace Bridge to the Royal Palace, which overlooks the Royal Mines. The other path leads right to the Gates to the Mines, which overlook the Forge. In total the island has around 28 named sub-areas, but you only need to remember four ideas."},
+        {"t": "list", "items": [
+          "**Cliffside Veins, Rampart's Quarry and the Upper Mines** are where [[MITHRIL_ORE]] and [[TITANIUM_ORE]] are mined. This is where you will spend most of your time.",
+          "**The Royal Mines** hold every Pure Ore except Pure Quartz, so they are the place for coal, lapis, redstone, emerald, diamond and gold in bulk.",
+          "**The Forge** sits in the Forge Basin beyond the Gates to the Mines. You use it to turn metal into Refined metal and Drills.",
+          "**Goblin Burrows** is where the Goblin mobs live. They are fine early combat xp and carry the Goblin armour pieces such as [[GOBLIN_HELMET]]."
+        ]},
+        {"t": "h", "text": "Mithril, Titanium and Hard Stone"},
+        {"t": "p", "text": "Mithril is the soft grey and green ore, and it is your main source of Mithril Powder. Titanium is rarer and mined in the same zones; the Titanium Insanium perk in Heart of the Mountain converts a share of Mithril blocks into Titanium Ore. Neither can be mined with a basic pickaxe, because each block has a hardness. Your pickaxe's Breaking Power and Mining Speed decide whether you can break it and how long it takes. The best early pickaxes are listed on [[#dwarven_gear]]."},
+        {"t": "p", "text": "Hard Stone blocks give nothing special on their own, but breaking them still matters, because the Mole and Efficient Miner perks make stone and ore mining faster and Mole in particular rewards Hard Stone."},
+        {"t": "hint", "kind": "tip", "text": "The weather matters. A Mist event, when your mining stats go up and Mithril Powder gets a small bonus, appears on a cycle, so if you see a weather message, stay and mine instead of travelling."},
+        {"t": "items", "title": "Materials you will meet here", "ids": ["MITHRIL_ORE", "TITANIUM_ORE", "ENCHANTED_MITHRIL", "ENCHANTED_TITANIUM", "REFINED_MITHRIL", "REFINED_TITANIUM", "GLACITE"]}
+      ]
+    },
+    {
+      "id": "dwarven_commissions",
+      "title": "Commissions and Powder",
+      "summary": "The daily loop that pays for your Heart of the Mountain.",
+      "blocks": [
+        {"t": "p", "text": "Commissions are small repeatable jobs such as mining a number of blocks, killing a type of mob or finding an item in a zone. The King introduces them at the Royal Palace, and from then on any of the eight Emissaries around the island will list your current jobs. Finishing a Commission gives Mithril Powder and Heart of the Mountain experience, so Commissions are the main way to get to higher tiers."},
+        {"t": "p", "text": "Heart of the Mountain experience for a Dwarven Commission is small at the start (100, then 200, then 400 as your tier rises). Later islands pay far more per job: 400 in the Crystal Hollows and 750 in the Glacite Tunnels, which is one reason you should not stay here once you are at tier 5 or 6."},
+        {"t": "npcs", "rows": [
+          {"id": "EMISSARY_BRAUM_NPC", "mark": "required", "why": "Any Emissary is how you actually pick up and hand in Commissions. You need at least one of them, so learn which is closest to where you mine.", "reward": "Mithril Powder and Heart of the Mountain experience"},
+          {"id": "EMISSARY_CEANNA_NPC", "mark": "worth", "why": "Near the Forge side of the island, which saves you a trip between the Forge and the mines."},
+          {"id": "EMISSARY_WILSON_NPC", "mark": "worth", "why": "Another turn-in point so you never have to run back to the village."},
+          {"id": "PUZZLER_NPC", "mark": "worth", "why": "Gives a daily puzzle. Solving it pays 2,500 Mithril Powder each day, which is a very good return for a few minutes.", "reward": "2,500 Mithril Powder daily"},
+          {"id": "FETCHUR_NPC", "mark": "worth", "why": "Asks for one specific item per day. The reward is 2,500 Mithril Powder and 20,000 coins, so check what he wants first thing each day.", "wants": "The item he names that day", "reward": "2,500 Mithril Powder and 20,000 coins"}
+        ]},
+        {"t": "h", "text": "The best way to earn Powder fast"},
+        {"t": "list", "items": [
+          "Do the Daily Powder perk bonus and your first Commission of the day on each mining island, because the first ore and the first Commission each give a flat bonus that grows with your Heart of the Mountain tier.",
+          "Take the Powder Buff perk early, because it multiplies every source of Powder in the game instead of one.",
+          "Wear gear and use drills that say they give extra Mithril Powder, such as the Mithril Drill line.",
+          "Fallen Stars and Powder Ghasts are random but give a lot of Powder in a short time, and the Luck of the Cave perk raises how often they show up (see [[#dwarven_events]])."
+        ]},
+        {"t": "hint", "kind": "warn", "text": "Do not spend Powder on a perk and then expect to get it back. You can reset the tree, but upgrades to the Core of the Mountain are not refunded, so read [[#hotm_core]] before you spend on it."}
+      ]
+    },
+    {
+      "id": "dwarven_forge",
+      "title": "The Forge, Drills and fuel",
+      "summary": "Turning ore into Refined metal, then into tools.",
+      "blocks": [
+        {"t": "p", "text": "The Forge unlocks at Heart of the Mountain tier 3. You put items in, wait out a real-time timer and collect the result. A queue slot only runs one job at a time, so you start a job, go mine, and come back. The Quick Forge perk cuts those timers, and some end-game items let you shorten them by fighting."},
+        {"t": "table", "head": ["Forge recipe", "Needs", "Time"], "rows": [
+          ["[[REFINED_MITHRIL]]", "160 [[ENCHANTED_MITHRIL]]", "6 hours"],
+          ["[[REFINED_TITANIUM]]", "16 [[ENCHANTED_TITANIUM]]", "12 hours"],
+          ["[[MITHRIL_DRILL_1]]", "3 Refined Mithril, a [[DRILL_ENGINE]] and a [[FUEL_TANK]]", "4 hours"],
+          ["[[TITANIUM_DRILL_1]]", "8 Refined Mithril, 8 Refined Titanium, 6 [[GOLDEN_PLATE]], an engine and a tank", "4 hours"],
+          ["[[GEMSTONE_DRILL_1]]", "6 [[FINE_RUBY_GEM]], an engine and a tank", "4 hours"]
+        ]},
+        {"t": "p", "text": "Fred and the Forge Foreman run the Forge area. Jotraeline Greatforge upgrades Drills at the Forge Basin, and a Drill Mechanic installs parts. A Drill is better than a pickaxe at high levels because it has three part slots, but it also burns Fuel. A normal drill carries 3,000 fuel and every block you break uses some. When fuel runs out, it stops mining."},
+        {"t": "table", "head": ["Drill part", "What it does", "Tier needed"], "rows": [
+          ["[[MITHRIL_DRILL_ENGINE]]", "+75 Mining Speed, +5 Mining Fortune", "3"],
+          ["[[TITANIUM_DRILL_ENGINE]]", "+150 Mining Speed, +15 Mining Fortune", "5"],
+          ["[[MITHRIL_FUEL_TANK]]", "10,000 fuel and -2% Pickaxe Ability cooldown", "3"],
+          ["[[TITANIUM_FUEL_TANK]]", "25,000 fuel and -4% Pickaxe Ability cooldown", "5"],
+          ["[[GEMSTONE_FUEL_TANK]]", "50,000 fuel and -6% Pickaxe Ability cooldown", "7"],
+          ["[[PERFECTLY_CUT_FUEL_TANK]]", "100,000 fuel and -10% Pickaxe Ability cooldown", "8"],
+          ["[[AMBER_POLISHED_DRILL_ENGINE]]", "+600 Mining Speed, +100 Mining Fortune", "9"]
+        ]},
+        {"t": "hint", "kind": "tip", "text": "Refuel before long sessions with an item that adds fuel to a drill, such as [[BIOFUEL]] or [[VOLTA]] where you have them. Always put a tank in your drill early, because the small 3,000 fuel base runs out in a few minutes of real mining."},
+        {"t": "hint", "kind": "warn", "text": "Never forge a Drill upgrade before checking your Heart of the Mountain tier. A Drill can only be used at the tier printed on it, so a Titanium Drill needs tier 5 and Divan's Drill needs tier 7."},
+        {"t": "recipe", "id": "TITANIUM_DRILL_4"}
+      ]
+    },
+    {
+      "id": "dwarven_events",
+      "title": "Events, weather and rare spawns",
+      "summary": "What to drop everything for.",
+      "blocks": [
+        {"t": "p", "text": "The island runs on a cycle of short events. Most are free bonuses you only need to be present for, and a few are worth planning around."},
+        {"t": "list", "items": [
+          "**Goblin Raid** is a 5 minute event: goblin hordes spawn, and if you clear them in time you get rewards. It is the best combat moment on the island.",
+          "**Mithril Gourmand** asks players together to deliver 200 [[MITHRIL_GOURMAND]] to Don Expresso within 10 minutes. Giving at least 10 yourself earns extra rewards.",
+          "**Better Together** lasts around 18 minutes and boosts Mining Speed and Mining Fortune when you share a zone with up to 4 other players, so mine close to others.",
+          "**Raffle** is a short 3 minute event with prizes for people who join in.",
+          "**Fallen Star** drops extra Mithril, Titanium and Mithril Powder. Star Sentries spawn too, and Silnar rewards a Fallen Star Helmet wearer.",
+          "**Powder Ghast** floats overhead. Each successful shot gives Mithril Powder, so keep a bow ready.",
+          "**Golden Goblin** is a rare mob that drops valuable items, and the Luck of the Cave perk makes it show up more."
+        ]},
+        {"t": "p", "text": "Weather also changes each hour. Breeze is a 20 minute window that gives bonus Mining Speed, Mining Fortune and Fishing Speed, and every third weather event is the stronger Mist, which also adds Mithril Powder. Events run about every 20 minutes, so waiting a short while is better than leaving."},
+        {"t": "hint", "kind": "info", "text": "Exact event timings and bonus sizes were taken from a community wiki. If the numbers on screen differ, trust the game."}
+      ]
+    },
+    {
+      "id": "dwarven_gear",
+      "title": "Gear steps and goals",
+      "summary": "From a wooden pickaxe to Divan.",
+      "blocks": [
+        {"t": "p", "text": "Your gear path here is short and clear. The repo shows the requirements, so you can see them directly. Mining Speed is the number that decides how fast a block breaks, and Mining Fortune doubles or triples drops, so every step is an upgrade to one or both."},
+        {"t": "table", "head": ["Step", "Item", "Mining Speed", "Needs"], "rows": [
+          ["1", "[[MITHRIL_PICKAXE]]", "300", "Heart of the Mountain tier 2"],
+          ["2", "[[PICKONIMBUS]]", "750", "Tier 4, breaks after 2,000 uses"],
+          ["3", "[[MITHRIL_DRILL_2]]", "600 plus engine", "Tier 3"],
+          ["4", "[[TITANIUM_DRILL_1]]", "700 plus engine", "Tier 5"],
+          ["5", "[[TITANIUM_DRILL_4]]", "1,600", "Tier 6"],
+          ["6", "[[DIVAN_DRILL]]", "1,800", "Tier 7, 50,000,000 coins at the Forge"]
+        ]},
+        {"t": "items", "title": "Armour and extras for this stage", "ids": ["GOBLIN_HELMET", "GOBLIN_CHESTPLATE", "GOBLIN_BOOTS", "GLACITE_HELMET", "GLACITE_CHESTPLATE", "DIVAN_HELMET", "DIVAN_CHESTPLATE", "DIVAN_PENDANT", "GEMSTONE_GAUNTLET"]},
+        {"t": "p", "text": "Armour here is mostly about Mining Speed and Mining Fortune rather than defence. The Divan armour pieces carry gemstone slots and are the main aim for this level of play, but you need Divan's Alloy for them and the alloy comes from the Crystal Hollows (see [[#crystal_hollows]]). Glacite armour from the later island is the stat-heavy alternative while you wait for Divan. For pets, the [[MITHRIL_GOLEM;4]] pet is the natural mining pet at this point, and the ones in [[#pets]] are for later."},
+        {"t": "p", "text": "When you pick enchantments for your pick or drill, use the list in [[#enchanting]]. Before sinking coins into any single piece, check the gemstone slots it has, because gemstones are most of the stats you will add later (see [[#gemstones]])."}
+      ]
+    },
+    {
+      "id": "dwarven_npcs",
+      "title": "NPCs in the Mines",
+      "summary": "Who is required, who is worth it.",
+      "blocks": [
+        {"t": "p", "text": "The coordinates below come from the repo. Only the NPCs I could confirm are marked, so if a name is missing here it was not checked."},
+        {"t": "npcs", "rows": [
+          {"id": "RHYS_NPC", "mark": "required", "why": "The first quest of the island.", "wants": "Complete There are Dwarves?", "reward": "Entry to the Mines"},
+          {"id": "EMISSARY_ELIZA_NPC", "mark": "required", "why": "Commission turn-in, and you need one near your mining spot."},
+          {"id": "FRED_NPC", "mark": "worth", "why": "Opens the Forge once you unlock it."},
+          {"id": "FORGE_FOREMAN_NPC", "mark": "worth", "why": "At the Forge, so you will pass him often."},
+          {"id": "JOTRAELINE_GREATFORGE_NPC", "mark": "worth", "why": "Upgrades Drills at the Forge Basin, so she is the person to see when you own a Drill."},
+          {"id": "PUZZLER_NPC", "mark": "worth", "why": "2,500 Mithril Powder daily."},
+          {"id": "FETCHUR_NPC", "mark": "worth", "why": "Daily Mithril Powder plus 20,000 coins."},
+          {"id": "SILNAR_NPC", "mark": "worth", "why": "Gives something back if you wear the Fallen Star Helmet."},
+          {"id": "DULIN_NPC", "mark": "required", "why": "Quest that gives permanent access to the Crystal Hollows without the paid pass, and later the Beyond the Wall quest toward the Glacite Tunnels.", "reward": "Free Crystal Hollows entry"},
+          {"id": "GWENDOLYN_NPC", "mark": "worth", "why": "Sells a 6 hour Crystal Hollows pass for 10,000 coins if you do not have Dulin's access yet."},
+          {"id": "BANKER_BROADJAW_NPC", "mark": "worth", "why": "A bank in the village so you do not have to leave the island to store coins."},
+          {"id": "GRANDPA_WOLF_NPC", "mark": "flavor", "why": "Sits near the Great Ice Wall as part of the lore."},
+          {"id": "QUEEN_MISMYLA_NPC", "mark": "flavor", "why": "Part of the Royal Palace lore."}
+        ]}
+      ]
+    },
+    {
+      "id": "dwarven_mistakes",
+      "title": "Mistakes and the next step",
+      "summary": "What costs people time and coins, and where to go next.",
+      "blocks": [
+        {"t": "hint", "kind": "warn", "text": "Do not buy mining armour or a Drill before you have read the tier on it. Pieces say 'Requires Heart of the Mountain Tier X', and an item you cannot use is wasted coins."},
+        {"t": "hint", "kind": "warn", "text": "Do not spend Powder evenly. Mining Speed, Mining Fortune and Titanium Insanium are first-pick perks, and the Core of the Mountain is a long-term goal. See [[#hotm_first_perks]]."},
+        {"t": "hint", "kind": "warn", "text": "Do not stay in the Mines past tier 5. Crystal Hollows Commissions pay 400 experience and give Gemstone Powder, which your later perks need."},
+        {"t": "hint", "kind": "tip", "text": "Always carry spare fuel and keep a Drill Mechanic part in your inventory, so a long session does not stop because the drill is empty."},
+        {"t": "p", "text": "Next step: once you are Heart of the Mountain tier 4, talk to Dulin or buy a pass from Gwendolyn and move to [[#crystal_hollows]]. Later, when you hit tier 7, [[#glacite]] is the next island. The full perk guide is [[#hotm]], and the money side is covered in [[#economy]]."}
+      ]
+    }
+  ]
+}

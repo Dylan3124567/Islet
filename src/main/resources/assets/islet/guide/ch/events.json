@@ -1,0 +1,212 @@
+{
+  "id": "events",
+  "part": "systems",
+  "title": "Events and the Calendar",
+  "summary": "The SkyBlock calendar, every recurring event, what each one pays, the carnival shops, Hoppity's Hunt and Jerry's Workshop.",
+  "icon": "JERRY_STAFF",
+  "pages": [
+    {
+      "id": "events_overview",
+      "title": "How events work",
+      "summary": "Events run on the SkyBlock calendar, not on your clock.",
+      "blocks": [
+        {"t": "p", "text": "SkyBlock keeps its own calendar. A SkyBlock **year** lasts about 124 real hours, it is split into 12 months named Early Spring, Spring, Late Spring and so on through Late Winter, and a SkyBlock day is about 20 real minutes. Events are pinned to dates on that calendar, so you can predict them and plan for them."},
+        {"t": "p", "text": "Open the **Calendar and Events** button in the [[SKYBLOCK_MENU]] and you will see the current date, what is running, and what comes next. Make a habit of looking at it when you log in, because an event that you know about is worth much more than one that you notice by accident."},
+        {"t": "p", "text": "There are four kinds of events, and the pages in this chapter follow them."},
+        {"t": "list", "items": [
+          "Calendar events that happen on a fixed date every year, for example the [[#events_festivals|Spooky Festival]] and the New Year celebration.",
+          "Repeating events that run over and over, the best known being [[#events_jacob|Jacob's Contest]] and the [[#events_darkauction|Dark Auction]].",
+          "Mayor events, which only run when a mayor with the right perk is in office, see [[#events_mayor]] and [[#mayors_overview]].",
+          "Real world events, such as the anniversary party in June and the Great Spook in October."
+        ]},
+        {"t": "hint", "kind": "info", "text": "The community wiki says that the official Hypixel wiki closed in July 2026. Event dates and rewards below come from the community wiki and the game data, and Hypixel adds or retires events with patches, so if the in game calendar disagrees, trust the calendar."},
+        {"t": "p", "text": "Most events give XP, rewards and shops that you can only reach during the event, which is why events are such an important part of [[#levels_skyblock|SkyBlock levelling]]."}
+      ]
+    },
+    {
+      "id": "events_calendar",
+      "title": "The yearly calendar",
+      "summary": "A table of every dated event.",
+      "blocks": [
+        {"t": "table", "head": ["Event", "When", "What it is"], "rows": [
+          ["Hoppity's Hunt", "From Early Spring 1, about 3 months", "Find chocolate rabbits and grow your Chocolate Factory, see [[#events_hoppity]]"],
+          ["Election results", "Late Spring 27", "A new mayor takes office, see [[#mayors_overview]]"],
+          ["Traveling Zoo", "Early Summer 1 to 3 and Early Winter 1 to 3", "Oringo swaps pets for you, see [[#events_festivals]]"],
+          ["Election booth opens", "Late Summer 27", "Voting for the next mayor begins"],
+          ["Harvest Feast", "Autumn", "Farmers bring seasoning to the stew, see [[#events_harvest]]"],
+          ["Spooky Festival", "Autumn 29 to 31", "Mobs drop candy, see [[#events_festivals]]"],
+          ["Season of Jerry", "Late Winter 24 to 26", "Defend Jerry's Workshop, see [[#events_workshop]]"],
+          ["New Year Celebration", "Late Winter 29 to 31", "The Baker gives free New Year Cakes, see [[#events_festivals]]"]
+        ]},
+        {"t": "h", "text": "Events that repeat every few days"},
+        {"t": "table", "head": ["Event", "Timing", "What it is"], "rows": [
+          ["Jacob's Contest", "Every 3 SkyBlock days, 20 minutes long", "Farming competition, see [[#events_jacob]]"],
+          ["Dark Auction", "Every 3 SkyBlock days", "Rare items sold by bidding, see [[#events_darkauction]]"],
+          ["Starlyn Contests", "Daily", "Foraging tasks on Galatea, see [[#foraging_agatha]]"]
+        ]},
+        {"t": "h", "text": "Events with a mayor"},
+        {"t": "p", "text": "Some events only run if the right mayor or minister holds office: the Mythological Ritual (Diana), the Fishing Festival (Marina), the Mining Fiesta (Cole), the Carnival (Foxy) and the Stock Exchange (Diaz). They have their own page, [[#events_mayor]]."},
+        {"t": "h", "text": "Rotating years"},
+        {"t": "p", "text": "The calendar also has a 12 year cycle with a special theme: the Year of the Pig (find Shiny Pigs), the Year of the Seal (fishing and a beach ball game, with a shop at the Aquarist) and the Year of the Witch (brew stews and trade with Agnes and Alcina). The shop for each year sits at the Hub well."},
+        {"t": "npcs", "rows": [
+          {"id": "LUKAS_THE_AQUARIST_NPC", "mark": "flavor", "why": "He runs the shop for the Year of the Seal. It is fun and gives cosmetics, but is not needed for progress."},
+          {"id": "AGNES_NPC", "mark": "flavor", "why": "She is one of the two witches for the Year of the Witch stews. Only relevant during that year."},
+          {"id": "ALCINA_NPC", "mark": "flavor", "why": "The second witch. She takes the special ingredients that mobs drop in the Year of the Witch."}
+        ]}
+      ]
+    },
+    {
+      "id": "events_jacob",
+      "title": "Jacob's Farming Contest",
+      "summary": "A 20 minute farming competition with medals and tickets.",
+      "blocks": [
+        {"t": "p", "text": "Jacob's Contest happens every 3 SkyBlock days and lasts for 20 real minutes. Three random crops are picked and everyone on the server competes by how many of those crops they harvest. You need Farming level 10 and a first chat with [[JACOB_NPC]]."},
+        {"t": "p", "text": "You need at least 100 of the crop to earn any reward. After that you are ranked as a percentage of the server, and the percentage decides your medal."},
+        {"t": "table", "head": ["Medal", "Top percent of players", "Jacob's Tickets"], "rows": [
+          ["Bronze", "60", "10"],
+          ["Silver", "30", "15"],
+          ["Gold", "10", "25"],
+          ["Platinum", "5", "30"],
+          ["Diamond", "2", "35"]
+        ]},
+        {"t": "p", "text": "Better brackets also pay a few Carnival tickets and Bits, and every bracket gives a Turbo-Crop book. A mayor who raises the brackets (Finnegan) makes the top medals easier to reach."},
+        {"t": "h", "text": "Why it matters"},
+        {"t": "list", "items": [
+          "Each Gold medal raises the Farming level cap for your contribution, up to level 60, see [[#levels_skills]].",
+          "[[JACOBS_TICKET]] is spent with [[ANITA_NPC]] on farming gear, Crop Fortune chips and Farming Fortune boosts.",
+          "[[SKYBLOCK_GOLD_MEDAL]] and the other medals are the key for an Abiphone contact with Anita, see [[#abiphone_contacts]]."
+        ]},
+        {"t": "hint", "kind": "tip", "text": "Do not start a contest at the last minute. Warm up with your best tool, a pet that boosts farming and a full Farming Fortune set, and keep the farm laid out so that you never stop moving."},
+        {"t": "p", "text": "Continue with [[#garden]] for the fastest way to farm, and with [[#farming]] for the earliest steps."}
+      ]
+    },
+    {
+      "id": "events_darkauction",
+      "title": "The Dark Auction",
+      "summary": "A fast auction for rare items run by Sirius.",
+      "blocks": [
+        {"t": "p", "text": "The Dark Auction is hosted by [[SIRIUS_NPC]]. You queue for it and bid on a short list of rare items in a private lobby. Each item is shown for a few seconds, then bidding opens for a short time and every bid resets the timer. Losing bids are refunded."},
+        {"t": "list", "items": [
+          "You need a fair amount of coins in your purse to be let in. The wiki mentions 400,000, so check the in game message.",
+          "Your bank, the Bazaar and the Auction House are closed inside, so keep your coins in the purse before you go.",
+          "You can only bid fixed amounts, and each item has a minimum bid.",
+          "If you win and disconnect before collecting, the coins are taken and the item waits for you in a lost and found."
+        ]},
+        {"t": "p", "text": "Typical prizes are rare artifacts, the Midas weapons, some pets and high level enchanted books. The prize list changes, so do not buy a pet or a book at the auction unless you checked the market value first."},
+        {"t": "hint", "kind": "warn", "text": "The Darker Auction, a mayor perk of Scorpius that added more rounds, was removed in December 2026 according to the community wiki, so ignore older tips that mention it."},
+        {"t": "p", "text": "Sirius is also an Abiphone contact. The contact gives a small refund when you win, see [[#abiphone_contacts]]. For making coins in general, see [[#economy]]."}
+      ]
+    },
+    {
+      "id": "events_festivals",
+      "title": "Seasonal festivals",
+      "summary": "Spooky Festival, the Zoo, the New Year, the Great Spook and the anniversary.",
+      "blocks": [
+        {"t": "h", "text": "Spooky Festival"},
+        {"t": "p", "text": "For the last 3 days of Autumn the nights get dark and mobs drop **candy**. You hand it in to [[FEAR_MONGERER_NPC]] for rare items and cosmetics. The event also makes the Bestiary list a group of special mobs, see [[#bestiary_overview]]."},
+        {"t": "npcs", "rows": [
+          {"id": "FEAR_MONGERER_NPC", "mark": "worth", "why": "He is the only way to turn the candy you collect into spooky items, pet skins and the Spooky related shop.", "wants": "Candy from mobs during the festival.", "reward": "Spooky items and cosmetics."}
+        ]},
+        {"t": "h", "text": "Traveling Zoo"},
+        {"t": "p", "text": "In the first 3 days of Early Summer and again in Early Winter, [[ORINGO_NPC]] sets up a zoo in the Hub. He offers you a pet that is not obtainable in other ways, such as Tiger, Monkey, Lion, Giraffe, Elephant or Blue Whale. The pet he gives depends on the season."},
+        {"t": "npcs", "rows": [
+          {"id": "ORINGO_NPC", "mark": "worth", "why": "The Zoo pets are not sold anywhere else. Oringo is also an Abiphone contact.", "wants": "A one time exchange for the zoo pet.", "reward": "The pet of the season."}
+        ]},
+        {"t": "h", "text": "New Year Celebration"},
+        {"t": "p", "text": "On the last 3 days of Late Winter the [[BAKER_NPC]] gives out a free [[NEW_YEAR_CAKE]]. The cake gives a stat bonus when you eat it, and you can store the cakes in a [[NEW_YEAR_CAKE_BAG]], an accessory bag slot that keeps their bonus working. Pick up one every year."},
+        {"t": "npcs", "rows": [
+          {"id": "BAKER_NPC", "mark": "worth", "why": "He gives you a cake each year for free. Missing one is a small permanent loss.", "reward": "A New Year Cake."}
+        ]},
+        {"t": "h", "text": "Real world events"},
+        {"t": "list", "items": [
+          "The Great Spook runs in October, with limited quests based on a Fear stat. The exact dates change from year to year.",
+          "The anniversary party runs around June 11, with a Crab Hat from Simon. The length of the party has changed in each year, so check the news post.",
+          "Udel's Abiphone Keynote shows up when a real phone event happens, see [[#abiphone_overview]]."
+        ]}
+      ]
+    },
+    {
+      "id": "events_mayor",
+      "title": "Mayor events and the token shops",
+      "summary": "Events that need the right mayor, and the shops where you spend event tokens.",
+      "blocks": [
+        {"t": "p", "text": "These events only run if the matching mayor or minister is in office, see [[#mayors_regular]]."},
+        {"t": "table", "head": ["Event", "Mayor", "What you do"], "rows": [
+          ["Mythological Ritual", "Diana", "Dig up Griffin burrows with a spade, and fight the mythological creatures that appear"],
+          ["Fishing Festival", "Marina", "Fish up sharks during the first 3 days of every SkyBlock month"],
+          ["Mining Fiesta", "Cole", "Mine with bonus Wisdom, Fortune and special drops"],
+          ["Carnival", "Foxy", "Play minigames in the Hub for tokens and tickets"],
+          ["Stock Exchange", "Diaz", "Trade Stock of Stonks at the Trade Center"]
+        ]},
+        {"t": "h", "text": "The Carnival"},
+        {"t": "p", "text": "With Foxy in office, a carnival is open in the Hub. The leader and the other carnival staff give you minigames, and you earn tickets that you spend on masks and on perks."},
+        {"t": "npcs", "rows": [
+          {"id": "CARNIVAL_LEADER_NPC", "mark": "worth", "why": "He is the main contact for the carnival and the starting point for the minigames.", "reward": "Tickets and access to the shop."},
+          {"id": "CARNIVAL_FISHERMAN_NPC", "mark": "flavor", "why": "He runs the fishing minigame, which is a bonus way to earn tickets."},
+          {"id": "CARNIVAL_COWBOY_NPC", "mark": "flavor", "why": "He runs a shooting style minigame."},
+          {"id": "CARNIVAL_PIRATEMAN_NPC", "mark": "flavor", "why": "He is another minigame host."}
+        ]},
+        {"t": "p", "text": "A [[CARNIVAL_MASK_BAG]] holds the masks you buy, and a [[CARNIVAL_TICKET]] is the currency for the minigames."},
+        {"t": "h", "text": "Carnival token shop perks"},
+        {"t": "p", "text": "Foxy's carnival token shop sells upgradeable perks for each of the big events, 4 perks per event. The first two perks have 5 levels, the third has 3 levels and the last has 2 levels, and they get steadily more expensive. The table lists the perk names and what the whole line costs in tokens."},
+        {"t": "table", "head": ["Event", "Perks", "Total token cost per perk"], "rows": [
+          ["Spooky Festival", "Candy Scavenger, Spooky Savant, Purple Vogue, Trick or Treat Enthusiast", "750, 750, 700, 1,100"],
+          ["Season of Jerry", "Icy Hook, Present Connoisseur, Red Fad, Professional Gifter", "750, 750, 700, 1,100"],
+          ["Fishing Festival", "Fishing Prodigy, Shark Sonar, Denture Collector, Elasmobranchii Affinity", "750, 750, 700, 1,100"],
+          ["Mining Fiesta", "Refined Mind, Fortunate Festivity, Powder Hoarder, Titanium Tenacity", "750, 750, 700, 1,100"],
+          ["Mythological Ritual", "Storied Stinger, Deadly Greed, Diana's Favor, Elusive Hunter", "750, 750, 700, 1,100"],
+          ["Harvest Feast", "Natural Talent, Fortunate Feasting, Feast Crashers, Leftovers", "750, 750, 700, 1,100"]
+        ]},
+        {"t": "hint", "kind": "tip", "text": "The perks give a small boost to the activity the event is about, so buy the ones for the activity you do most, and do the cheap first levels of each perk before you spend tokens on the last, most expensive level."}
+      ]
+    },
+    {
+      "id": "events_harvest",
+      "title": "Harvest Feast",
+      "summary": "An autumn farming event run by the Feast bakers.",
+      "blocks": [
+        {"t": "p", "text": "During the Harvest Feast, four crops that are in season drop **seasoning** and rare crops when you harvest them. You hand the seasoning in for the communal stew, and the stew pays out in Feast Flasks. With Finnegan as mayor the feast grows into the Grand Feast."},
+        {"t": "npcs", "rows": [
+          {"id": "FEAST_BAKER_SCOTT_NPC", "mark": "worth", "why": "He is the baker you hand your seasoning to, and one of the two feast contacts that you can add to an Abiphone.", "wants": "Seasoning from harvested crops.", "reward": "Feast rewards and a shop of event items."}
+        ]},
+        {"t": "p", "text": "You may notice items such as [[STARFALL_SEASONING]] and [[FINE_FLOUR]] in the item list, which belong to this family of events and to Garden visitors. Look up the recipes if you want to craft a feast dish."},
+        {"t": "p", "text": "See [[#garden]] for farming on your Garden, and [[#farming]] if you are still on your first farm."}
+      ]
+    },
+    {
+      "id": "events_hoppity",
+      "title": "Hoppity's Hunt",
+      "summary": "Spring eggs, chocolate and hundreds of rabbits.",
+      "blocks": [
+        {"t": "p", "text": "Hoppity's Hunt starts at the beginning of Spring and runs for about 3 SkyBlock months. Egg spawns are announced in chat all over SkyBlock, and finding an egg gives you a rabbit and a pile of chocolate. [[HOPPITY_NPC]] stands in the Hub and sells rabbits for coins."},
+        {"t": "steps", "items": [
+          "Talk to [[HOPPITY_NPC]] in the Hub and follow his first quest.",
+          "Craft or buy an [[EGGLOCATOR]], which points at nearby eggs.",
+          "Watch the chat for egg spawns and go to the nearest one. Only a handful are active at the same time, so the first player to arrive gets it.",
+          "Spend chocolate at your Chocolate Factory to raise your chocolate per second, then spend it on prestige upgrades."
+        ]},
+        {"t": "p", "text": "The game data lists 7 rabbit rarities: Common, Uncommon, Rare, Epic, Legendary, Mythic and Divine, and a special group of named rabbits. In the data there are 244 common, 142 uncommon, 94 rare, 53 epic, 28 legendary, 11 mythic and 5 divine rabbits. Finding a rabbit you already own is not wasted: each duplicate adds 10 percent more chocolate to the reward, up to double at the tenth duplicate."},
+        {"t": "hint", "kind": "tip", "text": "Eggs appear on every island, and the Crystal Hollows is a good island to hunt in because the walk between eggs is short. Early players can use the Gold Mine instead."},
+        {"t": "p", "text": "A [[RABBIT_HAT]] and other rabbit items are worth checking in the Recipe Book. Foxy's mayor perks boost the rewards from duplicates, see [[#mayors_regular]]."}
+      ]
+    },
+    {
+      "id": "events_workshop",
+      "title": "Jerry's Workshop and the Season of Jerry",
+      "summary": "A winter island, a 3 day holiday event and a long list of gift NPCs.",
+      "blocks": [
+        {"t": "p", "text": "Jerry's Workshop is the winter island, and you can visit it all year. It has a bank, a small shop, a few cave quests and fairy souls. During the Season of Jerry (Late Winter 24 to 26) the workshop is attacked and you defend it, getting gifts as a reward."},
+        {"t": "npcs", "rows": [
+          {"id": "ST_JERRY_NPC", "mark": "worth", "why": "He is the heart of the workshop and one of the Abiphone contacts, which gives permanent XP.", "wants": "Type the contact sentence in chat in front of him to add him.", "reward": "An Abiphone contact."},
+          {"id": "EINARY_NPC", "mark": "worth", "why": "His shop is the largest on the island and sells the winter items.", "reward": "Winter items and cosmetics."},
+          {"id": "SHERRY_NPC", "mark": "flavor", "why": "She runs a small shop of seasonal goods."},
+          {"id": "FROZEN_ALEX_NPC", "mark": "flavor", "why": "A small quest giver, and an Abiphone contact for a lava bucket."},
+          {"id": "TERRY_NPC", "mark": "flavor", "why": "He has a small shop and an Abiphone contact that needs a winter water orb."},
+          {"id": "BANKER_BARRY_NPC", "mark": "flavor", "why": "A bank branch so you can reach your bank without leaving the island."}
+        ]},
+        {"t": "p", "text": "The island also has 5 of the fairy souls of the game, see [[#fairy_souls_where]]. The Season of Jerry token shop sells perks for gifts, and the [[JERRY_STAFF]] is one of the silly items that comes from the same family."},
+        {"t": "p", "text": "Go on to [[#events_overview]] for the other events, or back to [[#events_calendar]] for the dates."}
+      ]
+    }
+  ]
+}

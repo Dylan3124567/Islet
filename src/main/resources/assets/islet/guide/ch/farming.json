@@ -1,0 +1,722 @@
+{
+  "id": "farming",
+  "part": "journey",
+  "title": "The Farming Islands",
+  "summary": "The Barn, the Mushroom Desert and the Trapper's Den: your first dedicated farming, animal and minion upgrade area.",
+  "icon": "ROOKIE_HOE",
+  "level": [
+    8,
+    25
+  ],
+  "pages": [
+    {
+      "id": "farming_overview",
+      "title": "Farming Islands at a glance",
+      "summary": "Why you come here, what each of the two islands gives, and how it links to the Garden.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The Farming Islands are the first dedicated farming area of SkyBlock. Two islands make up the early part: the **Barn**, a farm and animal island that needs Farming level 1, and the **Mushroom Desert**, an island of sand, cactus, sugar cane, cocoa and mushrooms that needs Farming level 5. Together they hold every early crop and animal, a pair of cheap crop shops, a hunting questline that pays in pelts and the shop that sells the highest tier of minions."
+        },
+        {
+          "t": "p",
+          "text": "You come here to do three jobs. First, to level Farming, which is one of the easiest skills and gives permanent health. Second, to fill the crop and animal collections that unlock minion recipes, tools and rewards, see [[#minions]]. Third, to reach Jacob's Farming Contest at Farming level 10, which is the main source of medals and the reason many players love this skill, see [[#farming_jacob]]."
+        },
+        {
+          "t": "hint",
+          "kind": "info",
+          "text": "The game also has a separate island called the Garden, a farm of your own with crops and a Pest system. It is a different place with its own rules, see [[#garden]]. This chapter is about the public Farming Islands."
+        },
+        {
+          "t": "h",
+          "text": "Pages in this chapter"
+        },
+        {
+          "t": "list",
+          "items": [
+            "[[#farming_barn]]: the Barn, its crops, animals and NPCs.",
+            "[[#farming_desert]]: the Mushroom Desert and its zones.",
+            "[[#farming_trapper]]: Trevor, pelts and the Tier XII minion shop.",
+            "[[#farming_jacob]]: Jacob's Farming Contest and how it works.",
+            "[[#farming_gear]]: tools, armour and the early collections to chase.",
+            "[[#farming_money]]: how to make coins here.",
+            "[[#farming_mistakes]]: mistakes and the next step."
+          ]
+        },
+        {
+          "t": "table",
+          "head": [
+            "Place",
+            "Level needed",
+            "Main resource"
+          ],
+          "rows": [
+            [
+              "Hub farm",
+              "None",
+              "Wheat and a few crops"
+            ],
+            [
+              "The Barn",
+              "Farming 1",
+              "Wheat, carrots, potatoes, pumpkins, melons, cows, pigs, chickens"
+            ],
+            [
+              "Mushroom Desert",
+              "Farming 5",
+              "Cactus, sand, sugar cane, cocoa beans, mushrooms, sheep, rabbits"
+            ]
+          ]
+        },
+        {
+          "t": "items",
+          "title": "Core crops to collect",
+          "ids": [
+            "WHEAT",
+            "CARROT_ITEM",
+            "POTATO_ITEM",
+            "PUMPKIN",
+            "MELON",
+            "SUGAR_CANE",
+            "CACTUS",
+            "INK_SACK-3",
+            "RED_MUSHROOM",
+            "BROWN_MUSHROOM"
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Warp straight to the right place: **/warp barn** takes you to the Barn, **/warp desert** to the Desert Settlement and **/warp trapper** to the Trapper's Den. The warp commands are listed by the game once you have unlocked the place."
+        },
+        {
+          "t": "p",
+          "text": "If you have not done the Hub yet, see [[#hub_skill_areas]]. When this chapter is done, the next step is [[#goldmine]] for mining, or [[#park]] for foraging, depending on what your gear and levels allow."
+        }
+      ]
+    },
+    {
+      "id": "farming_barn",
+      "title": "The Barn",
+      "summary": "Crops, animals and the NPCs of the first farming island.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The Barn is the larger and friendlier of the two islands. You reach it from the launch pad at the edge of the Hub Village, with **/warp barn**, or with a [[FARMING_1_TRAVEL_SCROLL]]. It needs Farming level 1, so even a new player can use it, and it is the best place to level Farming from 1 to about 10."
+        },
+        {
+          "t": "h",
+          "text": "What grows here"
+        },
+        {
+          "t": "p",
+          "text": "The Barn has wheat, carrots, potatoes, pumpkins and melons in various fields. These crops are not available at the Hub farm, so this is where those collections start. Cows, pigs and chickens spawn inside the barn building and in a pen next to it, and drop leather, beef, pork, chicken, feathers and eggs. Cows also give milk."
+        },
+        {
+          "t": "p",
+          "text": "Crops regrow after you break them, but you need to replant wheat, carrots and potatoes. Melons and pumpkins regrow from their stems. A hoe such as the [[ROOKIE_HOE]] breaks crops and gives a tool counter that records how much you have farmed."
+        },
+        {
+          "t": "h",
+          "text": "Windmill and merchants"
+        },
+        {
+          "t": "p",
+          "text": "The Windmill Operator sells the same crops as the Farm Merchant at lower prices: wheat, carrots, potatoes, melon slices, sugar cane, pumpkin, mushrooms and more, plus a [[ROOKIE_HOE]]. The Husbandry Merchant sells animal drops and the basic animal axes (Cow, Pig, Chicken, Sheep, Rabbit and Mooshroom), see [[#farming_gear]]. Both are cheap ways to fill a collection without waiting for crops."
+        },
+        {
+          "t": "table",
+          "head": [
+            "NPC",
+            "Sells",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Windmill Operator",
+              "Crops, sand, cactus, bone meal, hoe",
+              "Prices are lower than the Hub Farm Merchant"
+            ],
+            [
+              "Husbandry Merchant",
+              "Animal drops, basic animal axes, a Beginner Husbandry Sack",
+              "Good for collections"
+            ],
+            [
+              "Farmhand",
+              "Gives a quest to craft a wheat minion",
+              "Early quest"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "What to do first"
+        },
+        {
+          "t": "steps",
+          "items": [
+            "Talk to the Farmhand and craft a [[WHEAT_GENERATOR_1]], the quest asks for it and it is also a useful minion.",
+            "Harvest wheat, carrots and potatoes in the main fields until Farming 5.",
+            "Kill cows, pigs and chickens in the pens for beef, pork, chicken, leather and feathers. Your sword does the job.",
+            "Buy a [[BEGINNER_HUSBANDRY_SACK]] and a [[BEGINNER_AGRONOMY_SACK]] if your inventory is overflowing.",
+            "Collect the 7 fairy souls on the Barn, they are hidden at the aqueduct, the windmill, the chimney and the edges of the island, see [[#fairy_souls]]."
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Place carrot, potato and pumpkin minions at home once you have crafted them. Each crop you collect also unlocks a better minion tier, see [[#minions]]."
+        },
+        {
+          "t": "npcs",
+          "rows": [
+            {
+              "id": "FARMHAND_NPC",
+              "mark": "required",
+              "why": "The Farmhand gives the Wheat Minion quest, the first quest on the island.",
+              "wants": "Craft a Wheat Minion.",
+              "reward": "A quest reward and a push into minions."
+            },
+            {
+              "id": "HUSBANDRY_MERCHANT_NPC",
+              "mark": "worth",
+              "why": "The Husbandry Merchant sells every early animal drop and the first animal axes, plus a sack.",
+              "wants": "Coins.",
+              "reward": "Animal drops and animal axes."
+            },
+            {
+              "id": "WINDMILL_OPERATOR_NPC",
+              "mark": "worth",
+              "why": "The Windmill Operator sells crops cheaper than the Hub farm.",
+              "wants": "Coins.",
+              "reward": "Cheap crops."
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "text": "When you reach Farming 5 you can go to the Mushroom Desert, see [[#farming_desert]]."
+        }
+      ]
+    },
+    {
+      "id": "farming_desert",
+      "title": "The Mushroom Desert",
+      "summary": "Cactus, sugar cane, cocoa and mushrooms, and the NPCs of the desert.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The Mushroom Desert is the second Farming island and needs Farming level 5. To get there, take the warp pad on the north terraces of the Barn, use a [[FARMING_2_TRAVEL_SCROLL]] or type **/warp desert**. It is the only public island with Sand and Cactus, which makes it important for collections."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Zone",
+            "What is there",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Desert Settlement",
+              "Sand, cactus and several quest NPCs",
+              "Entrance and main hub of the island"
+            ],
+            [
+              "Oasis",
+              "Sugar cane, cocoa beans, rabbits, sheep and water for fishing",
+              "Good place for sugar cane and cocoa"
+            ],
+            [
+              "Mushroom Gorge",
+              "Red and brown mushrooms, mooshrooms, caves",
+              "Mushroom collection and mooshroom drops"
+            ],
+            [
+              "Glowing Mushroom Cave",
+              "Moby's shop and the path to the Underground Lab",
+              "Chum and glowing mushroom, plus fishing items"
+            ],
+            [
+              "Jake's House",
+              "Jake, who sells animal axes and reforge stones",
+              "After you bring him certain animals"
+            ],
+            [
+              "Shepherd's Keep",
+              "Shepherd and sheep",
+              "Sheep, wool, mutton and pelts"
+            ],
+            [
+              "Archaeological Site",
+              "The Treasure Hunter",
+              "Sells hints to treasure chests"
+            ],
+            [
+              "Trapper's Den",
+              "Trevor, Tammy, Talbot and Tony",
+              "Hunting quests and the minion upgrade shop"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Early goals in the desert"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Reach Farming 10 by farming cactus, sugar cane, cocoa and mushrooms, which are all fast crops.",
+            "Collect enough of every crop to finish the first several tiers of each collection, see [[#start_tools_skills]].",
+            "Visit the Trapper's Den, which unlocks a questline paid in pelts, see [[#farming_trapper]].",
+            "Fish at the Oasis with a [[FISHING_ROD]] for a bit of fishing experience, see [[#fishing]]."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Cactus and sugar cane are the best money crops here, cocoa is slower but sells well, and mushrooms are decent because both red and brown are needed for a single minion tier. Sheep and rabbits are the best animals to hunt, because their drops sell and unlock minions."
+        },
+        {
+          "t": "p",
+          "text": "The Underground Lab is a secret area that Beth's quests send you to. Beth runs a questline called Shady Jake and Further Investigate Jake, which leads to the Crop Analyzer. It is a short quest and worth doing for the story and the item."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "The Desert is not as dangerous as it looks, but the cave areas can have mobs that are stronger than you at Farming 5. Bring armour and keep your health up."
+        },
+        {
+          "t": "npcs",
+          "rows": [
+            {
+              "id": "TONY_SHOP_NPC",
+              "mark": "worth",
+              "why": "Tony sells tier XII minions for pelts and a stack of enchanted items. That is the highest minion upgrade for farming.",
+              "wants": "Pelts, enchanted crops and the previous tier of the minion.",
+              "reward": "A tier XII minion."
+            },
+            {
+              "id": "TREVOR_NPC",
+              "mark": "required",
+              "why": "Trevor is the only source of Trapper quests, which are the only way to earn pelts for Tony and Talbot.",
+              "wants": "Hunt the animal he sends you after.",
+              "reward": "Pelts."
+            },
+            {
+              "id": "TAMMY_NPC",
+              "mark": "worth",
+              "why": "Tammy explains the animals Trevor sends you after and their tiers.",
+              "wants": "Nothing.",
+              "reward": "Information about the hunt."
+            },
+            {
+              "id": "TALBOT_NPC",
+              "mark": "worth",
+              "why": "Talbot sells items for pelts, among them a travel scroll to the Trapper's Den, a belt and a few cosmetics.",
+              "wants": "Pelts.",
+              "reward": "Pelt items."
+            },
+            {
+              "id": "JAKE_NPC",
+              "mark": "worth",
+              "why": "Jake sells stronger animal axes and a reforge material in exchange for coins and the basic axes.",
+              "wants": "Coins and a basic animal axe.",
+              "reward": "Advanced animal axes."
+            },
+            {
+              "id": "MOBY_NPC",
+              "mark": "worth",
+              "why": "Moby introduces Chum, a fishing bait trick, and sells fishing items for chum buckets and glowing mushrooms.",
+              "wants": "Chum and glowing mushrooms.",
+              "reward": "Fishing items."
+            },
+            {
+              "id": "BETH_NPC",
+              "mark": "worth",
+              "why": "Beth runs the Shady Jake and Further Investigate Jake quests and sends you to the Underground Lab.",
+              "wants": "Follow clues.",
+              "reward": "The Crop Analyzer."
+            },
+            {
+              "id": "TREASURE_HUNTER_NPC",
+              "mark": "flavor",
+              "why": "The Treasure Hunter sells hints to chests, which is a small coin sink."
+            },
+            {
+              "id": "SHEPHERD_NPC",
+              "mark": "flavor",
+              "why": "The Shepherd gives pelts for sheep, which is a small side quest."
+            },
+            {
+              "id": "HUNGRY_HIKER_NPC",
+              "mark": "flavor",
+              "why": "The Hungry Hiker asks for food, a small side quest."
+            },
+            {
+              "id": "FRIENDLY_HIKER_NPC",
+              "mark": "flavor",
+              "why": "The Friendly Hiker is part of the hiker questline."
+            },
+            {
+              "id": "FARMER_JON_NPC",
+              "mark": "flavor",
+              "why": "Farmer Jon is a story NPC."
+            },
+            {
+              "id": "HUNTER_AVA_NPC",
+              "mark": "flavor",
+              "why": "Hunter Ava stands near the hunting zone."
+            },
+            {
+              "id": "MASON_NPC",
+              "mark": "flavor",
+              "why": "Mason is a desert settlement NPC."
+            },
+            {
+              "id": "SPACEMAN_NPC",
+              "mark": "flavor",
+              "why": "The Spaceman stands high above the desert and is a joke NPC."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "farming_trapper",
+      "title": "The Trapper and pelts",
+      "summary": "Trevor's hunting quests and what pelts buy.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The Trapper's Den in the Mushroom Desert is home to Trevor the Trapper, his helper Tammy, Talbot and Tony. Trevor sends you after animals hidden in the desert. You track one down, kill it and bring proof, and he pays you in pelts. Pelts are a currency used by Talbot and Tony. You can warp straight there with **/warp trapper**."
+        },
+        {
+          "t": "h",
+          "text": "How a hunt works"
+        },
+        {
+          "t": "steps",
+          "items": [
+            "Talk to Trevor and ask for a task. He gives you a tier of animal to hunt, which matters because higher tiers pay more.",
+            "Use the tracking help he gives you to find the animal. The hunt is a short walk, not a long expedition.",
+            "Kill the animal. Come with a decent weapon, because the higher tiers hit hard.",
+            "Return to Trevor and collect the pelts."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Tammy explains each animal, its level and its abilities, so if one kills you a few times, ask her what is wrong."
+        },
+        {
+          "t": "h",
+          "text": "What pelts buy"
+        },
+        {
+          "t": "list",
+          "items": [
+            "**Tony** sells every farming minion at tier XII. The price in the game is 75 pelts and a large amount of an enchanted crop, plus the tier XI minion. Tier XII is the highest upgrade and the most profitable thing to farm for, see [[#minions]].",
+            "**Talbot** sells a [[TRAPPER_DEN_TRAVEL_SCROLL]], [[TALBOTS_THEODOLITE]], [[PELT_BELT]], [[TRAPPER_CREST]] and [[PEST_VEST]] for pelts. The Pelt Belt and the Pest Vest are useful accessories in the mid game."
+          ]
+        },
+        {
+          "t": "items",
+          "title": "What pelts unlock",
+          "ids": [
+            "TRAPPER_DEN_TRAVEL_SCROLL",
+            "TALBOTS_THEODOLITE",
+            "PELT_BELT",
+            "TRAPPER_CREST",
+            "PEST_VEST"
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Hunting the lowest tier over and over is the efficient way to earn pelts early. Do the higher tiers when your gear is clearly stronger."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Do not start a hunt with low health, with bad gear, or with no food. If you die you lose part of your purse and the hunt is wasted."
+        },
+        {
+          "t": "p",
+          "text": "The higher tiers need a decent weapon and the pelt shop rewards are mid-game. You do not need to finish it to move on, but Tony's minion shop is the strongest long-term reason to return. See [[#farming_money]] for the numbers."
+        }
+      ]
+    },
+    {
+      "id": "farming_jacob",
+      "title": "Jacob's Farming Contest",
+      "summary": "How the contest works, what it pays and what to buy with the medals.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Jacob's Farming Contest is a recurring event that lasts one SkyBlock day, about 20 real minutes, and starts every 3 SkyBlock days, about once an hour. Three random crops are chosen for each contest. You take part by farming one of the crops in the contest anywhere you can farm it, and the game ranks you against other players."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Requirement",
+            "Value"
+          ],
+          "rows": [
+            [
+              "Farming level",
+              "10"
+            ],
+            [
+              "Before first contest",
+              "Talk to Jacob at least once"
+            ],
+            [
+              "Minimum to be rewarded",
+              "Collect at least 100 of the contest crop"
+            ],
+            [
+              "Brackets",
+              "Bronze, Silver, Gold, Platinum, Diamond by your rank among players"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Your reward depends on how high you rank. Every bracket gives medals, Jacob's tickets, Carnival tickets, a Turbo-Crop book for the crop you farmed and some bits, see [[#cookies_bits]]. Bronze is the top 60 percent, Silver the top 30, Gold the top 10, Platinum the top 5 and Diamond the top 2 percent, and these numbers change a little when certain mayors are in office, see [[#mayors]]."
+        },
+        {
+          "t": "h",
+          "text": "What medals and tickets buy"
+        },
+        {
+          "t": "p",
+          "text": "You spend them with Anita, in the Farmhouse in the Hub. Her shop includes better hoes such as the [[HOE_OF_GREAT_TILLING]], farming accessories such as [[ANITA_TALISMAN]], enchant books such as Delicate and chips for the Garden. Medals can be combined and traded in Anita's shop. Gold medals also raise your farming level cap past 50, one level per crop, up to 60."
+        },
+        {
+          "t": "items",
+          "title": "Anita's shop",
+          "ids": [
+            "HOE_OF_GREAT_TILLING",
+            "HOE_OF_GREATER_TILLING",
+            "ANITA_TALISMAN",
+            "ANITA_RING",
+            "JACOBS_TICKET"
+          ]
+        },
+        {
+          "t": "h",
+          "text": "How to score well"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Pick the crop of the contest that you can farm fastest. Cactus and sugar cane are fast and need no replanting.",
+            "Use a hoe with a counter and any farming-fortune items you have, see [[#farming_gear]].",
+            "Fill the Garden's Greenhouse plots with the contest crop in advance, if you have it, for a big instant harvest, see [[#garden]].",
+            "Do not leave early. A high bracket often depends on the last few minutes."
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "You do not have to be on the Barn. Anywhere that grows the crop counts, so if you have a good farm at home use that."
+        },
+        {
+          "t": "npcs",
+          "rows": [
+            {
+              "id": "JACOB_NPC",
+              "mark": "required",
+              "why": "Jacob starts the contest system. You must talk to him once, and then every contest is available.",
+              "wants": "Talk to him once.",
+              "reward": "Access to Jacob's contests."
+            },
+            {
+              "id": "ANITA_NPC",
+              "mark": "worth",
+              "why": "Anita trades your medals and tickets for better farming gear.",
+              "wants": "Medals and Jacob's tickets.",
+              "reward": "Hoes, accessories and chips."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "farming_gear",
+      "title": "Gear and collections",
+      "summary": "Which tools to use, what to collect, and which accessory to chase.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Farming gear is cheap and the Farming skill does not need top-end weapons. The main idea is to get one hoe, one set of farm armour and a few accessories, and to level your collections until the minions unlock."
+        },
+        {
+          "t": "items",
+          "title": "Tools and armour for Farming",
+          "ids": [
+            "ROOKIE_HOE",
+            "HOE_OF_GREAT_TILLING",
+            "FARM_SUIT_HELMET",
+            "FARM_SUIT_CHESTPLATE",
+            "FARM_SUIT_LEGGINGS",
+            "FARM_SUIT_BOOTS",
+            "RANCHERS_BOOTS",
+            "FARMING_TALISMAN",
+            "ANITA_TALISMAN"
+          ]
+        },
+        {
+          "t": "list",
+          "items": [
+            "[[ROOKIE_HOE]] is the starter hoe you buy for a few coins. Use it for the first 5 levels.",
+            "[[HOE_OF_GREAT_TILLING]] is your first upgrade from Anita after a few contests.",
+            "[[FARM_SUIT_HELMET]] and its pieces make up the Farmhand armour, an early set made for farming.",
+            "[[RANCHERS_BOOTS]] give extra speed on farmland, useful in the Garden and on farms.",
+            "[[FARMING_TALISMAN]] gives a small bonus to farming and is the cheapest accessory to start with, see [[#accessories]]."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Which collections to chase"
+        },
+        {
+          "t": "p",
+          "text": "Every crop has its own collection. Reach at least the tier that unlocks the minion recipe and then keep going when it is cheap. Wheat, carrots, potatoes, melons, pumpkins, cactus, sugar cane, cocoa, mushrooms and nether wart have the best rewards. Animal collections (beef, pork, chicken, mutton, rabbit, leather and feathers) unlock the animal minions and some gear."
+        },
+        {
+          "t": "items",
+          "title": "Enchanted crops worth making",
+          "ids": [
+            "ENCHANTED_WHEAT",
+            "ENCHANTED_CARROT",
+            "ENCHANTED_POTATO",
+            "ENCHANTED_PUMPKIN",
+            "ENCHANTED_MELON",
+            "ENCHANTED_SUGAR",
+            "ENCHANTED_CACTUS_GREEN",
+            "ENCHANTED_RED_MUSHROOM",
+            "ENCHANTED_BROWN_MUSHROOM",
+            "ENCHANTED_HAY_BALE"
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Enchanted versions of crops are what you need for most recipes and what Tony asks for. They are crafted from many of the base crop, and they sell to the Bazaar for more than the raw crop does per hour of work, see [[#economy]]."
+        },
+        {
+          "t": "h",
+          "text": "Animal axes"
+        },
+        {
+          "t": "p",
+          "text": "The Husbandry Merchant sells basic animal axes for each animal and Jake upgrades them in the desert. The axes make your hits deal more damage to that animal, which speeds up hunting and Trevor's trapper hunts."
+        },
+        {
+          "t": "items",
+          "title": "Animal axes",
+          "ids": [
+            "BASIC_COW_AXE",
+            "BASIC_PIG_AXE",
+            "BASIC_CHICKEN_AXE",
+            "BASIC_SHEEP_AXE",
+            "BASIC_RABBIT_AXE",
+            "BASIC_MUSHROOM_COW_AXE",
+            "COW_AXE"
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Keep a [[BEGINNER_AGRONOMY_SACK]] and a [[BEGINNER_HUSBANDRY_SACK]] with you, they save you from emptying your inventory every few minutes. A farming growth boost from Zog helps a young pet level faster, see [[#pets]]."
+        }
+      ]
+    },
+    {
+      "id": "farming_money",
+      "title": "Making money in the Farming Islands",
+      "summary": "The most reliable early income, from low effort to higher effort.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Farming income at this level is small, and it is steady. You are trading time for coins, and the best trades turn a cheap crop into an enchanted item that sells on the Bazaar. Check the live Bazaar price before you commit, because prices change with updates, see [[#economy]]."
+        },
+        {
+          "t": "list",
+          "items": [
+            "**Minions at home.** A line of crop minions makes coins while you do something else. This is the best use of your first few thousand.",
+            "**Enchanted crops on the Bazaar.** Craft from your collected crops and sell in bulk.",
+            "**Animal drops.** Cows, sheep and rabbits drop items that sell.",
+            "**Jacob's contests.** The medals and tickets are not coins, but the items they buy make everything else faster.",
+            "**Trevor's hunts.** Pelts buy the best minion upgrade in the game for farming."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "If you only want one rule: pick one crop that sells well at the time you play, set up two or three minions for it, and spend a short session each day harvesting by hand. Re-check the price once a week."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Never sell enchanted crops to an NPC. The Bazaar pays much more."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Do not buy Tony's tier XII minion before you have the pelts and the exact enchanted items listed. The shop does not refund you."
+        },
+        {
+          "t": "p",
+          "text": "When you want to keep growing, Farming is also what feeds the Garden, see [[#garden]], and later [[#hotm]] for mining and [[#fishing]] for fishing."
+        }
+      ]
+    },
+    {
+      "id": "farming_mistakes",
+      "title": "Mistakes and the next step",
+      "summary": "What goes wrong in the Farming Islands, and where to go next.",
+      "blocks": [
+        {
+          "t": "h",
+          "text": "Mistakes"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Going to the Desert at Farming 4 because you saw a guide. The gate is Farming 5 and there is no way around it.",
+            "Selling raw crops for NPC prices.",
+            "Forgetting to take the Barn warp pad. Walking back to the Hub wastes minutes.",
+            "Not planting in rows. A hoe with a counter only counts crops, so wasted movement means wasted experience.",
+            "Ignoring sacks.",
+            "Entering a contest at the last second. You need at least 100 of the crop."
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Do not pay large sums for a farming minion before you know how much it makes per hour. Check the Bazaar and compare it to crafting it yourself, see [[#minions]]."
+        },
+        {
+          "t": "h",
+          "text": "Checklist before leaving"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Farming 10 or close to it, so you can take part in Jacob's contests.",
+            "At least a few farming minions at home.",
+            "A hoe better than the Rookie Hoe.",
+            "Both farming sacks.",
+            "The Trapper's Den visited and your first pelts earned."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Next step"
+        },
+        {
+          "t": "p",
+          "text": "Farming is the long game. Do a little every day and you will never be poor. When you have the checklist, go to [[#goldmine]] for the mining chapters and the Deep Caverns, or to [[#park]] for foraging. Combat players should go to [[#spiders_den]]. If you want to build a serious farm, the Garden is next, see [[#garden]]."
+        }
+      ]
+    }
+  ]
+}

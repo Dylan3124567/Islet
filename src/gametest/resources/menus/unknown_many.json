@@ -1,0 +1,1461 @@
+{
+ "title": "Sacks",
+ "size": 90,
+ "slots": [
+  {
+   "slot": 0,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 1,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 2,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 3,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 4,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 5,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 6,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 7,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 8,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 9,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 10,
+   "stack": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Cobblestone",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      [
+       {
+        "text": "Stored: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "83,863",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to pick up!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 11,
+   "stack": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Coal",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      [
+       {
+        "text": "Stored: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "19,841",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to pick up!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 12,
+   "stack": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Iron Ingot",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      [
+       {
+        "text": "Stored: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "30,498",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to pick up!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 13,
+   "stack": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Gold Ingot",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      [
+       {
+        "text": "Stored: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "83,312",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to pick up!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 14,
+   "stack": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Diamond",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      [
+       {
+        "text": "Stored: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "19,973",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to pick up!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 15,
+   "stack": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Emerald",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      [
+       {
+        "text": "Stored: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "68,674",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to pick up!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 16,
+   "stack": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Redstone",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      [
+       {
+        "text": "Stored: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "51,209",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to pick up!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 17,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 18,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 19,
+   "stack": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Lapis Lazuli",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      [
+       {
+        "text": "Stored: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "2,085",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to pick up!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 20,
+   "stack": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Oak Wood",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      [
+       {
+        "text": "Stored: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "88,103",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to pick up!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 21,
+   "stack": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Birch Wood",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      [
+       {
+        "text": "Stored: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "8,492",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to pick up!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 22,
+   "stack": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Wheat",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      [
+       {
+        "text": "Stored: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "20,992",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to pick up!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 23,
+   "stack": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Carrot",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      [
+       {
+        "text": "Stored: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "77,576",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to pick up!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 24,
+   "stack": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Potato",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      [
+       {
+        "text": "Stored: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "5,708",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to pick up!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 25,
+   "stack": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Pumpkin",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      [
+       {
+        "text": "Stored: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "39,587",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to pick up!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 26,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 27,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 28,
+   "stack": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Melon",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      [
+       {
+        "text": "Stored: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "4,164",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to pick up!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 29,
+   "stack": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Sugar Cane",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      [
+       {
+        "text": "Stored: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "35,414",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to pick up!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 30,
+   "stack": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Rotten Flesh",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      [
+       {
+        "text": "Stored: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "62,064",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to pick up!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 31,
+   "stack": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Bone",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      [
+       {
+        "text": "Stored: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "78,055",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to pick up!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 32,
+   "stack": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Spider Eye",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      [
+       {
+        "text": "Stored: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "50,904",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to pick up!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 33,
+   "stack": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "String",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      [
+       {
+        "text": "Stored: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "56,059",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to pick up!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 34,
+   "stack": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Gunpowder",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      [
+       {
+        "text": "Stored: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "51,868",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to pick up!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 35,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 36,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 37,
+   "stack": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Ender Pearl",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      [
+       {
+        "text": "Stored: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "75,716",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to pick up!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 38,
+   "stack": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Slime Ball",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      [
+       {
+        "text": "Stored: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "58,377",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to pick up!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 39,
+   "stack": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Raw Fish",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      [
+       {
+        "text": "Stored: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "17,683",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to pick up!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 40,
+   "stack": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Clay",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      [
+       {
+        "text": "Stored: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "48,009",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to pick up!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 41,
+   "stack": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Gravel",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      [
+       {
+        "text": "Stored: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "12,873",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to pick up!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 42,
+   "stack": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Sand",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      [
+       {
+        "text": "Stored: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "4,803",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to pick up!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 43,
+   "stack": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Obsidian",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      [
+       {
+        "text": "Stored: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "17,921",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to pick up!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 44,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 45,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 46,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 47,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 48,
+   "stack": {
+    "id": "minecraft:arrow",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Go Back",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      {
+       "text": "To SkyBlock Menu",
+       "italic": false,
+       "color": "gray"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 49,
+   "stack": {
+    "id": "minecraft:barrier",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Close",
+      "italic": false,
+      "color": "white"
+     }
+    }
+   }
+  },
+  {
+   "slot": 50,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 51,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 52,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 53,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  }
+ ]
+}

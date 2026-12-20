@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "islet:magma_lord"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "islet:magma_lord"
+   }
+  ]
+ }
+}

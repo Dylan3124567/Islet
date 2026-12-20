@@ -1,0 +1,264 @@
+{
+  "id": "garden",
+  "part": "systems",
+  "title": "The Garden",
+  "summary": "Your own farming island: plots and levels, visitors, crop milestones, pests, the composter, Jacob's contests, SkyMart and Pesthunter Phillip, with a plan for each stage.",
+  "icon": "DESK",
+  "pages": [
+    {
+      "id": "garden_overview",
+      "title": "The Garden at a glance",
+      "summary": "What the Garden is, why a farmer lives there and how this chapter is laid out.",
+      "blocks": [
+        {"t": "p", "text": "The Garden is a private island that belongs to you, like your Private Island, but built for farming. It has its own level (Garden 1 to 15), its own currency (Brass), its own helpers (visitors), its own pests and a machine that turns waste into a resource (the composter)."},
+        {"t": "p", "text": "You get there once you reach SkyBlock Level 5, and from then on it replaces the old island farms for almost every serious farmer. Crops you break there count towards crop milestones, and those milestones feed both Garden levels and your Farming skill."},
+        {"t": "h", "text": "The loop"},
+        {"t": "steps", "items": [
+          "Break crops on your plots, which grows your crop milestones and brings in Garden XP and Farming XP.",
+          "Serve visitors who arrive with offers, which gives Brass, Garden XP, Farming XP and rare items.",
+          "Spend Brass at the SkyMart for tools, upgrades and accessories, and spend Compost to unlock more plots.",
+          "Deal with pests that appear once you reach Garden 5, since they cut your Farming Fortune if they pile up.",
+          "Join Jacob's contests every hour for medals, tickets and Turbo-Crop books."
+        ]},
+        {"t": "h", "text": "Pages in this chapter"},
+        {"t": "list", "items": [
+          "[[#garden_start]] covers unlocking the Garden, its levels, plots and the Desk.",
+          "[[#garden_crops]] explains crop milestones, growth rules and tools such as Sam's Scythe.",
+          "[[#garden_visitors]] is the visitor guide with rarities, offers and rewards.",
+          "[[#garden_pests]] lists all 13 pests, how they spawn and how to get rid of them.",
+          "[[#garden_composter]] explains the composter and its 5 upgrades.",
+          "[[#garden_jacob]] explains Jacob's contests, medals and tickets.",
+          "[[#garden_skymart]] is the shop guide for SkyMart and Pesthunter Phillip.",
+          "[[#garden_plan]] gives a stage by stage plan and the common mistakes."
+        ]},
+        {"t": "p", "text": "If you are still planning your first farm, read [[#farming]] first for the starting crops and the Farming skill, then come back here. For gear that makes your farm faster, [[#accessories]] and [[#reforges]] cover the fortune stats."},
+        {"t": "hint", "kind": "info", "text": "Brass was called Copper in older versions of the game. You will still see Copper in old videos and in item ids, but it is the same currency."}
+      ]
+    },
+    {
+      "id": "garden_start",
+      "title": "Unlocking, levels, plots and the Desk",
+      "summary": "How to get in, what each Garden level gives, how plots are priced and where the Desk menu is.",
+      "blocks": [
+        {"t": "p", "text": "You need SkyBlock Level 5 to enter the Garden, and Garden level 1 unlocks automatically on your first visit. From then on you can open the level menu with the Garden levels command while you are in the Garden, or from the Farming skill menu."},
+        {"t": "p", "text": "There are 15 Garden levels. Every level gives 10 SkyBlock XP and opens something: new visitors, barn skins, a new crop or a crop upgrade, plus extra Crop Growth, which speeds up your crops. Pests start to appear at Garden 5."},
+        {"t": "h", "text": "Garden XP needed"},
+        {"t": "gen", "what": "gardenxp"},
+        {"t": "p", "text": "You earn Garden XP from crop milestones and by accepting visitor offers. In total the 15 levels need about 60,000 Garden XP, and the last 5 levels cost 10,000 each, so the top of the bar is a long haul."},
+        {"t": "h", "text": "Crops by level"},
+        {"t": "table", "head": ["Garden level", "Crop you unlock"], "rows": [
+          ["1", "Wheat"],
+          ["2", "Carrot"],
+          ["3", "Potato"],
+          ["4", "Pumpkin"],
+          ["5", "Sugar Cane"],
+          ["6", "Melon"],
+          ["7", "Cactus"],
+          ["8", "Cocoa Beans"],
+          ["9", "Mushroom"],
+          ["10", "Nether Wart"],
+          ["11", "Sunflower and Moonflower"],
+          ["12", "Wild Rose"]
+        ]},
+        {"t": "h", "text": "Plots"},
+        {"t": "p", "text": "The Garden is split into 24 plots arranged in a grid around the barn, in 4 tiers called Beginner, Intermediate, Advanced and Expert. Plots are paid for with [[COMPOST]], and the price depends on how many plots of that tier you have already bought, not on which plot it is."},
+        {"t": "table", "head": ["Tier", "Plot costs in order"], "rows": [
+          ["Beginner", "1, 2, 4 and 8 Compost"],
+          ["Intermediate", "16, 24, 32 and 48 Compost"],
+          ["Advanced", "64, 96 and 128 Compost, then Compost Bundles for the rest"]
+        ]},
+        {"t": "p", "text": "Plots open up at higher Garden levels (the tiers need Garden 1, 3, 5 and 7). Buy the plots next to the barn first, because pests spread to the plots next to the one you are farming in, so a compact farm is easier to keep clean."},
+        {"t": "h", "text": "The Desk"},
+        {"t": "p", "text": "The [[DESK]] is the Garden's menu block. It sits by the barn, and you can also open it with the desk command from anywhere on the island. It lets you configure plots, buy crop upgrades, see milestones, change barn skins and reach the SkyMart."},
+        {"t": "hint", "kind": "tip", "text": "Crops only grow while you are in the Garden, and not while you are offline. Grow your crops when you play, then break them, rather than hoping for a big harvest on your return."},
+        {"t": "p", "text": "Next: the crops themselves on [[#garden_crops]], and the visitor loop on [[#garden_visitors]]."}
+      ]
+    },
+    {
+      "id": "garden_crops",
+      "title": "Crops, milestones and tools",
+      "summary": "How crops grow, how milestones work and which tools are worth owning.",
+      "blocks": [
+        {"t": "p", "text": "Every crop in the Garden has its own milestone track. Each track has 46 tiers, and the amount needed per tier grows quickly (for wheat it starts with a few dozen and ends in the hundreds of thousands). Each tier gives Garden XP, Farming XP and a bit of SkyBlock XP."},
+        {"t": "p", "text": "Only crops you break yourself in the Garden count. Crops from your Private Island or the Barn do not, and crops harvested by anything but your own hands (minions, for example) do not either, although they still count for collections."},
+        {"t": "h", "text": "Growth rules"},
+        {"t": "list", "items": [
+          "Crops need water but not light. Completely dry soil stops growth entirely, even with bone meal.",
+          "Soil that is not fully moist gives a 40% growth speed penalty, so place your water and use a watering can ([[HYDRO_CAN_1000]] and its upgrades).",
+          "Crop Growth adds 1% growth speed per point in the Garden, up to 210 at Garden 15.",
+          "Crops grow only while you are in the Garden."
+        ]},
+        {"t": "h", "text": "Tools"},
+        {"t": "p", "text": "[[SAM_SCYTHE|Sam's Scythe]] is the starter tool of the Garden. It breaks crops in an area around the block you hit, and the SkyMart sells it for 2,000 coins, so you can have it the first time you open the shop. It is the right first buy for any new Garden."},
+        {"t": "p", "text": "The [[GARDEN_SCYTHE]] is the upgrade, made from Sam's Scythe and 20 Brass. For per-crop tools, the SkyMart has the Basic and Advanced Gardening Hoe and Axe ([[BASIC_GARDENING_HOE]], [[ADVANCED_GARDENING_HOE]]) and the \"theoretical\" hoes for wheat, carrot, potato and cane."},
+        {"t": "items", "title": "Early Garden tools", "ids": ["SAM_SCYTHE", "GARDEN_SCYTHE", "BASIC_GARDENING_HOE", "ADVANCED_GARDENING_HOE", "PUMPKIN_DICER", "MELON_DICER", "COCO_CHOPPER", "CACTUS_KNIFE"]},
+        {"t": "p", "text": "Dicers, choppers and knives are specialised tools for one crop, each sold for 250 Brass. They only work on that one crop, so buy the one for the crop you actually farm for hours."},
+        {"t": "h", "text": "Crop upgrades"},
+        {"t": "p", "text": "Crop upgrades are bought at the Desk and unlock as your Garden level rises. They are permanent, so check the Desk after every level up."},
+        {"t": "hint", "kind": "warn", "text": "A tool left in a stash or a plot you cannot reach does nothing. Put your best tool for the crop you are farming on your hotbar before you start, not after you notice the slow rate."},
+        {"t": "p", "text": "The Farming skill is covered on [[#farming]]. Fortune stats come from [[#reforges]], [[#accessories]] and [[#enchanting]]."}
+      ]
+    },
+    {
+      "id": "garden_visitors",
+      "title": "Visitors and their offers",
+      "summary": "The NPCs who walk onto your Garden asking for items, what they pay and how to use them.",
+      "blocks": [
+        {"t": "p", "text": "Visitors are NPCs that arrive at your Garden every so often. Each one asks for specific items in return for a reward, and up to 5 can be present at once, which an upgrade raises to 10. They wait until you accept or decline their offer."},
+        {"t": "p", "text": "There are 148 visitors in the game data: 60 uncommon, 49 rare, 34 legendary, 3 mythic and 2 special ones. Rarity decides how rare the reward is, and each visitor has a Garden level requirement before they show up."},
+        {"t": "h", "text": "What they give"},
+        {"t": "p", "text": "Every offer gives Farming XP, Garden XP and Brass, and some give Bits or a unique item. A few exact examples: one visitor pays 15,000 Farming XP and 30 Brass for Compost and Biofuel, another pays 1,000 Farming XP and 2 Brass for 512 Jack o'Lanterns, and a late game visitor can offer 100,000 Farming XP, 100 Brass and a Space Helmet."},
+        {"t": "p", "text": "Visitors also drive milestones. You get a reward for the number of unique visitors you served and the number of offers you accepted. The first tier is just 1 visitor for 500 Farming XP, 30 Garden XP and 3 SkyBlock XP, and the later tiers add 10 more unique visitors each."},
+        {"t": "h", "text": "How to use them well"},
+        {"t": "list", "items": [
+          "Accept anything cheap you already have. Compost, crops and enchanted crops are the usual cost.",
+          "Decline offers that ask for items you would have to buy at a high Bazaar price for a small reward.",
+          "Keep a stack of common requests ([[COMPOST]], [[BIOFUEL]], enchanted crops) in your inventory so you can accept at once.",
+          "Check legendary and mythic visitors first, because their rewards (rare enchanted books, special drops) are where the real value is.",
+          "Serve every unique visitor at least once, since the milestones count unique visitors."
+        ]},
+        {"t": "hint", "kind": "tip", "text": "Visitors keep waiting, so you never need to rush an offer. Farm a few more crops, then come back and fill them in one go."},
+        {"t": "npcs", "rows": [
+          {"id": "SKYMART_NPC", "mark": "worth", "why": "The place to spend the Brass you get from visitors.", "reward": "Tools, accessories, chips and watering cans"},
+          {"id": "PESTHUNTER_PHILLIP_NPC", "mark": "worth", "why": "He turns pests into Farming Fortune and a shop of useful gear, see [[#garden_pests]]."}
+        ]},
+        {"t": "p", "text": "Where your Brass goes next is on [[#garden_skymart]], and the plan for each stage is on [[#garden_plan]]."}
+      ]
+    },
+    {
+      "id": "garden_pests",
+      "title": "Pests and Pesthunter Phillip",
+      "summary": "Why your fortune drops, how pests spawn, what each type is and how to clean up.",
+      "blocks": [
+        {"t": "p", "text": "From Garden 5 on, breaking crops can spawn pests. They roam your plots, and once 4 or more are alive your Farming Fortune and crop fortune start to fall. At 8 pests the loss is at its maximum and no new pests spawn until you kill one."},
+        {"t": "p", "text": "Each crop break has a small base chance to spawn a pest (about 0.2%) and a cooldown between spawns. Pests spawn in the plot you are farming in and the four plots next to it. The Salty Sprayonator and similar items increase the chance, while Pest Repellent items reduce it."},
+        {"t": "table", "head": ["Pest", "Attacks", "Garden level"], "rows": [
+          ["Fly", "Wheat", "5"],
+          ["Cricket", "Carrot", "5"],
+          ["Locust", "Potato", "5"],
+          ["Rat", "Pumpkin", "5"],
+          ["Mosquito", "Sugar Cane", "5"],
+          ["Earthworm", "Melon", "6"],
+          ["Mite", "Cactus", "7"],
+          ["Moth", "Cocoa Beans", "8"],
+          ["Slug", "Mushrooms", "9"],
+          ["Beetle", "Nether Wart", "10"],
+          ["Dragonfly", "Sunflower", "11"],
+          ["Firefly", "Moonflower", "11"],
+          ["Praying Mantis", "Wild Rose", "12"]
+        ]},
+        {"t": "p", "text": "Pests can only be hurt by a vacuum, and each kill pays 1 [[SKYBLOCK_PEST|Pest]], which is the currency for Phillip's shop. The vacuum ladder runs from the [[SKYMART_VACUUM]] to the [[SKYMART_TURBO_VACUUM]] and [[SKYMART_HYPER_VACUUM]], up to the [[INFINI_VACUUM]] and [[INFINI_VACUUM_HOOVERIUS]]."},
+        {"t": "h", "text": "Tools for pests"},
+        {"t": "list", "items": [
+          "[[SPRAYONATOR]], [[JUICY_SPRAYONATOR]] and [[SALTY_SPRAYONATOR]] attract a chosen pest, which is how you farm one type for its special drop.",
+          "[[PEST_REPELLENT]] and [[PEST_REPELLENT_MAX]] slow pest spawns down. They do not stack, and the MAX version wins.",
+          "[[PEST_TRAP]], [[MOUSE_PEST_TRAP]] and [[VERMIN_PEST_TRAP]] catch pests for you, even while you are away.",
+          "[[PEST_VEST]] and the Pesthunter's accessories ([[PESTHUNTERS_NECKLACE]], [[PESTHUNTERS_CLOAK]], [[PESTHUNTERS_BELT]], [[PESTHUNTERS_GLOVES]]) shorten the cooldown between spawns."
+        ]},
+        {"t": "h", "text": "Pesthunter Phillip"},
+        {"t": "p", "text": "Phillip trades Pests for temporary Farming Fortune (+5 for 30 minutes per Pest, up to 40 pests) and sells a shop of pest gear. His accessories also lower pest spawn cooldowns, and the upgraded Pesthunter ring, artifact and relic come from this shop."},
+        {"t": "npcs", "rows": [
+          {"id": "PESTHUNTER_PHILLIP_NPC", "mark": "worth", "why": "Pest gear, the Pesthunter accessories and a short fortune buff all come from him.", "wants": "Pests (collected with a vacuum)", "reward": "Pest Trap, Biohazard armor, Pesthunter accessories and a Hedgehog pet"}
+        ]},
+        {"t": "items", "title": "Pest gear from Phillip", "ids": ["PEST_TRAP", "MOUSE_PEST_TRAP", "PESTHUNTERS_NECKLACE", "PESTHUNTERS_GLOVES", "PESTHUNTER_BADGE", "PESTHUNTER_RING", "PESTHUNTER_ARTIFACT", "PESTHUNTER_RELIC"]},
+        {"t": "hint", "kind": "warn", "text": "Do not ignore pests and farm on. With 8 pests alive you lose a large share of your fortune and the farm runs slower than when you stop to clean it. Kill them as soon as you notice them."},
+        {"t": "hint", "kind": "tip", "text": "Pests you have prepared in advance count during a contest, so stock up before the next contest on [[#garden_jacob]]."}
+      ]
+    },
+    {
+      "id": "garden_composter",
+      "title": "The composter",
+      "summary": "How compost is made, what the upgrades do and what to feed it.",
+      "blocks": [
+        {"t": "p", "text": "The composter turns two inputs into one resource. You feed it Organic Matter (crops, seeds, enchanted crops) and Machine Fuel (such as [[BIOFUEL]]), and it produces [[COMPOST]], which you use for plots, for upgrades and for visitor offers."},
+        {"t": "p", "text": "At base each Compost needs 4,000 Organic Matter and 2,000 Machine Fuel, and the machine makes one every 10 minutes. Items you insert cannot be taken back out."},
+        {"t": "h", "text": "Upgrades"},
+        {"t": "p", "text": "The composter has 5 upgrades with 25 tiers each, and each upgrade unlocks at a Garden level."},
+        {"t": "table", "head": ["Upgrade", "Unlocks at", "Per tier", "Maximum"], "rows": [
+          ["Speed", "Garden 2", "+20% speed", "+500%"],
+          ["Multi Drop", "Garden 4", "+3% chance of extra Compost", "75%"],
+          ["Fuel Cap", "Garden 6", "+30,000 Machine Fuel storage", "850,000"],
+          ["Organic Matter Cap", "Garden 8", "+30,000 Organic Matter storage", "790,000"],
+          ["Cost Reduction", "Garden 10", "-1% input cost", "-25%"]
+        ]},
+        {"t": "p", "text": "Each tier costs Brass (100 at the start, 4,000 at the top) plus crops: tier 1 of Speed asks for 128 Enchanted Wheat, and the late tiers ask for [[CROPIE]], [[SQUASH]] and [[CONDENSED_FERMENTO]]. The composter is a long project and a big sink for farmed crops."},
+        {"t": "hint", "kind": "tip", "text": "Speed is the simplest first upgrade, because it makes more Compost per hour from the same inputs. Raise the caps later, once the machine would otherwise run dry."},
+        {"t": "hint", "kind": "info", "text": "The community wiki says the cheapest Organic Matter per coin is currently Enchanted Bread, but prices move constantly, so check the Bazaar for what is cheapest this week."},
+        {"t": "p", "text": "When you have a fast composter, put your leftover crops into it instead of selling them, and visit it between contests. See [[#economy]] for how to value crops versus compost."}
+      ]
+    },
+    {
+      "id": "garden_jacob",
+      "title": "Jacob's contests",
+      "summary": "The hourly contest, medals, tickets, Turbo-Crop books and how to place well.",
+      "blocks": [
+        {"t": "p", "text": "Jacob runs a farming contest in the hub every real hour. It lasts 20 minutes, 3 random crops are chosen, and you compete with every other player on that crop. You need Farming level 10, you must have talked to Jacob once, and you must break at least 100 of the crop to be counted."},
+        {"t": "npcs", "rows": [
+          {"id": "JACOB_NPC", "mark": "required", "why": "You must talk to him once before contests count for you.", "reward": "Contest access, medals and tickets"},
+          {"id": "ANITA_NPC", "mark": "worth", "why": "She sells farming upgrades for Jacob's Tickets.", "wants": "Jacob's Tickets", "reward": "Farming upgrades and fortune chips"},
+          {"id": "JACOBUS_NPC", "mark": "flavor", "why": "He is a side character of the contest area, but his register gives a small pet growth bonus."}
+        ]},
+        {"t": "h", "text": "Brackets"},
+        {"t": "table", "head": ["Bracket", "Top share of players", "Medal"], "rows": [
+          ["Bronze", "Top 60%", "1 Bronze medal"],
+          ["Silver", "Top 30%", "1 Silver medal"],
+          ["Gold", "Top 10%", "1 Gold medal"],
+          ["Platinum", "Top 5%", "1 Gold and 1 Bronze medal"],
+          ["Diamond", "Top 2%", "1 Gold and 1 Silver medal"]
+        ]},
+        {"t": "p", "text": "Each bracket also gives Jacob's Tickets, Carnival Tickets, a Turbo-Crop book and Bits. Gold medals raise your Farming level cap (1 per crop, up to level 60), and bracket sizes can change when a mayor with the right perk is elected."},
+        {"t": "p", "text": "[[JACOBS_TICKET|Jacob's Tickets]] are spent with Anita, and Turbo-Crop books give 5 Crop Fortune per level, up to level 5. Books of level 4 and 5 only work if you have a Bronze or Silver medal for that crop."},
+        {"t": "h", "text": "How to place higher"},
+        {"t": "list", "items": [
+          "Kill pests during the contest. Pests killed during it count towards your score, and you can prepare pests in the Garden and in Vermin Traps beforehand.",
+          "Fill your plots with the contest crop before it starts, so a lot of crops are ready at once.",
+          "Use the right tool for the crop and keep your fortune high, since fortune is your score per crop.",
+          "Do not worry about the cutoff: each bracket includes one extra player beyond the exact percentage."
+        ]},
+        {"t": "hint", "kind": "tip", "text": "A contest crop you do not farm well is still worth entering. Even a Bronze gives tickets, Bits and a Turbo-Crop book."},
+        {"t": "p", "text": "Contest crops depend on your farm; for the [[#mayors]] and event effects on brackets, see that chapter."}
+      ]
+    },
+    {
+      "id": "garden_skymart",
+      "title": "SkyMart and what Brass buys",
+      "summary": "The shop of the Garden: what is worth buying first and what to skip.",
+      "blocks": [
+        {"t": "p", "text": "The SkyMart is the Garden's shop, reached from the Desk. Most things cost Brass, which you earn from visitors, though a few cost coins. It is where the best Garden tools and the best farming accessories come from."},
+        {"t": "npcs", "rows": [
+          {"id": "SKYMART_NPC", "mark": "required", "why": "It is the only place to buy Garden tools, watering cans and the Brass accessories.", "wants": "Brass and sometimes coins", "reward": "Tools, accessories, chips, dicers and cans"}
+        ]},
+        {"t": "h", "text": "What to buy, in order"},
+        {"t": "steps", "items": [
+          "[[SAM_SCYTHE|Sam's Scythe]] for 2,000 coins, as soon as you start.",
+          "[[HYDRO_CAN_1000]] for 5,000 coins to get water on your crops.",
+          "A single-crop tool for the crop you farm most (the dicers, the Coco Chopper or the Cactus Knife are 250 Brass each).",
+          "The [[COPPER_TALISMAN|Brass Talisman]] line of accessories as your Brass allows, for 5,000 Brass, then the ring (20,000) and the artifact (50,000).",
+          "The [[HYDRO_CAN_TURBO_2000]] and the later cans, which cost 200, then 500 Brass.",
+          "Your first pest vacuum, and later the [[PLANT_DIAGNOSTICS_TOOL]] for 50 Brass."
+        ]},
+        {"t": "items", "title": "Worth a look at SkyMart", "ids": ["SAM_SCYTHE", "GARDEN_SCYTHE", "HYDRO_CAN_1000", "AQUAMASTER_X", "COPPER_TALISMAN", "COPPER_RING", "COPPER_ARTIFACT", "PLANT_DIAGNOSTICS_TOOL", "GREEN_THUMB;1", "DEDICATION;1"]},
+        {"t": "p", "text": "The shop also sells a set of rare accessory sets and cloaks that rise in price from 50 to 10,000 Brass, and the Garden chips ([[SOWLEDGE_GARDEN_CHIP]], [[CROPSHOT_GARDEN_CHIP]]) that you slot into your tools. Read each before you buy, since some chips only help one crop."},
+        {"t": "hint", "kind": "warn", "text": "Do not spend Brass on small extras before you own a good watering can and the Brass accessories, because those are the items that keep paying you back."},
+        {"t": "p", "text": "Pests are bought with a different currency, see [[#garden_pests]]. For more on farming accessories check [[#accessories]]."}
+      ]
+    },
+    {
+      "id": "garden_plan",
+      "title": "A plan, and common mistakes",
+      "summary": "What to do at each Garden stage, and the errors that cost the most.",
+      "blocks": [
+        {"t": "h", "text": "Garden 1 to 4"},
+        {"t": "p", "text": "Buy Sam's Scythe, buy your first plots and farm wheat and carrots. Serve every visitor to get the first milestones, and get the Compost needed for your next plots by feeding the composter any spare crops."},
+        {"t": "h", "text": "Garden 5 to 9"},
+        {"t": "p", "text": "Pests start. Buy a SkyMart Vacuum and a Pest Trap, keep a few stacks of Compost for plots and start working on the composter Speed upgrade. Enter every contest you can, even in the crops you do not farm."},
+        {"t": "h", "text": "Garden 10 to 15"},
+        {"t": "p", "text": "Upgrade the composter, buy the Brass accessories, and use Phillip for the pest gear. At this stage Garden XP comes mostly from milestones, so pick two or three crops and push their milestones rather than spreading everything thin."},
+        {"t": "hint", "kind": "warn", "text": "Letting pests pile up. At 4 or more your fortune starts to fall, and the penalty only gets bigger up to 8."},
+        {"t": "hint", "kind": "warn", "text": "Breaking crops on the Private Island or in the Barn. They do not count for the Garden milestones."},
+        {"t": "hint", "kind": "warn", "text": "Leaving the Garden and expecting crops to be grown when you return. They do not grow while you are away."},
+                {"t": "p", "text": "From here, go back to [[#garden_overview]] for the map of this chapter, or to [[#farming]] for the skill itself."}
+      ]
+    }
+  ]
+}

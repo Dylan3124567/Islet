@@ -1,0 +1,716 @@
+{
+  "id": "essence",
+  "part": "systems",
+  "title": "Essence",
+  "summary": "The upgrade currency of SkyBlock: types, shops, star upgrades, master stars and where your essence pays off most.",
+  "icon": "ESSENCE_WITHER",
+  "pages": [
+    {
+      "id": "essence_overview",
+      "title": "Essence: the upgrade currency",
+      "summary": "What essence is, why it matters and a map of this chapter.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Essence is a family of currencies that you spend on upgrading gear and on permanent perks in special shops. Almost every serious item in the game has an essence upgrade path: you pay essence (and a little coin at the highest stars) to add stars that make the item stronger."
+        },
+        {
+          "t": "p",
+          "text": "The type of essence depends on the item. Dungeon gear uses [[ESSENCE_WITHER|Wither Essence]], older Catacombs items use [[ESSENCE_UNDEAD|Undead Essence]], Terminator and bows from the End use [[ESSENCE_DRAGON|Dragon Essence]], and Kuudra armour uses [[ESSENCE_CRIMSON|Crimson Essence]]. Other types are tied to mining and foraging areas."
+        },
+        {
+          "t": "p",
+          "text": "Each essence type is capped at 2 billion in your storage, and you spend it from the essence menu, not from your inventory."
+        },
+        {
+          "t": "h",
+          "text": "In this chapter"
+        },
+        {
+          "t": "list",
+          "items": [
+            "[[#essence_types|The essence types]] and their shops.",
+            "[[#essence_getting|How to get essence]].",
+            "[[#essence_shop|The essence shops and perks]].",
+            "[[#essence_stars|Star upgrading]] and [[#essence_master|master stars]].",
+            "[[#essence_costs|Exact star costs for key items]].",
+            "[[#essence_worth|Which items are worth upgrading]] and [[#essence_faq|common questions]]."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Most of your essence will come from dungeon chests, so read [[#dungeons_chests|the chests page]] and [[#dungeons_rng|the RNG meter]] too."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Do not spend essence on random perks before upgrading your best weapon. Stars are almost always a better investment."
+        },
+        {
+          "t": "items",
+          "title": "The main essences",
+          "ids": [
+            "ESSENCE_WITHER",
+            "ESSENCE_UNDEAD",
+            "ESSENCE_DRAGON",
+            "ESSENCE_CRIMSON",
+            "ESSENCE_SPIDER",
+            "ESSENCE_ICE",
+            "ESSENCE_GOLD",
+            "ESSENCE_DIAMOND",
+            "ESSENCE_FOREST",
+            "ESSENCE_FOSSIL"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "essence_types",
+      "title": "The essence types",
+      "summary": "Each essence, who sells its perks and which gear it upgrades.",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Essence",
+            "Upgrades",
+            "Shop"
+          ],
+          "rows": [
+            [
+              "[[ESSENCE_WITHER]]",
+              "Wither dungeon gear: Hyperion, Wither armour, Shadow Fury and more (95 items in the repo)",
+              "[[MALIK_NPC]] in the Dungeon Hub"
+            ],
+            [
+              "[[ESSENCE_UNDEAD]]",
+              "Older dungeon gear such as zombie sets (96 items)",
+              "[[MALIK_NPC]]"
+            ],
+            [
+              "[[ESSENCE_DRAGON]]",
+              "Dragon gear such as Terminator and Juju Shortbow (39 items)",
+              "[[TYZZO_NPC]]"
+            ],
+            [
+              "[[ESSENCE_CRIMSON]]",
+              "Kuudra and Crimson Isle armour (179 items)",
+              "[[VULCAN_NPC]]"
+            ],
+            [
+              "[[ESSENCE_SPIDER]]",
+              "Spider's Den gear (38 items)",
+              "[[SPIDER_TAMER_NPC]]"
+            ],
+            [
+              "[[ESSENCE_ICE]]",
+              "Winter and glacial gear (11 items)",
+              "[[FROZEN_ALEX_NPC]]"
+            ],
+            [
+              "[[ESSENCE_GOLD]]",
+              "Gold mining gear (15 items)",
+              "[[MARIGOLD_NPC]]"
+            ],
+            [
+              "[[ESSENCE_DIAMOND]]",
+              "Crystal Hollows gear (63 items)",
+              "[[GEMMA_NPC]]"
+            ],
+            [
+              "[[ESSENCE_FOREST]]",
+              "Foraging gear (3 items)",
+              "[[ROSEMARY_NPC]]"
+            ],
+            [
+              "[[ESSENCE_FOSSIL]]",
+              "Fossil perks",
+              "[[RESEARCHER_BERYL_NPC]]"
+            ],
+            [
+              "[[ESSENCE_SAFARI]]",
+              "Safari perks",
+              "[[ARCHIE_NPC]]"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "The item counts above come from the repo's essence cost table. Wither and Undead essence are both dungeon currencies, which is why this chapter pairs with [[#dungeons|the Dungeons chapter]]."
+        },
+        {
+          "t": "hint",
+          "kind": "info",
+          "text": "Wither and Undead are the only two types you need to care about for dungeons. The others are covered in the chapters of the places where they are used."
+        },
+        {
+          "t": "npcs",
+          "rows": [
+            {
+              "id": "MALIK_NPC",
+              "mark": "worth",
+              "why": "His shop is where Wither and Undead Essence become permanent perks and dungeon utility.",
+              "wants": "Essence.",
+              "reward": "InfiniLeap, Secret Tracker 3000, InfiniPot, and the Wither and Undead perk shops."
+            },
+            {
+              "id": "VULCAN_NPC",
+              "mark": "worth",
+              "why": "Crimson essence perks and the Crimson Isle upgrade path.",
+              "wants": "Crimson Essence.",
+              "reward": "Perks such as Kuudra and Fortuna upgrades."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "essence_getting",
+      "title": "How to get essence",
+      "summary": "Where each type comes from, and what to do when you do not want to run dungeons.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "You can earn Wither and Undead Essence in three ways: from the dungeon chests at the end of every run, from certain secrets inside the Catacombs, and from the Bazaar. According to the wiki, buying most essence types on the Bazaar requires Catacombs level 20, while Forest and Fossil Essence have no Catacombs requirement."
+        },
+        {
+          "t": "p",
+          "text": "In dungeon chests, higher chests contain more essence, so the quality of your rank matters. An S+ run on a high floor is the most efficient way to gather Wither Essence, and Master Mode floors give even more. See [[#dungeons_chests|chests and keys]]."
+        },
+        {
+          "t": "p",
+          "text": "Dragon Essence comes from the End dragons, Crimson Essence from the Crimson Isle and Kuudra, and Gold and Diamond Essence can also come from Crystal Hollows treasure chests per the wiki. Check each chapter for details."
+        },
+        {
+          "t": "h",
+          "text": "Which route is cheapest?"
+        },
+        {
+          "t": "p",
+          "text": "If you do not enjoy dungeons, buy essence on the Bazaar with coins, but expect the price to follow demand. If you do enjoy them, the [[CATACOMBS_GOBBLER]] accessory refunds 10% of the essence of mob drops it collects into your chests."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Collect essence before you need it. When you decide to upgrade a Hyperion, you will want several thousand Wither Essence in one go."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Do not sell all your essence the moment you get it. Stars cost a lot, and prices change."
+        },
+        {
+          "t": "items",
+          "title": "Sources",
+          "ids": [
+            "ESSENCE_WITHER",
+            "ESSENCE_UNDEAD",
+            "CATACOMBS_GOBBLER",
+            "DUNGEON_CHEST_KEY"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "essence_shop",
+      "title": "The essence shops and perks",
+      "summary": "The permanent perks you can buy with Wither and Undead Essence, and which are worth it.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Besides upgrading items, [[MALIK_NPC]] sells permanent perks that you buy with essence. They have several levels each, and the costs below come straight from the repo."
+        },
+        {
+          "t": "h",
+          "text": "Wither Essence perks"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Perk",
+            "Levels",
+            "First level",
+            "Total for all"
+          ],
+          "rows": [
+            [
+              "Forbidden Health",
+              "5",
+              "100",
+              "3,350"
+            ],
+            [
+              "Forbidden Defense",
+              "5",
+              "100",
+              "3,350"
+            ],
+            [
+              "Forbidden Speed",
+              "2",
+              "100",
+              "350"
+            ],
+            [
+              "Forbidden Intelligence",
+              "5",
+              "100",
+              "3,350"
+            ],
+            [
+              "Forbidden Strength",
+              "5",
+              "100",
+              "3,350"
+            ],
+            [
+              "Forbidden Blessing",
+              "10",
+              "200",
+              "11,000"
+            ],
+            [
+              "Echos of the Lost",
+              "5",
+              "250",
+              "8,750"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Undead Essence perks"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Perk",
+            "Levels",
+            "First level",
+            "Total for all"
+          ],
+          "rows": [
+            [
+              "Boss Luck",
+              "4",
+              "100",
+              "111,100"
+            ],
+            [
+              "Looting",
+              "5",
+              "1,000",
+              "15,000"
+            ],
+            [
+              "Help of the Fairies",
+              "1",
+              "100,000",
+              "100,000"
+            ],
+            [
+              "Health Essence",
+              "5",
+              "1,000",
+              "43,500"
+            ],
+            [
+              "Defense Essence",
+              "5",
+              "1,000",
+              "29,000"
+            ],
+            [
+              "Strength Essence",
+              "5",
+              "1,000",
+              "29,000"
+            ],
+            [
+              "Intelligence Essence",
+              "5",
+              "1,000",
+              "29,000"
+            ],
+            [
+              "Critical Essence",
+              "5",
+              "1,000",
+              "84,000"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "The Forbidden perks give permanent health, defence, speed, intelligence and strength. Their ids ('permanent_*') suggest they apply everywhere, not only in the Catacombs. The Catacombs perks (Health, Defense, Strength, Intelligence, Critical) apply inside dungeons, and Boss Luck and Looting relate to drops. Read each tooltip in game for the exact effect."
+        },
+        {
+          "t": "p",
+          "text": "Echos of the Lost relates to the [[DUNGEONBREAKER]], per its name. See [[#dungeons_breaker|the Dungeonbreaker page]]."
+        },
+        {
+          "t": "h",
+          "text": "Which perks to buy first"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Cheap early levels of the Forbidden stats give a small permanent boost for a very low price.",
+            "Put the expensive late levels after you have upgraded your weapon and armour to 5 stars.",
+            "Revive-related perks matter most if your party often has deaths."
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "The first levels of each perk are very cheap compared to the last. Buy early levels widely before maxing one perk."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "A fully maxed Wither shop costs tens of thousands of essence. Do not buy it instead of stars."
+        }
+      ]
+    },
+    {
+      "id": "essence_stars",
+      "title": "Star upgrading",
+      "summary": "How the stars on dungeon items work and when to add them.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Stars are the main upgrade for dungeon gear. Each star adds a percentage to the item's stats while you are in the Catacombs. The wiki lists +10% per star for dungeon items, up to 5 stars, which is a total of +50%, and outside the Catacombs a smaller +2% per star."
+        },
+        {
+          "t": "p",
+          "text": "Each star costs essence, and the costs grow quickly. Stars 4 and 5 also cost coins, 10,000 for the fourth and 25,000 for the fifth, in addition to essence, for the dungeon items in the repo."
+        },
+        {
+          "t": "p",
+          "text": "You upgrade an item from the item's menu in your inventory. The star cost depends on the item, so the same star costs different amounts on different items. See [[#essence_costs|the cost tables]] for key items."
+        },
+        {
+          "t": "p",
+          "text": "After star 5, Master Mode items can take up to five more stars, called [[#essence_master|master stars]]. They add +5% each, up to +25%."
+        },
+        {
+          "t": "h",
+          "text": "What to star first"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Your main weapon.",
+            "Your chestplate, because chestplates are the most expensive piece to upgrade but give the most stats.",
+            "Your other armour pieces.",
+            "Everything else, if you have essence left."
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Upgrade items you will keep. Do not star something you will replace within a day."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "If you plan to swap the item soon, do not spend 1,000+ essence on it. Upgrading an item you later sell loses part of the value."
+        },
+        {
+          "t": "items",
+          "title": "Upgrade targets",
+          "ids": [
+            "HYPERION",
+            "WITHER_CHESTPLATE",
+            "SHADOW_FURY",
+            "LAST_BREATH",
+            "TERMINATOR"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "essence_master",
+      "title": "Master stars",
+      "summary": "The five extra stars for Master Mode, what they cost and how to get them.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Master stars are extra star levels available only to dungeon items that already have all five normal stars. Each gives +5% stats, up to +25%. They are consumed items that you obtain from Master Mode chests, one per tier: [[FIRST_MASTER_STAR]], [[SECOND_MASTER_STAR]], [[THIRD_MASTER_STAR]], [[FOURTH_MASTER_STAR]] and [[FIFTH_MASTER_STAR]]."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Master star",
+            "Comes from",
+            "Floor"
+          ],
+          "rows": [
+            [
+              "[[FIRST_MASTER_STAR]]",
+              "Obsidian chest",
+              "M3"
+            ],
+            [
+              "[[SECOND_MASTER_STAR]]",
+              "Obsidian chest",
+              "M4"
+            ],
+            [
+              "[[THIRD_MASTER_STAR]]",
+              "Obsidian chest",
+              "M5"
+            ],
+            [
+              "[[FOURTH_MASTER_STAR]]",
+              "Obsidian chest",
+              "M6"
+            ],
+            [
+              "[[FIFTH_MASTER_STAR]]",
+              "Bedrock chest",
+              "M7"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "The floors above follow the repo's loot tables and the wiki's drop chances. On M7 the Bedrock chest is the main source."
+        },
+        {
+          "t": "p",
+          "text": "You apply master stars in order: you cannot use the third before the first and second. You can also buy them from other players on the auction house, which is the cheapest way if you cannot clear Master Mode."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Master stars multiply your base stats, so they are best on your highest-stat items, like Hyperion and the chestplate."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Do not buy expensive master stars before you have all five normal stars."
+        },
+        {
+          "t": "items",
+          "title": "Master stars",
+          "ids": [
+            "FIRST_MASTER_STAR",
+            "SECOND_MASTER_STAR",
+            "THIRD_MASTER_STAR",
+            "FOURTH_MASTER_STAR",
+            "FIFTH_MASTER_STAR"
+          ]
+        },
+        {
+          "t": "p",
+          "text": "See [[#dungeons_master|Master Mode]] for the floors that drop them."
+        }
+      ]
+    },
+    {
+      "id": "essence_costs",
+      "title": "Exact star costs for key items",
+      "summary": "The real essence numbers for the items most players upgrade.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Below are the cost tables for several important items. The numbers are the essence needed for each star, and stars 4 and 5 also take coins."
+        },
+        {
+          "t": "h",
+          "text": "Hyperion"
+        },
+        {
+          "t": "gen",
+          "what": "essence",
+          "id": "HYPERION"
+        },
+        {
+          "t": "h",
+          "text": "Wither Chestplate"
+        },
+        {
+          "t": "gen",
+          "what": "essence",
+          "id": "WITHER_CHESTPLATE"
+        },
+        {
+          "t": "h",
+          "text": "Shadow Fury"
+        },
+        {
+          "t": "gen",
+          "what": "essence",
+          "id": "SHADOW_FURY"
+        },
+        {
+          "t": "h",
+          "text": "Terminator"
+        },
+        {
+          "t": "gen",
+          "what": "essence",
+          "id": "TERMINATOR"
+        },
+        {
+          "t": "p",
+          "text": "Totals from the repo: [[HYPERION]] 3,350 Wither Essence for five stars, [[WITHER_CHESTPLATE]] 2,250, [[SHADOW_FURY]] 1,550, and [[TERMINATOR]] 1,850 Dragon Essence."
+        }
+      ]
+    },
+    {
+      "id": "essence_worth",
+      "title": "Which items are worth upgrading",
+      "summary": "Where your essence gives the most value.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Essence is limited, so spend it where it counts. Here are the totals for five stars on several common items, taken from the repo."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Item",
+            "Essence type",
+            "Essence for 5 stars"
+          ],
+          "rows": [
+            [
+              "[[BONZO_STAFF]]",
+              "Wither",
+              "190"
+            ],
+            [
+              "[[STONE_BLADE]]",
+              "Wither",
+              "240"
+            ],
+            [
+              "[[ADAPTIVE_CHESTPLATE]]",
+              "Wither",
+              "670"
+            ],
+            [
+              "[[SPIRIT_SWORD]]",
+              "Wither",
+              "670"
+            ],
+            [
+              "[[LAST_BREATH]]",
+              "Wither",
+              "670"
+            ],
+            [
+              "[[SHADOW_FURY]]",
+              "Wither",
+              "1,550"
+            ],
+            [
+              "[[LIVID_DAGGER]]",
+              "Wither",
+              "860"
+            ],
+            [
+              "[[WITHER_CHESTPLATE]]",
+              "Wither",
+              "2,250"
+            ],
+            [
+              "[[HYPERION]]",
+              "Wither",
+              "3,350"
+            ],
+            [
+              "[[TERMINATOR]]",
+              "Dragon",
+              "1,850"
+            ],
+            [
+              "[[JUJU_SHORTBOW]]",
+              "Dragon",
+              "710"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "A good rule: put stars on items whose stats you actually use, in this order: main weapon, chestplate, the rest of the armour, then your secondary weapons. A fully 5-starred chestplate gives much more than a 1-starred one, but a 2-starred weapon you are going to replace is wasted."
+        },
+        {
+          "t": "h",
+          "text": "By stage"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Early: add stars to your [[ADAPTIVE_CHESTPLATE]] and [[STONE_BLADE]]. They are cheap and they stay useful for a long time.",
+            "Mid: [[SHADOW_FURY]] and the [[SHADOW_ASSASSIN_CHESTPLATE|Shadow Assassin]] set.",
+            "Late: the [[WITHER_CHESTPLATE]] and [[HYPERION]], then master stars."
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "If you will replace an item soon, hold your essence. Waiting a few runs for a better drop is often the best decision."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Never upgrade an item before you know it will remain in your set. Essence cannot be refunded."
+        }
+      ]
+    },
+    {
+      "id": "essence_faq",
+      "title": "Essence questions",
+      "summary": "Quick answers to what players ask most.",
+      "blocks": [
+        {
+          "t": "h",
+          "text": "Where does my essence live?"
+        },
+        {
+          "t": "p",
+          "text": "In your essence storage, shown in the SkyBlock menu. It is capped at 2 billion per type."
+        },
+        {
+          "t": "h",
+          "text": "Do stars work outside dungeons?"
+        },
+        {
+          "t": "p",
+          "text": "A little. The wiki lists +2% per star outside the Catacombs, compared to +10% per star inside it."
+        },
+        {
+          "t": "h",
+          "text": "Is it better to buy essence or farm it?"
+        },
+        {
+          "t": "p",
+          "text": "If your time is worth more in another activity, buy it on the Bazaar. Otherwise your own dungeon runs produce it as a by-product."
+        },
+        {
+          "t": "h",
+          "text": "What do the coins at stars 4 and 5 mean?"
+        },
+        {
+          "t": "p",
+          "text": "The last two stars on the dungeon items in the repo cost 10,000 and 25,000 coins on top of the essence."
+        },
+        {
+          "t": "h",
+          "text": "Which essence do I need for [[HYPERION]]?"
+        },
+        {
+          "t": "p",
+          "text": "Wither Essence, 3,350 in total."
+        },
+        {
+          "t": "p",
+          "text": "Go back to [[#essence_overview|the overview]] or to [[#dungeons|dungeons]]."
+        }
+      ]
+    }
+  ]
+}

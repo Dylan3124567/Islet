@@ -1,0 +1,13 @@
+{
+ "texture": "fiery_aurora_leggings",
+ "size": [
+  64,
+  32
+ ],
+ "cubes": [],
+ "cloth": {
+  "kind": "skirt",
+  "length": 10,
+  "flare": 2.6
+ }
+}

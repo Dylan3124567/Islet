@@ -1,0 +1,110 @@
+{
+ "ARMADILLO": {
+  "COMMON": {
+   "1": {
+    "otherNums": [],
+    "statNums": {
+     "DEFENSE": 2.0
+    }
+   },
+   "100": {
+    "otherNums": [],
+    "statNums": {
+     "DEFENSE": 200
+    }
+   }
+  },
+  "UNCOMMON": {
+   "1": {
+    "otherNums": [],
+    "statNums": {
+     "DEFENSE": 2.0
+    }
+   },
+   "100": {
+    "otherNums": [],
+    "statNums": {
+     "DEFENSE": 200
+    }
+   }
+  },
+  "RARE": {
+   "1": {
+    "otherNums": [
+     59.8
+    ],
+    "statNums": {
+     "DEFENSE": 2.0
+    }
+   },
+   "100": {
+    "otherNums": [
+     40.0
+    ],
+    "statNums": {
+     "DEFENSE": 200
+    }
+   }
+  },
+  "EPIC": {
+   "1": {
+    "otherNums": [
+     59.7
+    ],
+    "statNums": {
+     "DEFENSE": 2.0
+    }
+   },
+   "100": {
+    "otherNums": [
+     30.0
+    ],
+    "statNums": {
+     "DEFENSE": 200
+    }
+   }
+  },
+  "LEGENDARY": {
+   "1": {
+    "otherNums": [
+     59.6,
+     3
+    ],
+    "statNums": {
+     "DEFENSE": 2.0
+    }
+   },
+   "100": {
+    "otherNums": [
+     20.0,
+     300
+    ],
+    "statNums": {
+     "DEFENSE": 200
+    }
+   }
+  },
+  "MYTHIC": {
+   "1": {
+    "otherNums": [
+     59.6,
+     3,
+     0.1
+    ],
+    "statNums": {
+     "DEFENSE": 2.0
+    }
+   },
+   "100": {
+    "otherNums": [
+     20.0,
+     300,
+     10
+    ],
+    "statNums": {
+     "DEFENSE": 200
+    }
+   }
+  }
+ }
+}

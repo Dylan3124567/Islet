@@ -1,0 +1,333 @@
+; records, every one is a perfect circle with its own label
+[disc]
+A=66667e metal
+:look
+.....000000.....
+...0021111100...
+..042222221120..
+.04343111122120.
+.02433322211210.
+0223342111212110
+0121323221121210
+0121212312121210
+0121212132121210
+0121211223221210
+0112121112423110
+.01211222223420.
+.02122111134340.
+..021122221240..
+...0011111100...
+.....000000.....
+@4,4
+..0000..
+.0BBBB0.
+0BBBBBB0
+0BBBBBB0
+0BBBBBB0
+0BBBBBB0
+.0BBBB0.
+..0000..
+@7,7
+00
+00
+; a bigger label with a picture on it
+[label < disc]
+:look
+@3,3
+...0000...
+.00000000.
+.00000000.
+0000000000
+0000000000
+0000000000
+0000000000
+.00000000.
+.00000000.
+...0000...
+@4,4
+..BBBB..
+.BBBBBB.
+BBBBBBBB
+BBBBBBBB
+BBBBBBBB
+BBBBBBBB
+.BBBBBB.
+..BBBB..
+[DUNGEON_DISC_1 < label]
+; a key
+B=ffc42c metal
+C=7a4a0a leather
+:look
+@5,5
+..hh..
+.h..h.
+..hh..
+..hh..
+..hhh.
+..hh..
+[DUNGEON_DISC_2 < label]
+; the door
+B=b04af0 gem
+C=2a0a4a leather
+:look
+@5,5
+.hhhh.
+hhhhhh
+hh..hh
+hh..hh
+hh..hh
+hh..hh
+[DUNGEON_DISC_3 < label]
+; a healer
+B=f4f0ea cloth
+C=f03048 glow
+:look
+@5,5
+..jj..
+..jj..
+jjjjjj
+iiiiii
+..ii..
+..ii..
+[DUNGEON_DISC_4 < label]
+; the boss under his mask
+B=ffd23a metal
+C=3a1c08 leather
+:look
+@5,6
+h....h
+h....h
+......
+h....h
+.hhhh.
+[DUNGEON_DISC_5 < label]
+B=f0384a cloth
+C=f8f0e0 bone
+D=2a0a14 leather
+:look
+@5,5
+.jkkj.
+jkkkki
+jnkkni
+jjkkii
+.jiih.
+.j.ih.
+[WINTER_DISC < label]
+A=4a7ab8 metal
+B=7ad0ff gem
+C=ffffff glow
+:look
+@5,5
+k.kk.k
+.kkkk.
+kkjjkk
+kkjjkk
+.kkkk.
+k.kk.k
+[LAPIS_LEGACY_DISC < label]
+A=2a4ab0 metal
+B=3a6af8 gem
+C=ffe04a metal
+:look
+@5,5
+..kk..
+..kj..
+kkkjjj
+kjjjii
+..ji..
+..ii..
+[BATTLE_DISC < label]
+B=f0a82a metal
+C=f4f8ff metal
+D=5a2a10 leather
+:look
+@5,5
+....kk
+...kkj
+n.kkj.
+.nkj..
+.on...
+o..n..
+[SPOOKY_DISC < label]
+B=ff8a1a cloth
+C=2a0c08 leather
+:look
+@5,5
+h....h
+hh..hh
+......
+h.hh.h
+hhhhhh
+.h..h.
+[REVENGE < label]
+; a creeper on the sleeve
+B=5ad04a cloth
+C=0a2a10 leather
+:look
+@5,5
+hh..hh
+hh..hh
+..hh..
+.hhhh.
+.hhhh.
+.h..h.
+; the ones the pests dance to
+[VINYL_SLOW_AND_GROOVY < label]
+A=5a7a4a metal
+B=c8e07a cloth
+C=8a5a2a leather
+:look
+@5,6
+..kkk.
+.kihkk
+.kkhik
+iiikkk
+iiiiii
+[VINYL_CICADA_SYMPHONY < label]
+B=6ad06a cloth
+C=1a4a2a leather
+D=d8ffe0 gem
+:look
+@5,5
+..hh..
+p.hh.p
+pphhpp
+pphhpp
+po..op
+.p..p.
+[VINYL_EARTHWORM_ENSEMBLE < label]
+A=6a4a3a metal
+B=b07a4a cloth
+C=ff9aa8 fur
+:look
+@5,5
+.jjj..
+jj.jj.
+j...j.
+..jjj.
+.jj...
+.jjjjj
+[VINYL_PRETTY_FLY < label]
+B=9ab0c8 cloth
+C=2a2a3a leather
+D=f03a3a glow
+:look
+@5,5
+.p..p.
+.hhhh.
+hhjjhh
+h.hh.h
+.hhhh.
+..hh..
+[VINYL_IMAGINE_DRAGONFLIES < label]
+A=3a5a7a metal
+B=4ac8f0 cloth
+C=f0feff gem
+D=1a3a6a leather
+:look
+@5,5
+kk..kk
+.knnk.
+..nn..
+kknnkk
+..nn..
+..nn..
+[VINYL_PRAY_FOR_ME < label]
+B=f0e06a cloth
+C=3a9a2a leather
+:look
+@5,5
+ii..ii
+i.ii.i
+i.ii.i
+.iiii.
+..ii..
+.i..i.
+[VINYL_DYNAMITES < label]
+A=5a3a3a metal
+B=f8e8c8 cloth
+C=e0302a cloth
+D=3a2a1a leather
+:look
+@5,5
+...nn.
+..n...
+.ijjh.
+.ijjh.
+.ijjh.
+.ijjh.
+[VINYL_WINGS_OF_HARMONY < label]
+A=6a5a7a metal
+B=d8b8f0 cloth
+C=7a3ab0 cloth
+D=ffe08a glow
+:look
+@5,5
+jj..jj
+jpjjpj
+jjiijj
+.jiij.
+jpiipj
+.j..j.
+[VINYL_CRICKET_CHOIR < label]
+B=b8e03a cloth
+C=3a5a1a leather
+:look
+@5,5
+h...h.
+.h.h..
+.iiih.
+iiiiih
+h.i..h
+h..h..
+[VINYL_FIREFLY < label]
+A=3a4a3a metal
+B=3a6a4a cloth
+C=ffee4a glow
+D=1a1a1a leather
+:look
+@5,5
+..nn..
+.nnnn.
+.nnnn.
+.kkkk.
+.kllk.
+..kk..
+[VINYL_BUZZIN_BEATS < label]
+A=6a3a3a metal
+B=f06a5a cloth
+C=3a1a2a leather
+D=ffffff gem
+:look
+@5,5
+pp.h.p
+.pphpp
+..hhh.
+.hhh..
+h.h.h.
+...h..
+[VINYL_RODENT_REVOLUTION < label]
+B=c8b8a8 cloth
+C=6a5a5a fur
+D=ff9ab0 fur
+:look
+@5,5
+jj..jj
+jpjjpj
+.jjjj.
+.KjjK.
+.jjjj.
+..pp..
+[VINYL_BEETLE < label]
+A=3a3a6a metal
+B=8a7ae0 cloth
+C=1a1a3a leather
+D=ff5a5a gem
+:look
+@5,5
+..hh..
+.hhhh.
+pphhpp
+pphhpp
+pohhoo
+.o..o.

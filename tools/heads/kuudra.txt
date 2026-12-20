@@ -1,0 +1,802 @@
+; five kinds of armor with five tiers each, the helmets grow with the tier
+[CRIMSON]
+; a furnace with a slit to look out of
+A=d8420e metal
+B=f2a030 metal
+C=2a0a0c leather
+D=ffa828 glow
+E=ff4a12 metal
+:look
+@1,3
+...AAAAAAAA...
+.AAAAAAAAAAAA.
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+.AAAAAAAAAAAA.
+.AAAAAAAAAAAA.
+..AAAA..AAAA..
+@2,6
+BBBBBBBBBBBB
+@3,7
+XXXXXXXXXX
+XqppXXppqX
+XXXXXXXXXX
+.XXXXXXXX.
+...XXXX...
+...XXXX...
+...X..X...
+@6,2
+BBBB
+BBBB
+.BB.
+.BB.
+@2,10
+B..........B
+BB........BB
+.BB......BB.
+@7,10
+no
+on
+:face
+333dd333
+333dd333
+dddddddd
+1qp11pq1
+1pp11pp1
+3d1111d3
+3d1no1d3
+33d11d33
+:side
+33333333
+33233233
+dddddddd
+33333111
+33233311
+33333333
+33dd3333
+22222222
+:part
+box B -1,-9.8,-5.4 2,2,10
+box B -5.5,-6.6,-5.8 11,1,2
+box A 4.8,-7,-2.5 1,6,5 both
+west 1,1 nqn/oro/nqn/.n.
+east 1,1 nqn/oro/nqn/.n.
+box A -5.4,-2.6,-5.8 4,3,2
+box A 1.4,-2.6,-5.8 4,3,2
+
+[HOT_CRIMSON < CRIMSON]
+:look
+@5,0
+.o..n.
+npo.pn
+opqpqo
+@1,6
+o............o
+p............p
+:part
+box D -0.5,-12,-4 1,2,2
+box D -0.5,-13,-1 1,3,2 light=0.4
+box D -0.5,-12,2 1,2,2
+
+[BURNING_CRIMSON < CRIMSON]
+A=ee5a12 metal
+:look
+@3,0
+.o..np..n.
+npo.pqo.pn
+opqnpqpopo
+mpqpqqpqpm
+@0,4
+o..............n
+pn............np
+qp............po
+po............on
+n..............m
+:part
+horn E 0,-9.4,-4 thick=1.9,0.7 long=3 n=2 turn=-14,0,0 bend=-20,0,0 tip=D kind=glow
+horn E 0,-9.4,-1 thick=1.9,0.7 long=3 n=3 turn=-20,0,0 bend=-14,0,0 tip=D kind=glow
+horn E 0,-9.4,2 thick=1.9,0.7 long=3 n=2 turn=-40,0,0 bend=-14,0,0 tip=D kind=glow
+horn E 5.2,-7,0 thick=1.9,0.7 long=3 n=2 turn=-20,0,24 bend=-14,0,-16 both tip=D kind=glow
+
+[FIERY_CRIMSON < CRIMSON]
+A=ff7a18 metal
+B=ffc84a metal
+D=ffc040 glow
+:look
+@0,0
+o.n..pn.po..n..o
+pnpo.qpnpq.opnpn
+qpoqpqqpqqpqopqp
+nqpqqpqqqqpqqpqn
+.oqp........pqo.
+opqn........nqpo
+pqp..........pqp
+nqpn........npqn
+.oq..........qo.
+..o..........o..
+:part
+horn E 0,-9.4,-4 thick=2.6,0.7 long=3 n=3 turn=-10,0,0 bend=-18,0,0 tip=D kind=glow
+horn E 0,-9.4,-1 thick=2.6,0.7 long=4 n=3 turn=-18,0,0 bend=-14,0,0 tip=D kind=glow
+horn E 0,-9.4,2.5 thick=2.6,0.7 long=3 n=3 turn=-40,0,0 bend=-14,0,0 tip=D kind=glow
+horn E 3,-9,-2 thick=1.9,0.7 long=3 n=3 turn=-20,0,14 bend=-14,0,-8 both tip=D kind=glow
+horn E 3,-9,2 thick=1.9,0.7 long=3 n=2 turn=-36,0,18 bend=-14,0,-8 both tip=D kind=glow
+horn E 5.2,-6.4,0 thick=2.6,0.7 long=3 n=3 turn=-20,0,30 bend=-14,0,-20 both tip=D kind=glow
+
+[INFERNAL_CRIMSON < FIERY_CRIMSON]
+; burnt black
+A=4a1a18 metal
+B=ffa02a metal
+D=ffd04a glow
+E=ff5a1a metal
+:look
+@3,5
+.r......r.
+@2,9
+q..........q
+rq........qr
+.rq......qr.
+:face
+3r3dd3r3
+33r33r33
+dddddddd
+1rq11qr1
+1qq11qq1
+3r1111r3
+3d1qr1d3
+33d11d33
+:side
+3r333r33
+33r3r333
+dddddddd
+33333111
+3r333r11
+33r3r333
+33dd3333
+22222222
+:part
+horn C 4.4,-8,-2.6 thick=3,1 long=3 n=4 turn=10,0,50 bend=0,0,-22 tip=B both
+
+[AURORA]
+; a hood made out of the night sky, northern lights wave over it
+A=2a56e8 cloth
+B=2fd8d0 glow
+C=b46af4 gem
+D=c8f4ff glow
+E=1c2a9a cloth
+:look
+@0,1
+.....AAAAAA.....
+...AAAAAAAAAA...
+..AAAAAAAAAAAA..
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+.AAAAAAAAAAAAAA.
+@4,5
+..XXXX..
+.XXXXXX.
+XXXXXXXX
+XXXXXXXX
+XrqXXqrX
+XqpXXpqX
+XXXXXXXX
+.XXXXXX.
+..XXXX..
+@3,4
+..bcddcb..
+.bd....db.
+bc......cb
+c........c
+d........d
+d........d
+c........c
+bc......cb
+.bc....cb.
+..bccccb..
+@1,3
+....cc........
+..cde.........
+.cd...........
+@9,2
+.b..
+cdc.
+.bdc
+...d
+@7,2
+kl
+jk
+@1,11
+h............h
+jh..........hj
+ijjh......hjji
+@2,14
+.b.b....b.b.
+:face
+3dcccd33
+dc1111cd
+d111111d
+c1qr1rq1
+c1pp1pp1
+d111111d
+dc1111cd
+jdcccddj
+:side
+33333333
+33333d33
+d333dcd3
+cd3dc3cd
+3cdc333c
+33c33333
+jj3jj3jj
+jjjjjjjj
+:nape
+33333333
+333d3333
+33dcd33d
+ddc3cddc
+cc333cc3
+33333333
+jj3jj3jj
+jjjjjjjj
+:part
+box A -5.4,-9.6,-5.6 11,1,3
+box A -5.4,-8.6,-5.6 1,9,3
+box A 4.4,-8.6,-5.6 1,9,3
+horn A 0,-7.5,3.5 thick=6,2 long=3 n=3 turn=-50,0,0 bend=-26,0,0 tip=C
+box C -1,-10.4,-6.2 2,3,1
+
+[HOT_AURORA < AURORA]
+:look
+@7,0
+.kl
+jkl
+ijk
+@3,1
+d........d
+:part
+box D 5.6,-10,-2 1,2,1 turn=0,0,20
+box D -6.6,-9,-1 1,2,1 turn=0,0,-20
+box C -1,-12,-6 2,2,1
+
+[BURNING_AURORA < AURORA]
+:look
+@5,0
+.k.kl.
+jkjklh
+.ijjk.
+@0,0
+....
+.d..
+dqd.
+.d..
+@12,1
+.d.
+dqd
+.d.
+:part
+horn C 0,-10,-5.4 thick=2,1 long=3 n=2 turn=0,0,0 bend=-10,0,0 tip=D
+horn C 2.8,-9.6,-5.2 thick=2,1 long=2 n=2 turn=0,0,14 bend=-10,0,0 tip=D both
+box B 6.4,-11,-1 1,3,1 turn=0,0,14 both
+box B 6.4,-11,3 1,2,1 turn=0,0,24 both
+
+[FIERY_AURORA < BURNING_AURORA]
+C=e070ff gem
+B=4ff0da glow
+:look
+@0,4
+.b
+bc
+cd
+bc
+.b
+@14,4
+b.
+cb
+dc
+cb
+b.
+@4,0
+k..l...k
+kl.kl.kl
+:part
+box B -6,-13.4,-0.5 12,1,1 light=0.4
+box B -7,-12.4,-0.5 1,3,1 light=0.2
+box B 6,-12.4,-0.5 1,3,1 light=0.2
+box D -0.5,-14.4,-0.5 1,1,1
+
+[INFERNAL_AURORA < FIERY_AURORA]
+A=2c2266 cloth
+B=3affd0 glow
+C=c46aff gem
+D=ffffff glow
+E=161044 cloth
+:look
+@1,3
+....cd........
+..cdd.........
+cdd...........
+@1,9
+c............c
+dc..........cd
+.dc........cd.
+:part
+horn B 5,-7.4,1 thick=2,1 long=3 n=4 turn=-40,0,30 bend=10,0,-14 tip=C both
+
+[TERROR]
+; it has too many eyes and they all look at you
+A=5a24c0 leather
+B=c03af0 glow
+C=2a0e5e leather
+D=ff8af4 glow
+E=8a52f0 leather
+:look
+@0,1
+C..............C
+CC............CC
+CCC..........CCC
+.CCC........CCC.
+@2,2
+...AAAAAA...
+.AAAAAAAAAA.
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+.AAAAAAAAAA.
+.AAAAAAAAAA.
+..AAAAAAAA..
+...AAAAAA...
+@3,6
+XX......XX
+XXXX..XXXX
+XcqXXXXqcX
+.XXX..XXX.
+@6,3
+.XX.
+XqrX
+XpKX
+.XX.
+@5,10
+X.XX.X
+WXWWXW
+X.XX.X
+@3,12
+C........C
+CC......CC
+.CC....CC.
+..C....C..
+:face
+33311333
+331qr133
+331pp133
+11311311
+1qr33rq1
+11133111
+3X3XX3X3
+WXWXXWXW
+:side
+33333333
+3ii33333
+33ii3ii3
+333iiii3
+3ii33ii3
+33ii3333
+33333333
+22222222
+:part
+horn C 4,-7.6,-1 thick=3,1 long=3 n=3 turn=-20,0,48 bend=0,0,-26 tip=E both
+horn C 4.6,-1,-4 thick=2,1 long=2 n=3 turn=60,0,160 bend=-10,0,10 tip=E both
+box C -1.5,-9,-5.8 3,4,1
+north 0,0 _XX_/XqrX/_XX_
+box A -4,-9.4,-3 8,1,7
+
+[HOT_TERROR < TERROR]
+:look
+@0,6
+C..............C
+CCC..........CCC
+.CC..........CC.
+@0,6
+x..............x
+:part
+horn C 4.8,-4.6,0 thick=2,1 long=3 n=2 turn=-20,0,74 bend=0,0,-20 tip=E both
+
+[BURNING_TERROR < HOT_TERROR]
+A=6a2ad8 leather
+:look
+@6,0
+.CC.
+CCCC
+@3,4
+Xq......qX
+@0,0
+b..............b
+c..............c
+:part
+horn C 0,-8.8,-2 thick=3,1 long=3 n=3 turn=-20,0,0 bend=-16,0,0 tip=E
+box B 3,-6.8,-5.4 1,1,1 both
+
+[FIERY_TERROR < BURNING_TERROR]
+A=7a30e8 leather
+C=3a1280 leather
+:look
+@4,0
+C......C
+CC....CC
+.C....C.
+@1,9
+bc..........cb
+.c..........c.
+@0,5
+c..............c
+b..............b
+:part
+horn C 2.4,-8.6,1 thick=2,1 long=3 n=3 turn=-34,0,10 bend=-16,0,0 tip=B both
+box B 4.9,-6.6,-1 1,2,2 both
+box B 4.9,-3.4,1.4 1,1,1 both
+
+[INFERNAL_TERROR < FIERY_TERROR]
+A=332248 leather
+B=ff3ae0 glow
+C=160c24 leather
+D=ffa0f4 glow
+E=ff3ae0 leather
+:look
+@2,8
+c..........c
+.c........c.
+..c......c..
+:face
+3c311c33
+c31qr13c
+331pp133
+11c11c11
+1qr33rq1
+11133111
+cX3XX3Xc
+WXWXXWXW
+:side
+3c333c33
+33c3c333
+333c3333
+cc3c3ccc
+33c3c333
+3c333c33
+33333333
+22222222
+
+[FERVOR]
+; scales like a tropical lizard with a crest it can raise
+A=1fa080 gem scale
+B=ea4a3c metal
+C=0c4a44 leather
+D=c8ff4a glow
+E=ffb08a metal
+:look
+@2,3
+...AAAAAA...
+.AAAAAAAAAA.
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+.AAAA..AAAA.
+.AAA....AAA.
+@3,7
+XXXXXXXXXX
+XqpXXXXpqX
+XXXXXXXXXX
+...XXXX...
+...XXXX...
+...XXXX...
+@5,1
+..BB..
+.BBBB.
+.BBBB.
+.BBBB.
+.BBBB.
+..BB..
+@0,6
+BB............BB
+BBB..........BBB
+BBB..........BBB
+.BB..........BB.
+@7,5
+pq
+no
+@3,10
+B........B
+BB......BB
+BB......BB
+.B......B.
+:face
+333dd333
+33dqpd33
+333dd333
+1qp11pq1
+1pp11pp1
+33111133
+3d1111d3
+3dd11dd3
+:side
+33333333
+3i33i333
+33dd3333
+3dddd333
+33dd33i3
+3i333333
+3333i333
+22222222
+:nape
+333dd333
+333dd333
+3i3dd3i3
+333dd333
+33333333
+3i3333i3
+33333333
+22222222
+:part
+box B -1,-10.6,-5 2,3,4
+box B -1,-11,-2 2,3,5
+box B -1,-10.4,2 2,3,4
+box D -1,-8.6,-5.7 2,2,1
+horn B 4.8,-5,0 thick=3,1 long=3 n=2 turn=-60,0,30 bend=0,0,0 tip=E both
+box A -5.4,-2.4,-5.8 3,3,2
+box A 2.4,-2.4,-5.8 3,3,2
+
+[HOT_FERVOR < FERVOR]
+:look
+@5,0
+B.BB.B
+BBBBBB
+.BBBB.
+:part
+horn B 0,-10,-3 thick=2,1 long=3 n=2 turn=-30,0,0 bend=-10,0,0 tip=E
+horn B 0,-10,1 thick=2,1 long=3 n=2 turn=-44,0,0 bend=-10,0,0 tip=E
+
+[BURNING_FERVOR < FERVOR]
+A=1fb08c gem scale
+:look
+@3,0
+B..BBBB..B
+BB.BBBB.BB
+.BBBBBBBB.
+..BBBBBB..
+@3,0
+x........x
+@6,0
+x..x
+@0,5
+BB............BB
+BBBB........BBBB
+.BBB........BBB.
+:part
+horn B 0,-9.6,-4 thick=2,1 long=3 n=3 turn=-14,0,0 bend=-10,0,0 tip=E
+horn B 0,-9.6,-1 thick=2,1 long=4 n=3 turn=-28,0,0 bend=-10,0,0 tip=E
+horn B 0,-9.6,2 thick=2,1 long=3 n=3 turn=-46,0,0 bend=-10,0,0 tip=E
+horn B 4.8,-7,0 thick=2,1 long=3 n=2 turn=-46,0,30 bend=0,0,0 tip=E both
+
+[FIERY_FERVOR < FERVOR]
+A=22c49a gem scale
+B=ff5a3c metal
+:look
+@1,0
+B..B..BB..B..B
+BB.BB.BB.BB.BB
+.BBBBBBBBBBBB.
+..BBBBBBBBBB..
+....BBBBBB....
+@1,0
+x..x......x..x
+@7,0
+xx
+@0,4
+BBB..........BBB
+BBBB........BBBB
+BBBB........BBBB
+.BBB........BBB.
+@0,4
+x..............x
+:part
+horn B 0,-9.6,-4 thick=3,1 long=3 n=3 turn=-10,0,0 bend=-10,0,0 tip=E
+horn B 0,-9.6,-1 thick=3,1 long=4 n=3 turn=-24,0,0 bend=-10,0,0 tip=E
+horn B 0,-9.6,2 thick=3,1 long=4 n=3 turn=-44,0,0 bend=-10,0,0 tip=E
+horn B 2.6,-9,-2 thick=2,1 long=3 n=3 turn=-24,0,24 bend=-10,0,0 tip=E both
+horn B 4.8,-7,0 thick=3,1 long=3 n=3 turn=-46,0,40 bend=0,0,-8 tip=E both
+box D 4.8,-4.4,-1 1,2,2 both
+
+[INFERNAL_FERVOR < FIERY_FERVOR]
+A=0f4c44 gem scale
+B=7a2a1e metal
+C=06201e leather
+D=b8ff3a glow
+E=b8ff3a metal
+:look
+@2,9
+p..........p
+.o........o.
+:face
+3p3dd3p3
+33dqpd33
+p33dd33p
+1qp11pq1
+1pp11pp1
+3p1111p3
+3d1111d3
+3dd11dd3
+:side
+3p333p33
+33p3p333
+33dd3333
+pdddd3pp
+33dd3p33
+3p3pp333
+33p33333
+22222222
+
+[HOLLOW]
+; nobody is in there, only a cold light behind golden ribs
+A=f0c860 metal
+B=fff0c0 bone
+C=8a5a14 metal
+D=8aeaff glow
+E=ffffff gem
+:look
+@2,1
+....AAAA....
+..AAAAAAAA..
+.AAAAAAAAAA.
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+.AAAAAAAAAA.
+..AAAAAAAA..
+...AAAAAA...
+@4,5
+.KKKKKK.
+KKKKKKKK
+KKKKKKKK
+KKKKKKKK
+KKKKKKKK
+KKKKKKKK
+.KKKKKK.
+..KKKK..
+@6,5
+...o
+.op.
+.pqo
+opqp
+pqrq
+oqrp
+.pqo
+.oo.
+@3,5
+BB......BB
+.BBB..BBB.
+@3,8
+BB......BB
+.BBB..BBB.
+@3,11
+.BB....BB.
+@6,0
+.BB.
+BBBB
+.BB.
+:face
+33jjjj33
+3jqkkqj3
+jpqkkqpj
+jkkkkkkj
+jpqkkqpj
+jkkkkkkj
+3jpkkpj3
+33jkkj33
+:side
+33333333
+3jjjjjj3
+33333333
+jjjjjjj3
+33333333
+3jjjjj33
+33333333
+22222222
+:part
+box B -1,-10,-5.8 2,2,11
+box B -5,-5.6,-5.8 10,1,1
+box B -4,-2.6,-5.8 8,1,1
+box B -0.5,-9,-6 1,9,1
+horn B 4.6,-8,-3 thick=2,1 long=2 n=3 turn=0,0,20 bend=0,0,-10 both
+horn B 4.6,-8,2 thick=2,1 long=2 n=3 turn=0,0,20 bend=0,0,-10 both
+
+[HOT_HOLLOW < HOLLOW]
+:look
+@2,0
+BB........BB
+.BB......BB.
+@5,0
+B....B
+BB..BB
+:part
+horn B 0,-9.6,-5 thick=2,1 long=3 n=2 turn=0,0,0 bend=-8,0,0
+box D 6.2,-11,-1 1,2,1 both
+
+[BURNING_HOLLOW < HOT_HOLLOW]
+:look
+@1,1
+B............B
+BB..........BB
+.BB........BB.
+@6,0
+wqqw
+:part
+horn B 4.8,-6,0 thick=2,1 long=3 n=4 turn=0,0,60 bend=0,0,-24 both
+
+[FIERY_HOLLOW < HOT_HOLLOW]
+A=ffd870 metal
+B=fffae0 bone
+:look
+@0,1
+..BB........BB..
+.BBB........BBB.
+BBB..........BBB
+BB............BB
+BB............BB
+B..............B
+@3,0
+qrrrrrrrrq
+:part
+box D -5,-14.5,-0.5 10,1,1
+box D -6,-13.5,-0.5 1,2,1 both
+horn B 4.8,-6,0 thick=3,1 long=3 n=5 turn=0,0,70 bend=0,0,-24 both
+horn B 4.8,-3,0 thick=2,1 long=2 n=3 turn=0,0,80 bend=0,0,-20 both
+
+[INFERNAL_HOLLOW < FIERY_HOLLOW]
+A=8a4a1c metal
+B=f0d8b0 bone
+C=3a1a08 metal
+D=5af4ff glow
+:look
+@2,7
+q..........q
+pq........qp
+.p........p.
+:face
+3qjjjjq3
+3jqkkqj3
+jpqkkqpj
+jkkkkkkj
+jpqkkqpj
+jkkkkkkj
+qjpkkpjq
+33jkkj33
+:side
+3q333q33
+3jjjjjj3
+33q3q333
+jjjjjjj3
+3q333q33
+3jjjjj33
+33q3q333
+22222222

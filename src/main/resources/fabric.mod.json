@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "islet",
+  "version": "${version}",
+  "name": "Islet",
+  "description": "Makes Hypixel SkyBlock feel like a real mod instead of a chest full of glass panes.",
+  "authors": [
+    "Dylan"
+  ],
+  "license": "LGPL-3.0-or-later",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dylan.islet.Islet"
+    ],
+    "jei_mod_plugin": [
+      "dylan.islet.items.jei.IsletJei"
+    ]
+  },
+  "mixins": [
+    "islet.mixins.json"
+  ],
+  "accessWidener": "islet.classtweaker",
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "fabric-api": "*",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  }
+}

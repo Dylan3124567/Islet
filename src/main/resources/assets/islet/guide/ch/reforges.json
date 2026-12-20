@@ -1,0 +1,347 @@
+{
+  "id": "reforges",
+  "part": "systems",
+  "title": "Reforges",
+  "summary": "How reforges work now: the Blacksmith, the anvil, reforge stones, rarity scaling and which reforge to put on swords, bows, armor, equipment and tools.",
+  "icon": "REFORGE_ANVIL",
+  "pages": [
+    {
+      "id": "reforges",
+      "title": "Reforges overview",
+      "summary": "What a reforge is, where to get one and how this chapter is organised.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "A reforge is one extra stat bonus on a weapon, a piece of armor, equipment or a tool. It scales with the rarity of the item, only works while you hold or wear the item, and an item can only carry one reforge at a time, so a new one replaces the old. That makes it the easiest upgrade in the game: it is cheap, it can be changed again, and it does not use up a book slot or an anvil use."
+        },
+        {
+          "t": "p",
+          "text": "There are two kinds. **Basic reforges** (Sharp, Fast, Clean, Titanic and so on) can be rolled for a small fee, and **reforge stones** apply one specific bonus that is usually stronger and often carries a special ability. Stones are built from items that drop in specific content, so most of your good reforges come from play, not from the market alone."
+        },
+        {
+          "t": "h",
+          "text": "What changed recently"
+        },
+        {
+          "t": "p",
+          "text": "Older guides send you to a Reforge Anvil. In the item data that item is now marked as a legacy item whose job has been merged into the normal [[ANVIL]], so stones are applied there (or at the Hex). Accessories also no longer take reforges: the game data has no accessory reforge category, because Powers took over that role (see [[#accessories_power]])."
+        },
+        {
+          "t": "h",
+          "text": "The pages"
+        },
+        {
+          "t": "list",
+          "items": [
+            "[[#reforges_how|Where and how to reforge]] covers the Blacksmith, the anvil, costs and rarity scaling.",
+            "[[#reforges_picks|Which reforge for which item]] has the exact numbers for swords, bows, armor, equipment, axes and pickaxes, plus a guide to which one you should choose.",
+            "[[#reforges_stones|Reforge stones worth knowing]] lists the stones that are worth hunting early, mid and late."
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "If you are still low level, do not worry about the perfect reforge. Pick the best one you can afford, and re-roll when you get a new weapon. It costs coins, not materials."
+        },
+        {
+          "t": "npcs",
+          "rows": [
+            {
+              "id": "BLACKSMITH_NPC",
+              "mark": "worth",
+              "why": "Does basic reforging for a small fee so your first weapons are not stat-less.",
+              "wants": "An item and a modest fee.",
+              "reward": "A random-looking but readable reforge applied to your item."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reforges_how",
+      "title": "Where and how to reforge",
+      "summary": "The Blacksmith, the anvil and the Hex, what a reforge costs and how rarity changes it.",
+      "blocks": [
+        {
+          "t": "h",
+          "text": "Where"
+        },
+        {
+          "t": "list",
+          "items": [
+            "**Blacksmith** ([[BLACKSMITH_NPC]] in the Hub, plus smiths in other islands) does basic reforges through the reforging menu.",
+            "**The Hex** also does basic reforges and applies stones.",
+            "**Anvil** ([[ANVIL]]) is where you apply reforge stones. The old Reforge Anvil item in the repo says its function was merged into this."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "What it costs"
+        },
+        {
+          "t": "p",
+          "text": "The wiki mirror says the first basic reforge costs 10 Coal and every later one costs 500 coins. Treat this as the starting point only, since I could not confirm it in-game. Stones are different: each stone has its own price in the game data, from as little as 5,000 coins for the cheapest to 500,000 coins for the most expensive ones, and that price does not change with the rarity of the item."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Stone",
+            "Reforge",
+            "Cost to apply"
+          ],
+          "rows": [
+            [
+              "[[ONYX]]",
+              "Fruitful (Pickaxe)",
+              "5,000"
+            ],
+            [
+              "[[DIRT_BOTTLE]]",
+              "Dirty (Sword, Rod)",
+              "25,000"
+            ],
+            [
+              "[[DRAGON_CLAW]]",
+              "Fabled (Sword)",
+              "100,000"
+            ],
+            [
+              "[[NECROMANCER_BROOCH]]",
+              "Necrotic (Armor)",
+              "100,000"
+            ],
+            [
+              "[[GIANT_TOOTH]]",
+              "Giant (Armor)",
+              "250,000"
+            ],
+            [
+              "[[WITHER_BLOOD]]",
+              "Withered (Sword)",
+              "250,000"
+            ],
+            [
+              "[[PRECURSOR_GEAR]]",
+              "Ancient (Armor)",
+              "250,000"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Rarity scaling"
+        },
+        {
+          "t": "p",
+          "text": "Almost all reforge stats go up with the rarity of the item, so recombobulating a sword or leveling up armor changes what the same reforge gives you. Negative stats get worse at the same time (an Awkward bow loses more Intelligence on a Legendary than on a Common), but the positive ones grow faster. Special and Very Special items use the Mythic column according to the wiki mirror, but I could not confirm this in-game."
+        },
+        {
+          "t": "p",
+          "text": "When an upgraded item is crafted, its reforge is usually kept; hover the output slot in the crafting table to see. The Recombobulator ([[RECOMBOBULATOR_3000]]) does not remove the reforge either, it just changes the numbers on it."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Check the item type in the stone's description. A stone for armor will not work on a sword, and some are locked to one named item, such as Warped for the Aspect of the End and Aspect of the Void."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Applying a stone to an item replaces its reforge, and the stone is consumed. If you are not sure whether you want to keep the old reforge, check the numbers first with the gen table below."
+        }
+      ]
+    },
+    {
+      "id": "reforges_picks",
+      "title": "Which reforge for which item",
+      "summary": "Exact numbers from the game data and what to choose in each case.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The tables below are generated from the game data. They show every basic reforge for the item type with the stats at each rarity. The short version of the advice follows each table."
+        },
+        {
+          "t": "h",
+          "text": "Swords and fishing rods"
+        },
+        {
+          "t": "gen",
+          "what": "reforges",
+          "type": "SWORD"
+        },
+        {
+          "t": "p",
+          "text": "For a melee sword the usual picks at Legendary are **Spicy** (crit damage 80, strength 10, attack speed 10, crit chance 1) when your Crit Chance is already high from armor and accessories, and **Sharp** (crit chance 20, crit damage 75) when it is not. **Epic** gives the most Strength (40) plus 35 Crit Damage and is a great default if you are unsure. **Heroic** gives 100 Intelligence and 40 Strength on top, which is the choice for any sword with a mana-based ability. **Fair** is a balanced all-rounder you can use while you are still collecting stats."
+        },
+        {
+          "t": "h",
+          "text": "Bows"
+        },
+        {
+          "t": "gen",
+          "what": "reforges",
+          "type": "BOW"
+        },
+        {
+          "t": "p",
+          "text": "On bows the main contenders are **Rapid** (crit damage 75, strength 10), **Deadly** (crit chance 22, crit damage 50) and **Unreal** (strength 25, crit chance 13, crit damage 50). If your Crit Chance is low, Deadly or Hasty (crit chance 50, strength 15) will close the gap, otherwise Rapid is usually best. Awkward, Neat and Rich cost you or give you very little Intelligence, so only pick them when your Intelligence does not matter."
+        },
+        {
+          "t": "h",
+          "text": "Armor"
+        },
+        {
+          "t": "gen",
+          "what": "reforges",
+          "type": "ARMOR"
+        },
+        {
+          "t": "p",
+          "text": "For armor, **Titanic** (health 35, defense 35) is the early tank reforge, **Clean** (health 20, defense 20, crit chance 10) works for a hybrid build, **Pure** (every stat a bit) is a good no-regrets choice and **Fierce** gives Strength and Crit Damage for glass-cannon builds. Mages should look at **Smart** (intelligence 100) or **Wise** (intelligence 125) at Legendary. **Heavy** (defense 80, small crit damage and speed penalty) is a tank-only choice."
+        },
+        {
+          "t": "h",
+          "text": "Equipment (necklace, cloak, belt, gloves)"
+        },
+        {
+          "t": "gen",
+          "what": "reforges",
+          "type": "EQUIPMENT"
+        },
+        {
+          "t": "p",
+          "text": "Equipment reforges are small. **Colossal** is the pure survival option, **Honored** and **Blended** are the balanced ones and **Menacing** only gives crit stats. Do not spend stones on equipment until your armor and weapon are sorted."
+        },
+        {
+          "t": "h",
+          "text": "Tools"
+        },
+        {
+          "t": "gen",
+          "what": "reforges",
+          "type": "PICKAXE"
+        },
+        {
+          "t": "p",
+          "text": "Pickaxes have their own list, and farming tools and axes do too. In practice you want the reforge that raises the stat you are short of: Mining Speed for pickaxes ([[#hotm]]), Farming Fortune for hoes ([[#garden]]) and Foraging stats for axes ([[#foraging]])."
+        }
+      ]
+    },
+    {
+      "id": "reforges_stones",
+      "title": "Reforge stones worth knowing",
+      "summary": "Stones that are worth looking out for, early, mid and late.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The game data lists 93 reforge stones, most for a single item type. You do not need to know them all. The ones below are the ones that show up in a normal progression and have a clear use. All costs are the repo's stone application costs."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Stone",
+            "Gives (at Legendary)",
+            "Item type",
+            "When"
+          ],
+          "rows": [
+            [
+              "[[ONYX]]",
+              "Mining Speed 40, Mining Fortune 10, plus +75 Defense on mining islands (Fruitful)",
+              "Pickaxe",
+              "Early, only costs 5,000"
+            ],
+            [
+              "[[DIAMOND_ATOM]]",
+              "+80 Defense and +2% defense (Perfect)",
+              "Armor",
+              "Early tank pick"
+            ],
+            [
+              "[[BULKY_STONE]]",
+              "Health 15, Defense 13 (Bulky)",
+              "Sword",
+              "Rarely used, niche"
+            ],
+            [
+              "[[DRAGON_CLAW]]",
+              "Strength 60, Crit Damage 40, and a chance for more crit damage (Fabled)",
+              "Sword",
+              "Mid-game melee"
+            ],
+            [
+              "[[OPTICAL_LENS]]",
+              "Strength 25, Crit Chance 13, Crit Damage 50, headshot bonus (Precise)",
+              "Bow",
+              "Mid-game bows"
+            ],
+            [
+              "[[SPIRIT_DECOY]]",
+              "Strength 28, Crit Chance 12, Crit Damage 55, spawns a spirit (Spiritual)",
+              "Bow",
+              "Mid-game"
+            ],
+            [
+              "[[NECROMANCER_BROOCH]]",
+              "Intelligence 150 (Necrotic)",
+              "Armor",
+              "Mage armor"
+            ],
+            [
+              "[[GIANT_TOOTH]]",
+              "Health 180 (Giant)",
+              "Armor",
+              "Tank armor"
+            ],
+            [
+              "[[WITHER_BLOOD]]",
+              "Strength 135 and +1 Strength per Catacombs level (Withered)",
+              "Sword",
+              "Dungeons"
+            ],
+            [
+              "[[PRECURSOR_GEAR]]",
+              "Health 7, Defense 7, Strength 25, Crit Chance 12, Intelligence 20, plus Crit Damage per Catacombs level (Ancient)",
+              "Armor",
+              "Dungeons"
+            ],
+            [
+              "[[DRAGON_HORN]]",
+              "All combat stats +1% (Renowned)",
+              "Armor",
+              "Late game"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Where a stone drops depends on the item, so open its page from the gallery below to see the drops and recipes. The wiki mirror says stones come from mining, dungeon reward chests and mob drops, and some need a minimum Mining level to use."
+        },
+        {
+          "t": "items",
+          "title": "Stones to look for",
+          "ids": [
+            "ONYX",
+            "DIAMOND_ATOM",
+            "DRAGON_CLAW",
+            "OPTICAL_LENS",
+            "NECROMANCER_BROOCH",
+            "GIANT_TOOTH",
+            "WITHER_BLOOD",
+            "PRECURSOR_GEAR",
+            "DRAGON_HORN"
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Stones are tradeable, so buy the ones you need rather than farming them, unless the content that drops them is where you want to be anyway."
+        },
+        {
+          "t": "p",
+          "text": "Pair this with [[#enchanting]] and [[#accessories]] for the rest of your item power, and see [[#economy]] to learn where to buy stones safely."
+        }
+      ]
+    }
+  ]
+}

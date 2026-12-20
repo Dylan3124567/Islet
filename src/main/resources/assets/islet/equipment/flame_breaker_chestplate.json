@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "islet:flame_breaker"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "islet:flame_breaker"
+   }
+  ]
+ }
+}

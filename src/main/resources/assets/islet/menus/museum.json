@@ -1,0 +1,1 @@
+{"title": "^Museum", "inventory": "fit", "bar": true, "width": 290, "blocks": [{"type": "cards", "slots": "0-44", "dense": true, "skipBar": true, "columns": 2, "fill": true, "bars": true, "title": "islet.menus.museum.donate"}], "band": {"icon": "islet:icon/museum", "color": "purple"}}

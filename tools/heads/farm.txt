@@ -1,0 +1,851 @@
+; plants and animals from the farm and the hunting islands
+[CROPIE < FULL]
+; woven straw with a melon slice on the forehead
+A=b86a34 leather weave
+B=3f9a3c cloth
+C=e8384a gem
+D=c8ff5a glow
+E=2c7030 cloth
+:look
+@1,1
+...BBBBBBBB...
+.BBBBBBBBBBBB.
+BBBBBBBBBBBBBB
+BBBBBBBBBBBBBB
+BB..........BB
+B............B
+@6,0
+.EE.
+EE..
+@5,3
+gCCCCg
+.CCCC.
+..CC..
+@3,6
+XXXX..XXXX
+XqpX..XpqX
+XXX....XXX
+@5,10
+XXXXXX
+.XXXX.
+:face
+BBBBBBBB
+BjjjjjjB
+33jKjj33
+111jj111
+1qp33pq1
+33333333
+33X11X33
+33311333
+:side
+BBBBBBBB
+BBBBBBBB
+BB3BB3BB
+3B33B33B
+33333333
+33333333
+33333333
+22222222
+:nape
+BBBBBBBB
+BBBBBBBB
+BB3BB3BB
+3B33B33B
+33333333
+33333333
+33333333
+22222222
+:part
+box B -5.5,-9.8,-5.5 11,2,11
+box E -1,-12,-1 2,3,2 turn=0,0,10
+horn B 1,-11,0 thick=3,1 long=2 n=3 turn=0,0,60 bend=0,0,20 tip=E
+horn B -1,-10.6,1 thick=3,1 long=2 n=3 turn=-20,0,-70 bend=0,0,-20 tip=E
+box C -3,-7.8,-6 6,1,1
+box C -2,-6.8,-6 4,1,1
+north 1,0 K.K
+box C -1,-5.8,-6 2,1,1
+
+[SQUASH]
+; a tall squash with orange ribs
+A=2e8a44 leather ribs
+B=f2962a leather
+C=8a5a2a leather
+D=ffd24a glow
+E=1c5a30 cloth
+:look
+@3,1
+...AAAA...
+..AAAAAA..
+.AAAAAAAA.
+.AAAAAAAA.
+AAAAAAAAAA
+AAAAAAAAAA
+AAAAAAAAAA
+AAAAAAAAAA
+AAAAAAAAAA
+AAAAAAAAAA
+AAAAAAAAAA
+.AAAAAAAA.
+..AAAAAA..
+@2,7
+A..........A
+A..........A
+A..........A
+A..........A
+A..........A
+@7,1
+BB
+BB
+BB
+BB
+@3,5
+B........B
+B........B
+@2,11
+BB........BB
+.BB......BB.
+@7,0
+CC
+@9,0
+EEE
+.EE
+@4,7
+XXXXXXXX
+XqpXXpqX
+XXXXXXXX
+..XXXX..
+..XXXX..
+..XXXX..
+:face
+333dd333
+333dd333
+111dd111
+1qp11pq1
+11111111
+33111133
+3d1111d3
+3d3113d3
+:side
+33d33d33
+33d33d33
+33d33d33
+33d33d33
+33d33d33
+33d33d33
+33d33d33
+22a22a22
+:nape
+33d33d33
+33d33d33
+33d33d33
+33d33d33
+33d33d33
+33d33d33
+33d33d33
+22a22a22
+:part
+box A -4.5,-11,-4.5 9,3,9
+up 1,1 3d333d3/d3d3d3d/33ddd33/3ddddd3/33ddd33/d3d3d3d/3d333d3
+box A -3,-13,-3 6,2,6
+horn C 0,-12.6,0 thick=2,1.4 long=2 n=3 turn=0,0,10 bend=0,0,16
+horn E 1,-13,1 thick=4,1 long=2 n=3 turn=-10,0,80 bend=0,0,16 tip=A
+box B -1,-10.6,-5 2,5,1
+box B 4.8,-7,-1 1,6,2 both
+box B -1,-9,4.6 2,8,1
+
+[FERMENTO < FULL]
+; an old barrel, grapes grow out of the top
+A=8a5a30 leather ribs
+B=5e6470 metal
+C=c42a6a gem
+D=c8ff5a glow
+E=6ab83a cloth
+:look
+@2,4
+BBBBBBBBBBBB
+@2,11
+BBBBBBBBBBBB
+@1,0
+..EEE...EEEE..
+.EEEEE.EEEEEE.
+EEEEEEEEEEEEEE
+.EE.EEEEE..EE.
+@2,1
+.CC.
+CCCC
+CCCC
+.CC.
+@9,1
+.CC
+CCC
+CC.
+@3,6
+XXXXXXXXXX
+XqppXXppqX
+XXXXXXXXXX
+..XXXXXX..
+...XXXX...
+:face
+33333333
+cccccccc
+11111111
+1qp11pq1
+33111133
+33111133
+cccddccc
+23333332
+:side
+33333333
+cccccccc
+33333333
+33333333
+33333333
+33333333
+cccccccc
+22222222
+:nape
+33333333
+cccccccc
+33333333
+33333333
+33333333
+33333333
+cccccccc
+22222222
+:part
+box B -5.3,-7.6,-5.3 11,1,11
+box B -5.3,-2.4,-5.3 11,1,11
+box A -5,-9.6,-5 10,1,10
+box C -4,-12,-4 3,3,3
+box C -2,-11,-5 2,2,2 light=0.5
+box C 1,-11.5,1 3,3,3
+box C 3,-10.8,-3 2,2,2 light=0.5
+horn E -1,-9,2 thick=4,1 long=2 n=4 turn=-30,0,-30 bend=-16,0,-10
+horn E 2,-9,-4 thick=3,1 long=2 n=4 turn=40,0,30 bend=16,0,10
+horn E 4,-9,3 thick=3,1 long=2 n=4 turn=0,0,70 bend=0,0,26
+
+[MELON]
+; the tater helmet, its a potato that started to sprout
+A=d8a850 leather speck
+B=6ac83a cloth
+C=8a5c24 leather
+D=3a2410 cloth
+E=f0cc80 leather
+:look
+@1,2
+....AAAAAA....
+..AAAAAAAAAA..
+.AAAAAAAAAAAA.
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+.AAAAAAAAAAAAA
+.AAAAAAAAAAAA.
+..AAAAAAAAAA..
+...AAAAAAA....
+@4,0
+B..
+BB.
+.B.
+@9,0
+.BB
+BB.
+B..
+@4,6
+KK....KK
+KW....KW
+KK....KK
+@6,10
+K..K
+.KK.
+@2,5
+h
+@11,9
+hg
+@9,12
+h
+:face
+33333333
+33333h33
+KW3333WK
+KK3333KK
+33333333
+33K33K33
+333KK333
+33333333
+:side
+33333333
+33h33333
+33333333
+333333h3
+33333333
+3hh33333
+33333333
+22222222
+:part
+box A -5.5,-7.5,-5.5 11,6,11
+north 1,1 .WK...KW./.KK...KK.
+box A -4.5,-9.6,-4.5 9,2,9
+horn B -1.5,-9.4,0 thick=1.6,1 long=2 n=3 turn=-10,0,-14 bend=0,0,-14
+horn B 2,-9.4,1 thick=1.6,1 long=2 n=4 turn=-10,0,20 bend=0,0,12
+box C -2,-1.6,-6 4,1,1
+box E -4.8,-8.6,-5.8 2,1,1
+
+[PUMPKIN < FULL]
+; a friendly pumpkin with a sprout on top
+A=f28a24 leather ribs
+B=4cae34 cloth
+C=8a4a14 leather
+D=ffe04a glow
+E=2c7a2c cloth
+:look
+@1,4
+A............A
+A............A
+A............A
+A............A
+A............A
+A............A
+@6,0
+.EE.
+.EE.
+@2,0
+BBB.
+.BBB
+@10,0
+.BBB
+BBB.
+@3,5
+XX......XX
+XXX....XXX
+XqpX..XpqX
+@7,8
+XX
+@3,10
+X........X
+XXoqooqoXX
+.XXXXXXXX.
+:face
+3BB33BB3
+33333333
+X333333X
+Xqp33pqX
+3333X333
+X333333X
+XoXooXoX
+3XXXXXX3
+:side
+33BB3B33
+33333333
+33333333
+33333333
+33333333
+33333333
+33333333
+22222222
+:part
+box A -5.4,-7.4,-5.4 11,7,11 light=0.3
+north 1,1 X.......X/Xqp...pqX/....X..../X.......X/XoXoqoXoX/.XXXXXXX.
+box E -1,-11.4,-1 2,4,2 turn=0,0,8
+horn B 0.4,-10.6,0 thick=3,1 long=2 n=4 turn=0,0,50 bend=0,0,20 tip=E
+horn B -0.4,-10.6,0 thick=3,1 long=2 n=4 turn=0,0,-50 bend=0,0,-20 tip=E
+
+[HELIANTHUS < HELM]
+; a sunflower that opens around the face
+A=ffc828 cloth
+B=f2f0ea metal
+C=8a5a1a leather
+D=fff07a glow
+E=5aa03a cloth
+:look
+@0,0
+....AA.AA.AA....
+.AA.AAAAAAAA.AA.
+.AAAAAAAAAAAAAA.
+..AAAAAAAAAAAA..
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+.AAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+.AAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+..AAAAAAAAAAAA..
+.AAAAAAAAAAAAAA.
+.AA.AAAAAAAA.AA.
+....AA.AA.AA....
+@3,3
+...CCCC...
+.CCCCCCCC.
+.CCCCCCCC.
+CCCCCCCCCC
+CCCCCCCCCC
+CCCCCCCCCC
+CCCCCCCCCC
+.CCCCCCCC.
+.CCCCCCCC.
+...CCCC...
+@5,5
+KKKKKK
+KqKKqK
+KpKKpK
+KKKKKK
+.KKKK.
+:face
+3jjjjjj3
+jiiiiiij
+jiKKKKij
+jKqKKqKj
+jKpKKpKj
+jiKKKKij
+jiiKKiij
+3jjjjjj3
+:side
+33dd33dd
+d33dd33d
+33333333
+33333333
+33333333
+d33dd33d
+33dd33dd
+22222222
+:nape
+33333333
+33vvvv33
+3vvvvvv3
+3vvvvvv3
+3vvvvvv3
+3vvvvvv3
+33vvvv33
+22222222
+:part
+horn A 0,-8,-5 thick=3,1 long=3 n=2 turn=10,0,0
+horn A 3,-8,-5 thick=3,1 long=3 n=2 turn=10,0,26 both
+horn A 4.8,-5.6,-5 thick=3,1 long=3 n=2 turn=10,0,62 both
+horn A 5,-2.6,-5 thick=3,1 long=3 n=2 turn=10,0,96 both
+horn A 4,0.4,-5 thick=3,1 long=3 n=2 turn=10,0,130 light=-0.4 both
+horn A 1.5,-8,-4 thick=3,1 long=2 n=2 turn=-20,0,12 light=-0.5 both
+horn A 4.6,-7.4,-4 thick=3,1 long=2 n=2 turn=-20,0,44 light=-0.5 both
+horn A 5,-4,-4 thick=3,1 long=2 n=2 turn=-20,0,80 light=-0.5 both
+box B -1,-9.8,0 2,1,5
+
+[FIG]
+; a cap out of half a fig
+A=6a3a94 leather
+B=3a9a5c cloth
+C=f07aa0 gem
+D=ffe0a0 glow
+E=8a6a34 leather
+:look
+@2,2
+...AAAAAA...
+.AAAAAAAAAA.
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+@0,8
+AAAAAAAAAAAAAAAA
+CCCCCCCCCCCCCCCC
+.CCCCCCCCCCCCCC.
+@1,9
+.l..l.l..l.l..
+@7,0
+EE
+EE
+@2,0
+BBBB
+.BBBB
+...BB
+@9,0
+.BBBB
+BBBB.
+BB...
+@2,10
+BBB......BBB
+BB........BB
+.B........B.
+:face
+33333333
+33333333
+33333333
+jjjjjjjj
+________
+________
+________
+________
+:side
+33333333
+33333333
+33333333
+jjjjjjjj
+d3dd33__
+d33d____
+_d______
+________
+:nape
+33333333
+33333333
+33333333
+jjjjjjjj
+33333333
+33333333
+________
+________
+:part
+box A -4.5,-10.6,-4.5 9,2,9
+box A -3,-12.4,-3 6,2,6
+horn E 0,-12,0 thick=2,1.4 long=2 n=2 turn=0,0,12 bend=0,0,14
+horn B 0.6,-12.6,0 thick=4,1 long=2 n=4 turn=0,0,64 bend=0,0,16
+horn B -0.6,-12.6,0.5 thick=4,1 long=2 n=4 turn=-20,0,-64 bend=0,0,-16
+box A -5.6,-5.6,-8.5 11,1,4
+box C -5.2,-4.8,-8 10,1,3
+north 1,0 l..l.l..l
+
+[CANOPY < FULL]
+; a carved mask under a roof of leaves
+A=7a4a2c leather bark
+B=2f8a3c cloth
+C=2ab0a0 cloth
+D=ffe04a glow
+E=e8843a cloth
+:look
+@0,0
+...BB..BBBB.BB..
+.BBBBBBBBBBBBBB.
+BBBBBBBBBBBBBBBB
+BBBBBBBBBBBBBBBB
+.BBB.BBBBB.BBBB.
+BB.B..BB...BB.BB
+@3,5
+EE......EE
+@3,6
+XXXX..XXXX
+XqpX..XpqX
+XXX....XXX
+@7,6
+EE
+CC
+CC
+EE
+@3,10
+C.XXXXXX.C
+CC.XWWX.CC
+E........E
+:face
+BBBBBBBB
+B3BBB3BB
+xx3xx3xx
+1qp33pq1
+111jj111
+3j3jj3j3
+jj1WW1jj
+33v33v33
+:side
+BBBBBBBB
+BBBBBBBB
+3BB3BB3B
+33B333B3
+3jj33333
+3jj33vv3
+33333vv3
+22222222
+:nape
+BBBBBBBB
+BBBBBBBB
+BBBBBBBB
+BB3BB3BB
+3B33BB33
+33333333
+33333333
+22222222
+:part
+box B -6,-10,-6 12,2,12
+box B -4.5,-11.6,-4 8,2,8 light=0.4
+box B 3,-8.4,-6.8 4,2,4 light=-0.3
+box B -7,-8.4,2 4,2,4 light=-0.3
+box B -6.8,-8.4,-6 3,3,3 light=0.2
+box B 4,-8.4,3 3,3,3 light=0.2
+box E -1,-5.4,-6.4 2,4,2
+horn E 4,-10,-2 thick=1.6,1 long=3 n=3 turn=-20,0,30 bend=-10,0,0 tip=C both
+
+[RABBIT]
+A=f2eef2 fur
+B=f0a8bc cloth
+C=d6cfda fur
+D=3a2a34 cloth
+E=ffffff fur
+:look
+@3,0
+.AAA..AAA.
+.AAA..AAA.
+.AAA..AAA.
+.AAA..AAA.
+.AAA..AAA.
+.AAA..AAA.
+@4,1
+.dd...dd.
+.dd...dd.
+.cc...cc.
+.cc...cc.
+@2,5
+..AAAAAAAA..
+.AAAAAAAAAA.
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+.AAAAAAAAAA.
+..AAAAAAAA..
+@3,8
+KK......KK
+KW......WK
+KK......KK
+@5,11
+.EEEE.
+EEddEE
+EEEEEE
+.WKWW.
+@3,12
+d........d
+:face
+33333333
+33333333
+33333333
+KK3333KK
+KW3333WK
+33xddx33
+3dxxxxd3
+333WW333
+:part
+box A 0.8,-17,-1 3,9,2 turn=-8,0,8 both
+north 1,1 d/d/d/c/c/c/c
+box E -2,-3,-6.4 4,3,2
+north 1,0 dd
+north 1,2 WW
+box A -1.5,-9.6,-4 3,1,3
+box C 4.9,-3,-3 1,2,2 both
+
+[MASTIFF < FULL]
+; a good dog with a crown
+A=d8a870 fur
+B=f2bc34 metal
+C=6a4426 fur
+D=e04a5a gem
+E=f7e0bc fur
+:look
+@0,4
+CCC..........CCC
+CCCC........CCCC
+CCCC........CCCC
+CCCC........CCCC
+CCC..........CCC
+CCC..........CCC
+CC............CC
+@3,0
+B..BB..B.B
+BB.BB.BB.B
+BBBBBBBBBB
+BBBBBBBBBB
+@7,1
+np
+@3,6
+CCC....CCC
+CKKC..CKKC
+CKWC..CWKC
+.CC....CC.
+@4,9
+.EEEEEE.
+EEEEEEEE
+EEEEEEEE
+EEEEEEEE
+.EE..EE.
+@6,9
+KKKK
+.KK.
+.ii.
+@7,12
+pp
+po
+.o
+:face
+33333333
+3jj33jj3
+jKKjjKKj
+jKWjjWKj
+3jvvvvj3
+3vvKKvv3
+3vvvvvv3
+3vvppvv3
+:part
+box E -3,-3.8,-7 6,4,3
+north 2,0 KK
+north 1,2 iiii
+box D -1,-0.6,-7.4 2,3,1
+box C 0,0,-2 1,7,4 at=4.9,-7.6,0 turn=0,0,-12 both
+box B -4.5,-10.4,-4.5 9,2,9
+up 1,1 _______/_______/_______/_______/_______/_______/_______
+north 1,1 o.oo.o.
+box B -4.5,-12.4,-4.5 1,2,1 both
+box B -0.5,-13,-4.5 1,3,1
+box B -4.5,-12.4,3.5 1,2,1 both
+box B -0.5,-13,3.5 1,3,1
+box B 3.5,-12.4,-0.5 1,2,1 both
+
+[WOLFHOUND STARRED_WOLFHOUND < FULL]
+; a wolf that isnt friendly
+A=7c7c88 fur
+B=52525e fur
+C=c8c8ce fur
+D=ffc83a glow
+E=a84a5a cloth
+:look
+@1,0
+BB..........BB
+BBB........BBB
+BAAB......BAAB
+BAABB....BBAAB
+@4,2
+..BBBB..
+..BBBB..
+...BB...
+@3,6
+BBBB..BBBB
+BqpB..BpqB
+.BBB..BBB.
+@4,8
+..CCCC..
+.CCCCCC.
+CCCCCCCC
+CCCCCCCC
+@6,8
+KKKK
+.KK.
+@4,12
+WXWXXWXW
+XsttttsX
+WXWXXWXW
+@0,9
+CC............CC
+.CC..........CC.
+CC............CC
+:face
+33bbbb33
+333bb333
+bb3333bb
+bqp33pqb
+33jjjj33
+3jjKKjj3
+WjWjjWjW
+XXWXXWXX
+:side
+33333333
+3b33b333
+b33b33b3
+33333333
+3b33b333
+33jj33jj
+3jj33jjj
+33j33jjj
+:nape
+bbbbbbbb
+3bbbbbb3
+3bbbbbb3
+33bbbb33
+33bbbb33
+333bb333
+333bb333
+33333333
+:part
+box C -2.5,-4.2,-9 5,3,5
+north 1,0 KKK
+north 0,2 W.W.W
+box B -2.5,-4.8,-8.6 5,1,4
+box C -2,-0.8,-8.4 4,1,4 light=-0.8
+up 0,0 ssss/ssss
+horn B 3,-8,-1 thick=3,1 long=2 n=3 turn=-6,0,12 bend=-4,0,0 both
+box A 4.8,-4,-2 1,4,5 turn=0,24,0 both
+west 0,0 j.j.j/.j.j./j.j.j/_j_j_
+
+[WEREWOLF < FULL]
+; brown and wild, the jaw hangs open
+A=6a4630 fur
+B=4e3222 fur
+C=a8805c fur
+D=ff4a2a glow
+E=8a8a90 metal
+:look
+@0,0
+.BB..........BB.
+BBB..........BBB
+BCCB........BCCB
+.BCBB......BBCB.
+@3,2
+.BB.BB.BB.
+BBBBBBBBBB
+.BBBBBBBB.
+..BB..BB..
+@3,6
+BBB....BBB
+BqpB..BpqB
+.BBB..BBB.
+@4,8
+.CCCCCC.
+CCCCCCCC
+CCCCCCCC
+@6,8
+KKKK
+.KK.
+@3,11
+WXWXWWXWXW
+WXXgggggXW
+.XWXXXXWX.
+..CCCCCC..
+@0,8
+BB............BB
+BBB..........BBB
+.BB..........BB.
+BB............BB
+:face
+bbbbbbbb
+b3bbbb3b
+bb3333bb
+bqp33pqb
+33jjjj33
+3jjKKjj3
+W1W11W1W
+1WX11XW1
+:side
+bbbbbbbb
+bb3bb3bb
+3bb33b33
+b33b3333
+33b33b33
+3b33jj33
+b33b3jjj
+33b33jjj
+:nape
+bbbbbbbb
+bbbbbbbb
+b3bbbb3b
+bb3bb3bb
+3bb33bb3
+b33bb33b
+33b33b33
+3b3333b3
+:part
+box C -2.5,-4.6,-9 5,2,5
+north 1,0 KKK
+north 0,1 W.W.W
+box A -2,-1,-8.4 4,1,4 turn=14,0,0
+up 0,0 W..W/i..i
+horn B 3.2,-7.8,0 thick=3,1 long=3 n=3 turn=-20,0,24 bend=-6,0,0 tip=C both
+horn B 0,-8.6,-3 thick=3,1 long=2 n=3 turn=-40,0,0 bend=-10,0,0
+horn B 0,-8.6,1 thick=3,1 long=2 n=3 turn=-50,0,0 bend=-10,0,0
+horn B 4.8,-3,-1 thick=3,1 long=2 n=3 turn=-100,0,30 bend=0,0,0 both
+horn B 0,-7,4.6 thick=3,1 long=2 n=3 turn=-100,0,0 bend=-10,0,0

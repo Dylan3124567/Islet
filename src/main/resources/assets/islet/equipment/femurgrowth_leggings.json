@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "islet:femurgrowth"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "islet:femurgrowth"
+   }
+  ]
+ }
+}

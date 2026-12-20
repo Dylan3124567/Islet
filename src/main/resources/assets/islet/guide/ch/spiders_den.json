@@ -1,0 +1,528 @@
+{
+  "id": "spiders_den",
+  "part": "journey",
+  "title": "Spider's Den",
+  "summary": "The first real combat island: the Spider Mound and its minibosses, Arachne's Sanctuary, the 28 relics and the first spider slayers.",
+  "icon": "SPIDER_SWORD",
+  "level": [
+    12,
+    30
+  ],
+  "pages": [
+    {
+      "id": "spiders_den_overview",
+      "title": "Spider's Den at a glance",
+      "summary": "What the island is, how to enter, and a map of its zones.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Spider's Den is the first real combat island. Everything here is built around spiders, arthropods and the people who hunt them. You go here to level Combat from the low teens up, to farm string, spider eyes and gravel, to find the 28 relics, to fight your first bosses and to start the spider slayer. The island needs only Combat 1, but you will want real gear before you take it seriously, see [[#spiders_den_gear]]."
+        },
+        {
+          "t": "p",
+          "text": "You can reach it from a portal in the Hub, see [[#hub_next]], with a travel scroll to Spider's Den, or with **/warp spider**. Two more warps are useful: **/warp nest** (alias **/warp mound**) puts you at the Spider Mound and **/warp arachne** puts you at Arachne's Sanctuary."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Zone",
+            "What is there",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Spider's Den (main island)",
+              "Haymitch and Rick; flint skeletons at night",
+              "Landing spot and the way to everything else"
+            ],
+            [
+              "Spider Mound",
+              "Low-level spiders and the Broodmother",
+              "No NPCs, the main early grind"
+            ],
+            [
+              "Gravel Mines",
+              "The only place to mine gravel",
+              "Mining Fatigue applies, Mining Speed does not help"
+            ],
+            [
+              "Michael's Crib",
+              "Ike and Michael, who teach mob types",
+              "Rewards for killing different kinds of mob"
+            ],
+            [
+              "Grandma's House",
+              "Grandma Wolf, Bramass, Shaggy",
+              "Bestiary, Shaggy's quest and the Arachne questline"
+            ],
+            [
+              "Archaeologist's Camp",
+              "The Archaeologist",
+              "Relics"
+            ],
+            [
+              "Arachne's Burrow",
+              "Higher-level spiders",
+              "Common spot for Spider Slayer"
+            ],
+            [
+              "Arachne's Sanctuary",
+              "The altar, Spider Tamer",
+              "Where Arachne is summoned"
+            ],
+            [
+              "Tiny Island",
+              "One fairy soul",
+              "Reached by a bridge or with an Ender Pearl or Aspect of the End"
+            ]
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "info",
+          "text": "Rain falls on Spider's Den once every hour for about 20 minutes, and every third storm is a thunderstorm. Rain gives bonus combat wisdom and a fishing boost and summons rain slimes, thunderstorms add toxic rain slimes. See the weather page of the island for the exact numbers."
+        },
+        {
+          "t": "p",
+          "text": "Read the rest of the chapter in this order: [[#spiders_den_first]] for the first hour, [[#spiders_den_npcs]] for the NPCs, [[#spiders_den_arachne]] for the boss, [[#spiders_den_relics]] for relics, [[#spiders_den_gear]] for gear and money, and [[#spiders_den_mistakes]] for mistakes and the next step."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Bring a bow or a sword that matches. The Spider Sword from the Weaponsmith is made for this island, see [[#hub_shops]]."
+        },
+        {
+          "t": "p",
+          "text": "Before you go, finish [[#hub_combat]] and visit [[#goldmine]] if you want your Mining collections unlocked, since some recipes need gravel and string from here."
+        }
+      ]
+    },
+    {
+      "id": "spiders_den_first",
+      "title": "The first hour",
+      "summary": "Where to fight, what to collect and how to level on this island.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Arrive at Spider's Den and you land near Haymitch and Rick. Haymitch gives tips about the island and Rick sells a Promising Shovel for 2 iron ingots. Do not stay long, the real action is further in."
+        },
+        {
+          "t": "h",
+          "text": "Level on the Spider Mound"
+        },
+        {
+          "t": "p",
+          "text": "The Spider Mound is a big structure of low-level spiders. Fight from the base and work your way up, picking spiders one by one. The Broodmother is a miniboss inside and drops [[ENCHANTED_STRING]], [[ENCHANTED_SPIDER_EYE]] and a [[SPIDER_TALISMAN]], and has a chance of a [[SPIDERS_DEN_TOP_TRAVEL_SCROLL]] to the top of the nest. It is a safer fight than the other bosses and a good test of your gear."
+        },
+        {
+          "t": "p",
+          "text": "Below the mound you meet dasher, splitter and voracious spiders, spider jockeys and cave spiders. Silverfish spawn from some of them, and the island's mob list also includes flint skeletons that come out at night."
+        },
+        {
+          "t": "h",
+          "text": "What to collect"
+        },
+        {
+          "t": "list",
+          "items": [
+            "[[STRING]] and [[SPIDER_EYE]] from every spider, the base of many recipes and the material of the early spider collections.",
+            "[[GRAVEL]] and [[FLINT]] from the Gravel Mines.",
+            "[[BONE]] from skeleton jockeys and flint skeletons.",
+            "[[ENCHANTED_STRING]] and [[ENCHANTED_SPIDER_EYE]], which Arachne's recipe needs, see [[#spiders_den_arachne]]."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "The Gravel Mines are the only place to mine gravel. Mining Fatigue is active there, so your Mining Speed does not apply. Plan for slow mining, a cheap pickaxe is fine, and use a sack."
+        },
+        {
+          "t": "h",
+          "text": "Weather"
+        },
+        {
+          "t": "p",
+          "text": "Rain falls for about 20 minutes every hour, with a thunderstorm every third event. During rain you gain combat wisdom, fishing speed and a boost to sea creatures, and rain slimes appear. Plan a long fight or a fishing trip for those windows."
+        },
+        {
+          "t": "h",
+          "text": "Experience"
+        },
+        {
+          "t": "p",
+          "text": "The Spider Mound is some of the best early combat experience, and you can speed it up with a Combat growth boost from Zog, see [[#pets]]."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "If you die near the top of the Mound, you lose part of your purse and have a long walk. Deposit in the bank first, see [[#hub_services]]."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Arachne's Keeper is a level 31 miniboss that drops the items you need to summon Arachne. Hunt it as soon as you are comfortable on the mound, see [[#spiders_den_arachne]]."
+        },
+        {
+          "t": "p",
+          "text": "Next, meet the NPCs: [[#spiders_den_npcs]]."
+        }
+      ]
+    },
+    {
+      "id": "spiders_den_npcs",
+      "title": "NPCs and quests",
+      "summary": "Who is here, who is required and what Shaggy's quest does.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Spider's Den has nine NPCs. Most are story people and a few matter a lot, especially Shaggy, the Archaeologist and the Spider Tamer."
+        },
+        {
+          "t": "npcs",
+          "rows": [
+            {
+              "id": "HAYMITCH_NPC",
+              "mark": "flavor",
+              "why": "Haymitch gives exploration tips and a first look at the island."
+            },
+            {
+              "id": "RICK_NPC",
+              "mark": "flavor",
+              "why": "Rick sells a Promising Shovel for 2 iron ingots, a nice small item but not necessary.",
+              "wants": "2 iron ingots.",
+              "reward": "A shovel."
+            },
+            {
+              "id": "MICHAEL_NPC",
+              "mark": "worth",
+              "why": "Michael introduces mob types, the system behind the Ike rewards.",
+              "wants": "Nothing.",
+              "reward": "Explanation of mob types."
+            },
+            {
+              "id": "IKE_NPC",
+              "mark": "worth",
+              "why": "Ike rewards you for killing different mob types, a small quest worth finishing.",
+              "wants": "Kill several kinds of mob.",
+              "reward": "Small rewards."
+            },
+            {
+              "id": "BRAMASS_BEASTSLAYER_NPC",
+              "mark": "worth",
+              "why": "Bramass introduces the Bestiary, a long-term system of mob kills that gives permanent bonuses.",
+              "wants": "Kill mobs.",
+              "reward": "Access to the Bestiary."
+            },
+            {
+              "id": "GRANDMA_WOLF_NPC",
+              "mark": "worth",
+              "why": "Grandma Wolf gives you the Grandma Wolf pet as part of her questline.",
+              "wants": "Finish the quest.",
+              "reward": "A free pet."
+            },
+            {
+              "id": "SHAGGY_NPC",
+              "mark": "required",
+              "why": "Shaggy runs the quest that introduces Arachne and sells the Arachne Crystal.",
+              "wants": "2 Arachne Fragments, 16 enchanted spider eyes and 16 enchanted string for the crystal.",
+              "reward": "Arachne Crystal and the quest."
+            },
+            {
+              "id": "ARCHAEOLOGIST_NPC",
+              "mark": "worth",
+              "why": "The Archaeologist introduces relics and gives a compass.",
+              "wants": "Talk to him before you find relics.",
+              "reward": "The Archaeologist's Compass and the relics."
+            },
+            {
+              "id": "SPIDER_TAMER_NPC",
+              "mark": "worth",
+              "why": "The Spider Tamer sells perks for Spider Essence once you have killed Arachne.",
+              "wants": "Spider Essence.",
+              "reward": "A travel scroll to Arachne's Sanctuary and other perks."
+            }
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Quests to do"
+        },
+        {
+          "t": "list",
+          "items": [
+            "**The Grandma Wolf and Bestiary quests** in Grandma's House, see [[#bestiary]].",
+            "**Ike's mob type rewards.**",
+            "**Shaggy's quest**, which leads to the Arachne fight.",
+            "**The Archaeologist's relics**, see [[#spiders_den_relics]]."
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Visit Grandma's House early. The Bestiary starts counting from the moment you unlock it, not from your first kill."
+        },
+        {
+          "t": "p",
+          "text": "The island also contains the first fairy soul for the Tiny Island, see [[#fairy_souls]]."
+        }
+      ]
+    },
+    {
+      "id": "spiders_den_arachne",
+      "title": "Arachne",
+      "summary": "How to summon her, the two versions, the mechanics and the rewards.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Arachne is the island's boss. She is fought at the altar in Arachne's Sanctuary and comes in two versions, a weak one and a strong one. Both are worth fighting for the loot, and the first kill of each also gives SkyBlock experience."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Version",
+            "How to summon",
+            "Level and health",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Weak Arachne",
+              "4 Arachne's Callings on the altar",
+              "Level 87, 20,000 health",
+              "[[ARACHNE_KEEPER_FRAGMENT]] drops from Arachne's Keeper"
+            ],
+            [
+              "Strong Arachne",
+              "1 Arachne Crystal on the altar",
+              "Level 143, 100,000 health",
+              "Needs Combat 15; [[ARACHNE_CRYSTAL]] from Shaggy"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Getting what you need"
+        },
+        {
+          "t": "list",
+          "items": [
+            "**Arachne's Keeper** is a level 31 miniboss in the den. It always drops an [[ARACHNE_KEEPER_FRAGMENT]] (the Arachne's Calling) and has a small chance of dropping the [[ARACHNE_GLOVES]], [[ARACHNE_BELT]], [[ARACHNE_NECKLACE]] and [[ARACHNE_CLOAK]].",
+            "**Arachne herself** drops [[ARACHNE_FRAGMENT]]. Shaggy needs 2 of them, 16 enchanted spider eyes and 16 enchanted string to make the crystal."
+          ]
+        },
+        {
+          "t": "recipe",
+          "id": "ARACHNE_CRYSTAL"
+        },
+        {
+          "t": "h",
+          "text": "The fight"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Arachne runs around and hurts everyone near her. Use an [[ASPECT_OF_THE_END]] to escape if you are trapped.",
+            "Her damage per hit is capped at 1,000, so Ferocity does not help against her and defence is worth more than speed.",
+            "At 50 percent and 20 percent health she splits off Arachne's Brood, 10 and then 20 little spiders. They are immune to magic and arrows, kill them with a sword to bring her back.",
+            "If she has not hurt a player for about 6 seconds she fires Venom Shot, which poisons the target down to almost nothing over time.",
+            "She despawns if you do not kill her within 10 minutes."
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Venom Shot is the danger. Poison can stay after death, so after you respawn the run back to the altar can kill you again. Stay out of her line and keep your health up."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Fight the weak version first. It is a good test of your gear and you do not need the crystal."
+        },
+        {
+          "t": "h",
+          "text": "Rewards"
+        },
+        {
+          "t": "p",
+          "text": "The weak Arachne drops string, soul string, Spider Essence, Arachne Fragment, Luxurious Spool, a chance at the Arachne armour and the Arachne's Fang, and a common Tarantula pet. The strong version drops more string and essence and a stronger chance at the armour."
+        },
+        {
+          "t": "items",
+          "title": "Arachne drops",
+          "ids": [
+            "ARACHNE_FRAGMENT",
+            "SOUL_STRING",
+            "LUXURIOUS_SPOOL",
+            "ESSENCE_SPIDER",
+            "ARACHNE_FANG",
+            "ARACHNE_HELMET",
+            "TARANTULA;0"
+          ]
+        },
+        {
+          "t": "p",
+          "text": "The Spider Tamer buys your essence for perks, see [[#essence]]. Her travel scroll to Arachne's Sanctuary costs a large amount of essence and saves a long walk. For the slayer boss that shares a name, see [[#slayers]]."
+        }
+      ]
+    },
+    {
+      "id": "spiders_den_relics",
+      "title": "Relics",
+      "summary": "28 hidden collectables worth coins.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Relics are hidden objects scattered through Spider's Den, much like fairy souls. There are 28 in total, some on the surface and some underground. Each one pays 10,000 coins the first time you find it, and finding all 28 and finishing the Archaeologist's quest pays an extra 30,000 coins."
+        },
+        {
+          "t": "p",
+          "text": "Talk to the Archaeologist before you find any relic. He gives you an Archaeologist's Compass that points at the nearest one. Some relics can only be reached with an Ender Pearl, a Grappling Hook or etherwarp, so bring one."
+        },
+        {
+          "t": "items",
+          "title": "Tools for the harder relics",
+          "ids": [
+            "GRAPPLING_HOOK",
+            "ENDER_PEARL",
+            "ASPECT_OF_THE_END"
+          ]
+        },
+        {
+          "t": "steps",
+          "items": [
+            "Talk to the Archaeologist and take the compass.",
+            "Follow the compass and collect relics near the surface.",
+            "Bring a grappling hook for the high ones.",
+            "Do the underground ones last."
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Relics are some of the best coins per minute on the island at this level, and you can do them over several sessions."
+        },
+        {
+          "t": "p",
+          "text": "For fairy souls, which work the same way but give stats, see [[#fairy_souls]]."
+        }
+      ]
+    },
+    {
+      "id": "spiders_den_gear",
+      "title": "Gear and goals",
+      "summary": "Weapons, armour and accessories for the island, and how to earn coins.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Spiders take extra damage from arthropod weapons, so a few cheap swords are worth carrying. For everything else, upgrade your armour step by step."
+        },
+        {
+          "t": "items",
+          "title": "Weapons and armour for Spider's Den",
+          "ids": [
+            "SPIDER_SWORD",
+            "RECLUSE_FANG",
+            "SCORPION_FOIL",
+            "ASPECT_OF_THE_END",
+            "TARANTULA_HELMET",
+            "TARANTULA_CHESTPLATE",
+            "TARANTULA_BOOTS",
+            "SPIDER_BOOTS",
+            "SPIDER_TALISMAN",
+            "SQUIRE_HELMET",
+            "SQUIRE_CHESTPLATE"
+          ]
+        },
+        {
+          "t": "list",
+          "items": [
+            "The [[SPIDER_SWORD]] from the Weaponsmith costs very little and does extra damage against spiders.",
+            "Rosetta's Squire set is a decent early armour, see [[#hub_shops]].",
+            "The [[RECLUSE_FANG]] and [[SCORPION_FOIL]] are stronger swords that do much more damage to arthropods. They are mid-game goals.",
+            "The [[SPIDER_TALISMAN]] drops from the Broodmother and helps against spiders.",
+            "An [[ASPECT_OF_THE_END]] is the escape tool, and a [[GRAPPLING_HOOK]] saves relic time."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Enchants and extras"
+        },
+        {
+          "t": "p",
+          "text": "Books of Bane of Arthropods are the main sword upgrade here, the Hub Librarian sells a level 1 book, see [[#hub_shops]]. See [[#enchanting]] for the system and [[#reforges]] to make the sword better."
+        },
+        {
+          "t": "h",
+          "text": "Money"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Sell [[STRING]], [[SPIDER_EYE]] and their enchanted forms on the Bazaar, see [[#economy]].",
+            "Do the relics once for a lump of coins.",
+            "Kill the Broodmother and Arachne's Keeper often for their drops.",
+            "Bring a Spider minion home, see [[#minions]].",
+            "Tarantula Silk and other spider drops are valuable later, see [[#slayers]]."
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Each Arachne's Keeper drops one Arachne's Calling and the weak Arachne needs four, so plan on hunting several."
+        },
+        {
+          "t": "p",
+          "text": "If you want higher-value coins at this level, see [[#goldmine_money]] and [[#farming_money]]."
+        }
+      ]
+    },
+    {
+      "id": "spiders_den_mistakes",
+      "title": "Mistakes and the next step",
+      "summary": "What goes wrong here and where to go next.",
+      "blocks": [
+        {
+          "t": "h",
+          "text": "Mistakes"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Mining Gravel with a high-end pickaxe. Mining Fatigue stops Mining Speed from helping.",
+            "Fighting with a Hub sword on the mound.",
+            "Staying outside the weather window and missing the boosts.",
+            "Walking to Arachne without having four Callings or a crystal.",
+            "Standing still during Venom Shot.",
+            "Not bringing a grappling hook for relics."
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Do not summon the strong Arachne at Combat below 15. It is a hard gate and the hit is lethal."
+        },
+        {
+          "t": "h",
+          "text": "Checklist"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Combat in the high teens.",
+            "A decent armour set and a spider sword.",
+            "The Bestiary unlocked.",
+            "Some relics found.",
+            "Your first Arachne kill."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Next step"
+        },
+        {
+          "t": "p",
+          "text": "When Arachne is behind you, take the spider slayer from Maddox in the Hub, see [[#slayers]], and then move on. From Spider's Den there is a route to the Crimson Isle and the End, see [[#crimson]] and [[#end]]. For an easier next step, visit [[#park]] for foraging, [[#farming]] for farming or [[#goldmine]] for mining."
+        }
+      ]
+    }
+  ]
+}

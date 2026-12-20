@@ -1,0 +1,1 @@
+{"title": "^Crafted Minions$", "inventory": "fit", "bar": true, "width": 310, "blocks": [{"type": "cards", "slots": "0-44", "dense": true, "skipBar": true, "columns": 2, "fill": true, "compact": true, "value": "Tiers crafted: (.+)$", "visible": 7, "title": "islet.menus.minions.crafted"}], "band": {"icon": "islet:icon/minion", "color": "brown"}}

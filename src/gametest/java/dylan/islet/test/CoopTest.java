@@ -1,0 +1,456 @@
+package dylan.islet.test;
+
+import com.mojang.blaze3d.platform.InputConstants;
+import com.sun.net.httpserver.HttpExchange;
+import com.sun.net.httpserver.HttpServer;
+import dylan.islet.GitHub;
+import dylan.islet.Updates;
+import dylan.islet.coop.Coop;
+import dylan.islet.coop.CoopScreen;
+import dylan.islet.coop.Line;
+import dylan.islet.coop.Pictures;
+import dylan.islet.coop.Room;
+import dylan.islet.coop.Translate;
+import dylan.islet.coop.local.Languages;
+import dylan.islet.inventory.Commands;
+import dylan.islet.popups.Social;
+import dylan.islet.ui.SettingsScreen;
+import java.awt.image.BufferedImage;
+import java.io.IOException;
+import java.io.OutputStream;
+import java.net.InetAddress;
+import java.net.InetSocketAddress;
+import java.net.URLDecoder;
+import java.nio.charset.StandardCharsets;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.security.GeneralSecurityException;
+import java.security.MessageDigest;
+import java.util.HexFormat;
+import java.util.List;
+import java.util.Map;
+import java.util.UUID;
+import java.util.concurrent.ConcurrentHashMap;
+import java.util.concurrent.CopyOnWriteArrayList;
+import java.util.concurrent.Executors;
+import net.fabricmc.fabric.api.client.gametest.v1.FabricClientGameTest;
+import net.fabricmc.fabric.api.client.gametest.v1.context.ClientGameTestContext;
+import net.fabricmc.loader.api.FabricLoader;
+import net.fabricmc.loader.api.Version;
+import net.fabricmc.loader.api.VersionParsingException;
+import net.minecraft.client.Minecraft;
+import net.minecraft.network.chat.Component;
+
+//the co-op chat with a relay, a translator and a github of our own, nothing leaves this computer
+public class CoopTest implements FabricClientGameTest {
+    private static final Map<String, String> WORDS = Map.of(
+        "oi! vc tem uma galinha aí?", "hi! do you have a chicken there?",
+        "achei um monte de diamante na caverna, vem me ajudar a pegar antes que eu morra de novo kkkk", "I found a lot of diamonds in the cave, come help me get them before I die again lol",
+        "bora fazer a masmorra?", "let's do the dungeon?");
+
+    private record Heard(String id, String topic, String body, byte[] file) {
+    }
+
+    private final List<Heard> heard = new CopyOnWriteArrayList<>();
+    private final List<HttpExchange> open = new CopyOnWriteArrayList<>();
+    private volatile boolean full;
+    private volatile String asked = "";
+    private final Map<String, byte[]> releases = new ConcurrentHashMap<>();
+    private volatile boolean broken;
+
+    @Override
+    public void runTest(ClientGameTestContext context) {
+        if (!Replay.wanted(this)) return;
+        HttpServer server;
+        try {
+            server = HttpServer.create(new InetSocketAddress(InetAddress.getLoopbackAddress(), 0), 0);
+        } catch (IOException e) {
+            throw new AssertionError(e);
+        }
+        server.createContext("/", this::relay);
+        server.createContext("/get", this::translate);
+        server.createContext("/file/", this::file);
+        server.createContext("/releases/", this::release);
+        server.createContext("/download/", this::download);
+        server.setExecutor(Executors.newCachedThreadPool(work -> {
+            Thread thread = new Thread(work);
+            thread.setDaemon(true);
+            return thread;
+        }));
+        server.start();
+        String url = "http://127.0.0.1:" + server.getAddress().getPort();
+        codes();
+        try (var world = context.worldBuilder().create()) {
+            world.getConnection().waitForChunksRender();
+            context.getInput().resizeWindow(1600, 900);
+            context.runOnClient(mc -> {
+                mc.options.guiScale().set(3);
+                mc.resizeGui();
+                dylan.islet.Skyblock.set(true);
+                Coop.settings.server = url;
+                Translate.url = url + "/get";
+                GitHub.url = url + "/releases/";
+                Commands.run("/islet chat");
+            });
+            context.waitTicks(10);
+            context.takeScreenshot("coop_lobby");
+            chat(context);
+            pictures(context);
+            away(context);
+            invited(context);
+            local(context);
+            updates();
+            context.runOnClient(mc -> {
+                Coop.leave();
+                dylan.islet.Skyblock.set(false);
+            });
+        } finally {
+            server.stop(0);
+        }
+    }
+
+    private static void codes() {
+        Room room = Room.make();
+        String sealed = room.seal("olá ✿");
+        check(room.open(sealed).equals("olá ✿"), "a message came back different");
+        check(Room.make().open(sealed) == null, "a stranger could read it");
+        check(room.equals(Room.read(" " + room.shown().toLowerCase() + " ")), "the code didnt survive copying");
+        check(Room.read("hello") == null, "hello is not a code");
+        check(!room.topic().contains(room.code()), "the topic has the code in it");
+        check(Line.unpack("{\"name\":\"x y\"}", 0) == null, "took a broken message");
+    }
+
+    private void chat(ClientGameTestContext context) {
+        context.runOnClient(mc -> {
+            Coop.make();
+            mc.gui.setScreen(new CoopScreen());
+        });
+        wait(context, "never got online", () -> Coop.online());
+        context.waitTicks(20);
+        context.takeScreenshot("coop_alone");
+        double[] invite = context.computeOnClient(mc -> {
+            var screen = mc.gui.screen();
+            double scale = mc.getWindow().getGuiScale();
+            return new double[] {(screen.width / 2 + 120) * scale, ((screen.height - Math.clamp(screen.height - 24, 150, 260)) / 2 + 15) * scale};
+        });
+        context.getInput().setCursorPos(invite[0], invite[1]);
+        context.waitTicks(2);
+        context.getInput().pressMouse(InputConstants.MOUSE_BUTTON_LEFT);
+        context.waitTicks(3);
+        context.takeScreenshot("coop_code");
+        context.getInput().pressMouse(InputConstants.MOUSE_BUTTON_LEFT);
+        friend("", false);
+        friend("oi! vc tem uma galinha aí?", false);
+        wait(context, "no translation", () -> Coop.lines().size() == 3 && !Coop.lines().get(2).translated.isEmpty());
+        check(!asked.contains("Robin"), "the translator got a name");
+        context.getInput().typeChars("yeah lol, why do you need a damn chicken");
+        context.getInput().pressKey(InputConstants.KEY_RETURN);
+        wait(context, "my message never got there", () -> Coop.lines().size() == 4 && Coop.lines().get(3).sent);
+        Heard mine = heard.getLast();
+        check(!mine.body().contains("chicken") && context.computeOnClient(mc -> Coop.room().open(mine.body())).contains("damn chicken"), "the relay got something else");
+        friend("achei um monte de diamante na caverna, vem me ajudar a pegar antes que eu morra de novo kkkk", false);
+        friend("kkkk", false);
+        friend("this one is from a stranger", true);
+        wait(context, "the others never got here", () -> Coop.lines().size() == 6 && !Coop.lines().get(4).translated.isEmpty());
+        full = true;
+        context.getInput().typeChars("omw");
+        context.getInput().pressKey(InputConstants.KEY_RETURN);
+        wait(context, "a full relay went unnoticed", () -> Coop.lines().getLast().failed);
+        full = false;
+        context.waitTicks(20);
+        check(Coop.lines().get(5).text.equals("kkkk"), "the messages are in the wrong order");
+        check(Coop.lines().stream().noneMatch(line -> line.text.contains("stranger")), "a stranger got in");
+        context.takeScreenshot("coop_chat");
+    }
+
+    //with the chat closed a message is a card, and J opens the chat
+    private void away(ClientGameTestContext context) {
+        context.runOnClient(mc -> mc.gui.setScreen(null));
+        friend("bora fazer a masmorra?", false);
+        wait(context, "no popup", Social::busy);
+        context.waitTicks(25);
+        check(Coop.unread() == 1, "unread is " + Coop.unread());
+        context.takeScreenshot("coop_popup");
+        context.getInput().pressKey(InputConstants.KEY_J);
+        context.waitTicks(10);
+        check(context.computeOnClient(mc -> mc.gui.screen() instanceof CoopScreen) && Coop.unread() == 0, "J didnt open the chat");
+    }
+
+    private void invited(ClientGameTestContext context) {
+        Room room = Room.make();
+        context.runOnClient(mc -> {
+            Coop.leave();
+            mc.gui.setScreen(null);
+            Social.clear();
+            mc.gui.hud.getChat().clearMessages(true);
+            mc.gui.chatListener().handleSystemMessage(Component.literal("§bCo-op > §a[VIP] Robin§f: islet chat " + room.shown()), true);
+        });
+        context.waitTicks(25);
+        context.takeScreenshot("coop_invited");
+        context.getInput().pressKey(InputConstants.KEY_J);
+        context.waitTicks(10);
+        check(room.equals(Coop.room()), "J didnt join");
+    }
+
+    //the real language file when its folder is in ISLET_LANGUAGES, else one that cant be read
+    private void local(ClientGameTestContext context) {
+        String real = System.getenv("ISLET_LANGUAGES");
+        String name = "translate-pb_en-1_9.argosmodel";
+        try {
+            releases.put(name, real == null ? new byte[3_000_000] : Files.readAllBytes(Path.of(real, name)));
+        } catch (IOException e) {
+            throw new AssertionError(e);
+        }
+        Path file = FabricLoader.getInstance().getConfigDir().resolve("islet/languages").resolve(name);
+        context.runOnClient(mc -> {
+            Social.clear();
+            Coop.settings.local = true;
+        });
+        friend("bora fazer a masmorra?", false);
+        wait(context, "never started to download", () -> Languages.done() > 0.3);
+        context.takeScreenshot("coop_download");
+        wait(context, "the language never got here", () -> Files.exists(file));
+        context.waitTicks(20);
+        context.takeScreenshot("coop_downloaded");
+        String before = asked;
+        int count = Coop.lines().size();
+        friend("eu coloquei os diamantes no baú kkkk", false);
+        if (real != null) {
+            wait(context, "didnt translate it here", () -> Coop.lines().size() > count && !Coop.lines().getLast().translated.isEmpty());
+            check(Coop.lines().getLast().translated.equals("I put the diamonds in the chest haha"), "it says " + Coop.lines().getLast().translated);
+            check(asked.equals(before), "the website got asked anyway");
+            for (String text : List.of("vc viu quanto ta custando a picareta?", "pega o Hyperion no bau. eu to na ilha, vc vem?", "😂 morri de novo")) friend(text, false);
+            wait(context, "stopped translating", () -> Coop.lines().size() == count + 4 && !Coop.lines().getLast().translated.isEmpty());
+            context.waitTicks(10);
+            context.takeScreenshot("coop_local");
+        } else {
+            context.waitTicks(40);
+            friend("bora fazer a masmorra?", false);
+            wait(context, "a broken file stopped the translating", () -> !Coop.lines().getLast().translated.isEmpty());
+        }
+        context.runOnClient(mc -> {
+            Coop.settings.local = false;
+            mc.gui.setScreen(null);
+        });
+        wait(context, "the file is still there", () -> !Files.exists(file));
+        context.runOnClient(mc -> mc.gui.setScreen(new SettingsScreen(null, "coop")));
+        context.waitTicks(5);
+        context.takeScreenshot("coop_settings");
+        context.runOnClient(mc -> mc.gui.setScreen(null));
+    }
+
+    private void updates() {
+        try {
+            Path mods = Files.createTempDirectory("islet");
+            Path own = Files.writeString(mods.resolve("islet-0.1.0+26.3.jar"), "old");
+            Path next = mods.resolve("islet-0.2.0+26.3.jar");
+            Version mine = Version.parse("0.1.0+26.3");
+            releases.put("islet-0.2.0+26.4.jar", new byte[10]);
+            check(Updates.look(own, mine, "26.3").isEmpty(), "took one for another minecraft");
+            releases.put("islet-0.1.0+26.3.jar", new byte[10]);
+            check(Updates.look(own, mine, "26.3").isEmpty(), "took the same version again");
+            releases.put("islet-0.2.0+26.3.jar", new byte[5_000_000]);
+            broken = true;
+            try {
+                Updates.look(own, mine, "26.3");
+                throw new AssertionError("took a broken one");
+            } catch (IOException expected) {
+                check(!Files.exists(next), "kept a broken one");
+            }
+            broken = false;
+            check(Updates.look(own, mine, "26.3").equals("0.2.0") && Files.size(next) == 5_000_000, "didnt get the new one");
+            Updates.cleanup(own);
+            check(Files.exists(own), "removed the one thats running");
+            Updates.cleanup(next);
+            check(!Files.exists(own) && Files.exists(next), "the old one is still there");
+        } catch (IOException | InterruptedException | VersionParsingException e) {
+            throw new AssertionError(e);
+        }
+    }
+
+    private void release(HttpExchange exchange) throws IOException {
+        StringBuilder files = new StringBuilder();
+        String host = "http://" + exchange.getRequestHeaders().getFirst("Host");
+        for (var file : releases.entrySet()) {
+            if (file.getKey().startsWith("islet") != exchange.getRequestURI().getPath().endsWith("/latest")) continue;
+            files.append(files.isEmpty() ? "" : ",").append("{\"name\":\"" + file.getKey() + "\",\"size\":" + file.getValue().length + ",\"digest\":\"sha256:" + sha(file.getValue()) + "\",\"browser_download_url\":\"" + host + "/download/" + file.getKey() + "\"}");
+        }
+        byte[] answer = ("{\"assets\":[" + files + "]}").getBytes(StandardCharsets.UTF_8);
+        exchange.sendResponseHeaders(200, answer.length);
+        exchange.getResponseBody().write(answer);
+        exchange.close();
+    }
+
+    private static String sha(byte[] file) {
+        try {
+            return HexFormat.of().formatHex(MessageDigest.getInstance("SHA-256").digest(file));
+        } catch (GeneralSecurityException e) {
+            throw new AssertionError(e);
+        }
+    }
+
+    //takes about two seconds, so theres something to see
+    private void download(HttpExchange exchange) throws IOException {
+        byte[] file = releases.get(exchange.getRequestURI().getPath().substring("/download/".length()));
+        exchange.sendResponseHeaders(200, 0);
+        int step = file.length / 40 + 1;
+        for (int at = 0; at < file.length; at += step) {
+            exchange.getResponseBody().write(file, at, Math.min(step, file.length - at));
+            try {
+                Thread.sleep(50);
+            } catch (InterruptedException e) {
+                return;
+            }
+        }
+        if (broken) exchange.getResponseBody().write(1);
+        exchange.close();
+    }
+
+    private void friend(String text, boolean stranger) {
+        Room room = Room.read(Coop.room().shown());
+        Line line = new Line(UUID.nameUUIDFromBytes("friend".getBytes()), "Robin", "pt_br", text);
+        take(room.topic(), (stranger ? Room.make() : room).seal(line.pack()), null);
+    }
+
+    private void pictures(ClientGameTestContext context) {
+        //a friend sends one, its scrambled on the way
+        Room room = Coop.room();
+        Line line = new Line(UUID.nameUUIDFromBytes("friend".getBytes()), "Robin", "pt_br", "olha isso!");
+        BufferedImage picture = new BufferedImage(1200, 700, BufferedImage.TYPE_INT_RGB);
+        for (int i = 0; i < 1200 * 700; i++) picture.setRGB(i % 1200, i / 1200, (i % 1200 / 60 + i / 1200 / 50) % 2 == 0 ? 0x35B5A0 : 0x2A1050 + i % 1200 / 6);
+        line.wide = 1200;
+        line.high = 700;
+        byte[] packed;
+        try {
+            packed = Pictures.pack(picture);
+        } catch (IOException e) {
+            throw new AssertionError(e);
+        }
+        take(room.topic(), room.seal(line.pack()), room.seal(packed));
+        wait(context, "the picture never came", () -> java.nio.file.Files.exists(Pictures.file(line)));
+        //one thats gone by now, and a name that wants to get out of the folder
+        Line gone = new Line(line.who, "Robin", "en_us", "");
+        gone.wide = gone.high = 300;
+        take(room.topic(), room.seal(gone.pack()), new byte[0]);
+        check(Line.unpack(line.pack().replace(line.id, "../../../../options.txt"), 0) == null, "took a bad id");
+
+        //ours, taken with the button
+        click(context, 220, 1);
+        context.waitTicks(10);
+        context.takeScreenshot("coop_pick");
+        click(context, 30, 3);
+        wait(context, "the chat never came back with the screenshot", () -> Minecraft.getInstance().gui.screen() instanceof CoopScreen);
+        context.getInput().typeChars("look at this");
+        context.waitTicks(10);
+        context.takeScreenshot("coop_shot");
+        int before = Coop.lines().size();
+        context.getInput().pressKey(InputConstants.KEY_RETURN);
+        wait(context, "the screenshot never got there", () -> Coop.lines().size() > before && Coop.lines().getLast().sent);
+        Heard mine = heard.getLast();
+        check(mine.file().length > 1000 && mine.file().length < 2_000_000 && Pictures.read(mine.file()) == null, "the relay can see the picture");
+        check(Pictures.read(room.open(mine.file())).getWidth() == 1600, "the picture came out wrong");
+        context.waitTicks(30);
+        context.takeScreenshot("coop_pictures");
+        check(Coop.lines().stream().anyMatch(old -> old.gone), "didnt notice one is gone");
+        double[] at = context.computeOnClient(mc -> new double[] {mc.getWindow().getWidth() / 2.0 + 200, mc.getWindow().getHeight() / 2.0 + 150});
+        context.getInput().setCursorPos(at[0], at[1]);
+        context.waitTicks(2);
+        context.getInput().pressMouse(InputConstants.MOUSE_BUTTON_LEFT);
+        context.waitTicks(30);
+        context.takeScreenshot("coop_zoom");
+        context.getInput().pressKey(InputConstants.KEY_ESCAPE);
+        //dropping something that isnt a picture says so
+        context.runOnClient(mc -> mc.gui.screen().onFilesDrop(List.of(mc.gameDirectory.toPath().resolve("options.txt"))));
+        context.waitTicks(40);
+        context.takeScreenshot("coop_notapicture");
+        System.out.println("a picture on the clipboard: " + context.computeOnClient(mc -> org.lwjgl.sdl.SDLClipboard.SDL_HasClipboardData("image/bmp")));
+        java.nio.file.Path kept = Pictures.file(line);
+        context.runOnClient(mc -> Coop.join(room));
+        wait(context, "leaving left a picture behind", () -> !java.nio.file.Files.exists(kept) || Coop.lines().size() > 3);
+        //the relay tells everything again
+        wait(context, "the old messages never came back", () -> Coop.lines().stream().anyMatch(old -> old.text.equals("look at this")));
+        context.waitTicks(20);
+    }
+
+    //the camera is 1, the green button above it is 3
+    private static void click(ClientGameTestContext context, int x, int what) {
+        double[] at = context.computeOnClient(mc -> {
+            var screen = mc.gui.screen();
+            int tall = Math.clamp(screen.height - 24, 150, 260);
+            double scale = mc.getWindow().getGuiScale();
+            int y = (screen.height - tall) / 2 + tall - (what == 1 ? 19 : 84);
+            return new double[] {(screen.width / 2 - 150 + x + (what == 1 ? 14 : 0)) * scale, y * scale};
+        });
+        context.getInput().setCursorPos(at[0], at[1]);
+        context.waitTicks(2);
+        context.getInput().pressMouse(InputConstants.MOUSE_BUTTON_LEFT);
+    }
+
+    private static void wait(ClientGameTestContext context, String message, java.util.function.BooleanSupplier done) {
+        for (int i = 0; i < 100; i++) {
+            if (context.computeOnClient(mc -> done.getAsBoolean())) return;
+            context.waitTicks(2);
+        }
+        throw new AssertionError(message);
+    }
+
+    private static void check(boolean ok, String message) {
+        if (!ok) throw new AssertionError(message);
+    }
+
+    private synchronized void take(String topic, String body, byte[] file) {
+        Heard message = new Heard("m" + heard.size(), topic, body, file);
+        heard.add(message);
+        for (HttpExchange line : open) tell(line, message);
+    }
+
+    private static void tell(HttpExchange line, Heard message) {
+        try {
+            OutputStream out = line.getResponseBody();
+            String file = message.file() == null ? "" : ",\"attachment\":{\"name\":\"picture.bin\",\"url\":\"http://" + line.getRequestHeaders().getFirst("Host") + "/file/" + message.id() + "\"}";
+            out.write(("{\"id\":\"" + message.id() + "\",\"time\":" + System.currentTimeMillis() / 1000 + ",\"event\":\"message\",\"message\":\"" + message.body() + "\"" + file + "}\n").getBytes(StandardCharsets.UTF_8));
+            out.flush();
+        } catch (IOException e) {
+            line.close();
+        }
+    }
+
+    private void relay(HttpExchange exchange) throws IOException {
+        String path = exchange.getRequestURI().getPath();
+        boolean file = exchange.getRequestMethod().equals("PUT");
+        if (file || exchange.getRequestMethod().equals("POST")) {
+            byte[] sent = exchange.getRequestBody().readAllBytes();
+            String body = file ? exchange.getRequestHeaders().getFirst("Message") : new String(sent, StandardCharsets.UTF_8);
+            exchange.sendResponseHeaders(full ? 429 : 200, -1);
+            exchange.close();
+            if (!full) take(path.substring(1), body, file ? sent : null);
+            return;
+        }
+        exchange.sendResponseHeaders(200, 0);
+        synchronized (this) {
+            exchange.getResponseBody().write("{\"id\":\"x\",\"time\":1,\"event\":\"open\"}\n".getBytes());
+            exchange.getResponseBody().flush();
+            for (Heard message : heard) {
+                if (path.equals("/" + message.topic() + "/json")) tell(exchange, message);
+            }
+            open.add(exchange);
+        }
+    }
+
+    private void file(HttpExchange exchange) throws IOException {
+        String id = exchange.getRequestURI().getPath().substring("/file/".length());
+        byte[] file = heard.stream().filter(message -> message.id().equals(id)).findFirst().orElseThrow().file();
+        exchange.sendResponseHeaders(file.length == 0 ? 404 : 200, file.length == 0 ? -1 : file.length);
+        exchange.getResponseBody().write(file);
+        exchange.close();
+    }
+
+    private void translate(HttpExchange exchange) throws IOException {
+        asked += exchange.getRequestURI().getRawQuery() + "\n";
+        String text = URLDecoder.decode(exchange.getRequestURI().getRawQuery().replaceAll("^q=|&langpair.*", ""), StandardCharsets.UTF_8);
+        byte[] answer = ("{\"responseData\":{\"translatedText\":\"" + WORDS.getOrDefault(text, text) + "\"},\"responseStatus\":200}").getBytes(StandardCharsets.UTF_8);
+        exchange.sendResponseHeaders(200, answer.length);
+        exchange.getResponseBody().write(answer);
+        exchange.close();
+    }
+}

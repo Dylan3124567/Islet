@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "islet:shark_scale"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "islet:shark_scale"
+   }
+  ]
+ }
+}

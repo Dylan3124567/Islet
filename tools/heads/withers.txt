@@ -1,0 +1,405 @@
+; a wither skull in five kinds of headgear
+[WITHER_HELMET_BASE]
+A=3a3a44 bone
+B=e8e8ee bone
+C=24242c bone
+D=dff0ff glow
+E=6a6a78 metal
+:look
+@2,2
+...AAAAAA...
+.AAAAAAAAAA.
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+.AAAAAAAAAA.
+..AAAAAAAA..
+..AAAAAAAA..
+..AAAAAAAA..
+..AAAAAAAA..
+@3,6
+XXXX..XXXX
+XqpX..XpqX
+XXX....XXX
+@7,9
+XX
+@4,11
+XWXWXWXW
+WXWXWXWX
+:face
+33333333
+32233223
+11133111
+1qp33pq1
+1pp33pp1
+333XX333
+3WXWXWX3
+2XWXWXW2
+
+[WITHER < WITHER_HELMET_BASE]
+:look
+@0,1
+BB............BB
+BBB..........BBB
+.BBB........BBB.
+..BBB......BBB..
+...BB......BB...
+@6,0
+.BB.
+.BB.
+BBBB
+.BB.
+.BB.
+:face
+333hh333
+33hhhh33
+:side
+33333333
+33jj3jj3
+33333333
+33jj3jj3
+33333333
+33jj3jj3
+33333333
+22222222
+:part
+box A -3,-1.6,-5.6 6,2,3
+north 0,0 WXWXWX
+north 0,1 XWXWXW
+horn B 3.6,-7.6,0 thick=3,1 long=3 n=3 turn=0,0,58 bend=0,0,-26 both
+horn B 0,-8.6,-4 thick=2,1 long=3 n=2 turn=14,0,0 bend=-16,0,0
+horn B 0,-8.6,0 thick=2,1 long=3 n=2 turn=-6,0,0 bend=-16,0,0
+horn B 0,-8.6,4 thick=2,1 long=2 n=2 turn=-34,0,0 bend=-16,0,0
+
+[POWER_WITHER < WITHER_HELMET_BASE]
+; necron, all fire and a red crest
+B=d42a34 metal
+D=ff7a2a glow
+C=5a0f1c metal
+E=f2a23a gem
+:look
+@0,1
+BBB..........BBB
+BBBB........BBBB
+.BBBB......BBBB.
+.BBBB......BBBB.
+..BBBB....BBBB..
+....BB....BB....
+@5,0
+..BB..
+.BBBB.
+.BBBB.
+BBBBBB
+.BBBB.
+..BB..
+@7,2
+wx
+vw
+.u
+@0,6
+BB............BB
+BBB..........BBB
+BBB..........BBB
+.BB..........BB.
+.BBB........BBB.
+..BB........BB..
+:face
+33jwwj33
+3jjvvjj3
+jjjjjjjj
+1qpjjpq1
+1pp33pp1
+333XX333
+jWXWXWXj
+jXWXWXWj
+:side
+33jjjjjj
+3jjjjjjj
+3jjggjjj
+33jjjjjj
+333jjjjj
+3333jjjj
+333333jj
+2222222j
+:nape
+33jjjj33
+33jjjj33
+333jj333
+333jj333
+33333333
+33333333
+22222222
+22222222
+:top
+33jjjj33
+33jjjj33
+33jjjj33
+33jjjj33
+33jjjj33
+33jjjj33
+33jkkj33
+33kkkk33
+:part
+box A -3,-1.6,-5.6 6,2,3
+north 0,0 WXWXWX
+north 0,1 XWXWXW
+horn B 4.2,-7.4,-2 thick=4,1 long=4 n=4 turn=-14,0,44 bend=-10,0,-14 tip=E both
+horn B 5,-3.5,-2 thick=3,1 long=3 n=3 turn=-50,0,40 bend=-6,0,-8 both
+box B -1,-11,-5.2 2,3,9
+box B -0.5,-12.4,-3 1,2,8 light=0.4
+box E -1.5,-8.8,-5.8 3,3,1
+box B 4.4,-3,-5.4 1,4,4 both
+
+[WISE_WITHER < WITHER_HELMET_BASE]
+; storm, a wizards hood with white fur and lightning coming out of it
+B=1f7fb0 cloth
+E=f2f8fa fur
+D=6af2ff glow
+C=ffd83a glow
+:look
+@0,0
+.....BBBBBB.....
+...BBBBBBBBBB...
+..BBBBBBBBBBBB..
+.BBBBBBBBBBBBBB.
+.BBB........BBB.
+BBB..........BBB
+BBB..........BBB
+BBB..........BBB
+BBB..........BBB
+BBB..........BBB
+BBBB........BBBB
+BBBB........BBBB
+BBBBB......BBBBB
+BBBBB......BBBBB
+@3,4
+..EEEEEE..
+.E......E.
+E........E
+E........E
+E........E
+E........E
+E........E
+E........E
+.E......E.
+@7,0
+..k
+.kl
+klk
+.k.
+k..
+:face
+EEEEEEEE
+E333333E
+E113311E
+Eqp33pqE
+Epp33ppE
+E33XX33E
+EWXWXWXE
+EXWXWXWE
+:side
+BBBBBBBB
+BBBBBBBB
+BBBBlBBB
+BBBllBBB
+BBBBllBB
+BBBBlBBB
+BBBBBBBB
+BBBBBBBB
+:nape
+BBBBBBBB
+BBBBBBBB
+BBBBllBB
+BBBllBBB
+BBllllBB
+BBBllBBB
+BBllBBBB
+BBBBBBBB
+:top
+BBBBBBBB
+BBBBBBBB
+BBBBBBBB
+BBBBBBBB
+BBBBBBBB
+BBBBBBBB
+BBBBBBBB
+BBBBBBBB
+:part
+box E -5.5,-9.5,-5.8 11,2,2
+box E -5.5,-7.5,-5.8 2,8,2
+box E 3.5,-7.5,-5.8 2,8,2
+box A -3,-1.6,-5.6 6,2,2
+north 0,0 WXWXWX
+north 0,1 XWXWXW
+horn B 0,-8,3 thick=6,2 long=3 n=4 turn=-40,0,0 bend=-22,0,0
+box E -6,0,-5.5 12,2,11 light=0.3
+box C 6.2,-9,-1 1,3,1 turn=20,0,20
+box C 6.9,-7,-0.2 1,3,1 turn=-20,0,-10
+box C -7.4,-10,0 1,3,1 turn=10,0,-30
+box C -6.6,-12.6,0.4 1,3,1 turn=10,0,26
+
+[TANK_WITHER < WITHER_HELMET_BASE]
+; goldor, a great helm of steel and gold that the skull looks out of
+B=e2aa2e metal
+E=8c8f9c metal
+D=ffc83a glow
+C=3c3e48 metal
+:look
+@1,1
+...EEEEEEEE...
+.EEEEEEEEEEEE.
+EEEEEEEEEEEEEE
+EEEEEEEEEEEEEE
+EEEEEEEEEEEEEE
+EE..........EE
+EE..........EE
+EE..........EE
+EE..........EE
+EEEE......EEEE
+EEEE......EEEE
+EEEE......EEEE
+.EEEE....EEEE.
+@6,0
+BBBB
+BBBB
+BBBB
+BBBB
+.BB.
+.BB.
+.BB.
+.BB.
+@1,4
+BBBBB....BBBBB
+BBBBB....BBBBB
+@2,9
+BBB......BBB
+@2,12
+e..........e
+:face
+vvvddvvv
+vvvddvvv
+ddddeddd
+dqpddpqd
+1pp33pp1
+vv3XX3vv
+vvXWXWvv
+vvWXWXvv
+:side
+vvvvvvvv
+vvvvvvvv
+dddddddd
+vvvvvvvv
+vvdvvdvv
+vvvvvvvv
+dddddddd
+vvvvvvvv
+:nape
+vvvddvvv
+vvvddvvv
+dddddddd
+vvvddvvv
+vvvddvvv
+vvvddvvv
+dddddddd
+vvvvvvvv
+:top
+vvvddvvv
+vvvddvvv
+vvvddvvv
+vvvddvvv
+vvvddvvv
+vvvddvvv
+vvvddvvv
+vvvddvvv
+:part
+box B -1,-10.4,-5.4 2,2,11
+box B -5.4,-6.8,-5.5 11,1,1
+box B -0.5,-6,-5.8 1,3,1
+box E -5.6,-3,-5.8 4,4,2
+north 1,1 de/cd
+box E 1.6,-3,-5.8 4,4,2
+north 1,1 de/cd
+box E 4.8,-7,-2 1,5,5 both
+box B 5.6,-5.5,-0.6 1,2,2 both
+horn B 5,-8.5,0 thick=3,2 long=3 n=2 turn=0,0,30 bend=0,0,-24 tip=E both
+
+[SPEED_WITHER < WITHER_HELMET_BASE]
+; maxor, everything on it points backwards
+B=8a4af0 gem
+E=e0c0ff gem
+D=ff7af0 glow
+C=3a1a7a gem
+:look
+@0,0
+B...........BB..
+BB.........BBB..
+BBB.......BBB...
+.BBB.....BBBB..B
+.BBBB...BBBB..BB
+..BBB...BBB..BBB
+............BBB.
+@0,5
+BB
+BBB
+.BB
+@4,1
+...BB...
+..BBBB..
+.BBBBBB.
+BBBBBBBB
+BBB..BBB
+BB....BB
+@7,1
+xw
+xw
+v.
+@2,12
+B..........B
+BB........BB
+.BB......BB.
+:face
+33jkkj33
+3jjkkjj3
+jj1331jj
+1qp33pq1
+1pp33pp1
+j33XX33j
+jWXWXWXj
+jXWXWXWj
+:side
+333333jj
+3jjjjjjj
+jjjjjjj3
+33333333
+jjjjjj33
+333jjjjj
+33333333
+2jjjjjj2
+:nape
+33jjjj33
+3jjjjjj3
+jj3jj3jj
+33jjjj33
+3jj33jj3
+jj3333jj
+33333333
+22222222
+:top
+3jjkkjj3
+3jjkkjj3
+33jkkj33
+33jkkj33
+333kk333
+333kk333
+333kk333
+333kk333
+:part
+box A -3,-1.6,-5.6 6,2,3
+north 0,0 WXWXWX
+north 0,1 XWXWXW
+horn B 0,-8,-2 thick=3,1 long=4 n=4 turn=-52,0,0 bend=-8,0,0 tip=E
+horn B 3,-7.6,-1 thick=3,1 long=4 n=3 turn=-60,0,16 bend=-6,0,0 tip=E both
+horn B 4.8,-5,-1 thick=2,1 long=3 n=3 turn=-74,0,24 bend=-4,0,0 tip=E both
+horn B 4.8,-2,-1 thick=2,1 long=3 n=2 turn=-86,0,24 bend=-4,0,0 tip=E both

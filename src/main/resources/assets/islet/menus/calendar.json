@@ -1,0 +1,1 @@
+{"title": "^Calendar and Events$", "inventory": "fit", "bar": true, "width": 290, "blocks": [{"type": "cards", "slots": "0-44", "dense": true, "skipBar": true, "columns": 2, "fill": true, "title": "islet.menus.calendar.coming"}], "band": {"icon": "islet:icon/calendar", "color": "cyan"}}

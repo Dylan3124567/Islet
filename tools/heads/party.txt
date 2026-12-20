@@ -1,0 +1,553 @@
+; hats for the birthday of skyblock. one look for every color and every mood
+[PARTY_HAT_CRAB]
+; the plain one is a piece of the cake
+A=ff8ad4 cloth
+B=b8743a leather
+C=fff6ea cloth
+D=ffd83a glow
+E=4ab8ff gem
+:look
+@7,0
+.q.
+.pr
+.e.
+.x.
+.v.
+@1,4
+...AAAAAAAA...
+.AAAAAAAAAAAA.
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+BBBBBBBBBBBBBB
+BBBBBBBBBBBBBB
+BBBBBBBBBBBBBB
+CCCCCCCCCCCCCC
+BBBBBBBBBBBBBB
+BBBBBBBBBBBBBB
+.BBBBBBBBBBBB.
+@1,8
+AA.A.AA.AA.AAA
+.A....A..A..A.
+@3,5
+W..v...q
+...q..v..W
+.v....W..q
+@4,10
+KW....KW
+KK....KK
+@6,13
+K..K
+.KK.
+:face
+33333333
+3v3q33W3
+33W33v33
+d3d33d3d
+dKKddKKd
+dWKddKWd
+jjjjjjjj
+ddKKKKdd
+:side
+33333333
+3q33v3W3
+33v33q33
+d3d33d3d
+dddddddd
+dddddddd
+jjjjjjjj
+dddddddd
+:nape
+33333333
+3v3W33q3
+33q33v33
+3d3dd3d3
+dddddddd
+dddddddd
+jjjjjjjj
+dddddddd
+:part
+box A -5.4,-9.8,-5.4 11,3,11
+up 1,1 v..q...W./...W..v../.q......v/...v.q.../.W.....q./...q.v.../v......W./..W..q...
+box A -5.4,-6.8,-3 1,2,2
+box A -5.4,-6.8,2 1,3,2
+box A 4.6,-6.8,-1 1,3,2
+box A -2,-6.8,-5.4 2,2,1
+box A 2.6,-6.8,-5.4 2,1,1
+box A 0,-6.8,4.6 3,3,1
+box C -3.6,-11,-3.6 2,2,2
+box C 1.6,-11,1.6 2,2,2
+box C 1.6,-11,-3.6 2,2,2
+box C -3.6,-11,1.6 2,2,2
+box E -0.5,-15,-0.5 1,5,1
+horn D 0,-15,0 thick=1.4,0.6 long=1 n=2 turn=0,0,6 bend=0,0,10
+
+[PARTY_HAT_CRAB_ANIMATED < PARTY_HAT_CRAB]
+A=3a2a5a cloth
+C=ff8ad4 cloth
+
+[CRAB]
+; a happy crab with a dotted cap
+B=ffffff cloth
+C=ff5ad0 cloth
+D=ffc83a cloth
+E=2aa8ff cloth
+:look
+@0,2
+AA.A........A.AA
+AA.AA......AA.AA
+AAAA........AAAA
+AAAA........AAAA
+.AAA........AAA.
+..AA........AA..
+@1,6
+..AAAAAAAAAA..
+.AAAAAAAAAAAA.
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+.AAAAAAAAAAAA.
+..AAAAAAAAAA..
+@1,13
+A.A........A.A
+A..A......A..A
+@6,0
+..BB..
+..BB..
+.BBBB.
+.BBBB.
+BBBBBB
+BBBBBB
+@6,0
+..v...
+...j..
+.p..v.
+..j...
+v..p.j
+.j..v.
+@4,7
+WK....KW
+KK....KK
+@4,10
+K......K
+.KKKKKK.
+@2,10
+4..........4
+:face
+33333333
+33333333
+3WK33KW3
+3KK33KK3
+33333333
+4K3333K4
+33KKKK33
+22222222
+:side
+33333333
+33333333
+32333233
+33333333
+33323333
+33333333
+23232323
+22222222
+:nape
+33333333
+34444443
+34444443
+33444433
+33333333
+32333323
+23232323
+22222222
+:part
+box B -2.5,-11.4,-2.5 5,3,5
+north 0,0 v..p./..j../.v..C
+west 0,0 .p..v/j..../..v.p
+east 0,0 ..v../p...j/..v..
+south 0,0 v..j./...p./.j..v
+box B -1.5,-14.4,-1.5 3,3,3
+north 0,0 .j./..v/p..
+west 0,0 v../.p./..j
+east 0,0 ..p/j../.v.
+south 0,0 .v./p../..j
+box B -0.5,-16.4,-0.5 1,2,1
+box D -1,-18,-1 2,2,2
+horn A 4.4,-4,-2 thick=2.6,1.6 long=2 n=3 turn=20,0,70 bend=0,0,-30 both
+box A 0,0,0 4,4,3 at=8,-11.4,-4 turn=0,0,10 both
+box A 0,0,0 1,3,2 at=8,-14,-3.4 turn=0,0,0 both
+box A 0,0,0 2,3,2 at=10,-14,-3.4 turn=0,0,10 both
+horn A 4.6,-1.4,0 thick=1.6,0.8 long=2 n=3 turn=0,0,100 bend=0,0,26 both
+horn A 4.6,-1.4,3 thick=1.6,0.8 long=2 n=3 turn=-20,0,100 bend=0,0,26 both
+
+[PARTY_HAT_CRAB_AQUA < CRAB]
+A=1fd0d8 leather
+
+[PARTY_HAT_CRAB_BLACK < CRAB]
+A=4a4450 leather
+
+[PARTY_HAT_CRAB_GREEN < CRAB]
+A=1fc46a leather
+
+[PARTY_HAT_CRAB_LIME < CRAB]
+A=8ee01e leather
+
+[PARTY_HAT_CRAB_ORANGE < CRAB]
+A=f27a1e leather
+
+[PARTY_HAT_CRAB_PINK < CRAB]
+A=ff4a9a leather
+
+[PARTY_HAT_CRAB_PURPLE < CRAB]
+A=a02ae0 leather
+
+[PARTY_HAT_CRAB_RED < CRAB]
+A=e8262a leather
+
+[PARTY_HAT_CRAB_YELLOW < CRAB]
+A=f2d21e leather
+
+[PARTY_HAT_CRAB_ANIMATED_AQUA < PARTY_HAT_CRAB_AQUA]
+B=2a2438 cloth
+C=ff5ad0 glow
+D=ffc83a glow
+E=3ac0ff glow
+
+[PARTY_HAT_CRAB_ANIMATED_BLACK < PARTY_HAT_CRAB_BLACK]
+B=2a2438 cloth
+C=ff5ad0 glow
+D=ffc83a glow
+E=3ac0ff glow
+
+[PARTY_HAT_CRAB_ANIMATED_GREEN < PARTY_HAT_CRAB_GREEN]
+B=2a2438 cloth
+C=ff5ad0 glow
+D=ffc83a glow
+E=3ac0ff glow
+
+[PARTY_HAT_CRAB_ANIMATED_LIME < PARTY_HAT_CRAB_LIME]
+B=2a2438 cloth
+C=ff5ad0 glow
+D=ffc83a glow
+E=3ac0ff glow
+
+[PARTY_HAT_CRAB_ANIMATED_ORANGE < PARTY_HAT_CRAB_ORANGE]
+B=2a2438 cloth
+C=ff5ad0 glow
+D=ffc83a glow
+E=3ac0ff glow
+
+[PARTY_HAT_CRAB_ANIMATED_PINK < PARTY_HAT_CRAB_PINK]
+B=2a2438 cloth
+C=ff5ad0 glow
+D=ffc83a glow
+E=3ac0ff glow
+
+[PARTY_HAT_CRAB_ANIMATED_PURPLE < PARTY_HAT_CRAB_PURPLE]
+B=2a2438 cloth
+C=ff5ad0 glow
+D=ffc83a glow
+E=3ac0ff glow
+
+[PARTY_HAT_CRAB_ANIMATED_RED < PARTY_HAT_CRAB_RED]
+B=2a2438 cloth
+C=ff5ad0 glow
+D=ffc83a glow
+E=3ac0ff glow
+
+[PARTY_HAT_CRAB_ANIMATED_YELLOW < PARTY_HAT_CRAB_YELLOW]
+B=2a2438 cloth
+C=ff5ad0 glow
+D=ffc83a glow
+E=3ac0ff glow
+
+[SLOTH]
+; a sloth with a cap, the mood comes later
+A=f2e4c8 fur
+B=8a6c48 fur
+C=4a3626 fur
+D=ff5a8a cloth
+E=5ab8ff cloth
+:look
+@1,3
+...BBBBBBBB...
+.BBBBBBBBBBBB.
+BBBBBBBBBBBBBB
+BBBBBBBBBBBBBB
+BBBBBBBBBBBBBB
+BBBBBBBBBBBBBB
+BBBBBBBBBBBBBB
+BBBBBBBBBBBBBB
+BBBBBBBBBBBBBB
+BBBBBBBBBBBBBB
+.BBBBBBBBBBBB.
+..BBBBBBBBBB..
+@2,6
+..AAAAAAAA..
+.AAAAAAAAAA.
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+.AAAAAAAAAA.
+..AAAAAAAA..
+@6,0
+.DD.
+.DD.
+DDDD
+DDDD
+@6,0
+.x..
+....
+..x.
+x...
+@7,10
+gg
+:side
+dddddddd
+dcddcddd
+ddddddcd
+dddddddd
+ddcddddd
+ddddddcd
+dcdddddd
+cccccccc
+:nape
+dddddddd
+ddcddcdd
+dddddddd
+dcdddddc
+ddddcddd
+dcdddddd
+ddddddcd
+cccccccc
+:top
+dddddddd
+dcddddcd
+dddddddd
+dddcdddd
+ddddddcd
+dcdddddd
+ddddcddd
+dddddddd
+:part
+box D -2,-11.4,-2 4,3,4
+north 0,0 x.../..x./x..x
+west 0,0 ..x./x.../..x.
+east 0,0 .x../...x/x...
+south 0,0 x..x/.x../...x
+box D -1,-14.4,-1 2,3,2
+north 0,0 .x/x./.x
+box E -1,-16,-1 2,2,2
+box A -1.5,-3.6,-6 3,2,2
+north 1,0 g
+box B -4.6,-9.6,-4.6 9,1,9
+horn C 4.6,-1,-3 thick=1.4,0.8 long=2 n=2 turn=170,0,0 bend=14,0,0 both
+box B 4.8,-6,-1 1,3,3 both
+
+[PARTY_HAT_SLOTH PARTY_HAT_SLOTH_REGULAR < SLOTH]
+:look
+@3,7
+hhK....Khh
+hWK....KWh
+.hh....hh.
+@6,12
+K..K
+.KK.
+:face
+dd3333dd
+d333333d
+hKK33KKh
+hWK33KWh
+hh3333hh
+33333333
+3K3333K3
+33KKKK33
+
+[PARTY_HAT_SLOTH_HAPPY < SLOTH]
+:look
+@3,7
+.KK....KK.
+K..K..K..K
+@3,10
+DD......DD
+@5,11
+K....K
+KKKKKK
+.oooo.
+:face
+dd3333dd
+d333333d
+3KK33KK3
+K33KK33K
+33333333
+p3K33K3p
+33KKKK33
+33oooo33
+
+[PARTY_HAT_SLOTH_CHEEKY < SLOTH]
+:look
+@3,7
+KK.....WK.
+..KK...KK.
+KK.....hh.
+@6,11
+KKKKK
+..opo
+..op.
+:face
+dd3333dd
+d333333d
+KK33hWKh
+33K3hKKh
+KK3333hh
+33333333
+33KKKKK3
+3333pp33
+
+[PARTY_HAT_SLOTH_COOL < SLOTH]
+:look
+@2,7
+KKKKKKKKKKKK
+.KWKKKKKWKK.
+..KWK..KWK..
+@6,12
+...K
+KKK.
+:face
+dd3333dd
+d333333d
+KKKKKKKK
+KWKKKWKK
+3KKK3KKK
+33333333
+333333K3
+33KKKK33
+
+[PARTY_HAT_SLOTH_CUTE < SLOTH]
+:look
+@3,6
+KKK....KKK
+KWK....KWK
+KKK....KKK
+WKK....KKW
+@3,10
+DD......DD
+@6,11
+K.KK.K
+@6,12
+.K..K.
+:face
+dd3333dd
+KKK33KKK
+KWK33KWK
+KKK33KKK
+KWK33KWK
+pp3333pp
+3K3KK3K3
+33K33K33
+
+[PARTY_HAT_SLOTH_DERP < SLOTH]
+:look
+@3,6
+WWW.......
+WKW....WWW
+WWW....WWK
+.......WWW
+@5,11
+KKKKKK
+.Kppp.
+..opo.
+:face
+WWW333dd
+WKW33WWW
+WWW33WWK
+33333WWW
+33333333
+3KKKKKK3
+33Kppp33
+333ppp33
+
+[PARTY_HAT_SLOTH_FLUSHED < SLOTH]
+:look
+@3,6
+WWW....WWW
+WKW....WKW
+WWW....WWW
+@2,9
+DDD......DDD
+DDD......DDD
+@6,12
+KKKK
+:face
+WWW33WWW
+WKW33WKW
+WWW33WWW
+33333333
+pp3333pp
+pp3333pp
+33KKKK33
+33333333
+
+[PARTY_HAT_SLOTH_GRUMPY < SLOTH]
+:look
+@3,6
+KKg....gKK
+..KK..KK..
+hWKK..KKWh
+.hh....hh.
+@6,11
+.KK.
+K..K
+:face
+KK3333KK
+3KK33KK3
+hWKKKKWh
+hhK33Khh
+33333333
+33KKKK33
+3K3333K3
+33333333
+
+[PARTY_HAT_SLOTH_SHOCK < SLOTH]
+:look
+@3,6
+WWW....WWW
+WKW....WKW
+WWW....WWW
+@6,11
+KKKK
+KooK
+KKKK
+:face
+WWW33WWW
+WKW33WKW
+WWW33WWW
+33333333
+333KK333
+33KKKK33
+33KooK33
+33KKKK33
+
+[PARTY_HAT_SLOTH_TEARS < SLOTH]
+:look
+@3,7
+.KK....KK.
+K..K..K..K
+@2,9
+EE........EE
+EEE......EEE
+.EE......EE.
+@5,11
+KKKKKK
+KWWWWK
+.KKKK.
+:face
+dd3333dd
+d333333d
+3KK33KK3
+K33KK33K
+vv3333vv
+vKKKKKKv
+vKWWWWKv
+v3KKKK3v

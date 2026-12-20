@@ -1,0 +1,10 @@
+{
+  "roles": [
+    {"role": "back", "item": "arrow", "name": "^(Go )?Back$", "label": "islet.menus.back"},
+    {"role": "close", "item": "barrier", "name": "^Close$", "label": "islet.menus.close"},
+    {"role": "prev", "item": "arrow|player_head", "name": "^(Previous|Prev) Page", "label": "islet.menus.prev"},
+    {"role": "prev", "item": "arrow|player_head", "name": "^First Page", "label": "islet.menus.first"},
+    {"role": "next", "item": "arrow|player_head", "name": "^Next Page", "label": "islet.menus.next"},
+    {"role": "next", "item": "arrow|player_head", "name": "^Last Page", "label": "islet.menus.last"}
+  ]
+}

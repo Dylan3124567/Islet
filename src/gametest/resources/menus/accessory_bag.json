@@ -1,0 +1,417 @@
+{
+ "title": "Accessory Bag (1/2)",
+ "size": 90,
+ "slots": [
+  {
+   "slot": 0,
+   "stack": {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Hegemony Artifact",
+      "italic": false,
+      "color": "dark_purple"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Accessory",
+       "italic": false,
+       "color": "dark_gray"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "HEGEMONY_ARTIFACT"
+     }
+    }
+   }
+  },
+  {
+   "slot": 1,
+   "stack": {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Zombie Artifact",
+      "italic": false,
+      "color": "gold"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Accessory",
+       "italic": false,
+       "color": "dark_gray"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "ZOMBIE_ARTIFACT"
+     }
+    }
+   }
+  },
+  {
+   "slot": 2,
+   "stack": {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Speed Artifact",
+      "italic": false,
+      "color": "dark_purple"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Accessory",
+       "italic": false,
+       "color": "dark_gray"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "SPEED_ARTIFACT"
+     }
+    }
+   }
+  },
+  {
+   "slot": 3,
+   "stack": {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Feather Ring",
+      "italic": false,
+      "color": "blue"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Accessory",
+       "italic": false,
+       "color": "dark_gray"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "FEATHER_RING"
+     }
+    }
+   }
+  },
+  {
+   "slot": 4,
+   "stack": {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Bat Talisman",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Accessory",
+       "italic": false,
+       "color": "dark_gray"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "BAT_TALISMAN"
+     }
+    }
+   }
+  },
+  {
+   "slot": 5,
+   "stack": {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Wither Relic",
+      "italic": false,
+      "color": "dark_purple"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Accessory",
+       "italic": false,
+       "color": "dark_gray"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "WITHER_RELIC"
+     }
+    }
+   }
+  },
+  {
+   "slot": 6,
+   "stack": {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Candy Relic",
+      "italic": false,
+      "color": "gold"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Accessory",
+       "italic": false,
+       "color": "dark_gray"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "CANDY_RELIC"
+     }
+    }
+   }
+  },
+  {
+   "slot": 7,
+   "stack": {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Jungle Amulet",
+      "italic": false,
+      "color": "blue"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Accessory",
+       "italic": false,
+       "color": "dark_gray"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "JUNGLE_AMULET"
+     }
+    }
+   }
+  },
+  {
+   "slot": 8,
+   "stack": {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Zombie Talisman",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Accessory",
+       "italic": false,
+       "color": "dark_gray"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "ZOMBIE_TALISMAN"
+     }
+    }
+   }
+  },
+  {
+   "slot": 9,
+   "stack": {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Farmer Orb",
+      "italic": false,
+      "color": "blue"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Accessory",
+       "italic": false,
+       "color": "dark_gray"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "FARMER_ORB"
+     }
+    }
+   }
+  },
+  {
+   "slot": 10,
+   "stack": {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Potion Affinity Artifact",
+      "italic": false,
+      "color": "dark_purple"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Accessory",
+       "italic": false,
+       "color": "dark_gray"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "POTION_AFFINITY_ARTIFACT"
+     }
+    }
+   }
+  },
+  {
+   "slot": 45,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 46,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 47,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 48,
+   "stack": {
+    "id": "minecraft:arrow",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Go Back",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      {
+       "text": "To Storage",
+       "italic": false,
+       "color": "gray"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 49,
+   "stack": {
+    "id": "minecraft:barrier",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Close",
+      "italic": false,
+      "color": "white"
+     }
+    }
+   }
+  },
+  {
+   "slot": 50,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 51,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 52,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 53,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  }
+ ]
+}

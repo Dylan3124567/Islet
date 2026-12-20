@@ -1,0 +1,1682 @@
+{
+ "title": "Weaponsmith",
+ "size": 90,
+ "slots": [
+  {
+   "slot": 0,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 1,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 2,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 3,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 4,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 5,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 6,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 7,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 8,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 9,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 10,
+   "stack": {
+    "id": "minecraft:iron_sword",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Undead Sword",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      [
+       {
+        "text": "Damage: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "+30",
+        "italic": false,
+        "color": "red"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Deals ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "+100% ",
+        "italic": false,
+        "color": "green"
+       },
+       {
+        "text": "damage to ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": " Undead",
+        "italic": false,
+        "color": "dark_green"
+       }
+      ],
+      {
+       "text": "mobs.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "This item can be reforged!",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "COMMON SWORD",
+       "italic": false,
+       "color": "white",
+       "bold": true
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Cost",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "100 Coins",
+       "italic": false,
+       "color": "gold"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to trade!",
+       "italic": false,
+       "color": "yellow"
+      },
+      {
+       "text": "Right-click for more trading options!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "UNDEAD_SWORD"
+     }
+    }
+   }
+  },
+  {
+   "slot": 11,
+   "stack": {
+    "id": "minecraft:diamond_sword",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "End Sword",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      [
+       {
+        "text": "Damage: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "+35",
+        "italic": false,
+        "color": "red"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Deals ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "+100% ",
+        "italic": false,
+        "color": "green"
+       },
+       {
+        "text": "damage to ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": " Ender",
+        "italic": false,
+        "color": "dark_purple"
+       }
+      ],
+      {
+       "text": "mobs.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "This item can be reforged!",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "UNCOMMON SWORD",
+       "italic": false,
+       "color": "green",
+       "bold": true
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Cost",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "150 Coins",
+       "italic": false,
+       "color": "gold"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to trade!",
+       "italic": false,
+       "color": "yellow"
+      },
+      {
+       "text": "Right-click for more trading options!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "END_SWORD"
+     }
+    }
+   }
+  },
+  {
+   "slot": 12,
+   "stack": {
+    "id": "minecraft:iron_sword",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Spider Sword",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      [
+       {
+        "text": "Damage: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "+30",
+        "italic": false,
+        "color": "red"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Deals ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "+100% ",
+        "italic": false,
+        "color": "green"
+       },
+       {
+        "text": "damage to ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": " Arthropod",
+        "italic": false,
+        "color": "dark_red"
+       }
+      ],
+      {
+       "text": "mobs.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "This item can be reforged!",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "COMMON SWORD",
+       "italic": false,
+       "color": "white",
+       "bold": true
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Cost",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "100 Coins",
+       "italic": false,
+       "color": "gold"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to trade!",
+       "italic": false,
+       "color": "yellow"
+      },
+      {
+       "text": "Right-click for more trading options!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "SPIDER_SWORD"
+     }
+    }
+   }
+  },
+  {
+   "slot": 13,
+   "stack": {
+    "id": "minecraft:diamond_sword",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Diamond Sword",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      [
+       {
+        "text": "Damage: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "+35",
+        "italic": false,
+        "color": "red"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "This item can be reforged!",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "UNCOMMON SWORD",
+       "italic": false,
+       "color": "green",
+       "bold": true
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Cost",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "60 Coins",
+       "italic": false,
+       "color": "gold"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to trade!",
+       "italic": false,
+       "color": "yellow"
+      },
+      {
+       "text": "Right-click for more trading options!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "DIAMOND_SWORD"
+     }
+    }
+   }
+  },
+  {
+   "slot": 14,
+   "stack": {
+    "id": "minecraft:golden_sword",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Rogue Sword",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      [
+       {
+        "text": "Damage: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "+20",
+        "italic": false,
+        "color": "red"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Ability: Speed Boost ",
+        "italic": false,
+        "color": "gold"
+       },
+       {
+        "text": "RIGHT CLICK",
+        "italic": false,
+        "color": "yellow",
+        "bold": true
+       }
+      ],
+      [
+       {
+        "text": "Grants ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "+100 Speed ",
+        "italic": false,
+        "color": "white"
+       },
+       {
+        "text": "for ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "30s",
+        "italic": false,
+        "color": "green"
+       },
+       {
+        "text": ".",
+        "italic": false,
+        "color": "gray"
+       }
+      ],
+      [
+       {
+        "text": "Mana Cost: ",
+        "italic": false,
+        "color": "dark_gray"
+       },
+       {
+        "text": "50",
+        "italic": false,
+        "color": "aqua"
+       }
+      ],
+      [
+       {
+        "text": "Cooldown: ",
+        "italic": false,
+        "color": "dark_gray"
+       },
+       {
+        "text": "5s",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "This item can be reforged!",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      [
+       {
+        "text": "* ",
+        "italic": false,
+        "color": "dark_gray",
+        "bold": true
+       },
+       {
+        "text": "Co-op Soulbound ",
+        "italic": false,
+        "color": "dark_gray"
+       },
+       {
+        "text": "*",
+        "italic": false,
+        "color": "dark_gray",
+        "bold": true
+       }
+      ],
+      {
+       "text": "COMMON SWORD",
+       "italic": false,
+       "color": "white",
+       "bold": true
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Cost",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "100 Coins",
+       "italic": false,
+       "color": "gold"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to trade!",
+       "italic": false,
+       "color": "yellow"
+      },
+      {
+       "text": "Right-click for more trading options!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "ROGUE_SWORD"
+     }
+    }
+   }
+  },
+  {
+   "slot": 15,
+   "stack": {
+    "id": "minecraft:bow",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Bow",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      [
+       {
+        "text": "Damage: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "+30",
+        "italic": false,
+        "color": "red"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "This item can be reforged!",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "COMMON BOW",
+       "italic": false,
+       "color": "white",
+       "bold": true
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Cost",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "25 Coins",
+       "italic": false,
+       "color": "gold"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to trade!",
+       "italic": false,
+       "color": "yellow"
+      },
+      {
+       "text": "Right-click for more trading options!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "BOW"
+     }
+    }
+   }
+  },
+  {
+   "slot": 16,
+   "stack": {
+    "id": "minecraft:arrow",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Flint Arrow",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      [
+       {
+        "text": "Damage: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "+1",
+        "italic": false,
+        "color": "red"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Stats added when shot!",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "COMMON ARROW",
+       "italic": false,
+       "color": "white",
+       "bold": true
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Cost",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "40 Coins",
+       "italic": false,
+       "color": "gold"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to trade!",
+       "italic": false,
+       "color": "yellow"
+      },
+      {
+       "text": "Right-click for more trading options!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "ARROW"
+     }
+    }
+   }
+  },
+  {
+   "slot": 17,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 18,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 19,
+   "stack": {
+    "id": "minecraft:bow",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Wither Bow",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      [
+       {
+        "text": "Damage: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "+30",
+        "italic": false,
+        "color": "red"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Deals ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "+100% ",
+        "italic": false,
+        "color": "green"
+       },
+       {
+        "text": "damage to ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": " Wither",
+        "italic": false,
+        "color": "dark_gray"
+       }
+      ],
+      {
+       "text": "mobs.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "This item can be reforged!",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "UNCOMMON BOW",
+       "italic": false,
+       "color": "green",
+       "bold": true
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Cost",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "250 Coins",
+       "italic": false,
+       "color": "gold"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to trade!",
+       "italic": false,
+       "color": "yellow"
+      },
+      {
+       "text": "Right-click for more trading options!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "WITHER_BOW"
+     }
+    }
+   }
+  },
+  {
+   "slot": 20,
+   "stack": {
+    "id": "minecraft:bow",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Artisanal Shortbow",
+      "italic": false,
+      "color": "blue"
+     },
+     "minecraft:lore": [
+      [
+       {
+        "text": "Damage: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "+40",
+        "italic": false,
+        "color": "red"
+       }
+      ],
+      [
+       {
+        "text": "Shot Cooldown: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "0.5s",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Shortbow: Instantly shoots!",
+       "italic": false,
+       "color": "blue"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "This item can be reforged!",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      [
+       {
+        "text": "❣ ",
+        "italic": false,
+        "color": "dark_red"
+       },
+       {
+        "text": "Requires ",
+        "italic": false,
+        "color": "red"
+       },
+       {
+        "text": "Combat Skill 4",
+        "italic": false,
+        "color": "green"
+       },
+       {
+        "text": ".",
+        "italic": false,
+        "color": "red"
+       }
+      ],
+      {
+       "text": "RARE BOW",
+       "italic": false,
+       "color": "blue",
+       "bold": true
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Cost",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "600 Coins",
+       "italic": false,
+       "color": "gold"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to trade!",
+       "italic": false,
+       "color": "yellow"
+      },
+      {
+       "text": "Right-click for more trading options!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "ARTISANAL_SHORTBOW"
+     }
+    }
+   }
+  },
+  {
+   "slot": 21,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 22,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 23,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 24,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 25,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 26,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 27,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 28,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 29,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 30,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 31,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 32,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 33,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 34,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 35,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 36,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 37,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 38,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 39,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 40,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 41,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 42,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 43,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 44,
+   "stack": {
+    "id": "minecraft:wheat",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Wheat",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      {
+       "text": "x12",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Cost",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "36 Coins",
+       "italic": false,
+       "color": "gold"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to buyback!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 45,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 46,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 47,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 48,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 49,
+   "stack": {
+    "id": "minecraft:hopper",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Sell Item",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Click items in your inventory to sell",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "them to this Shop!",
+       "italic": false,
+       "color": "gray"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 50,
+   "stack": {
+    "id": "minecraft:barrier",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Close",
+      "italic": false,
+      "color": "white"
+     }
+    }
+   }
+  },
+  {
+   "slot": 51,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 52,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 53,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  }
+ ]
+}

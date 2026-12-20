@@ -1,0 +1,37 @@
+{
+  "required": true,
+  "package": "dylan.islet.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "MenuScreensMixin",
+    "MouseHandlerMixin",
+    "ItemModelResolverMixin",
+    "EquipmentLayerRendererMixin",
+    "HumanoidArmorLayerMixin",
+    "HumanoidMobRendererMixin",
+    "AbstractContainerScreenSlotMixin",
+    "HudSlotMixin",
+    "ContainerScreenMixin",
+    "InventoryScreenMixin",
+    "DropMixin",
+    "ContainerTitleMixin",
+    "HudItemNameMixin",
+    "BossHealthOverlayMixin",
+    "EntityRendererNameMixin",
+    "TextDisplayMixin",
+    "HudTextMixin",
+    "ChatHoverMixin",
+    "SignTextMixin",
+    "SignEditMixin",
+    "BookTextMixin",
+    "DialogTextMixin",
+    "DialogBodyMixin",
+    "DialogButtonMixin",
+    "PlayerTabOverlayMixin",
+    "BossHealthOverlayAccessor",
+    "CuboidItemModelWrapperMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

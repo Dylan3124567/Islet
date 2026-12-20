@@ -1,0 +1,1 @@
+{"title": "^Profile Management$", "inventory": "fit", "bar": true, "width": 320, "blocks": [{"type": "cards", "match": "^Profile: ", "columns": 2, "fill": true, "active": "current profile", "title": "islet.menus.profile.yours"}], "rest": {"type": "cards", "columns": 1, "fill": true, "accent": "green"}, "band": {"icon": "islet:icon/profile", "color": "blue"}}

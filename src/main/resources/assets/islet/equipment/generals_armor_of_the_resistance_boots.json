@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "islet:generals_armor_of_the_resistance"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "islet:generals_armor_of_the_resistance"
+   }
+  ]
+ }
+}

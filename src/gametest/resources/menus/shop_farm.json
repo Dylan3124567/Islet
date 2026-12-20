@@ -1,0 +1,1773 @@
+{
+ "title": "Farm Merchant",
+ "size": 90,
+ "slots": [
+  {
+   "slot": 0,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 1,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 2,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 3,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 4,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 5,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 6,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 7,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 8,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 9,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 10,
+   "stack": {
+    "id": "minecraft:wheat",
+    "count": 3,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Wheat",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Collection Item",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "COMMON",
+       "italic": false,
+       "color": "white",
+       "bold": true
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Cost",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "30 Coins",
+       "italic": false,
+       "color": "gold"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to trade!",
+       "italic": false,
+       "color": "yellow"
+      },
+      {
+       "text": "Right-click for more trading options!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "WHEAT"
+     }
+    }
+   }
+  },
+  {
+   "slot": 11,
+   "stack": {
+    "id": "minecraft:carrot",
+    "count": 3,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Carrot",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Collection Item",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "COMMON",
+       "italic": false,
+       "color": "white",
+       "bold": true
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Cost",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "30 Coins",
+       "italic": false,
+       "color": "gold"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to trade!",
+       "italic": false,
+       "color": "yellow"
+      },
+      {
+       "text": "Right-click for more trading options!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "CARROT_ITEM"
+     }
+    }
+   }
+  },
+  {
+   "slot": 12,
+   "stack": {
+    "id": "minecraft:potato",
+    "count": 3,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Potato",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Collection Item",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "COMMON",
+       "italic": false,
+       "color": "white",
+       "bold": true
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Cost",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "30 Coins",
+       "italic": false,
+       "color": "gold"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to trade!",
+       "italic": false,
+       "color": "yellow"
+      },
+      {
+       "text": "Right-click for more trading options!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "POTATO_ITEM"
+     }
+    }
+   }
+  },
+  {
+   "slot": 13,
+   "stack": {
+    "id": "minecraft:melon_slice",
+    "count": 10,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Melon Slice",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Collection Item",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "COMMON",
+       "italic": false,
+       "color": "white",
+       "bold": true
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Cost",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "40 Coins",
+       "italic": false,
+       "color": "gold"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to trade!",
+       "italic": false,
+       "color": "yellow"
+      },
+      {
+       "text": "Right-click for more trading options!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "MELON"
+     }
+    }
+   }
+  },
+  {
+   "slot": 14,
+   "stack": {
+    "id": "minecraft:sugar_cane",
+    "count": 3,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Sugar Cane",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Collection Item",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "COMMON",
+       "italic": false,
+       "color": "white",
+       "bold": true
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Cost",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "30 Coins",
+       "italic": false,
+       "color": "gold"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to trade!",
+       "italic": false,
+       "color": "yellow"
+      },
+      {
+       "text": "Right-click for more trading options!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "SUGAR_CANE"
+     }
+    }
+   }
+  },
+  {
+   "slot": 15,
+   "stack": {
+    "id": "minecraft:pumpkin",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Pumpkin",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Collection Item",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "COMMON",
+       "italic": false,
+       "color": "white",
+       "bold": true
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Cost",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "25 Coins",
+       "italic": false,
+       "color": "gold"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to trade!",
+       "italic": false,
+       "color": "yellow"
+      },
+      {
+       "text": "Right-click for more trading options!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "PUMPKIN"
+     }
+    }
+   }
+  },
+  {
+   "slot": 16,
+   "stack": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Cocoa Beans",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Brewing Ingredient",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "Collection Item",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "COMMON",
+       "italic": false,
+       "color": "white",
+       "bold": true
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Cost",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "4.5 Coins",
+       "italic": false,
+       "color": "gold"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to trade!",
+       "italic": false,
+       "color": "yellow"
+      },
+      {
+       "text": "Right-click for more trading options!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "INK_SACK-3"
+     }
+    }
+   }
+  },
+  {
+   "slot": 17,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 18,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 19,
+   "stack": {
+    "id": "minecraft:red_mushroom",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Red Mushroom",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Collection Item",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "COMMON",
+       "italic": false,
+       "color": "white",
+       "bold": true
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Cost",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "25 Coins",
+       "italic": false,
+       "color": "gold"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to trade!",
+       "italic": false,
+       "color": "yellow"
+      },
+      {
+       "text": "Right-click for more trading options!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "RED_MUSHROOM"
+     }
+    }
+   }
+  },
+  {
+   "slot": 20,
+   "stack": {
+    "id": "minecraft:brown_mushroom",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Brown Mushroom",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Collection Item",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "COMMON",
+       "italic": false,
+       "color": "white",
+       "bold": true
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Cost",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "25 Coins",
+       "italic": false,
+       "color": "gold"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to trade!",
+       "italic": false,
+       "color": "yellow"
+      },
+      {
+       "text": "Right-click for more trading options!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "BROWN_MUSHROOM"
+     }
+    }
+   }
+  },
+  {
+   "slot": 21,
+   "stack": {
+    "id": "minecraft:sand",
+    "count": 2,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Sand",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Collection Item",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "COMMON BLOCK",
+       "italic": false,
+       "color": "white",
+       "bold": true
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Cost",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "8 Coins",
+       "italic": false,
+       "color": "gold"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to trade!",
+       "italic": false,
+       "color": "yellow"
+      },
+      {
+       "text": "Right-click for more trading options!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "SAND"
+     }
+    }
+   }
+  },
+  {
+   "slot": 22,
+   "stack": {
+    "id": "minecraft:cactus",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Cactus",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Brewing Ingredient",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "Collection Item",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "COMMON",
+       "italic": false,
+       "color": "white",
+       "bold": true
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Cost",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "15 Coins",
+       "italic": false,
+       "color": "gold"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to trade!",
+       "italic": false,
+       "color": "yellow"
+      },
+      {
+       "text": "Right-click for more trading options!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "CACTUS"
+     }
+    }
+   }
+  },
+  {
+   "slot": 23,
+   "stack": {
+    "id": "minecraft:paper",
+    "count": 3,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Enchanted Bone Meal",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Instantly grows crops and saplings.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "COMMON",
+       "italic": false,
+       "color": "white",
+       "bold": true
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Cost",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "6 Coins",
+       "italic": false,
+       "color": "gold"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to trade!",
+       "italic": false,
+       "color": "yellow"
+      },
+      {
+       "text": "Right-click for more trading options!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "ENCHANTED_BONE_MEAL"
+     }
+    }
+   }
+  },
+  {
+   "slot": 24,
+   "stack": {
+    "id": "minecraft:stone_hoe",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Rookie Hoe",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      [
+       {
+        "text": "Farming Fortune: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "+5",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": " Farming Fortune ",
+        "italic": false,
+        "color": "gold"
+       },
+       {
+        "text": "increases your",
+        "italic": false,
+        "color": "gray"
+       }
+      ],
+      {
+       "text": "chance of dropping multiple crops",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "when farming!",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "This item can be reforged!",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      [
+       {
+        "text": "❣ ",
+        "italic": false,
+        "color": "dark_red"
+       },
+       {
+        "text": "Requires ",
+        "italic": false,
+        "color": "red"
+       },
+       {
+        "text": "Farming Skill 1",
+        "italic": false,
+        "color": "green"
+       },
+       {
+        "text": ".",
+        "italic": false,
+        "color": "red"
+       }
+      ],
+      {
+       "text": "COMMON FARMING TOOL",
+       "italic": false,
+       "color": "white",
+       "bold": true
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Cost",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "10 Coins",
+       "italic": false,
+       "color": "gold"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to trade!",
+       "italic": false,
+       "color": "yellow"
+      },
+      {
+       "text": "Right-click for more trading options!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "ROOKIE_HOE"
+     }
+    }
+   }
+  },
+  {
+   "slot": 25,
+   "stack": {
+    "id": "minecraft:stone_axe",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Rookie Farming Axe",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      [
+       {
+        "text": "Farming Fortune: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "+5",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": " Farming Fortune ",
+        "italic": false,
+        "color": "gold"
+       },
+       {
+        "text": "increases your",
+        "italic": false,
+        "color": "gray"
+       }
+      ],
+      {
+       "text": "chance of dropping multiple crops",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "when farming!",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "This item can be reforged!",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      [
+       {
+        "text": "❣ ",
+        "italic": false,
+        "color": "dark_red"
+       },
+       {
+        "text": "Requires ",
+        "italic": false,
+        "color": "red"
+       },
+       {
+        "text": "Farming Skill 1",
+        "italic": false,
+        "color": "green"
+       },
+       {
+        "text": ".",
+        "italic": false,
+        "color": "red"
+       }
+      ],
+      {
+       "text": "COMMON FARMING TOOL",
+       "italic": false,
+       "color": "white",
+       "bold": true
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Cost",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "10 Coins",
+       "italic": false,
+       "color": "gold"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to trade!",
+       "italic": false,
+       "color": "yellow"
+      },
+      {
+       "text": "Right-click for more trading options!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "ROOKIE_FARMING_AXE"
+     }
+    }
+   }
+  },
+  {
+   "slot": 26,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 27,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 28,
+   "stack": {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Beginner Agronomy Sack",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Holds various items obtained from",
+       "italic": false,
+       "color": "gray"
+      },
+      [
+       {
+        "text": "Farming",
+        "italic": false,
+        "color": "green"
+       },
+       {
+        "text": "! Items you pickup go directly",
+        "italic": false,
+        "color": "gray"
+       }
+      ],
+      {
+       "text": "into your sacks.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Capacity: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "640 of each item",
+        "italic": false,
+        "color": "yellow"
+       }
+      ],
+      {
+       "text": "Multiple sacks sum their capacity!",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Right Click to open!",
+       "italic": false,
+       "color": "yellow"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "COMMON SACK",
+       "italic": false,
+       "color": "white",
+       "bold": true
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Cost",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "250 Coins",
+       "italic": false,
+       "color": "gold"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to trade!",
+       "italic": false,
+       "color": "yellow"
+      },
+      {
+       "text": "Right-click for more trading options!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "BEGINNER_AGRONOMY_SACK"
+     }
+    }
+   }
+  },
+  {
+   "slot": 29,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 30,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 31,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 32,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 33,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 34,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 35,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 36,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 37,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 38,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 39,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 40,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 41,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 42,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 43,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 44,
+   "stack": {
+    "id": "minecraft:wheat",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Wheat",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      {
+       "text": "x12",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Cost",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "36 Coins",
+       "italic": false,
+       "color": "gold"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to buyback!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 45,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 46,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 47,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 48,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 49,
+   "stack": {
+    "id": "minecraft:hopper",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Sell Item",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Click items in your inventory to sell",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "them to this Shop!",
+       "italic": false,
+       "color": "gray"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 50,
+   "stack": {
+    "id": "minecraft:barrier",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Close",
+      "italic": false,
+      "color": "white"
+     }
+    }
+   }
+  },
+  {
+   "slot": 51,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 52,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 53,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  }
+ ]
+}

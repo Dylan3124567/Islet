@@ -1,0 +1,241 @@
+{
+  "id": "pets",
+  "part": "systems",
+  "title": "Pets",
+  "summary": "How pets work: getting them, levelling and Pet Growth, pet items and candy, Pet Score and Magic Find, the right pet for each skill, Kat's upgrades and George's offers.",
+  "icon": "PET_ITEM_TIER_BOOST",
+  "pages": [
+    {
+      "id": "pets_overview",
+      "title": "Pets at a glance",
+      "summary": "What pets are, where they come from and how this chapter is organised.",
+      "blocks": [
+        {"t": "p", "text": "A pet is a companion you summon from the Pets menu. While it is summoned you get its stats and perks, and it gains levels from the skill XP you earn. Only one pet is active at a time, and it is one of the cheapest big upgrades in SkyBlock: a good pet can be worth more than a piece of armor for the skill you are playing."},
+        {"t": "h", "text": "Where pets come from"},
+        {"t": "list", "items": [
+          "Crafting from an egg item, which is the way most common pets start.",
+          "Mob and boss drops, for example from dragons, Scatha, Yetis and the Loch Emperor. Magic Find helps these drops.",
+          "Buying them from a shop or the Dark Auction, or from NPCs such as [[ANGLER_MARVIN_NPC]], who sells a Dolphin.",
+          "Forging them in the Forge, or earning them from milestones in Mining, Fishing and Kuudra.",
+          "Special events and quests, such as the Montezuma pet from the Rift (see [[#rift_montezuma]]) and the pets sold by Pesthunter Phillip."
+        ]},
+        {"t": "p", "text": "Most pets start at a low rarity and are made better by Kat, which is covered on [[#pets_kat]]. A pet's rarity matters as much as its level: a higher rarity raises its stats and unlocks better perks, and it also makes it cheaper to level."},
+        {"t": "h", "text": "Pages"},
+        {"t": "list", "items": [
+          "[[#pets_leveling]] explains the XP curve and what makes pets level faster.",
+          "[[#pets_boost]] covers pet items, candy and food.",
+          "[[#pets_score]] explains Pet Score and Magic Find.",
+          "[[#pets_by_skill]] lists the pets worth using for each skill.",
+          "[[#pets_menu]] covers the Pets menu, slots and Exp Share.",
+          "[[#pets_kat]] covers upgrading rarity at Kat, and [[#pets_george]] covers selling pets to George.",
+          "[[#pets_mistakes]] lists the common errors."
+        ]},
+        {"t": "npcs", "rows": [
+          {"id": "KAT_NPC", "mark": "required", "why": "She upgrades the rarity of your pets, and no other NPC can.", "wants": "Coins, time and sometimes special items", "reward": "A pet of the next rarity"},
+          {"id": "GEORGE_NPC", "mark": "worth", "why": "He is the NPC that buys pets from you for coins, which is useful for pets you will never use."},
+          {"id": "ZOG_NPC", "mark": "worth", "why": "He sells most pet items for coins."},
+          {"id": "ELIZABETH_NPC", "mark": "worth", "why": "She sells bits items such as the Ultimate Carrot Candy Upgrade."}
+        ]},
+        {"t": "hint", "kind": "tip", "text": "Do not buy a big pet before you know what you want. A small, correct pet for the skill you are levelling does more than an expensive wrong one."},
+        {"t": "p", "text": "Pets also help your [[#levels|SkyBlock level]], since every Pet Score point gives 3 SkyBlock XP, and they feed the [[#accessories]] and [[#reforges]] planning for your stats."}
+      ]
+    },
+    {
+      "id": "pets_leveling",
+      "title": "Levelling and Pet Growth",
+      "summary": "The XP curve, the multipliers that apply to your pet XP and what Pet Growth is.",
+      "blocks": [
+        {"t": "p", "text": "Pets level from the skill XP you earn while they are out. A pet gains the most XP when you earn XP in the skill it belongs to, and a smaller share when the skill does not match. Carpentry, Taming, Dungeoneering, Runecrafting and Social XP give no pet XP at all."},
+        {"t": "p", "text": "Most pets stop at level 100. The Golden Dragon, Jade Dragon and Rose Dragon go to level 200, but the XP for levels 100 to 200 is the same as the XP for going from 99 to 100, so the second half of a dragon's life is cheap compared to the first."},
+        {"t": "h", "text": "Total XP for level 100 by rarity"},
+        {"t": "p", "text": "A higher rarity starts further along the XP table, which is why it needs less XP to reach level 100. These totals come from the item data and show how big the saving is."},
+        {"t": "table", "head": ["Rarity", "Total XP to level 100"], "rows": [
+          ["Common", "5,624,785"],
+          ["Uncommon", "8,644,220"],
+          ["Rare", "12,626,665"],
+          ["Epic", "18,608,500"],
+          ["Legendary", "25,353,230"]
+        ]},
+        {"t": "p", "text": "Mythic pets use the same table as Legendary ones. Note that a higher rarity needs more XP in total, but it gives better stats, so levelling a common pet to 100 is far cheaper but far weaker."},
+        {"t": "gen", "what": "petrarity"},
+        {"t": "h", "text": "Pet Growth"},
+        {"t": "p", "text": "Pet Growth is the stat that makes pets level faster, and each point adds 1% to the pet XP you gain. It replaced the old Pet Luck and the old XP boosting wisdom stats, and it no longer scales in Dungeons."},
+        {"t": "list", "items": [
+          "Your Taming level gives base Pet Growth, from +1 up to +60.",
+          "Pet items give a lot: the All Skills Exp Boost gives +10, and the skill specific boosts give +15 to +60 depending on rarity.",
+          "A few pets add Pet Growth themselves, the [[REINDEER;4|Reindeer]] and the [[DOLPHIN;4|Dolphin]] among them.",
+          "Smaller sources include potions, the Jacobus Register, Beastmaster Crests and some event perks."
+        ]},
+        {"t": "p", "text": "On top of Pet Growth there are multipliers. Fishing XP counts 1.5 times, and some pet items give 1.1 to 1.5 times. XP from a skill that does not match your pet is divided by 3, and Alchemy and Enchanting XP are divided by 4 when they do not match."},
+        {"t": "hint", "kind": "info", "text": "The community wiki flags its own levelling section as outdated, since the game moved from wisdom to Pet Growth. Treat exact formulas with care and trust the numbers in your own pet's tooltip."},
+        {"t": "hint", "kind": "tip", "text": "Always put a pet that matches the skill in your Pets menu before you start a long session. Using a Mining pet while farming wastes most of your XP."},
+        {"t": "p", "text": "Next: how to speed levelling up with items on [[#pets_boost]]."}
+      ]
+    },
+    {
+      "id": "pets_boost",
+      "title": "Pet items, candy and food",
+      "summary": "What a pet can hold, how to feed it and which items are worth the coins.",
+      "blocks": [
+        {"t": "p", "text": "Every pet can hold one pet item at a time. You apply it by right-clicking the item while your pet is summoned in the world, not from the menu. You can swap items freely, but getting a consumed item back costs coins or a Super Scrubber."},
+        {"t": "h", "text": "Items worth knowing"},
+        {"t": "list", "items": [
+          "The **Growth Boost** items ([[PET_ITEM_FISHING_SKILL_BOOST_EPIC|Epic Fishing Growth Boost]] and its siblings for each skill) give Pet Growth for one skill, from +15 (common) to +60 (epic), and are the standard levelling item.",
+          "[[PET_ITEM_ALL_SKILLS_BOOST_COMMON|All Skills Exp Boost]] gives +10 Pet Growth for any skill and is the cheap all rounder.",
+          "[[PET_ITEM_TIER_BOOST|Tier Boost]] raises a pet's rarity by one tier while it holds it. It is crafted from a Tier Boost Core ([[PET_ITEM_TIER_BOOST_DROP]]) and is a big stat upgrade.",
+          "[[PET_ITEM_EXP_SHARE|Exp Share]] makes a pet in an Exp Share slot gain a 15% share of your levelling, crafted from an [[PET_ITEM_EXP_SHARE_DROP|Exp Share Core]].",
+          "[[PET_ITEM_LUCKY_CLOVER|Lucky Clover]], [[PET_ITEM_TEXTBOOK|Textbook]] and [[PET_ITEM_QUICK_CLAW|Quick Claw]] are stat items for specific pets, such as farming (Overbloom), intelligence builds and mining.",
+          "[[PET_ITEM_BUBBLEGUM|Bubblegum]] doubles the duration of deployables you place.",
+          "[[LOTUS_CROWN]] makes diamond trophies 10% more likely, which makes it the pick for a trophy fishing pet."
+        ]},
+        {"t": "items", "title": "Pet items", "ids": ["PET_ITEM_TIER_BOOST", "PET_ITEM_EXP_SHARE", "PET_ITEM_ALL_SKILLS_BOOST_COMMON", "PET_ITEM_FISHING_SKILL_BOOST_EPIC", "PET_ITEM_COMBAT_SKILL_BOOST_EPIC", "PET_ITEM_LUCKY_CLOVER", "PET_ITEM_TEXTBOOK", "LOTUS_CROWN"]},
+        {"t": "p", "text": "Zog sells most pet items for coins, and the price rises with the item's rarity, from 25,000 coins for a common item to 1,000,000 for a mythic one. A [[ZOG_ANVIL]] upgrades many items to a higher level."},
+        {"t": "h", "text": "Candy and food"},
+        {"t": "table", "head": ["Food", "Pet XP"], "rows": [
+          ["[[SIMPLE_CARROT_CANDY]]", "20,000"],
+          ["Great Carrot Candy", "200,000"],
+          ["[[SUPERB_CARROT_CANDY]]", "750,000"],
+          ["[[ULTIMATE_CARROT_CANDY]]", "1,500,000"],
+          ["[[PET_CAKE]]", "10,000"]
+        ]},
+        {"t": "p", "text": "A pet can eat only 10 candies in its whole life, so feed the biggest candy you can afford to the pet you plan to keep. The Ultimate candy is crafted from 8 Superb candies and one Ultimate Carrot Candy Upgrade, which Elizabeth sells for 8,000 Bits."},
+        {"t": "p", "text": "The [[CADUCOUS_FEEDER]] feeds an Ultimate candy to a pet for 1,650,000 XP, has 2 charges and reloads after 20 hours, and the candies it eats do not count towards the 10 candy limit. Other food: Chyme gives 90,000 XP, and Fish Food gives varying amounts."},
+        {"t": "hint", "kind": "warn", "text": "Do not waste the 10 candy limit on a pet you will swap out soon. Feed candy only to a pet you are keeping, because the limit cannot be reset."},
+        {"t": "hint", "kind": "tip", "text": "Pet items are consumed when you use them, so put a Tier Boost on the pet you plan to use for the longest time."},
+        {"t": "p", "text": "To plan which pet to use, continue to [[#pets_by_skill]]."}
+      ]
+    },
+    {
+      "id": "pets_score",
+      "title": "Pet Score and Magic Find",
+      "summary": "How a pet collection becomes Magic Find and SkyBlock XP.",
+      "blocks": [
+        {"t": "p", "text": "Pet Score counts the unique pets you own. You get points for each different pet by its rarity, and if you own duplicates only the best copy counts. A pet at max level gives an extra +1."},
+        {"t": "table", "head": ["Rarity", "Pet Score"], "rows": [
+          ["Common", "1"],
+          ["Uncommon", "2"],
+          ["Rare", "3"],
+          ["Epic", "4"],
+          ["Legendary", "5"],
+          ["Mythic", "6"],
+          ["Special and Very Special", "0"]
+        ]},
+        {"t": "p", "text": "Pet Score does two things: every point gives 3 SkyBlock XP, and it unlocks a small amount of Magic Find at set thresholds."},
+        {"t": "table", "head": ["Pet Score", "Magic Find"], "rows": [
+          ["10", "+1"],
+          ["25", "+2"],
+          ["50", "+3"],
+          ["75", "+4"],
+          ["100", "+5"],
+          ["130", "+6"],
+          ["175", "+7"],
+          ["225", "+8"],
+          ["275", "+9"],
+          ["325", "+10"],
+          ["375", "+11"],
+          ["450", "+12"],
+          ["500", "+13"]
+        ]},
+        {"t": "p", "text": "The easiest score comes from a wide collection of cheap pets, not a few expensive ones. Rare and Common pets still give 1 to 3 points, and they cost almost nothing compared to Legendary pets."},
+        {"t": "hint", "kind": "tip", "text": "Keep one of each pet you can, even at level 1. The collection, not the level, gives you Pet Score, and a max level pet adds only +1."},
+        {"t": "hint", "kind": "info", "text": "Magic Find from Pet Score only gives a few points at the start. Dedicated Magic Find items are better for an early boost, see [[#accessories]]."},
+        {"t": "p", "text": "To see how the score ties into the rest of the game's levelling, look at [[#levels]]."}
+      ]
+    },
+    {
+      "id": "pets_by_skill",
+      "title": "Which pet for which skill",
+      "summary": "A pet to look at for each skill, with the stats at level 100.",
+      "blocks": [
+        {"t": "p", "text": "This page lists pets worth considering for each skill. The stats come from the item data at level 100 for the highest rarity the data lists, so they are the best case. Always check your own pet's tooltip, because the right pet also depends on your gear and your budget."},
+        {"t": "h", "text": "Combat"},
+        {"t": "p", "text": "The [[ENDER_DRAGON;4|Ender Dragon]] gives crit chance, crit damage and strength, the [[GOLDEN_DRAGON;4|Golden Dragon]] gives strength and attack speed and levels to 200, and the [[WOLF;4|Wolf]], [[GRIFFIN;4|Griffin]], [[TIGER;4|Tiger]] and [[KUUDRA;4|Kuudra]] are the other common choices."},
+        {"t": "h", "text": "Mining"},
+        {"t": "p", "text": "The [[SCATHA;4|Scatha]] gives Mining Speed and Mining Fortune, the [[ROCK;4|Rock]] gives Defense and True Defense, and the [[COPPER_GOLEM;4|Copper Golem]], [[MOLE;4|Mole]] and [[GLACITE_GOLEM;4|Glacite Golem]] are Mining Speed pets. Pick by whether you are short on speed or fortune."},
+        {"t": "h", "text": "Farming"},
+        {"t": "p", "text": "The [[ELEPHANT;4|Elephant]] and [[MOOSHROOM_COW;4|Mooshroom Cow]] give Farming Fortune, with the Mooshroom Cow giving 100 at the top, and the [[BEE;4|Bee]], [[CHICKEN;4|Chicken]] and [[ROSE_DRAGON;4|Rose Dragon]] give some too. The [[MOSQUITO;4|Mosquito]] adds Bonus Pest Chance for Garden farms, see [[#garden_pests]]."},
+        {"t": "h", "text": "Fishing"},
+        {"t": "p", "text": "The [[MEGALODON;4|Megalodon]] gives Strength, Magic Find, Sea Creature Chance and Fishing Speed together, the [[SPINOSAURUS;4|Spinosaurus]] adds Fishing Speed and Trophy Chance, the [[FROG;4|Frog]] gives speed and Trophy Chance, and the [[REINDEER;4|Reindeer]] gives a large amount of Pet Growth. See [[#fishing_progression]] for how they fit into a fishing setup."},
+        {"t": "h", "text": "Foraging"},
+        {"t": "p", "text": "The [[JADE_DRAGON;4|Jade Dragon]] gives Strength and Foraging Fortune and levels to 200, and the [[SLOTH;4|Sloth]], [[LION;4|Lion]] and [[MONKEY;4|Monkey]] are the other options. See [[#foraging]] for the skill itself."},
+        {"t": "h", "text": "Alchemy, Enchanting and Taming"},
+        {"t": "p", "text": "Alchemy has the [[JELLYFISH;4|Jellyfish]], [[PARROT;4|Parrot]], [[SHEEP;4|Sheep]] and [[WITCH;4|Witch]], Enchanting has the [[GUARDIAN;4|Guardian]], and Taming has the [[OWL;4|Owl]]."},
+        {"t": "hint", "kind": "warn", "text": "A pet marked for one skill gains a third of the XP from another. Your fishing pet will level slowly while you farm, so swap pets when you change activity."},
+        {"t": "hint", "kind": "tip", "text": "Do not buy two similar pets. One strong pet per skill, plus a Pet Score collection of cheap pets, is the efficient set."}
+      ]
+    },
+    {
+      "id": "pets_menu",
+      "title": "The Pets menu and Exp Share",
+      "summary": "How to summon pets, how many you can store and how to share XP.",
+      "blocks": [
+        {"t": "p", "text": "You open the Pets menu from the SkyBlock Menu or with the pets command. It shows every pet you own, lets you summon or hide the active one and shows its stats and perks. The menu holds 112 pets, and you can buy 28 more slots twice for 5,000 Bits each."},
+        {"t": "p", "text": "Pet items must be applied by right-clicking a summoned pet in the world. You cannot apply them from the menu."},
+        {"t": "h", "text": "Exp Share"},
+        {"t": "p", "text": "Exp Share lets pets that are not summoned also gain XP. You get one slot for free, and the other two need a mayor perk. The share is the sum of several sources: 0.2% per Taming level (up to 12%), the Exp Share pet item for 15%, and a perk worth 10%, with a total cap of 47%."},
+        {"t": "p", "text": "Pets in the Exp Share slots gain nothing unless a pet is summoned, and the pet you have summoned does not get the bonus."},
+        {"t": "hint", "kind": "tip", "text": "Put a pet you want to level next into the Exp Share slot, so it is growing quietly while your main pet works."},
+        {"t": "p", "text": "Skill levels, including Taming, are covered on [[#levels]]. Back to the overview at [[#pets_overview]]."}
+      ]
+    },
+    {
+      "id": "pets_kat",
+      "title": "Upgrading pets at Kat",
+      "summary": "How rarity upgrades work, what they cost and how to skip the wait.",
+      "blocks": [
+        {"t": "p", "text": "Kat is the pet sitter. You hand her a pet and she returns it after some time at the next rarity. The cost is coins, time and for some steps one or more items. The numbers come from the item data."},
+        {"t": "npcs", "rows": [
+          {"id": "KAT_NPC", "mark": "required", "why": "The only way to raise a pet's rarity for coins, found in the hub.", "wants": "Coins, time and sometimes items", "reward": "A pet with its rarity raised by one tier"}
+        ]},
+        {"t": "h", "text": "Example: Armadillo"},
+        {"t": "table", "head": ["Step", "Cost", "Wait"], "rows": [
+          ["Common to Uncommon", "10,000 coins", "3 hours"],
+          ["Uncommon to Rare", "30,000 coins", "10 hours"],
+          ["Rare to Epic", "250,000 coins", "2 days"],
+          ["Epic to Legendary", "1,000,000 coins", "5 days"],
+          ["Legendary to Mythic", "1,000,000 coins and a Frozen Scute", "1 hour"]
+        ]},
+        {"t": "p", "text": "Many pets also ask for items on the middle steps. The Baby Yeti, for example, needs 32, then 64, then 128 [[ICE_HUNK|Ice Hunks]], and 8 [[BLUE_ICE_HUNK|Hunks of Blue Ice]] on the way to Legendary, and a [[POCKET_SIZED_IGLOO]] for Mythic. Always check the pet's own page in the guide for its exact list."},
+        {"t": "h", "text": "Mythic upgrades"},
+        {"t": "p", "text": "Some Legendary pets can be upgraded once more, at a short wait of 1 hour (or less) and a special item. A few of the items are:"},
+        {"t": "items", "title": "Mythic upgrade items", "ids": ["FROZEN_SCUTE", "ROYAL_JELLY", "TRUNK_POLISH", "BLACK_WOOLEN_YARN", "RADIOACTIVE_VIAL", "SCUTTLER_SHELL", "RAT_JETPACK", "MAGIC_TOP_HAT"]},
+        {"t": "p", "text": "Those items are a good example of how pets tie into the rest of the game: a Flying Fish needs a Radioactive Vial from a fishing creature ([[LORD_JAWBUS_SC|Lord Jawbus]]), and the Hermit Crab needs a Scuttler Shell. See [[#fishing_creatures]]."},
+        {"t": "h", "text": "Skipping the wait"},
+        {"t": "p", "text": "Give Kat a [[KAT_FLOWER]] to skip 1 day of the wait, or a [[KAT_BOUQUET]] to skip 5 days. They are worth using on the long steps, where each skipped day saves the most waiting."},
+        {"t": "hint", "kind": "warn", "text": "Do not send away the pet you are using right now. Kat keeps it for the whole wait, so upgrade a pet you can do without, or start the upgrade when you are about to stop playing."},
+        {"t": "hint", "kind": "tip", "text": "Do the long upgrades while you are away. You can level another pet while Kat works."},
+        {"t": "p", "text": "Pets you will not use can be sold, see [[#pets_george]]."}
+      ]
+    },
+    {
+      "id": "pets_george",
+      "title": "Selling pets to George",
+      "summary": "What George pays, what the numbers mean and when selling is a good idea.",
+      "blocks": [
+        {"t": "p", "text": "George is the NPC who buys pets from you in the hub. He is useful for pets you do not want to keep, because you get coins at once and do not have to wait for an auction to sell."},
+        {"t": "npcs", "rows": [
+          {"id": "GEORGE_NPC", "mark": "worth", "why": "He buys pets for coins, which is good for duplicates and pets you will never level.", "wants": "A pet", "reward": "Coins"}
+        ]},
+        {"t": "p", "text": "The item data contains a table of George's prices, listed by pet and rarity. Higher rarity pays much more: a common Bee is listed at 25 coins and a legendary Bee at 250,000, while a legendary Blue Whale is 5,000,000, a legendary Elephant 5,000,000 and a mythic Elephant 10,000,000."},
+        {"t": "p", "text": "I could not confirm how George's final offer depends on the pet's level, so use the table as a rough guide only. The real offer is shown when you talk to him, and you can refuse it at no cost."},
+        {"t": "hint", "kind": "warn", "text": "Do not sell a pet to George before checking the Auction House. Rare and highly levelled pets often sell for much more to other players than he offers."},
+        {"t": "hint", "kind": "tip", "text": "Do not sell the last copy of a pet you do not own anywhere else. Pet Score counts unique pets, and even a level 1 copy gives points. See [[#pets_score]]."},
+        {"t": "p", "text": "If you are cleaning out your menu to make space, remember the 112 slot limit described on [[#pets_menu]]."}
+      ]
+    },
+    {
+      "id": "pets_mistakes",
+      "title": "Common mistakes",
+      "summary": "The pet errors that waste the most coins and time.",
+      "blocks": [
+        {"t": "hint", "kind": "warn", "text": "Levelling a pet while the wrong skill is active. Check the pet's skill before you start a session."},
+        {"t": "hint", "kind": "warn", "text": "Feeding all 10 candies to a pet you will replace. The limit is for the pet's life."},
+        {"t": "hint", "kind": "warn", "text": "Putting a consumable pet item on a pet you plan to swap out. The item is used up, and getting it back costs coins."},
+        {"t": "hint", "kind": "warn", "text": "Spending coins on a Legendary pet when a cheaper pet of the same type reaches the same stat. Compare the stat lines before you buy."},
+        {"t": "hint", "kind": "tip", "text": "Start the long Kat upgrades first thing, then play. The wait is real time and happens whether you are on or off."},
+        {"t": "hint", "kind": "tip", "text": "Build the Pet Score collection slowly with cheap pets. It gives SkyBlock XP and small Magic Find, and it costs little."},
+        {"t": "p", "text": "Pet gear and talismans that go with them are on [[#accessories]], and the skill pages ([[#fishing]], [[#garden]], [[#rift]]) show where each pet earns its keep."}
+      ]
+    }
+  ]
+}

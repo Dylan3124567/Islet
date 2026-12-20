@@ -1,0 +1,595 @@
+{
+  "id": "park",
+  "part": "journey",
+  "title": "The Park",
+  "summary": "The first foraging island: five tree zones with their own gates, the NPCs who trade logs for gear, and the Howling Cave wolves.",
+  "icon": "LOG-2",
+  "level": [
+    10,
+    30
+  ],
+  "pages": [
+    {
+      "id": "park_overview",
+      "title": "The Park at a glance",
+      "summary": "What the island is, how to unlock it, and what you do here.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The Park is the first Foraging island. It is made of several large islands joined by launch pads, and each one is a different forest with its own log type and its own level gate. You come here to level Foraging, to fill the log collections, to complete the log-trading quests that give you clothes and hats, to fight wolves in the Howling Cave and to find 12 fairy souls."
+        },
+        {
+          "t": "p",
+          "text": "To open it, reach Foraging level 1 and finish the short quest at the Foraging Camp in the Hub, see [[#hub_skill_areas]]. After that you can use the launch pad, a [[FORAGING_1_TRAVEL_SCROLL]] or **/warp park**. Other warps are **/warp jungle** for Jungle Island, **/warp howl** for the Howling Cave, and **/warp spirit** and **/warp soul** for the caves further in."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Zone",
+            "Logs",
+            "Foraging level",
+            "Quest needed"
+          ],
+          "rows": [
+            [
+              "Birch Park",
+              "[[LOG-2]]",
+              "1",
+              "None"
+            ],
+            [
+              "Spruce Woods",
+              "[[LOG-1]]",
+              "2",
+              "Into the Woods"
+            ],
+            [
+              "Dark Thicket",
+              "[[LOG_2-1]]",
+              "3",
+              "A Helping Hand"
+            ],
+            [
+              "Savanna Woodland",
+              "[[LOG_2]]",
+              "4",
+              "Trial of Fire"
+            ],
+            [
+              "Jungle Island",
+              "[[LOG-3]]",
+              "5",
+              "The Rebuild"
+            ]
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "info",
+          "text": "The levels and quest names come from the community wiki, which warns that parts of it may be out of date. If a gate looks different in game, trust the game."
+        },
+        {
+          "t": "p",
+          "text": "Newer Foraging islands exist as well, see [[#foraging]] for them. The Park is the simple, low-risk start. You will leave it behind at a high Foraging level."
+        },
+        {
+          "t": "h",
+          "text": "Pages in this chapter"
+        },
+        {
+          "t": "list",
+          "items": [
+            "[[#park_zones]]: the zones and what to do in each.",
+            "[[#park_npcs]]: NPCs, quests and the clothes and hats they give.",
+            "[[#park_foraging]]: tools, collections and how Foraging works.",
+            "[[#park_combat]]: Howling Cave, wolves and spirits.",
+            "[[#park_gear_money]]: gear and money.",
+            "[[#park_mistakes]]: mistakes and the next step."
+          ]
+        },
+        {
+          "t": "items",
+          "title": "Every log of the Park",
+          "ids": [
+            "LOG",
+            "LOG-2",
+            "LOG-1",
+            "LOG_2-1",
+            "LOG_2",
+            "LOG-3"
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Take a [[BEGINNER_FORAGING_SACK]] with you. Logs fill an inventory in a few minutes."
+        },
+        {
+          "t": "p",
+          "text": "If you have not yet started, read [[#start_tools_skills]] for how the skill works and [[#hub]] for the Hub quests. When you are done here, the next chapters are [[#spiders_den]] for combat or [[#goldmine]] for mining."
+        }
+      ]
+    },
+    {
+      "id": "park_zones",
+      "title": "The five zones",
+      "summary": "What each zone gives, in the order that you unlock them.",
+      "blocks": [
+        {
+          "t": "h",
+          "text": "Birch Park"
+        },
+        {
+          "t": "p",
+          "text": "The entry zone with birch trees. Charlie stands here, and Vanessa too. Chop birch logs to level Foraging 1 to 2 and fill the first birch collections. Charlie will make you a pair of trousers for 64 birch logs, see [[#park_npcs]], and gives you a travel scroll to the Park."
+        },
+        {
+          "t": "h",
+          "text": "Spruce Woods"
+        },
+        {
+          "t": "p",
+          "text": "Needs Foraging 2 and the Into the Woods quest. It has spruce trees, the Viking Longhouse and Gustave, who starts the Woods Race. Kelly sells a T-shirt for 128 spruce logs."
+        },
+        {
+          "t": "h",
+          "text": "Dark Thicket"
+        },
+        {
+          "t": "p",
+          "text": "Needs Foraging 3 and the A Helping Hand quest. Dark oak trees grow here, and Ryan introduces the Trials of Fire. A weak wall leads to the Howling Cave, which is where the wolves live, see [[#park_combat]]."
+        },
+        {
+          "t": "h",
+          "text": "Savanna Woodland"
+        },
+        {
+          "t": "p",
+          "text": "Needs Foraging 4 and the Trial of Fire quest. Acacia trees grow here, and Melody's Plateau, Master Tactician Funk and Worker Xavier are around. A weak wall leads to the Soul Cave."
+        },
+        {
+          "t": "h",
+          "text": "Jungle Island"
+        },
+        {
+          "t": "p",
+          "text": "Needs Foraging 5 and The Rebuild quest. Jungle trees grow here, and Molbert sells the Mole Hat. It also has access to the Spirit Cave."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Zone",
+            "Best for",
+            "Shop or NPC to visit"
+          ],
+          "rows": [
+            [
+              "Birch Park",
+              "Foraging 1 to 2, birch collection",
+              "Charlie"
+            ],
+            [
+              "Spruce Woods",
+              "Foraging 2 to 3, the Woods Race",
+              "Gustave, Joyful Viking"
+            ],
+            [
+              "Dark Thicket",
+              "Foraging 3 to 4, access to wolves",
+              "Ryan"
+            ],
+            [
+              "Savanna Woodland",
+              "Foraging 4 to 5, Melody's Harp",
+              "Master Tactician Funk, Melody"
+            ],
+            [
+              "Jungle Island",
+              "Foraging 5 and up",
+              "Molbert"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "The zones are joined by launch pads. Fast travel scrolls and warp commands save you from walking back to the start every time. Fairy souls are scattered over all of them, see [[#fairy_souls]]."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "The trees regrow, so keep chopping the same zone until you finish its collection. Moving to a new zone as soon as you can is faster, because each one has a log type that you also need."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Do not walk into the Howling Cave or Soul Cave at your first visit. The mobs in them are far higher level than a Foraging 3 player, see [[#park_combat]]."
+        }
+      ]
+    },
+    {
+      "id": "park_npcs",
+      "title": "NPCs and quests",
+      "summary": "Who is required, who is worth it, and what the log-for-clothes trades are.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The Park's NPCs mostly trade logs for clothes and trinkets and run a few quest chains. Only a few of them matter for progress. The rest are flavour."
+        },
+        {
+          "t": "npcs",
+          "rows": [
+            {
+              "id": "CHARLIE_NPC",
+              "mark": "worth",
+              "why": "Charlie gives you the Park travel scroll and trades birch logs for a pair of trousers.",
+              "wants": "64 birch logs.",
+              "reward": "Charlie's Trousers and a travel scroll."
+            },
+            {
+              "id": "VANESSA_NPC",
+              "mark": "flavor",
+              "why": "Vanessa sells rain for coins, which is a joke and a pay-to-wait, not something you need.",
+              "wants": "5,000 coins per minute of rain.",
+              "reward": "Rain."
+            },
+            {
+              "id": "GUSTAVE_NPC",
+              "mark": "worth",
+              "why": "Gustave starts the Woods Race, a timed run between Spruce Woods and the Jungle that pays a reward at each tier.",
+              "wants": "Run the race faster each time.",
+              "reward": "Race rewards."
+            },
+            {
+              "id": "JOYFUL_VIKING_NPC",
+              "mark": "worth",
+              "why": "The Joyful Viking sells the travel scroll to Jungle Island and a few trinkets.",
+              "wants": "Coins.",
+              "reward": "Viking's Tear, Jungle Island scroll, Raider Axe."
+            },
+            {
+              "id": "MELANCHOLIC_VIKING_NPC",
+              "mark": "flavor",
+              "why": "The Melancholic Viking is the sad half of the Longhouse pair and has no shop."
+            },
+            {
+              "id": "RYAN_NPC",
+              "mark": "required",
+              "why": "Ryan starts the Trials of Fire, the quest that opens Savanna Woodland.",
+              "wants": "Complete the trial.",
+              "reward": "Campfire badges."
+            },
+            {
+              "id": "OLD_SHAMAN_NYKO_NPC",
+              "mark": "worth",
+              "why": "Nyko sells True Essence and a True Protection book, both costly and for later.",
+              "wants": "Coins.",
+              "reward": "True Essence, True Protection."
+            },
+            {
+              "id": "MELODY_NPC",
+              "mark": "worth",
+              "why": "Melody asks for acacia logs to fix her harp, then lets you play it for rewards.",
+              "wants": "512 acacia logs.",
+              "reward": "Melody's Shoes and harp songs."
+            },
+            {
+              "id": "MASTER_TACTICIAN_FUNK_NPC",
+              "mark": "worth",
+              "why": "Funk sells the Tactician's Sword and the Wood Singularity.",
+              "wants": "Coins, or a lot of enchanted logs.",
+              "reward": "Sword and an upgrade item."
+            },
+            {
+              "id": "MOLBERT_NPC",
+              "mark": "worth",
+              "why": "Molbert trades jungle logs for the Mole Hat.",
+              "wants": "512 jungle logs.",
+              "reward": "Mole Hat."
+            }
+          ]
+        },
+        {
+          "t": "h",
+          "text": "The log-for-gear trades"
+        },
+        {
+          "t": "table",
+          "head": [
+            "NPC",
+            "Wants",
+            "Gives"
+          ],
+          "rows": [
+            [
+              "Charlie",
+              "64 birch logs",
+              "[[CHARLIE_TROUSERS]]"
+            ],
+            [
+              "Kelly",
+              "128 spruce logs",
+              "[[KELLY_TSHIRT]]"
+            ],
+            [
+              "Melody",
+              "512 acacia logs",
+              "Melody's Shoes"
+            ],
+            [
+              "Molbert",
+              "512 jungle logs",
+              "[[MOLE_HAT]]"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "These are the best log sinks in the early game, because they give a reward and fill collections at the same time. Do them in order as you unlock each zone."
+        },
+        {
+          "t": "h",
+          "text": "Other quests"
+        },
+        {
+          "t": "list",
+          "items": [
+            "The **Woods Race** with Gustave rewards faster times.",
+            "The **Trial of Fire** with Ryan gives campfire badges, see [[CAMPFIRE_TALISMAN_1]].",
+            "**Romero and Juliette** is a long item quest in the Park that rewards a ring of love.",
+            "**Melody's Harp** lets you play songs for prizes."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "For the Hub side of the same questline see [[#hub_quests]], and for the bigger picture of foraging see [[#foraging]]."
+        }
+      ]
+    },
+    {
+      "id": "park_foraging",
+      "title": "Foraging basics",
+      "summary": "How the skill works, which tools to use, which collections to push.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Foraging is the skill of cutting trees. Each log you break gives Foraging experience and counts to a collection. Foraging gives permanent bonuses with each level, such as strength, see [[#levels]]. It also feeds the Park's trading quests, so it is rewarding for any player."
+        },
+        {
+          "t": "items",
+          "title": "Foraging tools",
+          "ids": [
+            "WOOD_AXE",
+            "ROOKIE_AXE",
+            "PROMISING_AXE",
+            "EFFICIENT_AXE",
+            "SWEET_AXE",
+            "TREECAPITATOR_AXE",
+            "BEGINNER_FORAGING_SACK"
+          ]
+        },
+        {
+          "t": "list",
+          "items": [
+            "The [[ROOKIE_AXE]] and [[PROMISING_AXE]] are cheap and available from the Lumber Merchant in the Hub.",
+            "The [[EFFICIENT_AXE]] and [[SWEET_AXE]] come next, also from the Lumber Merchant.",
+            "A [[TREECAPITATOR_AXE]] breaks a whole tree at once. It is a mid-game purchase, so do not rush it.",
+            "A [[BEGINNER_FORAGING_SACK]] stores the logs for you."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Collections to push"
+        },
+        {
+          "t": "p",
+          "text": "Each log is its own collection. Finish the first several tiers of every log, because they unlock minion recipes (Oak, Birch, Spruce, Dark Oak, Acacia and Jungle minions) and some gear. Enchanted logs are crafted from the base log and are what many recipes ask for."
+        },
+        {
+          "t": "items",
+          "title": "Enchanted logs",
+          "ids": [
+            "ENCHANTED_OAK_LOG",
+            "ENCHANTED_BIRCH_LOG",
+            "ENCHANTED_SPRUCE_LOG",
+            "ENCHANTED_DARK_OAK_LOG",
+            "ENCHANTED_ACACIA_LOG",
+            "ENCHANTED_JUNGLE_LOG"
+          ]
+        },
+        {
+          "t": "items",
+          "title": "Foraging minions",
+          "ids": [
+            "OAK_GENERATOR_1",
+            "BIRCH_GENERATOR_1",
+            "SPRUCE_GENERATOR_1",
+            "DARK_OAK_GENERATOR_1",
+            "ACACIA_GENERATOR_1",
+            "JUNGLE_GENERATOR_1"
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Put one or two foraging minions on your island, see [[#minions]], and cut by hand in the Park when you have time. That combination levels fast and also fills the log collections."
+        },
+        {
+          "t": "p",
+          "text": "The Wood Singularity at Master Tactician Funk's shop needs a large number of enchanted logs of each kind, which is why a minion pays off here, see [[#park_gear_money]]."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "If your Foraging level is stuck, take a Foraging growth boost from Zog for a pet, see [[#pets]]."
+        }
+      ]
+    },
+    {
+      "id": "park_combat",
+      "title": "The Howling Cave and the spirits",
+      "summary": "The wolf caves, who lives in them and when to go.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The Park is not only trees. Three caves behind weak walls hold wolf-like mobs and are popular for Wolf Slayer, see [[#slayers]]. They are far harder than the forest and are for later."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Cave",
+            "Reached from",
+            "Mobs"
+          ],
+          "rows": [
+            [
+              "Howling Cave",
+              "Dark Thicket",
+              "Pack Spirits, a level 51 mob that drops dark oak logs"
+            ],
+            [
+              "Soul Cave",
+              "Savanna Woodland",
+              "Howling Spirits, level 51, drop acacia logs"
+            ],
+            [
+              "Spirit Cave",
+              "Jungle Island",
+              "Soul of the Alpha, a level 90 mob"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "According to the wiki, Pack Spirits and Howling Spirits have around 7,000 health, and the Soul of the Alpha has about 31,000 health, so the Park caves are a step above anything in the Hub. They drop logs, with rare chances at a hound pet and travel scrolls, see [[HOUND;0|Hound]], and the Soul of the Alpha can drop rare enchanted logs."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Do not start these caves with iron armour. Come back after the Spider's Den and a few levels of Combat, see [[#spiders_den]]."
+        },
+        {
+          "t": "npcs",
+          "rows": [
+            {
+              "id": "OLD_SHAMAN_NYKO_NPC",
+              "mark": "worth",
+              "why": "Nyko stands at the Howling Cave and sells True Essence, a pricey late-early item.",
+              "wants": "Coins.",
+              "reward": "True Essence."
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "text": "The wolf slayer is started from Maddox in the Hub, see [[#hub_combat]], and most players go to the Howling Cave for it."
+        }
+      ]
+    },
+    {
+      "id": "park_gear_money",
+      "title": "Gear and money",
+      "summary": "What to wear and how to earn coins in the Park.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Foraging gear is cheap. The main gear you will want is a decent axe and armour for the caves."
+        },
+        {
+          "t": "items",
+          "title": "Gear from the Park",
+          "ids": [
+            "TACTICIAN_SWORD",
+            "WOOD_SINGULARITY",
+            "VIKING_TEAR",
+            "RAIDER_AXE",
+            "PARK_JUNGLE_TRAVEL_SCROLL",
+            "TRUE_ESSENCE",
+            "CHARLIE_TROUSERS",
+            "KELLY_TSHIRT",
+            "MOLE_HAT"
+          ]
+        },
+        {
+          "t": "list",
+          "items": [
+            "The [[TACTICIAN_SWORD]] from Master Tactician Funk costs 35,000 coins and is an early weapon upgrade.",
+            "[[WOOD_SINGULARITY]] is a late-early item that costs many enchanted logs of each kind.",
+            "[[VIKING_TEAR]] is sold by the Joyful Viking for 15,000 coins. The [[PARK_JUNGLE_TRAVEL_SCROLL]] costs 70,000 coins and the [[RAIDER_AXE]] 130,000 coins.",
+            "The trade items (trousers, T-shirt, Mole Hat, shoes) are cheap and give small stat bonuses."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Money"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Sell logs and enchanted logs on the Bazaar, see [[#economy]].",
+            "Do the log-for-gear trades. They do not give coins, but the gear saves you buying it.",
+            "Keep foraging minions running, see [[#minions]].",
+            "Kill Pack Spirits later, they drop logs and a chance at a hound pet.",
+            "Sell extra enchanted logs once you have finished the collection tiers."
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Logs are some of the cheapest items on the Bazaar, so the profit comes from the volume. A minion line is the best way to get that."
+        },
+        {
+          "t": "p",
+          "text": "For other early income, see [[#goldmine_money]] and [[#farming_money]]."
+        }
+      ]
+    },
+    {
+      "id": "park_mistakes",
+      "title": "Mistakes and the next step",
+      "summary": "What goes wrong in the Park and where to go next.",
+      "blocks": [
+        {
+          "t": "h",
+          "text": "Mistakes"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Walking past a gate without the quest. The launch pad will not work.",
+            "Selling logs you need for the trades.",
+            "Cutting oak when you want to unlock birch trades.",
+            "Entering the Howling Cave too early.",
+            "Forgetting a sack.",
+            "Paying for rain with Vanessa."
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Do not buy the Wood Singularity until you have enough enchanted logs of every type. The shop does not take partial payments."
+        },
+        {
+          "t": "h",
+          "text": "Checklist"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Foraging level 5 or higher.",
+            "All five zones unlocked.",
+            "Charlie's, Kelly's and Molbert's trades done.",
+            "A foraging minion at home.",
+            "A fairy soul or two found."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Next step"
+        },
+        {
+          "t": "p",
+          "text": "When the zones are open, the old Foraging line continues on newer islands, see [[#foraging]]. For another early area, see [[#spiders_den]] for combat, [[#goldmine]] for mining or [[#farming]] for farming. You can also return to the Hub's quests, see [[#hub_quests]]."
+        }
+      ]
+    }
+  ]
+}

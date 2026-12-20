@@ -1,0 +1,199 @@
+; what pets wear and eat
+; growth boosts: a token in the rarity colour with the tool of the skill on it
+[boost]
+A=3a3a48 metal
+E=c8ccd0 metal
+......ssss......
+....ssxxwwss....
+...sxxwwwwvvs...
+..sxx222222vvs..
+.sxx21111112vus.
+.sxw11111111vus.
+sxw2111111111vus
+sww2111111112vus
+swv2111111112uus
+svv1111111112uts
+.sv1111111111uts
+.svu11111112vus.
+..suu222222uts..
+...stuuuuutts...
+....ssttttss....
+......ssss......
+[PET_ITEM_COMBAT_SKILL_BOOST_* < boost]
+A=7a1a24 metal
+&sword 4,4
+[PET_ITEM_FARMING_SKILL_BOOST_* < boost]
+A=5a7a1a metal
+&wheat 4,4
+[PET_ITEM_FISHING_SKILL_BOOST_* < boost]
+A=1a4a8a metal
+&fish 4,4 A=8ac8ff
+[PET_ITEM_FORAGING_SKILL_BOOST_* < boost]
+A=1a5a34 metal
+&tree 4,4
+[PET_ITEM_MINING_SKILL_BOOST_* < boost]
+A=3a3a48 metal
+&pick 4,4 A=5ae0f0
+[PET_ITEM_ALL_SKILLS_BOOST_* < boost]
+A=4a1a7a metal
+&star 4,4
+[ALL_SKILLS_SUPER_BOOST < boost]
+A=1a1a3a metal
+E=4ae8f0 gem
+&star 4,4 A=ffe86a
+; three hooked blades on a strap
+; one big talon wrapped at the root
+[talon]
+A=6ad8c8 gem
+E=c8ccd0 cloth
+...........00...
+.........00550..
+........055430..
+.......0554320..
+......05543320..
+.....05544320...
+....055443320...
+...055444320....
+..s054443320....
+.sxs0443320s....
+sxwvs00000sus...
+sxwwvssssvuts...
+swxwwvvvvuuts...
+.swwvvvvuuts....
+..ssvvuuuss.....
+....sssss.......
+; a jaw, the gums have the rarity colour
+[jaw]
+A=f4ecd8 bone
+B=6a1028 cloth
+E=d8586a leather
+................
+...sssssssss....
+.ssxxwwwvvvuss..
+sxxwwwvvvvvuuts.
+sv54s54s54s43us.
+s0540540540430s.
+.0540440440430..
+.0440000000330..
+.s04abbbbba030s.
+.sx0540540430ts.
+.sxw44s44s33uts.
+.sxwwvwvvuvuuts.
+..swwwvvvvuuts..
+...ssvvvuutss...
+.....ssssss.....
+................
+; a stack of scales
+[scales]
+A=7ae8f0 gem
+E=c8ccd0 metal
+.....ssssss.....
+...ssxxwwvuss...
+..sx55554443us..
+..sw55444433us..
+..sw54444333ts..
+.sssss4433sssss.
+sxxwwus33sxwwuus
+sx5544ussx5543us
+sw5544tssw5543ts
+sw5443tssw5433ts
+sw4443tssw4433ts
+sv4433tssv4332ts
+.sv433s..sv332s.
+..sv3ts...sv2ts.
+...sts.....sts..
+....s.......s...
+[PET_ITEM_HARDENED_SCALES_* < scales]
+[REINFORCED_SCALES < scales]
+A=5a6a8a metal
+E=d89a3a metal
+[PET_ITEM_FLYING_PIG]
+; a piggy with a feather wing
+A=ff9ab4 leather
+B=ffffff fur
+C=ffc0d0 leather
+.........aaa....
+.......aafeda...
+......afeeedda..
+.00.00aeeddedca.
+0540054adedccba.
+05555544adcdcba0
+055544440abaa430
+05K44K4445444430
+gkjihg4444444330
+gjKjKg4444443330
+ghhhhg3444433320
+.gggg03333333220
+...0332222332220
+...0430..0430...
+...0220..0220...
+...0000..0000...
+[PET_ITEM_LUCKY_CLOVER]
+A=2fb03a leather
+...000...000....
+..05540.05430...
+.0555440544330..
+.05544344343320.
+..0544434343320.
+...0444343320...
+.00003444320000.
+0554433443343320
+0544343323433220
+0443432003343210
+.043320.00332210
+..000.05400000..
+.....0540.......
+....05430.......
+....0540........
+....000.........
+[PET_ITEM_TEXTBOOK < book]
+A=2a6ab8 leather
+C=f2c83a metal
+&paw 5,3 A=ffffff
+@4,1
+kj......jh
+@4,11
+ih......hg
+[PET_SATCHEL]
+A=a86a34 leather
+B=6a3a1c leather
+C=f2c43a metal
+....aaaaaaa.....
+...acb...bca....
+..acb.....bca...
+..ab.......ba...
+.0000000000000..
+055444444443330.
+0544444444443320
+0433333333333220
+0abbbbbbbbbbbaa0
+054433jjii433330
+05443jkKih433320
+0544433hh4333320
+0444333333333220
+0433333333332210
+.03222222222210.
+..000000000000..
+&paw 4,8 A=f0d0a0
+[PET_CAKE]
+A=f8e8d0 cloth
+B=f08ab0 cloth
+C=8a5a30 leather
+................
+.......aa.......
+......affa......
+.....aaeeaa.....
+...aaeeeeddaa...
+..aeefeeeeddca..
+.aeeeeeeedddccba
+.adcdddccdccbcba
+.0a4a4ab4a4a3a20
+.044444444443320
+.0kjjjjjjjjjiih0
+055444444444320.
+.0kjjjjjjjjjiih0
+.033333333332220
+..0000000000000.
+................
+&paw 4,2 A=6a2a1a flat
+; claws grow with the rarity

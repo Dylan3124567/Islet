@@ -1,0 +1,170 @@
+[
+ {
+  "id": "slayer_revenant",
+  "name": "Revenant Horror",
+  "category": "slayers",
+  "island": "hub",
+  "npc": "Maddox the Slayer",
+  "story": "Start it with Maddox the Slayer, kill zombies in Hub Graveyard and the Crypts until the boss spawns, then defeat it.",
+  "npcs": [
+   "Maddox the Slayer"
+  ],
+  "place": "Hub Graveyard and the Crypts",
+  "requires": [],
+  "steps": [
+   {
+    "text": "Talk to Maddox the Slayer and pick a tier",
+    "npc": "Maddox the Slayer"
+   },
+   {
+    "text": "Kill zombies until the boss spawns",
+    "npc": ""
+   },
+   {
+    "text": "Defeat the boss",
+    "npc": ""
+   }
+  ],
+  "rewards": []
+ },
+ {
+  "id": "slayer_tarantula",
+  "name": "Tarantula Broodfather",
+  "category": "slayers",
+  "island": "combat_1",
+  "npc": "Maddox the Slayer",
+  "story": "Start it with Maddox the Slayer, kill spiders in Spider's Den until the boss spawns, then defeat it.",
+  "npcs": [
+   "Maddox the Slayer"
+  ],
+  "place": "",
+  "requires": [],
+  "steps": [
+   {
+    "text": "Talk to Maddox the Slayer and pick a tier",
+    "npc": "Maddox the Slayer"
+   },
+   {
+    "text": "Kill spiders until the boss spawns",
+    "npc": ""
+   },
+   {
+    "text": "Defeat the boss",
+    "npc": ""
+   }
+  ],
+  "rewards": []
+ },
+ {
+  "id": "slayer_sven",
+  "name": "Sven Packmaster",
+  "category": "slayers",
+  "island": "hub",
+  "npc": "Maddox the Slayer",
+  "story": "Start it with Maddox the Slayer, kill wolfs in The Hub Ruins until the boss spawns, then defeat it.",
+  "npcs": [
+   "Maddox the Slayer"
+  ],
+  "place": "The Hub Ruins",
+  "requires": [],
+  "steps": [
+   {
+    "text": "Talk to Maddox the Slayer and pick a tier",
+    "npc": "Maddox the Slayer"
+   },
+   {
+    "text": "Kill wolfs until the boss spawns",
+    "npc": ""
+   },
+   {
+    "text": "Defeat the boss",
+    "npc": ""
+   }
+  ],
+  "rewards": []
+ },
+ {
+  "id": "slayer_voidgloom",
+  "name": "Voidgloom Seraph",
+  "category": "slayers",
+  "island": "combat_3",
+  "npc": "Maddox the Slayer",
+  "story": "Start it with Maddox the Slayer, kill endermans in The End until the boss spawns, then defeat it.",
+  "npcs": [
+   "Maddox the Slayer"
+  ],
+  "place": "",
+  "requires": [],
+  "steps": [
+   {
+    "text": "Talk to Maddox the Slayer and pick a tier",
+    "npc": "Maddox the Slayer"
+   },
+   {
+    "text": "Kill endermans until the boss spawns",
+    "npc": ""
+   },
+   {
+    "text": "Defeat the boss",
+    "npc": ""
+   }
+  ],
+  "rewards": []
+ },
+ {
+  "id": "slayer_inferno",
+  "name": "Inferno Demonlord",
+  "category": "slayers",
+  "island": "crimson_isle",
+  "npc": "Maddox the Slayer",
+  "story": "Start it with Maddox the Slayer, kill blazes in Crimson Isle until the boss spawns, then defeat it.",
+  "npcs": [
+   "Maddox the Slayer"
+  ],
+  "place": "",
+  "requires": [],
+  "steps": [
+   {
+    "text": "Talk to Maddox the Slayer and pick a tier",
+    "npc": "Maddox the Slayer"
+   },
+   {
+    "text": "Kill blazes until the boss spawns",
+    "npc": ""
+   },
+   {
+    "text": "Defeat the boss",
+    "npc": ""
+   }
+  ],
+  "rewards": []
+ },
+ {
+  "id": "slayer_riftstalker",
+  "name": "Riftstalker Bloodfiend",
+  "category": "slayers",
+  "island": "rift",
+  "npc": "Maddox the Slayer",
+  "story": "Start it with Maddox the Slayer, kill vampires in The Rift until the boss spawns, then defeat it.",
+  "npcs": [
+   "Maddox the Slayer"
+  ],
+  "place": "The Rift",
+  "requires": [],
+  "steps": [
+   {
+    "text": "Talk to Maddox the Slayer and pick a tier",
+    "npc": "Maddox the Slayer"
+   },
+   {
+    "text": "Kill vampires until the boss spawns",
+    "npc": ""
+   },
+   {
+    "text": "Defeat the boss",
+    "npc": ""
+   }
+  ],
+  "rewards": []
+ }
+]

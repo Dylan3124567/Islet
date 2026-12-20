@@ -1,0 +1,937 @@
+{
+  "id": "hub",
+  "part": "journey",
+  "title": "The Hub",
+  "summary": "The big shared town every player passes through: shops, bank, auction house and bazaar, the first farm, forest and mine, and the first mobs.",
+  "icon": "VILLAGE_TALISMAN",
+  "level": [
+    3,
+    20
+  ],
+  "pages": [
+    {
+      "id": "hub_overview",
+      "title": "The Hub at a glance",
+      "summary": "What the Hub is, how it is laid out and how to get around.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The Hub is the first public island and the centre of the game. Every player passes through it, it holds the services you will use for your entire SkyBlock life (bank, auction house, bazaar, museum, community center), and around the village there are small districts that teach each skill. It is also the junction that leads to every other island in this chapter order: the Barn and Mushroom Desert, the Park, Spider's Den and Golemforge."
+        },
+        {
+          "t": "hint",
+          "kind": "info",
+          "text": "The Hub was rebuilt in an update this year (the revamp that moved it to a newer version of the game), and parts of it were reworked again in version 0.28 in December. Names of buildings are the ones the current game uses, but a few places have moved. If a building is not where this guide says, use the map and the fast travel menu."
+        },
+        {
+          "t": "h",
+          "text": "The layout"
+        },
+        {
+          "t": "p",
+          "text": "You arrive in the **Village**, the middle of the island. From there, paths lead out to districts that each focus on one thing. This guide groups them the way a player uses them."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Group",
+            "Places",
+            "Read"
+          ],
+          "rows": [
+            [
+              "Services",
+              "Village, Bazaar Alley, Auction House, Bank, Community Center, Museum, Fashion Shop, Taylor's Shop, Abiphones & Co.",
+              "[[#hub_services]]"
+            ],
+            [
+              "Shops and crafting",
+              "Mining District, Library, Archery Range, Blacksmith, Hexatorum, Thaumaturgist, Pet Care, Combat Settlement",
+              "[[#hub_shops]]"
+            ],
+            [
+              "Skill areas",
+              "Farm and Farmhouse, Forest and Foraging Camp, Coal Mine, Fishing Outpost",
+              "[[#hub_skill_areas]]"
+            ],
+            [
+              "Combat",
+              "Graveyard, Crypts, Ruins, Tavern, Sewer, Catacombs entrance",
+              "[[#hub_combat]]"
+            ],
+            [
+              "Wilderness and secrets",
+              "Wilderness, Mountain, Weather Station, Wizard Tower, Security Hall, Dark Auction",
+              "[[#hub_wilderness]]"
+            ],
+            [
+              "NPCs and quests",
+              "Everyone you can talk to and what they give",
+              "[[#hub_npcs]]"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Getting around"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Walk. The Village is compact and the districts are a short run away.",
+            "Use the SkyBlock Menu's fast travel for places you have unlocked, see [[#start_menu]].",
+            "Warp commands are listed by the game: **/warp museum**, **/warp crypts**, **/warp castle**, **/warp da** for the Dark Auction, **/warp wizard**, **/warp elizabeth**, **/warp stonks** and **/warp carnival** all drop you in the Hub.",
+            "Use the Hub Selector NPC to switch to another copy of the Hub if yours is crowded or laggy."
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "When you need to buy and sell fast, learn the Bazaar and Auction House commands, they open from anywhere, so you do not need to walk to them. See [[#economy]]."
+        },
+        {
+          "t": "h",
+          "text": "What to do on your first visit"
+        },
+        {
+          "t": "steps",
+          "items": [
+            "Run to the farm and Farm Merchant, buy a [[ROOKIE_HOE]] if you need one, and plant wheat, see [[#hub_skill_areas]].",
+            "Visit the Mining District, buy a stone pickaxe and a [[BEGINNER_MINING_SACK]], see [[#hub_shops]].",
+            "Buy iron armour from Rosetta, then visit the Graveyard for your first fights, see [[#hub_combat]].",
+            "Check the bank and the bazaar once so you know where they are, see [[#hub_services]]."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "The rest of this chapter walks through each of those groups in detail, and [[#hub_next]] says where to go when you outgrow the Hub."
+        }
+      ]
+    },
+    {
+      "id": "hub_services",
+      "title": "Bank, auction house, bazaar and museum",
+      "summary": "The buildings every player uses, from the first hour to the end of the game.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "These five places are the services of SkyBlock. You do not need all of them on day one, but you should know what each is for so you do not waste coins or lose items. The deep explanations are in [[#economy]] and [[#museum]]; this page tells you what to do in the early game."
+        },
+        {
+          "t": "h",
+          "text": "The bank"
+        },
+        {
+          "t": "p",
+          "text": "The Bank keeps your coins safe. Coins in your purse are at risk: when you die, you lose part of your purse, and coins in the bank are never lost. The bank can also pay a small interest, and upgrading it raises the limit. The very first rule of money in SkyBlock is to bank anything you are not about to spend."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Dying loses coins from your purse. Deposit before every trip to a dangerous area, especially once you carry thousands of coins."
+        },
+        {
+          "t": "h",
+          "text": "The bazaar"
+        },
+        {
+          "t": "p",
+          "text": "Bazaar Alley holds the Bazaar. It is an instant market for raw materials, farming and mining items and many crafted goods, with a buy price and a sell price. You place an order and it fills when someone meets your price, or you buy and sell instantly at the market price. It is the easiest way to turn minion output into coins, and the easiest way to buy a stack of an item for a recipe. See [[#economy]]."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "When you only need a few items, buy instantly. When you need hundreds, place a buy order a little above the highest current order and come back later, because you save the gap between the two prices."
+        },
+        {
+          "t": "h",
+          "text": "The auction house"
+        },
+        {
+          "t": "p",
+          "text": "The Auction House is a player-to-player market for items that are not on the bazaar: weapons, armour, pets, accessories and rare materials. You list an item with a starting bid or a buy it now price and a time limit, and other players bid. The house keeps a small fee and, for some listings, a duration charge."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Check the price on the auction house before you sell, and look at the same item with the same reforge, stars, enchants and level. Selling too cheap is how new players give items away."
+        },
+        {
+          "t": "h",
+          "text": "The community center and museum"
+        },
+        {
+          "t": "p",
+          "text": "The Community Center is Elizabeth's building, home to long-term city projects and access to the election room where mayors are chosen, see [[#mayors]]. It also houses the Security Hall, a short quest about account security. The Museum is run by the Curator and lets you donate items for SkyBlock experience, see [[#museum]]. Donated items are not gone, you can take them out again."
+        },
+        {
+          "t": "p",
+          "text": "A good habit is to donate every early weapon and armour piece you upgrade past, because the museum levels are a clean way to gain SkyBlock levels without grinding."
+        },
+        {
+          "t": "h",
+          "text": "Smaller shops"
+        },
+        {
+          "t": "list",
+          "items": [
+            "**Fashion Shop:** Seymour sells tuxedos for a lot of coins, they are cosmetic-flavoured gear and not an early purchase.",
+            "**Taylor's Shop:** cosmetics for your armour.",
+            "**Abiphones & Co.:** Alda and Karis sell the basic Abiphone, a phone that collects the contacts you make, see [[#abiphone]]."
+          ]
+        },
+        {
+          "t": "npcs",
+          "rows": [
+            {
+              "id": "CURATOR_NPC",
+              "mark": "worth",
+              "why": "The Curator runs the museum, which gives SkyBlock experience for items you already own.",
+              "wants": "Donate items from your inventory.",
+              "reward": "SkyBlock experience, Museum rewards and a place to keep items that are otherwise dead weight."
+            },
+            {
+              "id": "MADAME_ELEANOR_Q_GOLDSWORTH_III_NPC",
+              "mark": "flavor",
+              "why": "Madame Eleanor explains parts of the Museum's lore and prizes, but donating does not require talking to her.",
+              "wants": "Nothing, mostly chat."
+            },
+            {
+              "id": "ELIZABETH_NPC",
+              "mark": "worth",
+              "why": "Elizabeth runs the Community Center, with city projects and a shop that becomes useful in the mid game.",
+              "wants": "Coins and project items for city projects.",
+              "reward": "Access to long-term upgrades and her shop."
+            },
+            {
+              "id": "SEYMOUR_NPC",
+              "mark": "flavor",
+              "why": "Seymour sells tuxedos for a huge number of coins each, which makes them a late-game cosmetic purchase.",
+              "wants": "A lot of coins.",
+              "reward": "Fancy outfits."
+            },
+            {
+              "id": "ALDA_NPC",
+              "mark": "flavor",
+              "why": "Alda sells a basic Abiphone, which you can ignore for a long time.",
+              "wants": "Coins.",
+              "reward": "The first phone."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hub_shops",
+      "title": "Shops and crafting buildings",
+      "summary": "Where to buy tools, armour, books and basic supplies, and what each costs.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The Hub has a shop for each skill. Shops sell basic supplies cheaply, and a few of them sell upgrades that you can only get from an NPC. Prices below are the ones the game shows today, taken from the game data."
+        },
+        {
+          "t": "h",
+          "text": "Mining District"
+        },
+        {
+          "t": "p",
+          "text": "The Mining Merchant sells a [[SPARE_WOOD_PICKAXE]], a [[STONE_PICKAXE]], a [[BEGINNER_MINING_SACK]], cobblestone, stone and coal. The sack is a small container that holds mining items outside your inventory, which is worth its cost the first time your inventory fills."
+        },
+        {
+          "t": "h",
+          "text": "Farm Merchant and Windmill"
+        },
+        {
+          "t": "p",
+          "text": "The Farm Merchant sells crops, animal drops and farming tools: a [[ROOKIE_HOE]], a [[ROOKIE_FARMING_AXE]] and a [[BEGINNER_AGRONOMY_SACK]]. If you want to buy crops cheaper, the Windmill Operator in the Barn sells most of the same crops for less, see [[#farming]]."
+        },
+        {
+          "t": "h",
+          "text": "Lumber Merchant"
+        },
+        {
+          "t": "p",
+          "text": "The Lumber Merchant at the Foraging Camp sells every kind of log, sticks, wooden tools, a [[ROOKIE_AXE]], a [[PROMISING_AXE]], an [[EFFICIENT_AXE]] and a [[BEGINNER_FORAGING_SACK]]. Buying logs here is the cheapest way to fill a collection when you cannot be bothered to chop."
+        },
+        {
+          "t": "h",
+          "text": "Combat Settlement"
+        },
+        {
+          "t": "p",
+          "text": "Rosetta sells armour: iron armour for a very small price, then Rosetta's set, a Squire set and a Mercenary set for more. The Weaponsmith sells swords and bows, among them an [[UNDEAD_SWORD]], a [[SPIDER_SWORD]] and a [[DIAMOND_SWORD]]. The Combat Merchant sells rotten flesh, bones, string and slimeballs, and also accessories: a [[ZOMBIE_TALISMAN]], a [[SKELETON_TALISMAN]], a [[VILLAGE_TALISMAN]] and an [[INTIMIDATION_TALISMAN]], plus a [[BEGINNER_COMBAT_SACK]]."
+        },
+        {
+          "t": "items",
+          "title": "A good first set of purchases",
+          "ids": [
+            "IRON_HELMET",
+            "IRON_CHESTPLATE",
+            "IRON_LEGGINGS",
+            "IRON_BOOTS",
+            "STONE_PICKAXE",
+            "ROOKIE_HOE",
+            "BEGINNER_MINING_SACK",
+            "UNDEAD_SWORD",
+            "ZOMBIE_TALISMAN"
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Library and other buildings"
+        },
+        {
+          "t": "p",
+          "text": "The Library holds the Master Librarian, who sells experience bottles, books and a few cheap enchanted books such as [[SHARPNESS;1]], [[PROTECTION;1]] and [[EFFICIENCY;1]]. The Enchantment Nerd explains enchanting. The Alchemist sells brewing supplies."
+        },
+        {
+          "t": "p",
+          "text": "The Archery Range belongs to Jax, who sells arrows (several kinds, many paid for with enchanted materials). The Blacksmith in the Hub, run by Dusk, reforges items, see [[#reforges]]. The Hexatorum is where The Handler upgrades items. The Thaumaturgist upgrades accessories, see [[#accessories]]."
+        },
+        {
+          "t": "npcs",
+          "rows": [
+            {
+              "id": "ROSETTA_NPC",
+              "mark": "worth",
+              "why": "Rosetta sells armour from the cheapest iron set up to Squire, Celeste, Mercenary and Starlight sets, a ladder you can climb in the early game.",
+              "wants": "Coins.",
+              "reward": "Armour, swords and wands."
+            },
+            {
+              "id": "WEAPONSMITH_NPC",
+              "mark": "worth",
+              "why": "The Weaponsmith sells starter swords, bows and arrows at fixed prices.",
+              "wants": "Coins.",
+              "reward": "Your first real weapon."
+            },
+            {
+              "id": "COMBAT_MERCHANT_NPC",
+              "mark": "worth",
+              "why": "The Combat Merchant sells cheap accessories and mob drops, plus a combat sack.",
+              "wants": "Coins.",
+              "reward": "Accessories that give small bonuses against zombies, skeletons and other mobs."
+            },
+            {
+              "id": "MINING_MERCHANT_NPC",
+              "mark": "worth",
+              "why": "The Mining Merchant sells your first pickaxe and the mining sack.",
+              "wants": "A few coins.",
+              "reward": "Stone pickaxe and mining sack."
+            },
+            {
+              "id": "FARM_MERCHANT_NPC",
+              "mark": "worth",
+              "why": "The Farm Merchant sells the first hoe and crops, so you can plant a farm instantly.",
+              "wants": "A few coins.",
+              "reward": "Rookie Hoe, crops, farming sack."
+            },
+            {
+              "id": "LUMBER_MERCHANT_NPC",
+              "mark": "worth",
+              "why": "The Lumber Merchant sells all logs and the first foraging axes.",
+              "wants": "A few coins.",
+              "reward": "Axes and logs."
+            },
+            {
+              "id": "LIBRARIAN_NPC",
+              "mark": "worth",
+              "why": "The Master Librarian sells experience bottles and a few cheap level 1 enchanted books.",
+              "wants": "A few coins.",
+              "reward": "Books and experience bottles."
+            },
+            {
+              "id": "ALCHEMIST_NPC",
+              "mark": "worth",
+              "why": "The Alchemist sells every basic brewing ingredient and the brewing stand.",
+              "wants": "Coins.",
+              "reward": "Brewing supplies."
+            },
+            {
+              "id": "JAX_NPC",
+              "mark": "worth",
+              "why": "Jax sells arrows, from basic flint arrows to special arrows made from enchanted items.",
+              "wants": "Coins and enchanted materials.",
+              "reward": "Arrows and the Arrow Swapper."
+            },
+            {
+              "id": "DUSK_NPC",
+              "mark": "worth",
+              "why": "Dusk runs the Blacksmith and reforges armour and weapons.",
+              "wants": "Coins.",
+              "reward": "Reforges."
+            },
+            {
+              "id": "THE_HANDLER_NPC",
+              "mark": "worth",
+              "why": "The Handler upgrades items in the Hexatorum.",
+              "wants": "Items and coins.",
+              "reward": "Upgrades."
+            },
+            {
+              "id": "WOOL_WEAVER_NPC",
+              "mark": "flavor",
+              "why": "The Wool Weaver sells wool and dyed wool for decoration, nothing that helps you progress.",
+              "wants": "Coins.",
+              "reward": "Wool."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hub_skill_areas",
+      "title": "Farm, forest, coal mine and fishing",
+      "summary": "The four skill districts near the Village and how to use each.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Each skill has a district in the Hub. They are small and they exist so you can level a skill without leaving the island, but they are better for the first 10 levels than for anything beyond."
+        },
+        {
+          "t": "h",
+          "text": "The Farm and Farmhouse"
+        },
+        {
+          "t": "p",
+          "text": "The Farm sits at the edge of the Village and holds the Farm Merchant, Arthur, Farmer Rigby, Shania and Ludleth. Wheat grows here and the first levels of Farming come quickly from harvesting it. In the Farmhouse you find Jacob and Anita, who run the farming contests, see [[#farming]] and [[#garden]]. The Farm also has the launch pad to the Barn, which is the next farming area."
+        },
+        {
+          "t": "p",
+          "text": "A good routine: harvest the wheat patch several times, replant it, buy seeds from the Farm Merchant if you ran out, and sell the surplus. Move to the Barn once your Farming level allows it."
+        },
+        {
+          "t": "h",
+          "text": "The Forest and Foraging Camp"
+        },
+        {
+          "t": "p",
+          "text": "The Forest is a small area of oak trees guarded by the Apprentice. The Foraging Camp, with the Carpenter, Lumber Jack and the Lumber Merchant, is where a quest unlocks The Park once you reach Foraging level 1, see [[#park]]. Chop logs for experience and the [[LOG]] collection. Once the wood runs out it regrows, so do not worry about clearing the forest."
+        },
+        {
+          "t": "p",
+          "text": "Cutting trees with an axe is slow, a Treecapitator is much faster, but it is a mid-game purchase, see [[#park]]."
+        },
+        {
+          "t": "h",
+          "text": "The Coal Mine"
+        },
+        {
+          "t": "p",
+          "text": "The Coal Mine is where you mine [[COAL]] and [[COBBLESTONE]] for Mining experience, with Smelter Sienna as the NPC. It is also the way to Golemforge, which is the first real mining island, see [[#goldmine]]. A cobblestone generator at home is easier, but the Coal Mine has veins that give other ores and keeps you from needing to build anything."
+        },
+        {
+          "t": "h",
+          "text": "The Fishing Outpost"
+        },
+        {
+          "t": "p",
+          "text": "The Fishing Outpost has several fishing NPCs: Fisherman Gerald, the Fishing Merchant, Angler Angus, Angler Marvin, Captain Baha, Gwynnie, Plumber Joe and the Researcher Gilbert. The Fishing Merchant sells a [[FISHING_ROD]] cheaply, basic bait and a [[BEGINNER_FISHING_SACK]]. Fishing is a good side activity while you wait for minions, see [[#fishing]]."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Fishing is the skill most players skip and then regret. It gives skill levels, easy coins, pets and many items you cannot get anywhere else."
+        },
+        {
+          "t": "npcs",
+          "rows": [
+            {
+              "id": "SMELTER_SIENNA_NPC",
+              "mark": "worth",
+              "why": "Sienna sits in the Coal Mine and is the person you meet when going to Golemforge, which is the first mining island.",
+              "wants": "Talk to her to learn where to go.",
+              "reward": "A way to the first mining island."
+            },
+            {
+              "id": "JACOB_NPC",
+              "mark": "worth",
+              "why": "Jacob runs the Jacob's Farming Contest, which gives medals and tickets to anyone with Farming level 10.",
+              "wants": "Take part in a contest (farming level 10).",
+              "reward": "Medals and tickets."
+            },
+            {
+              "id": "ANITA_NPC",
+              "mark": "worth",
+              "why": "Anita sells upgrades and hoes in exchange for Jacob's tickets and medals.",
+              "wants": "Jacob's tickets and medals.",
+              "reward": "Farming upgrades."
+            },
+            {
+              "id": "FARMER_RIGBY_NPC",
+              "mark": "flavor",
+              "why": "Farmer Rigby is part of the Hub farm and has no use beyond conversation."
+            },
+            {
+              "id": "ARTHUR_NPC",
+              "mark": "flavor",
+              "why": "Arthur is another farm NPC, mostly flavour."
+            },
+            {
+              "id": "LUMBER_JACK_NPC",
+              "mark": "flavor",
+              "why": "Lumber Jack is a foraging NPC who tells you about wood."
+            },
+            {
+              "id": "CARPENTER_NPC",
+              "mark": "worth",
+              "why": "The Carpenter sells island furniture and upgraded crafting blocks, a nice mid-game purchase.",
+              "wants": "Coins.",
+              "reward": "Furniture and upgraded workbenches."
+            },
+            {
+              "id": "APPRENTICE_NPC",
+              "mark": "flavor",
+              "why": "The Apprentice guards the Forest and talks about the trees."
+            },
+            {
+              "id": "FISHERMAN_GERALD_NPC",
+              "mark": "flavor",
+              "why": "Gerald is the first fisherman you meet and he hands out the basics of fishing."
+            },
+            {
+              "id": "FISHING_MERCHANT_NPC",
+              "mark": "worth",
+              "why": "The Fishing Merchant sells the first fishing rod, bait, angler armour and a sack.",
+              "wants": "Coins.",
+              "reward": "Fishing supplies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hub_combat",
+      "title": "Combat districts",
+      "summary": "The Graveyard, Crypts, Ruins, Tavern, Sewer and the Catacombs entrance.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The Hub's combat areas teach combat in the order of difficulty. Each has the monsters of a skill level and an NPC or two who sell or give things. Go in one at a time, with armour and a weapon, and bank your coins first."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Area",
+            "What lives there",
+            "Why go"
+          ],
+          "rows": [
+            [
+              "Graveyard",
+              "Low-level zombies",
+              "First safe place to fight, gives Combat experience and zombie drops"
+            ],
+            [
+              "Crypts",
+              "Higher-level zombies",
+              "Better drops and the common spot for Zombie Slayer"
+            ],
+            [
+              "Ruins",
+              "Wolves",
+              "Common spot for Wolf Slayer"
+            ],
+            [
+              "Sewer",
+              "Rats",
+              "A dark place to practise"
+            ],
+            [
+              "Tavern",
+              "The Bartender and Maddox the Slayer",
+              "Slayer quests and potion-like brews, see [[#slayers]]"
+            ],
+            [
+              "Catacombs entrance",
+              "Entrance to the dungeons",
+              "See [[#dungeons]] later"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Gear for the first fights"
+        },
+        {
+          "t": "items",
+          "title": "Gear for the Graveyard",
+          "ids": [
+            "IRON_HELMET",
+            "IRON_CHESTPLATE",
+            "IRON_LEGGINGS",
+            "IRON_BOOTS",
+            "UNDEAD_SWORD",
+            "DIAMOND_SWORD",
+            "ZOMBIE_TALISMAN"
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Iron armour from Rosetta plus an [[UNDEAD_SWORD]] is enough to farm the Graveyard. When you have the coins, buy Rosetta's armour or the Squire set and try the Crypts. Bring a sword that matches the enemy: zombies take extra damage from the Undead Sword and spiders from the Spider Sword, see [[#enchanting]] for enchants such as Smite."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Fight with your pet out and the Zombie Talisman in your accessory bag. Neither costs much and they make the Graveyard feel easier."
+        },
+        {
+          "t": "h",
+          "text": "Slayers"
+        },
+        {
+          "t": "p",
+          "text": "Maddox the Slayer in the Tavern starts the slayer quests, which are the main combat income. The first boss, the Revenant Horror, is a zombie boss that you can face in the Graveyard region as soon as you have the coins for it and Combat level for the matching tier, see [[#slayers]]. Do not start a tier you cannot finish, because the cost is not refunded."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Do not go into the dungeons from the Catacombs entrance at this level. They are a long separate game, see [[#dungeons]]."
+        },
+        {
+          "t": "npcs",
+          "rows": [
+            {
+              "id": "MADDOX_THE_SLAYER_NPC",
+              "mark": "required",
+              "why": "Maddox is the only way to start slayer quests, which unlock the best early combat rewards.",
+              "wants": "Coins for each boss and the matching combat skill.",
+              "reward": "Slayer quests, slayer experience and boss drops."
+            },
+            {
+              "id": "BARTENDER_NPC",
+              "mark": "worth",
+              "why": "The Bartender sells drinks, minion upgrade stones and mixins. Most are mid-game items.",
+              "wants": "Coins.",
+              "reward": "Minion upgrade stones and mixins."
+            },
+            {
+              "id": "PAT_NPC",
+              "mark": "worth",
+              "why": "Pat sells gravel and flint, which you need in Spider's Den recipes and arrows.",
+              "wants": "Coins.",
+              "reward": "Gravel and flint."
+            },
+            {
+              "id": "LONELY_PHILOSOPHER_NPC",
+              "mark": "flavor",
+              "why": "The Lonely Philosopher stands far out west near the castle and has a very small shop."
+            },
+            {
+              "id": "GHOST_OF_GOON_NPC",
+              "mark": "flavor",
+              "why": "Appears only during the Spooky Festival, and only if you wear the ghostly boots."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hub_wilderness",
+      "title": "Wilderness, Mountain and hidden places",
+      "summary": "The outer Hub, where fairy souls and special NPCs hide.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Beyond the Village the Hub has an outer ring that looks empty and is not. The Wilderness holds Tia the Fairy, who introduces fairy souls, a hidden collectable that gives permanent stats, see [[#fairy_souls]]. It also holds the Gladiator, Lucius, Shifty and Sirius, who appears at a fixed time of the hour and sells to those who wait."
+        },
+        {
+          "t": "p",
+          "text": "The Mountain is the high ground with Hoppity, Scoop and the Wizard in his tower. The Wizard Tower leads to the Rift, an optional dimension, see [[#rift]]. The Weather Station has Professor Wynd and Sunny. These are mostly flavour, but several quests pass through them."
+        },
+        {
+          "t": "h",
+          "text": "Quests and security"
+        },
+        {
+          "t": "p",
+          "text": "The Security Hall teaches account safety through a short quest with several staff NPCs, and the Election Room is where mayors are voted in, see [[#mayors]]. The Trade Center has Liz and Richard and shops tied to the current mayor. The Dark Auction needs a large amount of coins to enter and is a mid-game place to sell and buy rare items."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Each fairy soul you find is permanent and does not need to be found again on other profiles. They are one of the best long-term investments of free time."
+        },
+        {
+          "t": "npcs",
+          "rows": [
+            {
+              "id": "TIA_THE_FAIRY_NPC",
+              "mark": "worth",
+              "why": "Tia explains fairy souls and trades them for permanent stat bonuses.",
+              "wants": "Fairy souls you have found.",
+              "reward": "Permanent health, defence and speed."
+            },
+            {
+              "id": "SHIFTY_NPC",
+              "mark": "flavor",
+              "why": "Shifty is a shady merchant in the Wilderness; his shop is small."
+            },
+            {
+              "id": "LUCIUS_NPC",
+              "mark": "flavor",
+              "why": "Lucius is a Wilderness NPC with a small shop."
+            },
+            {
+              "id": "GLADIATOR_NPC",
+              "mark": "flavor",
+              "why": "The Gladiator belongs to the Wilderness and tells a story, nothing more."
+            },
+            {
+              "id": "HOPPITY_NPC",
+              "mark": "flavor",
+              "why": "Hoppity runs seasonal egg hunts and is here as a flavour NPC."
+            },
+            {
+              "id": "WIZARD_NPC",
+              "mark": "worth",
+              "why": "The Wizard offers the portal to the Rift, which is an optional dimension.",
+              "wants": "The quests and requirements described in the Rift chapter.",
+              "reward": "A way into the Rift."
+            },
+            {
+              "id": "PROFESSOR_WYND_NPC",
+              "mark": "flavor",
+              "why": "Professor Wynd lives at the Weather Station and talks about weather."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hub_npcs",
+      "title": "Hub NPC directory",
+      "summary": "Every Hub NPC worth knowing, with a quick label so you know whom to skip.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "There are well over a hundred NPCs in the Hub. Most are flavour, a few unlock something and some are seasonal. The table below says which are which. A longer explanation for most of them is on the page of the district they live in."
+        },
+        {
+          "t": "table",
+          "head": [
+            "NPC group",
+            "Who",
+            "Mark"
+          ],
+          "rows": [
+            [
+              "Services",
+              "Curator, Elizabeth, Banker, Alda, Karis, Seymour, Taylor",
+              "Worth, mostly for later"
+            ],
+            [
+              "Farming",
+              "Farm Merchant, Jacob, Anita, Arthur, Farmer Rigby, Shania, Ludleth",
+              "Worth for Farm Merchant, Jacob and Anita"
+            ],
+            [
+              "Foraging",
+              "Lumber Merchant, Lumber Jack, Carpenter, Apprentice",
+              "Worth for Lumber Merchant"
+            ],
+            [
+              "Mining",
+              "Mining Merchant, Lazy Miner, Smelter Sienna",
+              "Worth"
+            ],
+            [
+              "Fishing",
+              "Fishing Merchant, Fisherman Gerald, Angler Angus, Angler Marvin, Baha, Gwynnie, Plumber Joe",
+              "Merchant worth, the rest flavour"
+            ],
+            [
+              "Combat",
+              "Rosetta, Weaponsmith, Combat Merchant, Maddox, Bartender, Pat",
+              "Worth"
+            ],
+            [
+              "Pets",
+              "Bea, Fann, Kat, George, Zog",
+              "Bea and Zog worth, Kat is for later pet upgrades"
+            ],
+            [
+              "Magic",
+              "Wizard, Wizard's Assistant, Elise, Erihann, Nicole, Udium, Grumblefoot",
+              "Wizard worth, the rest flavour"
+            ],
+            [
+              "Seasonal",
+              "Carnival NPCs, Bingo, Spooky Festival ghosts, Harvest Feast, Year of the Witch NPCs",
+              "Only during their event, see [[#events]]"
+            ]
+          ]
+        },
+        {
+          "t": "npcs",
+          "rows": [
+            {
+              "id": "BEA_NPC",
+              "mark": "worth",
+              "why": "Bea sells the Bee pet and the honey dippers.",
+              "wants": "Coins.",
+              "reward": "Bee pet."
+            },
+            {
+              "id": "KAT_NPC",
+              "mark": "worth",
+              "why": "Kat upgrades pets by rarity, an important mid-game service.",
+              "wants": "Items and coins.",
+              "reward": "Pet upgrades."
+            },
+            {
+              "id": "FANN_NPC",
+              "mark": "flavor",
+              "why": "Fann sells pet items; most are mid-game."
+            },
+            {
+              "id": "LAZY_MINER_NPC",
+              "mark": "flavor",
+              "why": "The Lazy Miner is in the Mining District and mostly tells a story."
+            },
+            {
+              "id": "HUB_SELECTOR_NPC",
+              "mark": "worth",
+              "why": "The Hub Selector lets you swap to another copy of the Hub."
+            },
+            {
+              "id": "BUILDER_NPC",
+              "mark": "flavor",
+              "why": "The Builder is part of the Hub's building tasks, nothing you need."
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Keep reading: [[#hub_quests]] has the quests that matter, and the Hub Selector in the Village is a good last stop if your instance is crowded."
+        }
+      ]
+    },
+    {
+      "id": "hub_quests",
+      "title": "Early quests and goals",
+      "summary": "What to do in the Hub to reach level 15 to 20.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The Hub is the first source of quests in the game. Many of them are small, but they stack, and they are worth doing in order because each one points to the next. Open the Quest Log, see [[#start_menu]], to see what is available."
+        },
+        {
+          "t": "list",
+          "items": [
+            "Finish the Foraging Camp quest to unlock The Park once you reach Foraging level 1, see [[#park]].",
+            "Talk to Jacob once. You need that to compete in a Jacob's Farming Contest at Farming level 10, see [[#farming]].",
+            "Take the first Golemforge chapters from the Coal Mine, see [[#goldmine]].",
+            "Talk to Maddox and finish the first slayer tutorial.",
+            "Visit the Museum and donate the first items you do not need, see [[#museum]].",
+            "Look for the first fairy souls with Tia's help, see [[#fairy_souls]]."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Money in the Hub"
+        },
+        {
+          "t": "p",
+          "text": "There is no huge income at this stage. Sell cobblestone, coal and wheat from your minions, sell zombie drops from the Graveyard, and sell farming crops to the Bazaar. A comfortable first target is enough coins for the Squire armour set from Rosetta and a good set of tools. After that, go to [[#goldmine]] where the ores pay better."
+        },
+        {
+          "t": "h",
+          "text": "Common mistakes"
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Walking into the Crypts or the Ruins with iron armour and no pet is the most common cause of early deaths, and every death costs you a piece of your purse."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Buying a lot of items on the Auction House at this stage is the most common way to lose coins. Check for matching prices first and stay away from items with confusing names."
+        },
+        {
+          "t": "list",
+          "items": [
+            "Selling items you need for recipes.",
+            "Forgetting to bank coins before a dangerous trip.",
+            "Ignoring the sacks, which are cheap and save a lot of inventory space.",
+            "Using the Auction House before checking the Bazaar."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Next step"
+        },
+        {
+          "t": "p",
+          "text": "When you can finish the Graveyard comfortably and have Farming 5 or more, you are ready for the rest. For mining go to [[#goldmine]], for the Barn [[#farming]], for trees [[#park]], for spiders [[#spiders_den]]. [[#hub_next]] lists the doors out of the Hub."
+        }
+      ]
+    },
+    {
+      "id": "hub_next",
+      "title": "Leaving the Hub",
+      "summary": "The doors out of the Hub, what each needs and the order that works.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Every other early island is reached from the Hub, either by a portal, a launch pad or a travel scroll. The table lists what you need. Level gates are the ones the game shows today."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Destination",
+            "How to get there",
+            "Needs"
+          ],
+          "rows": [
+            [
+              "Barn (farming island)",
+              "Launch pad at the edge of the Village, **/warp barn** or the scroll",
+              "Farming 1"
+            ],
+            [
+              "Mushroom Desert",
+              "Warp pad at the north of the Barn, **/warp desert**",
+              "Farming 5"
+            ],
+            [
+              "Golemforge",
+              "From the Coal Mine, **/warp golem** or the scroll",
+              "Mining 1"
+            ],
+            [
+              "Deep Caverns",
+              "Lift from Golemforge, **/warp deep**",
+              "Finish the Golemforge chapters"
+            ],
+            [
+              "The Park",
+              "From the Foraging Camp, **/warp park**",
+              "Foraging 1 and a short quest"
+            ],
+            [
+              "Spider's Den",
+              "Portal in the Hub, **/warp spider**",
+              "Combat 1"
+            ],
+            [
+              "Wizard Tower, Rift",
+              "Wizard portal",
+              "Quest chain, see [[#rift]]"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "These match the order that most players use: Barn first for early Farming, Golemforge for Mining, the Park for trees and Spider's Den for the first real fights. The detailed pages are [[#farming]], [[#goldmine]], [[#park]] and [[#spiders_den]]."
+        },
+        {
+          "t": "p",
+          "text": "The Dwarven Mines are the next major mining step, see [[#dwarven]]. The Crimson Isle and the End are mid-game, see [[#crimson]] and [[#end]]. You do not need to be done with the Hub to leave it, you can come back for any shop at any time."
+        }
+      ]
+    }
+  ]
+}

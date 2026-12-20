@@ -1,0 +1,471 @@
+{
+  "id": "accessories",
+  "part": "systems",
+  "title": "Accessories",
+  "summary": "Talismans, rings, artifacts and relics: how Accessory Power, the bag, Tuning Points, enrichments and the Recombobulator fit together, and how to build a bag on a budget.",
+  "icon": "POWER_TALISMAN",
+  "pages": [
+    {
+      "id": "accessories",
+      "title": "Accessories overview",
+      "summary": "What accessories are, why they are the cheapest power you can add, and where the other pages go.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Accessories are the small items (talismans, rings, artifacts and relics, plus a few odd ones) that give you stats just by sitting in your Accessory Bag. You do not wear them and they take no armor slot, so every extra one is pure profit: more Health, Strength, Speed, Magic Find and utility effects for almost no effort. Every serious player ends up with well over a hundred of them."
+        },
+        {
+          "t": "p",
+          "text": "The system has been reshuffled over the years. What older guides call **Magical Power** is now named **Accessory Power**, and the item lore in the repo uses that name (for example the [[BITS_TALISMAN]] says Accessory Power: +8). Accessories also no longer take reforges: the reforge list in the game data has no accessory category at all, because the stat boost that reforges used to give now comes from your chosen Power and your Tuning Points. Keep that in mind if a video from a few years ago tells you to reforge your bag."
+        },
+        {
+          "t": "h",
+          "text": "How the pages fit together"
+        },
+        {
+          "t": "list",
+          "items": [
+            "[[#accessories_power|Accessory Power and the bag]] explains the number that decides how strong your Power stone is, how to add bag slots and what Tuning Points do.",
+            "[[#accessories_tiers|Tiers and upgrades]] covers the talisman, ring, artifact, relic ladder and which items are worth upgrading.",
+            "[[#accessories_upgrades|Enrichments and the Recombobulator]] covers the two permanent upgrades you can add to a single accessory.",
+            "[[#accessories_start|Your first accessories]] gives a cheap-to-expensive buying order and the mistakes that waste coins.",
+            "[[#accessories_faq|Common questions]] answers the things players ask most."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Why this matters early"
+        },
+        {
+          "t": "p",
+          "text": "Accessories are one of the few parts of SkyBlock where being poor is not a big disadvantage, because the first tier of most families is crafted from materials you farm anyway. A new player with ten cheap talismans in the bag is noticeably tankier and faster than one with none, and each accessory also adds to your Accessory Power, which in turn gives you SkyBlock XP (see [[#levels]])."
+        },
+        {
+          "t": "p",
+          "text": "Later, accessories become a coin sink. The best ones are expensive, they are mostly unlocked by Slayer tiers ([[#slayers]]), collections ([[#museum]] and the collection menu), dungeon runs ([[#dungeons]]) or Bits ([[#cookies_bits]]), and the finishing touches (Recombobulators and Enrichments) are what pushes the bag from good to maxed."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Open the bag with /accessorybag if you have a Booster Cookie active, otherwise use the SkyBlock Menu. If you only remember one thing from this chapter: put every accessory in the bag and never leave them in your inventory, because duplicates in your inventory do not add stats."
+        },
+        {
+          "t": "items",
+          "title": "Good early accessories to look at",
+          "ids": [
+            "POWER_TALISMAN",
+            "SPEED_TALISMAN",
+            "FEATHER_TALISMAN",
+            "POTION_AFFINITY_TALISMAN",
+            "ZOMBIE_TALISMAN",
+            "WOLF_TALISMAN",
+            "SEA_CREATURE_TALISMAN",
+            "FARMING_TALISMAN",
+            "PIGGY_BANK"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "accessories_power",
+      "title": "Accessory Power, the bag and Tuning",
+      "summary": "The number that scales your Power, how to add bag slots and what Tuning Points give.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Every accessory in the bag adds a fixed amount of **Accessory Power** (AP) based on its rarity. The values are the same for every item of that rarity, so a cheap Epic is worth exactly as much AP as an expensive Epic. That is why a Recombobulator can matter more than it looks: it moves an item up one rarity step and so up one AP step."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Accessory rarity",
+            "Accessory Power each"
+          ],
+          "rows": [
+            [
+              "Common (and Special)",
+              "3"
+            ],
+            [
+              "Uncommon (and Very Special)",
+              "5"
+            ],
+            [
+              "Rare",
+              "8"
+            ],
+            [
+              "Epic",
+              "12"
+            ],
+            [
+              "Legendary",
+              "16"
+            ],
+            [
+              "Mythic",
+              "22"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "The repo lore agrees with that table: [[POWER_TALISMAN]] and [[SPEED_TALISMAN]] are Common and show +3, [[FARMING_TALISMAN]] is Uncommon and shows +5, [[SPEED_ARTIFACT]] is Rare and shows +8, [[SPEED_RELIC]] is Epic and shows +12. Two special cases: dungeon accessories count double while you are inside the Catacombs, and the [[HEGEMONY_ARTIFACT]] has 2x Accessory Power on its own (its lore shows +32)."
+        },
+        {
+          "t": "h",
+          "text": "What AP actually does"
+        },
+        {
+          "t": "p",
+          "text": "Your total AP is turned into a multiplier that scales the stats of your active **Power**. The wiki mirror gives the formula as 29.97 x (ln(0.0019 x AP + 1)) raised to the power 1.2. You do not need to do the math, but you should understand the shape: the curve rises quickly at the start and flattens out later, so your first few hundred AP are worth a lot more per point than your last few hundred. Every point of AP also gives you 1 SkyBlock XP, and each Power has an extra unique bonus that does not scale with AP at all."
+        },
+        {
+          "t": "p",
+          "text": "You get a Power by talking to [[MAXWELL_NPC]] in the Hub. A few Powers are available from the start; the others need a Power stone. According to the wiki mirror, you hand over nine of the same Power stone to Maxwell once and that Power is yours forever. Stones drop from specific content (some from skill levels, some from bosses such as Kuudra, some from Rift or Dungeon mobs) and are tradeable between players, so a few of them can be bought instead of earned."
+        },
+        {
+          "t": "h",
+          "text": "Tuning Points"
+        },
+        {
+          "t": "p",
+          "text": "Tuning Points are a separate small bonus on top of your Power. The wiki mirror says you gain 1 point for every 10 Accessory Power, and each point can be assigned to a stat. One point is worth: Health +5, Defense +1, Speed +1.5, Strength +1, Crit Damage +1, Crit Chance +0.2, Attack Speed +0.3, Intelligence +2. Extra points can be consumed from [[LIQUID_TUNING]] (the item lore says you can only use 8 of them), from [[ACCESSORY_ENRICHMENT]] (+1 point on a Legendary or Mythic accessory), and from the Hideonbox shard on the [[#attributes|attributes page]]."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Spend your Tuning Points on the stat that gates your content right now. Early on that is usually Health or Defense so you do not die, later Strength or Crit Damage once you are farming a boss."
+        },
+        {
+          "t": "h",
+          "text": "Bag slots"
+        },
+        {
+          "t": "p",
+          "text": "The Accessory Bag starts small (the mirror says 18 slots) and fills fast, so the real question is how to get more room. Every source below is permanent and none of them cost you an accessory:"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Source",
+            "What you get"
+          ],
+          "rows": [
+            [
+              "[[JACOBUS_NPC]] (Hub, coins)",
+              "2 slots per upgrade. The first upgrade is the cheapest, and every later one costs more"
+            ],
+            [
+              "Redstone collection",
+              "More slots at each higher collection tier, up to 48 at the top tier"
+            ],
+            [
+              "Redstone Miner NPC",
+              "4 extra slots over four small donations of Redstone"
+            ],
+            [
+              "[[ELIZABETH_NPC]] (Community Center)",
+              "Free but slow profile upgrades that take days to finish"
+            ],
+            [
+              "Accessory Size attribute shard",
+              "Up to +10 slots, see [[ATTRIBUTE_SHARD_ACCESSORY_SIZE;1|Hideonring Shard]]"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Co-op members share the Elizabeth upgrades, but each profile has its own bag, so be sure you are on the profile you want to fill before spending money."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Do not buy every Jacobus upgrade in a row at the start. The first few are cheap and worth it, but the later ones cost far more than a free slot from the Redstone collection or Elizabeth, so grab the free sources first."
+        },
+        {
+          "t": "npcs",
+          "rows": [
+            {
+              "id": "MAXWELL_NPC",
+              "mark": "worth",
+              "why": "He is the only way to pick or unlock a Power, which is the biggest single stat boost the bag gives.",
+              "wants": "A chosen Power, or nine of the same Power stone to unlock a new one.",
+              "reward": "Your active Power and the Tuning menu."
+            },
+            {
+              "id": "JACOBUS_NPC",
+              "mark": "worth",
+              "why": "Sells permanent bag slots for coins, so you are never forced to throw an accessory out.",
+              "wants": "Coins for each upgrade.",
+              "reward": "2 extra bag slots per upgrade."
+            },
+            {
+              "id": "ELIZABETH_NPC",
+              "mark": "worth",
+              "why": "Runs the free profile upgrades that include extra bag slots and extra minion slots.",
+              "wants": "Real-time waiting, not coins, for the free tiers.",
+              "reward": "Extra accessory bag slots."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "accessories_tiers",
+      "title": "Tiers and upgrades",
+      "summary": "The talisman, ring, artifact, relic ladder and how to decide what to upgrade.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Most accessories come in a family. Take the Speed line: [[SPEED_TALISMAN]] is the base item, [[SPEED_RING]] is the next step, [[SPEED_ARTIFACT]] comes after that and [[SPEED_RELIC]] is the top. The game data lists exactly these chains in its upgrade table, and each step is the previous item surrounded by more expensive materials. For the Speed Artifact that is the Ring in the middle with Enchanted Sugar Cane around it, and the item needs Sugar Cane collection tier IX to craft."
+        },
+        {
+          "t": "recipe",
+          "id": "SPEED_ARTIFACT"
+        },
+        {
+          "t": "p",
+          "text": "Rarity climbs with each step (Common, Uncommon, Rare, Epic for the Speed line), so every upgrade also adds Accessory Power as well as the stat. In a family only the highest tier counts: if you hold both [[ZOMBIE_TALISMAN]] and [[ZOMBIE_ARTIFACT]] only one will give you stats, so you replace the old one in the same slot."
+        },
+        {
+          "t": "h",
+          "text": "Which lines the game data knows about"
+        },
+        {
+          "t": "p",
+          "text": "The repo has more than thirty upgrade chains. Some of the ones you will actually meet are Speed, Feather, Potion Affinity, Sea Creature, Zombie, Spider, Wolf, Bat, Red Claw, Candy, Intimidation, Treasure, Cat, Piggy Bank, the Shark Tooth necklaces, Scarf, Beastmaster Crest and Crooked Artifact lines. Many of them are gated by a Slayer tier: for example the Zombie Ring needs Zombie Slayer 2 and the Zombie Artifact needs Zombie Slayer 7, and the Tarantula Talisman needs Spider Slayer 6. The details of the bosses are on [[#slayers]]."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Gate",
+            "Examples",
+            "Where it comes from"
+          ],
+          "rows": [
+            [
+              "Collection tier",
+              "[[SEA_CREATURE_TALISMAN]] needs Sponge IV, [[POTION_AFFINITY_TALISMAN]] needs Nether Wart III, [[FARMING_TALISMAN]] needs Wheat VII",
+              "Normal gathering and minions, see [[#minions]]"
+            ],
+            [
+              "Slayer level",
+              "[[ZOMBIE_RING]], [[ZOMBIE_ARTIFACT]], [[TARANTULA_TALISMAN]]",
+              "Slayer bosses, see [[#slayers]]"
+            ],
+            [
+              "Skill or mining level",
+              "[[POWER_RELIC]] needs Heart of the Mountain tier 10",
+              "Skills and [[#hotm]]"
+            ],
+            [
+              "Special event",
+              "Candy, Spooky and Carnival items",
+              "Seasonal events, see [[#events]]"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Do I have to upgrade everything"
+        },
+        {
+          "t": "p",
+          "text": "No, but you should upgrade the cheap ones. Moving from Common to Uncommon is a small material cost for 2 extra AP, and moving up to Rare for 3 more is almost always worth it as soon as you can craft it. The expensive top rungs (relics, enriched mythics) are late-game work."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "If an accessory has a free recipe that only needs a collection tier, craft it as soon as you meet the tier. It is the cheapest AP in the game."
+        },
+        {
+          "t": "hint",
+          "kind": "info",
+          "text": "The Rift has its own separate bag with its own rules. Rift accessories such as the Crux Talismans work only there, so they do not compete for your normal bag slots."
+        }
+      ]
+    },
+    {
+      "id": "accessories_upgrades",
+      "title": "Enrichments and the Recombobulator",
+      "summary": "The two permanent add-ons that apply to a single accessory.",
+      "blocks": [
+        {
+          "t": "h",
+          "text": "Recombobulator 3000"
+        },
+        {
+          "t": "p",
+          "text": "The [[RECOMBOBULATOR_3000]] permanently raises an item's rarity by one step and can only be applied to an item once. On an accessory that means more Accessory Power (for example Epic 12 to Legendary 16) and it also unlocks Enrichments, which need a Legendary or Mythic accessory. Because it is a one-use consumable, put it on accessories that stay in your bag for ever, not on anything you are about to upgrade into the next tier."
+        },
+        {
+          "t": "p",
+          "text": "The Recombobulator is a Dungeon item, so the dungeon route in [[#dungeons]] is the usual way to see them. Prices change with the market, so check the Auction House and Bazaar yourself (see [[#economy]]) before buying, and compare against the value of 4 extra AP."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Recombobulating an accessory that you plan to upgrade is a waste, because the upgrade is a brand new item and the rarity bonus does not carry over. Only recombobulate the final form."
+        },
+        {
+          "t": "h",
+          "text": "Enrichments"
+        },
+        {
+          "t": "p",
+          "text": "An enrichment is a small permanent bonus that you apply to one accessory in an anvil. The repo lists them as one per stat: [[TALISMAN_ENRICHMENT_STRENGTH]], [[TALISMAN_ENRICHMENT_DEFENSE]], [[TALISMAN_ENRICHMENT_HEALTH]], [[TALISMAN_ENRICHMENT_INTELLIGENCE]], [[TALISMAN_ENRICHMENT_CRITICAL_CHANCE]], [[TALISMAN_ENRICHMENT_CRITICAL_DAMAGE]], [[TALISMAN_ENRICHMENT_ATTACK_SPEED]], [[TALISMAN_ENRICHMENT_FEROCITY]], [[TALISMAN_ENRICHMENT_MAGIC_FIND]], [[TALISMAN_ENRICHMENT_SEA_CREATURE_CHANCE]] and [[TALISMAN_ENRICHMENT_WALK_SPEED]]. Each one only works on a Legendary or Mythic accessory and only one enrichment can sit on each accessory. The Strength Enrichment, for instance, gives +1 Strength."
+        },
+        {
+          "t": "p",
+          "text": "There is also a generic [[ACCESSORY_ENRICHMENT]] which instead gives +1 Tuning Point when applied once to a Legendary or Mythic accessory. If you want a different stat later, the [[TALISMAN_ENRICHMENT_SWAPPER]] changes every enriched accessory in your bag to another enrichment in one go, which is much cheaper than buying a new one for each."
+        },
+        {
+          "t": "p",
+          "text": "The wiki mirror lists the base Accessory Enrichment at 5,000 Bits from the Community Shop. That makes enrichments a Bits sink (see [[#cookies_bits]]), and on the cheap side compared to Recombobulators."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Because the swapper changes all of them at once, you can pick the cheapest enrichment (the one that is cheapest on the Bazaar today) when you start, and swap later when you know which stat you need."
+        },
+        {
+          "t": "h",
+          "text": "Other ways to push a bag further"
+        },
+        {
+          "t": "list",
+          "items": [
+            "The [[BITS_TALISMAN]] speeds up how fast you get Bits from a Booster Cookie, see [[#cookies_bits]].",
+            "The [[AUTO_RECOMBOBULATOR]] has a 1% chance to recombobulate a mob drop automatically while it sits in the bag.",
+            "Gemstone slots on some accessories only give half the stats, so do not spend a fortune on them early (see [[#gemstones]]).",
+            "Abicases give a little Accessory Power based on how many contacts you have, see [[#abiphone]]."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "accessories_start",
+      "title": "Your first accessories",
+      "summary": "A cheap-to-expensive buying order for a new bag and the mistakes to avoid.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "This is the order that gets you the most stat per coin. You do not need all of it in one go, and you should not stop playing the game just to fill the bag. Craft things as you pass the collection tiers while doing something else, and let your coin balance and your Slayer progress decide the later steps."
+        },
+        {
+          "t": "h",
+          "text": "Stage 1: no coins needed"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Put every accessory you find in the bag, including the ones you get from quests and pet drops.",
+            "Craft the lowest-tier talismans that only need a collection tier: [[SPEED_TALISMAN]], [[FEATHER_TALISMAN]], [[POTION_AFFINITY_TALISMAN]] (Nether Wart III), [[SEA_CREATURE_TALISMAN]] (Sponge IV) and [[FARMING_TALISMAN]] (Wheat VII).",
+            "Do a first [[#slayers]] fight for the Zombie and Wolf families; the early rings need only Slayer 2.",
+            "Unlock the first Power with [[MAXWELL_NPC]] and set a Tuning Point on Health."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Stage 2: first coins"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Spend Jacobus coins on a few bag slots so you do not have to pick which accessory to leave out.",
+            "Upgrade the cheap talismans into rings and artifacts, starting with Speed.",
+            "Buy a [[PIGGY_BANK]] only if you still lose coins when you die (see the Piggy Bank item and the [[#economy_bank|bank page]]); its lore says it is very fragile."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Stage 3: mid-game"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Chase the Slayer and dungeon accessories ([[TARANTULA_TALISMAN]], [[ZOMBIE_ARTIFACT]] and others).",
+            "Get a Recombobulator onto the best Legendary-capable pieces.",
+            "Use Bits for the [[BITS_TALISMAN]] and a few [[ACCESSORY_ENRICHMENT]] items."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Common mistakes"
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Do not leave accessories in your inventory thinking they count. Only items in the Accessory Bag give stats and AP."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Do not buy a high-tier accessory when you already own a higher version in the same family. Check the upgrade chain first."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Do not rush Mythic or Divine items from the market on the first day you have the coins. Rare-tier upgrades give far more AP per coin."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Click the sort button inside the bag and choose Missing First to find the accessories you do not have yet."
+        }
+      ]
+    },
+    {
+      "id": "accessories_faq",
+      "title": "Accessory questions",
+      "summary": "Short answers to common accessory questions.",
+      "blocks": [
+        {
+          "t": "h",
+          "text": "Does an accessory give stats outside the bag"
+        },
+        {
+          "t": "p",
+          "text": "No. The item lore says Works while in Accessory Bag. Accessories you carry around in your inventory do not stack with the bag."
+        },
+        {
+          "t": "h",
+          "text": "What happens when I upgrade an accessory"
+        },
+        {
+          "t": "p",
+          "text": "The new item goes into the same slot, the old one goes away. If you want to keep the old one for a different family, take it out first."
+        },
+        {
+          "t": "h",
+          "text": "Can I reforge accessories"
+        },
+        {
+          "t": "p",
+          "text": "No. The reforge data in the repo has no accessory category, and the wiki mirror says that accessory reforging was replaced by Powers. See [[#reforges]] for what you can still reforge."
+        },
+        {
+          "t": "h",
+          "text": "Are accessories wiped when I change profile"
+        },
+        {
+          "t": "p",
+          "text": "Each profile has its own bag, so a new profile means you start again, with an empty bag and the default slot count."
+        },
+        {
+          "t": "h",
+          "text": "Is the highest AP always best"
+        },
+        {
+          "t": "p",
+          "text": "Not necessarily. Accessories only add the AP number they were given, so buying a hugely expensive Mythic that gives 22 is not worth it if the same coins would have bought four Rare ones worth 8 each. Look at the cost per AP before buying."
+        },
+        {
+          "t": "p",
+          "text": "Next, see [[#reforges]] for what to put on your weapons and armor, [[#enchanting]] for the book side of upgrades, and [[#economy]] to keep your coins safe while you build the bag."
+        }
+      ]
+    }
+  ]
+}

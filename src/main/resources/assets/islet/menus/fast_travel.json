@@ -1,0 +1,1 @@
+{"title": "^(Fast Travel|Lift)$", "inventory": "fit", "bar": true, "width": 320, "blocks": [{"type": "cards", "slots": "0-44", "dense": true, "skipBar": true, "columns": 2, "fill": true, "visible": 6, "title": "islet.menus.travel.where"}], "band": {"icon": "islet:icon/travel", "color": "light_blue"}}

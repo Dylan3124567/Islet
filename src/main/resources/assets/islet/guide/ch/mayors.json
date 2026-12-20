@@ -1,0 +1,118 @@
+{
+  "id": "mayors",
+  "part": "systems",
+  "title": "Mayors and Elections",
+  "summary": "Who runs SkyBlock each year, what their perks do to your income, and how to vote and plan around them.",
+  "icon": "DIANA_MAYOR_MONSTER",
+  "pages": [
+    {
+      "id": "mayors_overview",
+      "title": "How elections work",
+      "summary": "A new mayor every SkyBlock year, voted for by players.",
+      "blocks": [
+        {"t": "p", "text": "Every SkyBlock year (about 124 real hours, a little over 5 days), the whole server picks a **mayor**. The mayor brings a short list of perks that change how the game feels for everyone: faster minions, cheaper Slayer quests, a fishing festival, a carnival and so on. If you plan your grind around the current mayor, the same hour of play can pay a lot more."},
+        {"t": "steps", "items": [
+          "Candidates are announced and the election opens near the end of the SkyBlock year, on the 27th of Late Summer.",
+          "Five candidates run each time. Players vote in the election room, or through Clerk Seraphine on an Abiphone, see [[#abiphone_overview]].",
+          "You can change your vote at any time while the election is open. Votes are counted per account, not per profile.",
+          "When the election closes (the 27th of Late Spring in the following year), the candidate with the most votes becomes the mayor and takes office."
+        ]},
+        {"t": "npcs", "rows": [
+          {"id": "CLERK_SERAPHINE_NPC", "mark": "worth", "why": "She is the clerk of the election. You can vote through her in person, and an Abiphone contact lets you vote from anywhere.", "wants": "Nothing, just talk to her while an election is open.", "reward": "Your say in who runs the next year."}
+        ]},
+        {"t": "h", "text": "The runner up is the minister"},
+        {"t": "p", "text": "The candidate who finishes second becomes the **minister**. A minister keeps one randomly chosen perk of their own active next to the mayor's perks. That means a second place finish can still change the game, so when a candidate you like is not winning, voting for them to come second still helps."},
+        {"t": "h", "text": "Perks grow and reset"},
+        {"t": "p", "text": "Regular candidates add perks over time. When a candidate is elected, they go back to a single random perk the next time they appear. The patch that capped every mayor at 4 perks also made most of them stronger, so perks are generally more helpful than they were in the early years."},
+        {"t": "h", "text": "Pages in this chapter"},
+        {"t": "list", "items": [
+          "[[#mayors_regular]] lists each regular mayor and what they change.",
+          "[[#mayors_special]] explains the special mayors, Jerry's Perkpocalypse, and the one time mayors.",
+          "[[#mayors_plan]] shows how to vote and how to match your activity to the mayor in office.",
+          "The events a mayor switches on are in [[#events]], and the money side is in [[#economy]]."
+        ]}
+      ]
+    },
+    {
+      "id": "mayors_regular",
+      "title": "The regular mayors",
+      "summary": "Eight mayors that return again and again, with the perks that matter.",
+      "blocks": [
+        {"t": "p", "text": "These are the mayors who appear in the normal election, with the perks that define them. A mayor can show more than these perks across their career, because the game rotates which of the perks they have. The table gives you the idea of each mayor's role. Check the booth for the exact list of the current candidates."},
+        {"t": "table", "head": ["Mayor", "Best for", "Main perks"], "rows": [
+          ["Aatrox", "Slayers", "Halves the cost of Slayer quests, gives extra Slayer XP, and adds Magic Find that doubles against Slayer bosses"],
+          ["Cole", "Mining", "Faster mining minions, Mining Wisdom on public islands, faster forges, and the Mining Fiesta event"],
+          ["Diana", "Pets and Griffin", "Extra Tracking, the Mythological Ritual event with the Griffin pet, faster pet growth and shared pet XP"],
+          ["Diaz", "Trading", "Bigger Auction House quantities from Shen, higher NPC buy limits, the Stock Exchange event, and the minister keeps all perks"],
+          ["Finnegan", "Farming", "Pest control perks, bigger Jacob's Contest brackets, Fine Flour from Garden visitors and the Grand Feast"],
+          ["Foxy", "Events", "More chocolate and gifts from duplicate rabbits, extra events with party chests, and a Carnival in the Hub"],
+          ["Marina", "Fishing", "Fishing Wisdom on public islands, extra Sea Creature Chance, a Fishing Festival in the first 3 days of each month, and double hook chance"],
+          ["Paul", "Dungeons", "Cheaper dungeon chests, bonus dungeon score and stronger blessings"]
+        ]},
+        {"t": "hint", "kind": "info", "text": "Names and perks come from the community wiki as it stands in December 2026. Hypixel changes them in patches, so if the booth says something different, believe the booth."},
+        {"t": "h", "text": "What to do under each mayor"},
+        {"t": "list", "items": [
+          "**Aatrox**: This is the year to grind Slayer quests, see [[#slayers]]. The cost is halved and the XP higher, so you will finish levels faster than at any other time.",
+          "**Cole**: Mine all year, and join the Mining Fiesta, which is a limited time event with bonus Wisdom and Fortune. See [[#dwarven]] and [[#hotm]].",
+          "**Diana**: Get an [[ANCESTRAL_SPADE]] and dig up Griffin burrows. The mythological creatures are valuable and you can buy the Griffin pet from the shop. See [[#pets]].",
+          "**Diaz**: Auction and Bazaar players profit, because of bigger limits. See [[#economy]].",
+          "**Finnegan**: Farm. The Garden perks and the Grand Feast make the farming income higher, see [[#garden]] and [[#events_harvest]].",
+          "**Foxy**: Check the Carnival in the Hub and the rabbit bonuses, see [[#events_mayor]] and [[#events_hoppity]].",
+          "**Marina**: Fishing festival days are the best time to catch sea creatures, see [[#fishing]].",
+          "**Paul**: Run dungeons, see [[#dungeons]]. Blessings and cheaper chests raise the profit per run."
+        ]}
+      ]
+    },
+    {
+      "id": "mayors_special",
+      "title": "Special mayors and Jerry",
+      "summary": "The odd years, the Perkpocalypse and the one time mayors.",
+      "blocks": [
+        {"t": "p", "text": "Every 8th SkyBlock year, when the year number divides by 8, special candidates run, and the winner takes office the year after. Four regular candidates still run, plus one special candidate on the far right of the board. Special candidates are never the minister. If one comes second, a placeholder named Nancy takes the slot instead."},
+        {"t": "p", "text": "The special mayors rotate in the order Scorpius, Derpy, Jerry, and then Scorpius again."},
+        {"t": "table", "head": ["Special mayor", "What they do"], "rows": [
+          ["Derpy", "Everything becomes harder and more profitable: 4 times the taxes, double minion output, double monster health, and a bonus to skill XP"],
+          ["Jerry", "Brings the Perkpocalypse, see below, a boost to combat and misc stats, and reveals hidden Jerries"],
+          ["Scorpius", "Offered coin bribes to voters and bigger Dark Auctions, but see the note below"]
+        ]},
+        {"t": "hint", "kind": "warn", "text": "According to the community wiki, Scorpius was found guilty on December 7, 2026, and can no longer run, and the Darker Auction was removed at the same time. Treat any old guide that plans around Scorpius as out of date."},
+        {"t": "h", "text": "The Perkpocalypse"},
+        {"t": "p", "text": "When Jerry is in office, his perk switches on the perks of another mayor on a timer, around every 6 hours. You never know which of the mayors you will get next, so the best approach is to check the current effect with the calendar and do whatever it rewards, instead of committing to one grind for the whole year."},
+        {"t": "p", "text": "One exception worth knowing: Finnegan's Grand Feast does not carry over when Jerry copies his perks."},
+        {"t": "h", "text": "One time mayors"},
+        {"t": "p", "text": "A few mayors were elected once and are not part of the regular rotation. They are mostly interesting as history, and none of them is something you should plan around."},
+        {"t": "list", "items": [
+          "**Dante** tightened the economy with higher auction and bazaar taxes and added extra security, replacing the normal elections for a time.",
+          "**Aura** was a mayor whose perks were found in the API before the vote. Most of them made the game harder (slower minions, tougher monsters) with a large skill XP bonus on the side.",
+          "**Technoblade** was a memorial mayor with extra skill XP and a Shrine of the Blood God.",
+          "**Barry** is a retired regular mayor, remembered for spell damage and enchanting related perks."
+        ]},
+        {"t": "p", "text": "The mayors in the game files also include monster versions of Aatrox, Cole, Diana, Diaz and others, which you can browse as items, for example [[AATROX_MAYOR_MONSTER]] and [[COLE_MAYOR_MONSTER]]."}
+      ]
+    },
+    {
+      "id": "mayors_plan",
+      "title": "Voting and planning",
+      "summary": "How to vote, what to vote for and what to do when you lose.",
+      "blocks": [
+        {"t": "p", "text": "Your vote is worth more the more you invest in the voting system. The weight depends on your Fame rank, on Voter's Badge upgrades, and on the [[ARTIFACT_OF_CONTROL]], which doubles it. You will still affect nothing alone, but players who all vote for the same activity do shift the result."},
+        {"t": "h", "text": "Which candidate should you vote for"},
+        {"t": "list", "items": [
+          "Vote for the mayor whose perks match what you will actually do this week, not the one with the longest list.",
+          "A mayor that makes a boring grind faster (Cole for mining, Marina for fishing) is almost always better than a mayor whose event you will skip.",
+          "If your favourite is behind, vote for them to come second, because the minister's perk applies too.",
+          "In a Jerry year, vote for whichever of the other candidates you dislike least and plan on a chaotic year."
+        ]},
+        {"t": "h", "text": "A weekly routine"},
+        {"t": "steps", "items": [
+          "Check the calendar in the [[SKYBLOCK_MENU]] at the start of each session to see who is in office and what events are active.",
+          "Pick the activity the mayor rewards and schedule it for the first half of the week.",
+          "When the new election opens, read the candidates, and vote. If you have an Abiphone, call Clerk Seraphine and do it in a minute.",
+          "Switch your pet and armor to match the new year, for example a mining pet for Cole, see [[#pets]]."
+        ]},
+        {"t": "hint", "kind": "tip", "text": "Do not rush to buy something you saw hype about. Prices of items linked to a mayor event move fast on the Bazaar, and the first hours are the worst time to buy. See [[#economy]]."},
+        {"t": "p", "text": "After this chapter, continue to [[#events]] to see what each event actually pays."}
+      ]
+    }
+  ]
+}

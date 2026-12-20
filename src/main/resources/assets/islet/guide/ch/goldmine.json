@@ -1,0 +1,816 @@
+{
+  "id": "goldmine",
+  "part": "journey",
+  "title": "Golemforge and the Deep Caverns",
+  "summary": "The first mining islands: the Golemforge archipelago (with the Gold Mine inside it), its three chapters, and the Deep Caverns below.",
+  "icon": "GOLEM;0",
+  "level": [
+    10,
+    30
+  ],
+  "pages": [
+    {
+      "id": "goldmine_overview",
+      "title": "What Golemforge is today",
+      "summary": "The real state of the first mining islands, because the old Gold Mine is no longer a stand-alone island.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "If you learned SkyBlock a few years ago, forget the old picture: the first mining island is no longer a single \"Gold Mine\" reached from the Hub. Our item data names it **Golemforge** (the internal island is called mining_1), and the community wiki says Golemforge replaced the old Gold Mine instance in version 0.28 in December 2026. The wiki also flags its Golemforge page as new and possibly incomplete, so a few details may still move."
+        },
+        {
+          "t": "p",
+          "text": "Golemforge is now a small archipelago of four islands: Golemforge itself in the middle, the Copper Mine, the Iron Mine and the **Gold Mine**. So the Gold Mine still exists, but as one of the islands in the archipelago, and it unlocks later than the other two. Beneath it, reached by a lift after you finish the chapters, lie the **Deep Caverns** (mining_2)."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Place",
+            "How you unlock it",
+            "Gives"
+          ],
+          "rows": [
+            [
+              "Golemforge village",
+              "Mining 1, from the Hub Coal Mine, a travel scroll or **/warp golem**",
+              "Shops, chapters, bank, blacksmith, pets"
+            ],
+            [
+              "Copper Mine",
+              "Open from the start",
+              "Copper ingots"
+            ],
+            [
+              "Iron Mine",
+              "Finish Chapter I",
+              "Iron ingots"
+            ],
+            [
+              "Gold Mine",
+              "Finish Chapter II",
+              "Gold ingots"
+            ],
+            [
+              "Deep Caverns",
+              "Finish Chapter III",
+              "Lapis, redstone, emerald, diamond and the way to the Dwarven Mines"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "How to get there"
+        },
+        {
+          "t": "steps",
+          "items": [
+            "Go to the Coal Mine in the Hub, see [[#hub_skill_areas]], and take the route to Golemforge. You can also buy or find a travel scroll to it.",
+            "Or type **/warp golem** (**/warp golemforge** also works) once you have unlocked it.",
+            "Go back with the exit at the village or **/warp hub**."
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "info",
+          "text": "There is a Mining level gate of 1, so you can go as soon as you have a pickaxe. The real gate is the chapter system, which unlocks each mine in order."
+        },
+        {
+          "t": "h",
+          "text": "Why come here"
+        },
+        {
+          "t": "list",
+          "items": [
+            "It is the fastest place to level Mining from 1 to about 20.",
+            "Its chapters hand you a pickaxe, armour, a sack, pets and your first Mining experience and SkyBlock experience, see [[#goldmine_chapters]].",
+            "The Deep Caverns lead on to the Dwarven Mines and Heart of the Mountain, see [[#dwarven]] and [[#hotm]].",
+            "There are 15 fairy souls on the island, see [[#fairy_souls]].",
+            "It has ingots you can sell and craft with."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "This chapter has pages on the chapters, the mines and what to bring ([[#goldmine_mines]]), the NPCs ([[#goldmine_npcs]]), the Deep Caverns ([[#goldmine_deep]]), gear ([[#goldmine_gear]]), money ([[#goldmine_money]]) and mistakes ([[#goldmine_mistakes]]). If you have not been to the Hub yet, read [[#hub]] first."
+        }
+      ]
+    },
+    {
+      "id": "goldmine_chapters",
+      "title": "The three chapters",
+      "summary": "The 19 tasks of Golemforge, in order, with what each chapter unlocks.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Golemforge is run by a chapter system. There are three chapters with 19 tasks in total, each task pays Mining experience, and each chapter you finish opens something. Golemsmith Gabriel opens the chapters from the village. Do them in order, they teach you the whole island."
+        },
+        {
+          "t": "h",
+          "text": "Chapter I: Copper"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Enter the Copper Mine and reach the first Copper Ingot collection tier.",
+            "Buy the Better Pickaxe from a village merchant.",
+            "Hold a [[ROOKIE_PICKAXE]] (the Golemheart Ripper), whose recipe appears when you reach the second copper collection tier.",
+            "Extract a Golemheart chamber from the Golemheart Mine at the back of the village.",
+            "Forge a Copper Golem pet with Golemsmith Gertrude, see [[#goldmine_mines]]."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Finishing Chapter I opens the Iron Mine, Chapter II and the travel scroll to Golemforge. The wiki lists 100 Mining experience per task and 5 SkyBlock experience for the chapter."
+        },
+        {
+          "t": "h",
+          "text": "Chapter II: Iron"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Enter the Iron Mine and reach the first Iron Ingot collection tier.",
+            "Wear a full set of Prospector armour: [[MINER_OUTFIT_HELMET]], [[MINER_OUTFIT_CHESTPLATE]], [[MINER_OUTFIT_LEGGINGS]] and [[MINER_OUTFIT_BOOTS]], whose recipe appears in the second iron collection tier.",
+            "Have Blacksmith William apply a basic reforge to your pickaxe, see [[#reforges]].",
+            "Forge an Iron Golem pet with Gertrude."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Chapter II pays 250 Mining experience per task, plus 10 SkyBlock experience, a [[BEGINNER_MINING_SACK]] and access to the Gold Mine and Chapter III."
+        },
+        {
+          "t": "h",
+          "text": "Chapter III: Gold"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Enter the Gold Mine and reach the third Gold Ingot collection tier.",
+            "Hold a [[FANCY_SWORD]], whose recipe appears in the second gold collection tier.",
+            "Hold a Golemheart Extractor ([[LAPIS_PICKAXE]]), which harvests more Golemheart chambers.",
+            "Forge a [[LANTERN]] (the Golemheart Lantern), which gives Mining Speed when you set it down near you.",
+            "Talk to Banker John about keeping coins safe.",
+            "Talk to Rusty."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Chapter III pays 500 Mining experience per task, 15 SkyBlock experience, a [[DIAMOND_PICKAXE]] and access to the Deep Caverns, which is the real prize."
+        },
+        {
+          "t": "items",
+          "title": "Gear you earn or craft in the chapters",
+          "ids": [
+            "ROOKIE_PICKAXE",
+            "LAPIS_PICKAXE",
+            "MINER_OUTFIT_HELMET",
+            "MINER_OUTFIT_CHESTPLATE",
+            "MINER_OUTFIT_LEGGINGS",
+            "MINER_OUTFIT_BOOTS",
+            "FANCY_SWORD",
+            "LANTERN",
+            "DIAMOND_PICKAXE",
+            "BEGINNER_MINING_SACK"
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Mine copper and the first tiers of each ingot as you go, rather than doing all the tasks at once. The collection tiers they ask for are small, and some recipe unlocks appear along the way."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "You cannot skip a chapter. If a task feels stuck, check the Quest Log, see [[#start_menu]], and make sure you reached the exact collection tier it wants."
+        },
+        {
+          "t": "npcs",
+          "rows": [
+            {
+              "id": "GOLEMSMITH_GABRIEL_NPC",
+              "mark": "required",
+              "why": "Gabriel is the person who opens each Golemforge chapter. There is no other way to unlock them.",
+              "wants": "Talk to him in order.",
+              "reward": "The chapters."
+            },
+            {
+              "id": "GOLEMSMITH_GERTRUDE_NPC",
+              "mark": "required",
+              "why": "Gertrude teaches you the forging of golem pets and sells the Golemheart items, which two of the chapter tasks need.",
+              "wants": "Golemheart chambers, ingots and, for upgrades, Reassembled Golemhearts.",
+              "reward": "Copper, Iron and Gold Golem pets, engines and the Golemheart Lantern."
+            },
+            {
+              "id": "BLACKSMITH_WILLIAM_NPC",
+              "mark": "required",
+              "why": "William applies the reforge that Chapter II asks for.",
+              "wants": "A pickaxe and a few coins.",
+              "reward": "A reforge."
+            },
+            {
+              "id": "BANKER_JOHN_NPC",
+              "mark": "required",
+              "why": "John gives access to the Golemforge bank and one of the Chapter III tasks.",
+              "wants": "Talk to him.",
+              "reward": "A safe place for your coins."
+            },
+            {
+              "id": "RUSTY_NPC",
+              "mark": "required",
+              "why": "Rusty is the last Chapter III task and sells lost one-time items.",
+              "wants": "Talk to him.",
+              "reward": "Access to his shop."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goldmine_mines",
+      "title": "The mines, ores and pets",
+      "summary": "What you mine in each mine, how the Golemheart Mine works and what the golem pets give.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Each mine is a small cave of ore veins. Copper, iron and gold veins yield raw ore and the Smelting Talisman turns that into ingots as you mine. The mines themselves are the main place to get these ingots in the early game."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Mine",
+            "Unlocked by",
+            "Yields"
+          ],
+          "rows": [
+            [
+              "Copper Mine",
+              "Start",
+              "[[COPPER_INGOT]]"
+            ],
+            [
+              "Iron Mine",
+              "Chapter I",
+              "[[IRON_INGOT]]"
+            ],
+            [
+              "Gold Mine",
+              "Chapter II",
+              "[[GOLD_INGOT]]"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "The [[SMELTING_TALISMAN]] smelts raw ore from veins into ingots automatically. Without it you would need a furnace for each stack. Craft one as soon as its recipe unlocks, it is cheap and saves a lot of time."
+        },
+        {
+          "t": "recipe",
+          "id": "SMELTING_TALISMAN"
+        },
+        {
+          "t": "h",
+          "text": "The Golemheart Mine"
+        },
+        {
+          "t": "p",
+          "text": "At the back of the village is the Golemheart Mine. A [[ROOKIE_PICKAXE]] (the Golemheart Ripper) or a [[LAPIS_PICKAXE]] (the Extractor) harvests Golemheart chambers from it. You trade 9 chambers for one [[GOLEMHEART]] (Reassembled Golemheart) at Gertrude's shop, and the shop has unlimited stock. Reassembled hearts and ingots buy engines, pets and the Lantern."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Gertrude sells",
+            "Cost"
+          ],
+          "rows": [
+            [
+              "Reassembled Golemheart",
+              "9 Golemheart chambers"
+            ],
+            [
+              "[[COPPER_GOLEM;0|Copper Golem]] pet",
+              "1 chamber and 64 copper ingots"
+            ],
+            [
+              "[[GOLEM;0|Iron Golem]] pet",
+              "1 chamber and 64 iron ingots"
+            ],
+            [
+              "[[GOLD_GOLEM;7|Gold Golem]] pet",
+              "1 Reassembled Golemheart and 64 gold ingots"
+            ],
+            [
+              "[[LANTERN]]",
+              "3 hearts and 64 each of copper, iron and gold ingots"
+            ],
+            [
+              "[[GOLEM_HAT]]",
+              "1 heart and 5 enchanted ingots of each type"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "The engines are a different thing: Small, Medium, Large and Giant engines for copper and iron, bought for hearts and enchanted ingots. They are used to upgrade items later in the game, so do not buy them early unless a recipe asks for one."
+        },
+        {
+          "t": "h",
+          "text": "The pets"
+        },
+        {
+          "t": "p",
+          "text": "The golem pets are the first mining pets. The Copper Golem and Iron Golem can be forged early, and Gertrude sells them for a stack of ingots. Old Man Limestone sells the [[ROCK;0|Rock]] pet for a small number of coins. See [[#pets]] for how to level and equip them."
+        },
+        {
+          "t": "h",
+          "text": "Midas"
+        },
+        {
+          "t": "p",
+          "text": "Zarina, in The Mint near the Gold Mine, upgrades the [[MIDAS_SWORD]] and Midas Staff. Those are not early items, so only come back to Zarina when you have a lot of ingots to spare."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Mine copper first even if you want gold. The copper collection unlocks the Ripper recipe, and the Ripper finds the hearts for the pets."
+        },
+        {
+          "t": "npcs",
+          "rows": [
+            {
+              "id": "COPPER_FORGER_NPC",
+              "mark": "flavor",
+              "why": "The Copper Forger tells the story of the copper mine."
+            },
+            {
+              "id": "IRON_FORGER_NPC",
+              "mark": "flavor",
+              "why": "The Iron Forger tells the story of the iron mine."
+            },
+            {
+              "id": "GOLD_FORGER_NPC",
+              "mark": "flavor",
+              "why": "The Gold Forger tells the story of the gold mine."
+            },
+            {
+              "id": "ZARINA_NPC",
+              "mark": "worth",
+              "why": "Zarina upgrades the Midas Sword and Staff, which you will want much later.",
+              "wants": "Items and coins.",
+              "reward": "Upgrades for Midas items."
+            },
+            {
+              "id": "MINTRESS_NPC",
+              "mark": "flavor",
+              "why": "The Mintress tells you how every coin is minted here."
+            },
+            {
+              "id": "OLD_MAN_LIMESTONE_NPC",
+              "mark": "worth",
+              "why": "Old Man Limestone sells the Rock pet for a few coins, a decent first mining pet.",
+              "wants": "A small number of coins.",
+              "reward": "Rock pet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goldmine_npcs",
+      "title": "Golemforge NPCs",
+      "summary": "The people in the village and what to ask them for.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Golemforge has roughly two dozen NPCs. The ones that matter are the chapter NPCs, the shops and a few story people. The rest of the village is described on the mine page, see [[#goldmine_mines]]."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Place in the village",
+            "What it offers"
+          ],
+          "rows": [
+            [
+              "Pickaxes 'N More",
+              "Thomas Pickson Jr. sells pickaxes: Spare Wooden, Stone, Copper and Iron for very small prices, plus a Beginner Mining Sack"
+            ],
+            [
+              "Rusty's Closet",
+              "Rusty sells one-time items you may have lost, such as the Minecart for 500 coins"
+            ],
+            [
+              "Golemforge Bank",
+              "Banker John"
+            ],
+            [
+              "Blacksmith",
+              "Blacksmith William reforges items"
+            ],
+            [
+              "Library",
+              "A small library building, listed on the wiki without a shop we could verify"
+            ],
+            [
+              "The Mint",
+              "Mintress and Zarina, Midas items"
+            ],
+            [
+              "Rock Petting Zoo",
+              "Old Man Limestone and the Rock pet"
+            ],
+            [
+              "Poppy Garden, Cole's Home",
+              "Flavour"
+            ]
+          ]
+        },
+        {
+          "t": "items",
+          "title": "What the village shop sells",
+          "ids": [
+            "STONE_PICKAXE",
+            "COPPER_PICKAXE",
+            "IRON_PICKAXE",
+            "BEGINNER_MINING_SACK",
+            "RUSTYS_MINECART",
+            "ROCK;0"
+          ]
+        },
+        {
+          "t": "npcs",
+          "rows": [
+            {
+              "id": "THOMAS_PICKSON_JR_NPC",
+              "mark": "worth",
+              "why": "Thomas sells every early pickaxe and the mining sack for very small prices, and a few pet items for more.",
+              "wants": "Coins.",
+              "reward": "Stone, Copper and Iron pickaxes, the sack."
+            },
+            {
+              "id": "RUSTY_NPC",
+              "mark": "worth",
+              "why": "Rusty sells one-time items you may have missed, such as the Minecart.",
+              "wants": "A few coins.",
+              "reward": "Lost one-time items."
+            },
+            {
+              "id": "CRAFTER_CARRIE_NPC",
+              "mark": "flavor",
+              "why": "Carrie sells crafted items for the village."
+            },
+            {
+              "id": "ASSISTANT_SMITH_NPC",
+              "mark": "flavor",
+              "why": "The Assistant Smith helps William at the forge."
+            },
+            {
+              "id": "SCRAPIN_SALLY_NPC",
+              "mark": "flavor",
+              "why": "Sally is a scrap seller with a short story."
+            },
+            {
+              "id": "NOVICE_NORMANDY_NPC",
+              "mark": "flavor",
+              "why": "Normandy is a novice miner and tells you about the mines."
+            },
+            {
+              "id": "VOIDFISHER_VICTOR_NPC",
+              "mark": "flavor",
+              "why": "Victor sits by the water and talks about fishing."
+            },
+            {
+              "id": "SPOT_NPC",
+              "mark": "flavor",
+              "why": "Spot is the village dog and a joke NPC."
+            }
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Rusty is useful if you lost a one-time item. His shop shows which items are already unlocked on your profile, so you never pay twice."
+        },
+        {
+          "t": "p",
+          "text": "From here the chapters lead you down: see [[#goldmine_deep]]."
+        }
+      ]
+    },
+    {
+      "id": "goldmine_deep",
+      "title": "Deep Caverns",
+      "summary": "The Lift, the five regions we can verify, who to talk to and where the Dwarven Mines begin.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The Deep Caverns are the cave system under Golemforge, opened by finishing Chapter III, reachable by the Lift or **/warp deep**. The game labels the island Deep Caverns (mining_2). They are the first place where mining is clearly multi-level, with ore layers at different depths and a lift to move between them."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "The community wiki page for the Deep Caverns says its own content may be out of date. Older guides talk about the Gunpowder Mines, the Pigmen's Den and the Obsidian Sanctuary. The wiki now lists the Gunpowder Mines and Obsidian Sanctuary as removed places and the Pigmen's Den as the Piglin's Den. Check the in-game map if you cannot find something."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Region",
+            "What you do",
+            "Ore or mobs"
+          ],
+          "rows": [
+            [
+              "Lapis Quarry",
+              "Mine lapis, learn enchanting at the Enchanted Cultgrounds",
+              "Lapis ore, lapis zombies"
+            ],
+            [
+              "Redstone Caverns",
+              "Mine redstone and gold, hand redstone to the Redstone Miner for accessory bag slots",
+              "Redstone ore, redstone piglins"
+            ],
+            [
+              "Piglin's Den",
+              "Piglin NPCs, a bank and redstone items",
+              "Piglin NPCs"
+            ],
+            [
+              "Slimehill",
+              "Mine emerald, the Slimehold village",
+              "Emerald ore, emerald slimes"
+            ],
+            [
+              "Diamond Reserve",
+              "Mine diamonds and meet Rhys",
+              "Diamond ore, miner zombies and skeletons"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "The Lift"
+        },
+        {
+          "t": "p",
+          "text": "Each region has a Lift Operator. The Lift lets you move between regions, and it also gives access to the Deep Caverns' own chapters, a second set of tasks that you finish before Rhys opens the Dwarven Mines. Learn the Lift first, it is your fast travel in the caves."
+        },
+        {
+          "t": "h",
+          "text": "What to mine and why"
+        },
+        {
+          "t": "list",
+          "items": [
+            "**Lapis** is the first ore of the Deep Caverns and sells for a steady price, see [[ENCHANTED_LAPIS_LAZULI]].",
+            "**Redstone** sells well and unlocks better accessory bag slots, see [[ENCHANTED_REDSTONE]] and [[#accessories]].",
+            "**Emerald** is the middle ore, see [[ENCHANTED_EMERALD]].",
+            "**Diamond** is the best of the group, see [[ENCHANTED_DIAMOND]]."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Each ore is a collection, and the rewards of the collections include minion recipes and gear. A few tiers of each give you more than you would expect for the effort."
+        },
+        {
+          "t": "p",
+          "text": "The Lapis Quarry has the Cultgrounds, where Cultist Callum sells an [[ENCHANTMENT_TABLE]] for a small price along with experience bottles. This is where you start enchanting, see [[#enchanting]]. Walter sells [[SUPERBOOM_TNT]] for a few coins, a good tool for mining stone and ore in bulk. Librarian Lynn in Slimehold sells emeralds for a small price. Guy in Slimehold upgrades your Personal Bank."
+        },
+        {
+          "t": "h",
+          "text": "Dwarven Mines"
+        },
+        {
+          "t": "p",
+          "text": "Rhys, in the Diamond Reserve, unlocks the Dwarven Mines and Heart of the Mountain after you finish the Deep Caverns chapters. That is the next step in mining, see [[#dwarven]] and [[#hotm]]."
+        },
+        {
+          "t": "npcs",
+          "rows": [
+            {
+              "id": "RHYS_NPC",
+              "mark": "required",
+              "why": "Rhys unlocks the Dwarven Mines and Heart of the Mountain, the next big mining system.",
+              "wants": "Complete the Deep Caverns chapters.",
+              "reward": "Access to the Dwarven Mines."
+            },
+            {
+              "id": "REDSTONE_MINER_NPC",
+              "mark": "worth",
+              "why": "The Redstone Miner trades redstone for bigger accessory bag slots.",
+              "wants": "Redstone, in increasing amounts.",
+              "reward": "Accessory bag slot upgrades."
+            },
+            {
+              "id": "LAPIS_MINER_NPC",
+              "mark": "worth",
+              "why": "The Lapis Miner explains enchanting and mining lapis.",
+              "wants": "Nothing.",
+              "reward": "Tips on enchanting."
+            },
+            {
+              "id": "CULTIST_CALLUM_NPC",
+              "mark": "worth",
+              "why": "Callum sells the Enchantment Table cheaply, which is the first real step into enchanting.",
+              "wants": "A few coins.",
+              "reward": "Enchantment Table and experience bottles."
+            },
+            {
+              "id": "WALTER_NPC",
+              "mark": "worth",
+              "why": "Walter sells Superboom TNT.",
+              "wants": "A few coins.",
+              "reward": "TNT for mining."
+            },
+            {
+              "id": "BANKER_POCKETS_NPC",
+              "mark": "worth",
+              "why": "Pockets runs the Piglin's Den bank.",
+              "wants": "Coins.",
+              "reward": "A bank."
+            },
+            {
+              "id": "LIBRARIAN_LYNN_NPC",
+              "mark": "worth",
+              "why": "Lynn sells emeralds cheaply.",
+              "wants": "Coins.",
+              "reward": "Emeralds."
+            },
+            {
+              "id": "OLD_MAN_DUKE_NPC",
+              "mark": "worth",
+              "why": "Duke sells Rock pet upgrades as andesite chunks, a late project.",
+              "wants": "Coins.",
+              "reward": "Rock pet upgrades."
+            },
+            {
+              "id": "MAD_REDSTONE_ENGINEER_NPC",
+              "mark": "worth",
+              "why": "The Mad Redstone Engineer sells every redstone component for a few coins.",
+              "wants": "Coins.",
+              "reward": "Redstone parts."
+            },
+            {
+              "id": "SMITHMONGER_NPC",
+              "mark": "worth",
+              "why": "Smithmonger sells reforge stones for trade tokens.",
+              "wants": "Trade tokens.",
+              "reward": "Reforge stones."
+            },
+            {
+              "id": "BLACKSMITH_ANDREW_NPC",
+              "mark": "worth",
+              "why": "Andrew reforges items in the Deep Caverns.",
+              "wants": "Coins.",
+              "reward": "Reforges."
+            },
+            {
+              "id": "LIFT_OPERATOR_NPC",
+              "mark": "required",
+              "why": "The Lift Operator moves you between regions.",
+              "wants": "Talk to the Lift Operator.",
+              "reward": "Travel."
+            },
+            {
+              "id": "GUY_NPC",
+              "mark": "worth",
+              "why": "Guy upgrades your Personal Bank.",
+              "wants": "Coins.",
+              "reward": "A higher bank limit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goldmine_gear",
+      "title": "Gear to aim for",
+      "summary": "The pickaxes, armour and accessories that make Golemforge and the Deep Caverns easy.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Mining is gear light at this stage. You need a pickaxe that breaks ore fast, armour that gives mining fortune and a few accessories. The chapters hand you most of it."
+        },
+        {
+          "t": "items",
+          "title": "Early mining gear",
+          "ids": [
+            "STONE_PICKAXE",
+            "COPPER_PICKAXE",
+            "IRON_PICKAXE",
+            "ROOKIE_PICKAXE",
+            "LAPIS_PICKAXE",
+            "DIAMOND_PICKAXE",
+            "MINER_OUTFIT_HELMET",
+            "MINER_OUTFIT_CHESTPLATE",
+            "MINER_OUTFIT_LEGGINGS",
+            "MINER_OUTFIT_BOOTS",
+            "LAPIS_ARMOR_HELMET",
+            "LAPIS_ARMOR_CHESTPLATE",
+            "SMELTING_TALISMAN",
+            "BEGINNER_MINING_SACK"
+          ]
+        },
+        {
+          "t": "list",
+          "items": [
+            "Use Thomas Pickson Jr.'s pickaxes until the chapter gives you the Diamond Pickaxe.",
+            "Wear the full Prospector set from Chapter II until you can afford better. Its pieces each give Mining Fortune, which means more drops.",
+            "The Lapis armour is a step up that you craft from lapis you mine yourself, see [[#goldmine_deep]].",
+            "Put a [[SMELTING_TALISMAN]] in your accessory bag, see [[#accessories]].",
+            "Put a Rock or golem pet out for the Mining stat bonus, see [[#pets]]."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Pickaxes can be reforged and enchanted. A basic reforge from Blacksmith William is part of Chapter II, and a book of Efficiency from the Hub Library is an upgrade for just a few coins. See [[#reforges]] and [[#enchanting]]."
+        },
+        {
+          "t": "h",
+          "text": "Later"
+        },
+        {
+          "t": "p",
+          "text": "Your next real upgrade is a pickaxe from the Dwarven Mines, see [[#dwarven]], and the Heart of the Mountain, see [[#hotm]]. Do not spend heavily on early pickaxes, you will discard them quickly."
+        }
+      ]
+    },
+    {
+      "id": "goldmine_money",
+      "title": "Making money here",
+      "summary": "Where the coins are and how to keep them.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Mining income at this stage comes from ingots and ores. Raw copper, iron and gold are cheap, ore from the Deep Caverns pays more, and enchanted versions pay more again. With the [[SMELTING_TALISMAN]] your ingots arrive ready to sell."
+        },
+        {
+          "t": "list",
+          "items": [
+            "Sell [[ENCHANTED_IRON]] and [[ENCHANTED_GOLD]] on the Bazaar, see [[#economy]].",
+            "Sell [[ENCHANTED_REDSTONE]], [[ENCHANTED_LAPIS_LAZULI]] and [[ENCHANTED_EMERALD]] from the Deep Caverns.",
+            "Diamonds are the highest value ore at this level, see [[ENCHANTED_DIAMOND]].",
+            "Put copper, iron and gold minions on your island, see [[#start_minions]].",
+            "Do the chapter rewards, they are worth more than the coins you get for selling the same time of raw ore."
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Mine with a sack. A Beginner Mining Sack stores ore outside your inventory so you do not walk back every few minutes."
+        },
+        {
+          "t": "p",
+          "text": "The numbers change often because prices are set by players, so look at the Bazaar before you decide. A mining minion line at home is slower per hour but works while you are away, see [[#minions]]."
+        }
+      ]
+    },
+    {
+      "id": "goldmine_mistakes",
+      "title": "Mistakes and the next step",
+      "summary": "What goes wrong here and where to go next.",
+      "blocks": [
+        {
+          "t": "h",
+          "text": "Common mistakes"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Following an old guide to \"the Gold Mine\" as if it were a single island. It is now one island of the Golemforge archipelago, see [[#goldmine_overview]].",
+            "Rushing to the Deep Caverns without doing the chapters. The lift will not open.",
+            "Skipping the Smelting Talisman.",
+            "Spending coins on engines and Reassembled Golemhearts before you need them.",
+            "Buying a pickaxe from another player when the chapter gives you one.",
+            "Mining only one ore. Each collection unlocks a different recipe."
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Do not enter the Deep Caverns with only the starter armour and no sack. The mobs hit harder than the Hub, and long trips without a sack cost minutes of walking."
+        },
+        {
+          "t": "h",
+          "text": "Checklist"
+        },
+        {
+          "t": "list",
+          "items": [
+            "All three chapters finished.",
+            "Mining level in the teens.",
+            "Prospector armour, a Diamond Pickaxe and the Smelting Talisman.",
+            "At least one golem or rock pet.",
+            "Some coins in the bank."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Next step"
+        },
+        {
+          "t": "p",
+          "text": "When you have the checklist and Rhys has talked to you, go to the Dwarven Mines, see [[#dwarven]]. While you wait for the better gear, visit the Barn, see [[#farming]], the Park, see [[#park]], or Spider's Den, see [[#spiders_den]]. The Hub's quests are in [[#hub_quests]]."
+        }
+      ]
+    }
+  ]
+}

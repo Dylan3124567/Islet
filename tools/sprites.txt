@@ -1,0 +1,346 @@
+; the pictures the screens use. [folder/name:border] cuts it in nine for boxes
+[slot/necklace]
+A=7c7c88 metal
+B=9696a4 gem
+...0000000000...
+..054400443320..
+.0540......0320.
+.050........020.
+.040........020.
+.0450......0320.
+..0440....0320..
+..0440....0320..
+...0540..0320...
+....04400320....
+.....04aa20.....
+.....0affc0.....
+.....afeedb.....
+.....aeedcb.....
+......adcb......
+.......aa.......
+[slot/cloak]
+A=7c7c88 cloth
+B=9a9aa6 metal
+...00......00...
+..0550....0430..
+..05540..04330..
+..0554aaaa4330..
+.0550afdca04330.
+.05540aaaa04330.
+.05544000043330.
+0555443554433320
+0554443544332320
+0554434544323320
+0544434544323220
+0544334543323210
+0443234433232210
+0433234432232210
+.00003300033000.
+.....00...00....
+[slot/belt]
+A=7c7c88 leather
+B=a0a0ac metal
+................
+................
+....00000000....
+..003332222200..
+.04300000000210.
+0540........0210
+0543000000002210
+0554aaaaaaa43210
+05444ffeeda33210
+0444ae0000c33210
+.0444e0000c3210.
+..044aedcca320..
+...00aaaaaa00...
+.....000000.....
+................
+................
+[slot/gloves]
+A=7c7c88 leather
+B=a0a0ac metal
+................
+.00000....00000.
+0505040..0504030
+0505040..0504030
+0504030..0403020
+0544430000443320
+0544443054443320
+0544433044433210
+0444430..0433210
+.044330..033210.
+.0aaaa0..0aaaa0.
+.afeedb..afeedb.
+.aeddcb..aeddcb.
+.0aaaa0..0aaaa0.
+................
+................
+[slot/pet]
+A=7c7c88 fur
+................
+.00..........00.
+.0500......0030.
+.05450000005430.
+.04455555444320.
+.05555444444330.
+.05544444444330.
+0054004444003300
+.05400444400330.
+0054444004443300
+.04444300344330.
+..044300003320..
+...0443333220...
+....00000000....
+................
+................
+[hud/health]
+A=e8242e gem
+.000.000.
+054304430
+0W5444330
+055444330
+054443320
+.0443320.
+..04320..
+...030...
+....0....
+[hud/mana]
+A=2f86ff gem
+....0....
+...050...
+0005W4000
+0W5544330
+.0554330.
+..05430..
+.0544330.
+.0430330.
+.000.000.
+[hud/defense]
+A=4ac860 gem
+B=c8d0dc metal
+000000000
+0fee4ddc0
+0e55432c0
+0e55432c0
+0d44433b0
+0d44332b0
+.0c433b0.
+..0c3b0..
+...000...
+[quest/marker]
+; a gold map pin with a glowing stone, the point is where you go
+A=f8b828 metal
+B=ff5a2c gem
+.....000000.....
+...0055544300...
+..055aaaaaa320..
+.055afffeeda320.
+.05affWfedcca20.
+054afffeeddca320
+054afeeeddccb210
+054aeeeddcccb210
+.04adeddcccb310.
+.044acddccb3210.
+..044aabba3320..
+..054444433210..
+...0544433210...
+....05433210....
+.....043210.....
+.......00.......
+[quest/marker_small]
+A=f8b828 metal
+B=ff5a2c gem
+..00000..
+.0554320.
+054fed320
+05ffedc20
+05feecb20
+044dcb210
+.0443210.
+..04310..
+....0....
+[quest/check]
+A=4ac83a gem
+.......00
+......053
+0....0540
+040.05430
+054054330.
+.0554430..
+..05430..
+...030...
+....0....
+; a carved frame with brass corners around parchment
+[talk/box:6]
+A=a0622e leather
+B=ebd8ae cloth
+C=e8a83a metal
+.ggggg000000000000ggggg.
+gkkjjh455545555455hiijjg
+gkjjih344434444344hhiijg
+gjjkjh233323333233hijiig
+gjijig111111111111ghihig
+ghhhgccccccccccccceghhhg
+04321cdddddddddddde11230
+05421cdddddddddddde11340
+05431cdddddddddddde12340
+04431cdddddddddddde12330
+04321cdddddddddddde11230
+04432cdddddddddddde12330
+05431cdddddddddddde12340
+05431cdddddddddddde12340
+04421cdddddddddddde11330
+04321cdddddddddddde11230
+05431cdddddddddddde12340
+05431cdddddddddddde12340
+ghhhgceeeeeeeeeeeeeghhhg
+gihihg111111111111ghhhhg
+giijih221222212221hhihhg
+gjiihh332333323332hhhhig
+gjjiih443444434443hhhiig
+.ggggg000000000000ggggg.
+; dark wood with a thin brass line, for the name on top
+[talk/name:6]
+A=4e2e1c leather
+C=d8983a metal
+.gggggggggggggggggggggg.
+gjihhhjjjjjjjjjjjjhhhhig
+gih000000000000000000hhg
+gh04554454445444544430hg
+gh04333333233333322230hg
+gh04323333332333331230hg
+gj04333333333333332230ig
+gj04323322233333331230ig
+gj04333333333332232230ig
+gj04233333333333332130ig
+gj04333333333333332230ig
+gj04333222333333332230ig
+gj04333333333223332230ig
+gj04323333333333331230ig
+gj04333333333333332230ig
+gj04333332223333332230ig
+gj04233333333333332130ig
+gj04333333333333222230ig
+gh03212222212222221120hg
+gh03221222222122221120hg
+gh03443433343334333320hg
+ghh000000000000000000hhg
+gihhhhiiiiiiiiiiiihhhhhg
+.gggggggggggggggggggggg.
+[popup/box:5]
+; a thin brass line around it, everything else stays dark so white text can be read
+A=1e1c26 cloth
+B=e0b050 metal
+..aaaaaaaaaaaa..
+.aefeeeeeeeedca.
+afeda00000000dca
+aeda0333333330ca
+aea033333333320b
+aea033333333320b
+aea033333333320b
+aea033333333320b
+aea033333333320b
+aea033333333320b
+aea033333333320b
+aea033333333320b
+ada033333333330b
+adc0222222220bba
+.acccccccccccba.
+..aaaaaaaaaaaa..
+[quest/paper:6]
+B=e9d6aa cloth
+..aaaa.aaaaaaaaaaa.aaa..
+.abbcbaccbcccccbccacbba.
+abccddcddddcddddddcdccba
+abcddddddddddddddddddcba
+acdddddddddddddddddddcba
+accddddddddddddddddddcba
+accddddddddddddddddddcba
+acdddddddddddddddddddcba
+.addddddddddddddddddccba
+accddddddddddddddddddcba
+acdddddddddddddddddddcba
+acdddddddddddddddddddca.
+accddddddddddddddddddcba
+acdddddddddddddddddddcba
+acdddddddddddddddddddcba
+accddddddddddddddddddcba
+acdddddddddddddddddddcba
+acdddddddddddddddddddcba
+acdddddddddddddddddddcba
+accddddddddddddddddddcba
+abcddddddddddddddddddcba
+abccdcddddcdddcdddccccba
+.abbbcbccbbcccbccbbcbba.
+..aaa.aaaaaaa.aaaaaaaa..
+; the window everything sits in, close to the vanilla one so slots still fit on it
+[panel:5]
+A=c6c6c6 bone
+..000000000000..
+.05555555555540.
+0555555555555430
+0554333333333320
+0553333333333210
+0553333333333210
+0553333333333210
+0553333333333210
+0553333333333210
+0553333333333210
+0553333333333210
+0553333333333210
+0543333333332110
+0432222222221110
+.03211111111110.
+..000000000000..
+[inset:2]
+A=8b8b8b bone
+11111112
+12222235
+12333345
+12333345
+12333345
+12333345
+13444445
+25555555
+[card:2]
+A=b2b2b6 bone
+.111111.
+15555541
+15333321
+15333321
+15333321
+15333321
+14222211
+.111111.
+[card_hover:2 < card:2]
+A=a4b4dc bone
+[card_off:2]
+A=969698 bone
+.222222.
+24444432
+24333322
+24333322
+24333322
+24333322
+23222222
+.222222.
+[block/pad_side]
+A=ffb02a glow
+B=3a4470 metal
+C=c8d0e8 metal
+hiiiiiiiiiiiiiih
+5555555555555555
+3333333333333333
+1111111111111111
+aaaaaaaaaaaaaaaa
+ceeeeeeddeeeeeec
+cddddddccddddddb
+cda55addcda55adb
+cda33addcda33adb
+cda11addcda11adb
+cddddddccddddddb
+cdcccccbbcccccdb
+cdddddddddddddcb
+ccccccccccccccbb
+bbbbbbbbbbbbbbbb
+aaaaaaaaaaaaaaaa

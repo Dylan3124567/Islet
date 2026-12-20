@@ -1,0 +1,694 @@
+; everything that burns or is made of stone and ore
+[BLAZE < FULL]
+; a blaze, its rods keep circling around
+A=f2b42a metal
+B=8a3a0c leather
+C=ffe69a glow
+D=ff7a1e glow
+E=ffd84a glow
+:look
+@0,1
+E..............E
+@0,1
+wv............wv
+vu............vu
+vu............vu
+ut............ut
+@0,8
+wv............wv
+vu............vu
+vu............vu
+ut............ut
+@4,0
+wv....wv
+vu....vu
+@3,6
+bbb....bbb
+bqpb..bpqb
+.bb....bb.
+@5,10
+bbbbbb
+bnoonb
+.bbbb.
+@3,3
+.C.CCCC...
+:face
+33344333
+33444433
+bb3333bb
+bqp33pqb
+33333333
+33bbbb33
+33booob3
+33333333
+:part
+box E -0.8,-13,-9 2,7,2 on=halo
+box E -0.8,-11,7.4 2,7,2 on=halo
+box E -9,-10,-0.8 2,7,2 on=halo
+box E 7.4,-12,-0.8 2,7,2 on=halo
+box E -6.6,-3.6,-6.6 2,6,2 on=halo light=-0.5
+box E 5,-4.6,5 2,6,2 on=halo light=-0.5
+horn D 0,-8.6,0 thick=2.4,0.7 long=2 n=3 turn=-16,0,0 bend=-10,0,0 tip=E
+horn D 2.4,-8.6,1 thick=1.8,0.7 long=2 n=2 turn=-20,0,16 bend=-10,0,0 tip=E both
+
+[FROZEN_BLAZE < FULL]
+; the same one after a night in the glacite mines
+A=b8d0fa gem
+B=3a4a9a leather
+C=ffffff fur
+D=8af0ff glow
+E=7a8af0 gem
+:look
+@0,1
+xw............xw
+wv............wv
+wv............wv
+vu............vu
+@0,8
+xw............xw
+wv............wv
+wv............wv
+vu............vu
+@3,1
+C.CC..CC.C
+CCCCCCCCCC
+C.CCCC.CCC
+@3,6
+bbb....bbb
+bqpb..bpqb
+.bb....bb.
+@4,10
+EEEEEEEE
+E.E.EE.E
+@3,12
+.l.l..l.l.
+.l....l...
+:face
+jjjjjjjj
+j3jj33jj
+bb3333bb
+bqp33pqb
+33333333
+33bbbb33
+33333333
+3l3ll3l3
+:side
+jjjjjjjj
+jj3jj33j
+33333j33
+33333333
+33vvv333
+333vv333
+33333333
+l33l3l33
+:part
+box E -0.8,-13,-9 2,6,2 on=halo
+box E -0.8,-11,7.4 2,6,2 on=halo
+box E -9,-10,-0.8 2,6,2 on=halo
+box E 7.4,-12,-0.8 2,6,2 on=halo
+horn A 0,-8.6,-3 thick=2,1 long=3 n=2 turn=4,0,0 tip=C
+horn A 2.6,-8.6,-1 thick=2,1 long=2 n=3 turn=-6,0,16 tip=C both
+horn E 0,-8.6,2 thick=3,1 long=2 n=3 turn=-26,0,0 tip=C
+box C -5.4,-9.4,-5.4 11,2,11 light=0.3
+north 0,1 .__.__.__._
+west 0,1 .__.__.__._
+east 0,1 .__.__.__._
+south 0,1 .__.__.__._
+
+[EMBER < HELM]
+; ash plates that are still hot between the cracks
+A=56565e metal
+B=8e8e96 metal
+C=2a2a30 leather
+D=ff7a1e glow
+E=b8360e glow
+:look
+@6,0
+..o.
+.op.
+opqo
+pqrp
+@3,3
+.n..oo..n.
+..o....on.
+@2,6
+BBBBBBBBBBBB
+@3,8
+.qp....pq.
+@2,10
+n..........n
+.o........o.
+n..........n
+:face
+33p33p33
+3oop3oo3
+dddddddd
+1qp11pq1
+11111111
+33111133
+3o1111o3
+o331133o
+:side
+3p333o33
+33oo3333
+dddddddd
+33333111
+3o333311
+33oo3333
+3333o333
+22222222
+:nape
+33333p33
+33o3oo33
+333oo333
+33o33333
+3o333p33
+333oo333
+33333333
+22222222
+:part
+horn E 0,-8.6,-3 thick=2,0.8 long=2 n=3 turn=-10,0,0 bend=-16,0,0 tip=D
+horn E 0,-8.6,0 thick=2.6,0.8 long=3 n=3 turn=-20,0,0 bend=-14,0,0 tip=D
+box B -5.5,-6.8,-5.7 11,1,2
+box A 4.8,-7,-3 1,6,5 both
+box A -5.3,-2.6,-5.7 4,3,2
+box A 1.3,-2.6,-5.7 4,3,2
+
+[REKINDLED_EMBER < EMBER]
+; somebody put new wood on it
+A=3a343e metal
+B=d8d4d8 metal
+D=ffa02a glow
+E=ea2e1a glow
+:look
+@0,0
+...t..ut.ut..t..
+..tuttuuttuut...
+..uvuuvvuuvvut..
+.tvvvvwvvwvvvut.
+.tut........tut.
+@0,6
+tu............ut
+uv............vu
+uv............vu
+tu............ut
+.t............t.
+@7,5
+pq
+qr
+:part
+horn E 0,-8.6,-3 thick=3,0.8 long=3 n=4 turn=-6,0,0 bend=-14,0,0 tip=D
+horn E 2.6,-8.6,-1 thick=2,0.8 long=3 n=3 turn=-14,0,20 bend=-12,0,-8 tip=D both
+horn E 0,-8.6,3 thick=3,0.8 long=3 n=3 turn=-36,0,0 bend=-12,0,0 tip=D
+horn E 5,-5,0 thick=2,0.8 long=3 n=3 turn=-30,0,34 bend=-12,0,-18 tip=D both
+box D -1,-8.4,-6 2,2,1
+
+[MAGMA_LORD < FULL]
+; lava runs down from under the crown
+A=3e1418 leather
+B=f2a828 metal
+C=24080c leather
+D=ffc83a glow
+E=ff5a14 glow
+:look
+@0,2
+CC............CC
+CCC..........CCC
+.CC..........CC.
+@2,0
+B...BB...B..
+BB.BBBB.BB.B
+BBBBBBBBBBBB
+BBBBBBBBBBBB
+@7,2
+vw
+@3,4
+vwvv.vwvvv
+.vu..v.vu.
+.u...u.u..
+@3,6
+CCC....CCC
+CqpC..CpqC
+.CC....CC.
+@4,10
+CuvwwvuC
+.CuvvuC.
+..CCCC..
+:face
+vwvvwvvw
+3v3v3v33
+gg3v33gg
+gqp33pqg
+33333333
+3uvvvvu3
+33uvvu33
+33333333
+:side
+vvwvvwvv
+3vv3v3v3
+33v333v3
+33u33333
+3333v333
+333vwu33
+3333u333
+22222222
+:nape
+vwvvvwvv
+v3vv3v3v
+33v3333v
+33v3333u
+33u33333
+33333333
+33333333
+22222222
+:part
+box B -5,-10.6,-5 10,3,10
+up 1,1 vwvvwvvw/wvvwwvvv/vvwxxwvv/vwxxxxwv/vwxxxxwv/vvwxxwvw/wvvwwvvv/vwvvwvwv
+box B -5,-12.6,-5 1,2,1 both
+box B -1,-13.4,-5 2,3,1
+box B -5,-12.6,4 1,2,1 both
+box B -1,-13.4,4 2,3,1
+box B 4,-12.6,-1 1,2,2 both
+box E -0.5,-12.4,-5.3 1,1,1
+horn C 4.8,-6.6,0 thick=3,1 long=3 n=4 turn=0,0,66 bend=-4,0,-20 tip=B both
+
+[RAMPART < HELM]
+; a whole little castle, with a fire on the tower
+A=c83a30 metal brick
+B=f0b040 metal
+C=5a1418 metal
+D=ffb02a glow
+E=9a9aa4 metal
+:look
+@1,1
+AAA.AAA.AAA.AA
+AAA.AAA.AAA.AA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+@1,5
+CCCCCCCCCCCCCC
+@7,0
+no
+pq
+@3,7
+XqpXXXXpqX
+@3,10
+E
+E
+E
+@12,10
+E
+E
+E
+:face
+33333333
+gggggggg
+33333333
+1qp11pq1
+11111111
+33111133
+33111133
+33311333
+:part
+box A -5.5,-10,-5.5 11,2,11
+up 1,1 ggggggggg/ggggggggg/ggggggggg/ggggggggg/ggggggggg/ggggggggg/ggggggggg/ggggggggg/ggggggggg
+box A -5.5,-12,-5.5 3,2,2
+box A -1.5,-12,-5.5 3,2,2
+box A 2.5,-12,-5.5 3,2,2
+box A -5.5,-12,3.5 3,2,2
+box A -1.5,-12,3.5 3,2,2
+box A 2.5,-12,3.5 3,2,2
+box A -5.5,-12,-1.5 2,2,3
+box A 3.5,-12,-1.5 2,2,3
+box E -5.4,-3.6,-5.7 2,4,2
+box E 3.4,-3.6,-5.7 2,4,2
+horn C 0,-10,0 thick=2.4,0.8 long=2 n=4 turn=-6,0,0 bend=-8,0,0 tip=D kind=glow
+
+[MINERAL < HELM]
+; pale ore with gems left in it
+A=b4c4dc metal
+B=e84a5a gem
+C=3ac878 gem
+D=8af0ff glow
+E=ffb03a gem
+:look
+@3,2
+.dc....kj.
+.cb....ji.
+@8,3
+wv
+vu
+@2,5
+h..........b
+@2,10
+.k.......wv.
+.........vu.
+@11,1
+.5.
+555
+.5.
+:face
+3dc33kj3
+3cb3wvj3
+3333vu33
+1qp11pq1
+11111111
+33111133
+3w1111d3
+33311333
+:side
+33kj3333
+33ji3dc3
+33333cb3
+3wv33333
+3vu33311
+33333333
+3dc33kj3
+22222222
+:nape
+3dc33333
+3cb3wv33
+3333vu33
+3kj33333
+3ji33dc3
+33333cb3
+3wv33333
+22222222
+:part
+box B -2.6,-9.8,-3 2,2,2 turn=0,20,0
+box C 1,-10.2,-1.4 2,2,2 turn=0,-30,0
+box E -1.4,-9.6,1.4 2,2,2 turn=0,40,0
+box A -1,-9.4,-4.8 2,1,9 light=0.4
+box A -5.4,-4.4,-5.7 4,1,1
+box A 1.4,-4.4,-5.7 4,1,1
+
+[GLOSSY_MINERAL < HELM]
+; polished until it shines, big crystals grow out of it
+A=7a2ae0 gem
+B=c88aff gem
+C=4a1a9a gem
+D=f0b4ff glow
+E=ffffff gem
+:look
+@1,3
+..BB......BB..
+@2,0
+..B....B....
+.BB...BBB...
+.BBB..BBB.B.
+BBBB.BBBB.BB
+.BBB.BBBBBBB
+@8,1
+x
+@3,5
+xw....xw..
+w....xw...
+@3,8
+XqpXXXXpqX
+@2,10
+d..........b
+:face
+3dd33d33
+3d33dd33
+33333333
+1qp11pq1
+11111111
+3d111133
+3d111133
+33311333
+:side
+33dd3333
+3dd33d33
+3d333d33
+33333333
+33d33311
+3dd33333
+3d333333
+22222222
+:nape
+3333dd33
+333dd333
+33dd3333
+33333333
+33dd3333
+3dd33333
+33333333
+22222222
+:part
+box B -1.5,-14,-1.5 3,6,3 turn=-8,30,0
+box B 1.6,-12,0 2,5,2 turn=0,10,20
+box B -3.8,-12.4,0 2,5,2 turn=0,-10,-22
+box A 0,-11.4,2 2,4,2 turn=-24,0,10
+box A -2,-11,-4 2,3,2 turn=20,0,-10
+box B 4.4,-8,-1 2,4,2 turn=0,0,40 both
+
+[THERMODYNAMIC < HELM]
+; one half boils, the other one freezes
+A=f07a24 metal
+B=3a8ae8 metal
+C=e8ecf2 metal
+D=ffd24a glow
+E=8af4ff glow
+:look
+@8,2
+BBB...
+BBBBB.
+BBBBBB
+BBBBBB
+BBBBBB
+BBBBBB
+BBBBBB
+BBBBBB
+BBBBBB
+BBBBBB
+BBBBB.
+.BBB..
+@7,1
+CC
+CC
+CC
+CC
+CC
+CC
+@3,7
+XXXXXXXXXX
+XqpXXXXvwX
+XXXXXXXXXX
+...XXXX...
+...XXXX...
+....XX....
+....XX....
+@3,0
+.n.o..
+noop..
+opqo..
+@10,0
+...x.
+w.xwx
+wxw.w
+:face
+333jjddd
+333jjddd
+333jjddd
+11111111
+1qp11vw1
+33111bdd
+33111bdd
+33331ddd
+:nape
+dddjj333
+dddjj333
+dddjj333
+dddjj333
+dddjj333
+dddjj333
+dddjj333
+bbbjj222
+:top
+333jjddd
+333jjddd
+333jjddd
+333jjddd
+333jjddd
+333jjddd
+333jjddd
+333jjddd
+:part
+box C -1,-9.8,-5.4 2,2,11
+box B 4.2,-9,-5 1,10,10 grow=0.1
+box C -1.5,-11.2,-1.5 3,2,3
+north 1,0 D
+horn A -2.6,-8.6,-2 thick=2.4,0.8 long=2 n=3 turn=-10,0,-12 bend=-10,0,0 tip=D kind=glow
+horn A -3,-8.6,2 thick=2.4,0.8 long=2 n=3 turn=-30,0,-16 bend=-10,0,0 tip=D kind=glow
+horn B 2.6,-8.6,-2 thick=2,0.8 long=3 n=2 turn=6,0,10 tip=E
+horn B 3,-8.6,1.6 thick=2,0.8 long=3 n=3 turn=-16,0,20 tip=E
+horn B 5,-5,0 thick=2,0.8 long=2 n=3 turn=0,0,60 tip=E
+
+[GOLEM_ARMOR < FULL]
+A=dcd6ca bone
+B=5a9a3c cloth
+C=b8aea0 bone
+D=e0483a glow
+E=4a3a34 leather
+:look
+@3,5
+EEEE..EEEE
+@3,6
+XXX....XXX
+XqpX..XpqX
+@7,7
+CC
+CC
+CC
+CC
+CC
+@6,11
+CCCC
+@10,0
+.op
+oqo
+.oo
+.B.
+@2,3
+.B..
+BB..
+B...
+.B..
+B...
+B...
+@12,8
+.B
+BB
+.B
+B.
+:face
+33333333
+33333333
+xx3333xx
+wwwwwwww
+1qp33pq1
+33333333
+33333333
+3B3333B3
+:side
+33333333
+3B333333
+BB333B33
+3B3333B3
+3BB333B3
+33B33BB3
+33333B33
+22222222
+:nape
+33333333
+33333B33
+3B33BB33
+BB333B33
+3B333BB3
+3BB333B3
+33333333
+22222222
+:part
+box C -1.5,-4.6,-7.6 3,6,3
+box A -5.3,-6.8,-5.8 11,2,1
+box D 2.6,-11.6,-3 2,2,2
+box B 3,-9.8,-2.4 1,2,1
+horn B -5,-8.4,-4 thick=1.4,1 long=3 n=3 turn=180,0,0 bend=6,0,0
+horn B 5.4,-8.4,2 thick=1.4,1 long=3 n=3 turn=180,0,0 bend=-6,0,0
+box B -4.6,-9.5,0 4,1,4
+
+[TITAN < HELM]
+; gold wings on a helmet the color of the sky
+A=7ac4d8 metal
+B=e2b04a metal
+C=c8404a cloth
+D=fff0a0 glow
+E=f6f4ec fur
+:look
+@0,1
+E.............E.
+EE...........EEE
+EEE.........EEEE
+EEEE.......EEEE.
+.EEEE.....EEEE..
+..EEE.....EEE...
+@6,0
+CCCC
+CCCC
+.CC.
+@2,6
+BBBBBBBBBBBB
+@7,3
+BB
+BB
+BB
+BB
+@3,8
+.qp....pq.
+@3,11
+B........B
+B........B
+:face
+333dd333
+333dd333
+dddddddd
+1qp11pq1
+1111d111
+33111133
+3d1111d3
+3d3113d3
+:part
+box C -1.5,-12.4,-5 3,3,10
+box B -1,-9.8,-5.5 2,2,11
+box B -5.5,-6.6,-5.8 11,1,2
+box E 4.9,-9,0 1,3,6 turn=20,16,10 both
+box E 4.9,-11,2 1,3,7 turn=26,20,14 light=0.3 both
+box E 4.9,-6.6,0 1,2,4 turn=14,16,6 light=-0.3 both
+box B 4.8,-7,-2 1,4,3 both
+
+[VANGUARD < HELM]
+; the one who goes first, with a white plume and a blue visor
+A=3a7af0 metal
+B=f2f6fa fur
+C=1a3a9a metal
+D=9af0ff glow
+E=c4ccd8 metal
+:look
+@4,0
+..BBBB..
+.BBBBBB.
+BBBBBBBB
+.BB..BB.
+@6,3
+EEEE
+.EE.
+.EE.
+@2,6
+EEEEEEEEEEEE
+@3,8
+Xqqppppppqq
+@13,8
+A
+@0,5
+CC............CC
+CCC..........CCC
+CC............CC
+:face
+333vv333
+333vv333
+vvvvvvvv
+11111111
+rqpppqqr
+33111133
+33111133
+333vv333
+:part
+box B -1.5,-12.6,-5 3,4,11
+box B -1,-13.6,-3 2,1,8 light=0.4
+box B -1,-11,6 2,7,2 light=-0.2
+box E -5.5,-6.6,-5.8 11,1,2
+box C 4.8,-7.6,-3 1,5,5 both
+west 1,1 www/wEw/www
+east 1,1 www/wEw/www
+box A -5.3,-2.6,-5.7 4,3,2
+box A 1.3,-2.6,-5.7 4,3,2

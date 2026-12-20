@@ -1,0 +1,2914 @@
+{
+  "id": "dungeons",
+  "part": "journey",
+  "title": "Dungeons",
+  "summary": "The Catacombs from your first run on Floor 1 to Master Mode 7: bosses, classes, score, loot, gear paths and the mistakes to avoid.",
+  "icon": "HYPERION",
+  "level": [
+    100,
+    250
+  ],
+  "pages": [
+    {
+      "id": "dungeons_overview",
+      "title": "The Dungeons at a glance",
+      "summary": "What dungeons are, why they matter, and the map of everything in this chapter.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Dungeons are SkyBlock's instanced co-op content: you and up to four other players enter a private, randomly generated dungeon called [[#dungeons_start|The Catacombs]], clear rooms full of mobs, puzzles and secrets, and finish by killing a boss. Every run is a fresh layout, so no two runs are identical, and the loot at the end depends on how well your team played."
+        },
+        {
+          "t": "p",
+          "text": "The Catacombs is the main reason people end up with the strongest melee and magic gear in the game. Weapons like [[HYPERION]], [[SHADOW_FURY]] and [[LAST_BREATH]], armour like the [[WITHER_CHESTPLATE|Wither armour]] and [[SHADOW_ASSASSIN_CHESTPLATE|Shadow Assassin]] sets, and the currency used to upgrade all of them, [[ESSENCE_WITHER|Wither Essence]], only come from here."
+        },
+        {
+          "t": "p",
+          "text": "There are seven normal floors, F1 to F7, and once you beat F7 a harder Master Mode version of every floor, M1 to M7, opens up. Each floor has its own boss, its own list of exclusive items and its own Catacombs level requirement, so the floors double as a progression ladder: you climb one floor at a time as your gear and your Catacombs level improve."
+        },
+        {
+          "t": "h",
+          "text": "Where this chapter fits"
+        },
+        {
+          "t": "p",
+          "text": "Most players start dungeons at roughly the point where they have a solid weapon, a few thousand health and a first set of proper armour, usually after the [[#end|End]] or [[#crystal_hollows|Crystal Hollows]] and often alongside [[#slayers|slayers]]. You do not need to be max level in anything, but you do need Combat 15 to enter, and you will get much more out of dungeons with decent [[#enchanting|enchantments]], [[#reforges|reforges]] and [[#accessories|accessories]]."
+        },
+        {
+          "t": "h",
+          "text": "Map of this chapter"
+        },
+        {
+          "t": "list",
+          "items": [
+            "[[#dungeons_start|Getting started]]: the Dungeon Hub, how to enter, and the floor requirements.",
+            "[[#dungeons_npcs|Dungeon Hub NPCs]]: who to talk to and who sells what.",
+            "[[#dungeons_level|Catacombs level and Dungeon XP]], then [[#dungeons_classes|the five classes]].",
+            "[[#dungeons_secrets|Rooms, secrets and puzzles]], [[#dungeons_party|party finder and parties]], and [[#dungeons_score|score and ranks]].",
+            "[[#dungeons_chests|Chests, keys and Croesus]], [[#dungeons_rng|the RNG meter]], and the essence link into [[#essence|the Essence chapter]].",
+            "One page per floor: [[#dungeons_f1|F1]], [[#dungeons_f2|F2]], [[#dungeons_f3|F3]], [[#dungeons_f4|F4]], [[#dungeons_f5|F5]], [[#dungeons_f6|F6]], [[#dungeons_f7|F7]].",
+            "[[#dungeons_master|Master Mode]] and its floors [[#dungeons_m1|M1]], [[#dungeons_m2|M2]], [[#dungeons_m3|M3]], [[#dungeons_m4|M4]], [[#dungeons_m5|M5]], [[#dungeons_m6|M6]], [[#dungeons_m7|M7]].",
+            "[[#dungeons_gear|Gear paths]], the [[#dungeons_breaker|Dungeonbreaker]], [[#dungeons_reforges|reforges]], [[#dungeons_pets|pets]], [[#dungeons_tools|dungeon items]], [[#dungeons_mistakes|mistakes and etiquette]], and [[#dungeons_next|what comes next]]."
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "If you only read one page before your first run, read the [[#dungeons_start|getting started]] page and then the [[#dungeons_f1|F1 page]]. Everything else can be learned while you play."
+        },
+        {
+          "t": "items",
+          "title": "Iconic dungeon items",
+          "ids": [
+            "HYPERION",
+            "SHADOW_FURY",
+            "WITHER_CHESTPLATE",
+            "SPIRIT_SWORD",
+            "LIVID_DAGGER",
+            "DUNGEONBREAKER",
+            "ESSENCE_WITHER"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dungeons_start",
+      "title": "Getting started: the Dungeon Hub and the floors",
+      "summary": "How to reach the Dungeon Hub, enter your first run, and what each floor asks of you.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The Dungeon Hub is its own island with all the dungeon NPCs on it. You get there by walking through the portal in the village area of the [[#hub|Hub]], at roughly -34, 72, 23; after you have been through it once you can use Fast Travel in the SkyBlock Menu instead. Fall damage is disabled on the island, so you can drop off its ledges safely while you look around."
+        },
+        {
+          "t": "p",
+          "text": "To start a run, talk to [[MORT_NPC]] in the Dungeon Hub. He lets you enter The Catacombs and queue through the Party Finder. By default you need a party of 2 to 5 players, and your Combat level must be 15 or higher to enter at all."
+        },
+        {
+          "t": "p",
+          "text": "If you want to go in alone, you need [[ADVENTURER_SAUL_NPC]]: after you have completed Floor III he hands out a Saul's Recommendation, and giving that paper to Mort lets you enter the Catacombs without a party. Check the in-game tooltip for the exact wording, because Hypixel has adjusted solo access before."
+        },
+        {
+          "t": "h",
+          "text": "Unlocking floors"
+        },
+        {
+          "t": "p",
+          "text": "Floors open in order. You need to have beaten the previous floor and meet the Catacombs level requirement shown in the table. The Entrance is a short warm-up with The Watcher as its boss and has no floor requirement beyond Combat 15."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Floor",
+            "Boss",
+            "Catacombs level needed"
+          ],
+          "rows": [
+            [
+              "Entrance",
+              "The Watcher",
+              "none (Combat 15)"
+            ],
+            [
+              "F1",
+              "Bonzo",
+              "1"
+            ],
+            [
+              "F2",
+              "Scarf",
+              "3"
+            ],
+            [
+              "F3",
+              "The Professor",
+              "5"
+            ],
+            [
+              "F4",
+              "Thorn",
+              "9"
+            ],
+            [
+              "F5",
+              "Livid",
+              "14"
+            ],
+            [
+              "F6",
+              "Sadan",
+              "19"
+            ],
+            [
+              "F7",
+              "Maxor, Storm, Goldor, Necron",
+              "24"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Beating Necron on F7 unlocks Master Mode. The Master Mode floors need much higher Catacombs levels, listed on the [[#dungeons_master|Master Mode page]]."
+        },
+        {
+          "t": "h",
+          "text": "Your first run, step by step"
+        },
+        {
+          "t": "steps",
+          "items": [
+            "Make sure you have Combat 15, a weapon you trust, and your best armour on. Dungeon gear is better, but you will pick it up as you go.",
+            "Visit [[OPHELIA_NPC]] if you have coins to spare: she sells dungeon potions and a few starter items that are worth buying early.",
+            "Talk to Mort, choose The Catacombs, and either use the Party Finder or invite friends. Pick Floor I.",
+            "Choose a class in the lobby. If you have no preference, Berserk or Archer are the easiest to understand because you just hit things.",
+            "Ready up. The dungeon generates, you spawn at the entrance, and the clock starts.",
+            "Clear rooms, find secrets, collect the Wither Key and the Blood Key, open the Blood Room, kill what spawns, and walk into the boss room.",
+            "Beat the boss, claim your score, and open one chest at the end. Chest choice is explained on the [[#dungeons_chests|chests page]]."
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Dying does not end a run, but it lowers your score and, on higher floors, you can only come back with a Revive Stone or a Healer's help. Do not treat F1 as a place to run in and die repeatedly, the habits you build there carry to F7."
+        },
+        {
+          "t": "hint",
+          "kind": "info",
+          "text": "The first few completions of the day give a bonus to Catacombs XP, so your first runs of each day are worth more. See the [[#dungeons_level|level page]]."
+        },
+        {
+          "t": "npcs",
+          "rows": [
+            {
+              "id": "MORT_NPC",
+              "mark": "required",
+              "why": "You cannot enter The Catacombs or use the Party Finder without him.",
+              "wants": "Be in a party of at least 2, or hand him a Saul's Recommendation to go solo.",
+              "reward": "Entry to every floor you have unlocked."
+            },
+            {
+              "id": "ADVENTURER_SAUL_NPC",
+              "mark": "worth",
+              "why": "Solo entry saves time when you cannot find a party.",
+              "wants": "Completion of Floor III.",
+              "reward": "A Saul's Recommendation that lets you enter without a party."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dungeons_npcs",
+      "title": "Dungeon Hub NPCs",
+      "summary": "Who is on the island, what each one does, and who is actually worth your time.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The Dungeon Hub has only six NPCs, and four of them matter. Here is the whole list in the order you will need them, with honest ratings. Their coordinates on the island are shown on each card."
+        },
+        {
+          "t": "npcs",
+          "rows": [
+            {
+              "id": "MORT_NPC",
+              "mark": "required",
+              "why": "The only way into the Catacombs and the Party Finder.",
+              "wants": "A party, or a Saul's Recommendation.",
+              "reward": "Access to every floor you have unlocked."
+            },
+            {
+              "id": "OPHELIA_NPC",
+              "mark": "worth",
+              "why": "A real shop: dungeon potions, upgradable starter weapons and armour, Superboom TNT, and the Dungeonbreaker for Wither Essence.",
+              "wants": "Coins for most items, Wither Essence for the Dungeonbreaker.",
+              "reward": "Dungeon potions, the Cleaver, Undead Bow, Dark Goggles, Mender helmet and Stone Chestplate upgrade lines, and the Dungeonbreaker."
+            },
+            {
+              "id": "MALIK_NPC",
+              "mark": "worth",
+              "why": "Sells the essence-priced dungeon utility items you want later.",
+              "wants": "Wither Essence or Undead Essence.",
+              "reward": "InfiniLeap, Secret Tracker 3000, InfiniPot and Infinite Superboom TNT. The wiki also lists upgrade, salvage and essence shop duties for him."
+            },
+            {
+              "id": "CROESUS_NPC",
+              "mark": "worth",
+              "why": "Lets you claim chests from earlier runs you could not afford to open.",
+              "wants": "Coins and sometimes a Dungeon Chest Key.",
+              "reward": "Dungeon reward chests from your past runs."
+            },
+            {
+              "id": "ADVENTURER_SAUL_NPC",
+              "mark": "worth",
+              "why": "Solo entry once you clear Floor III.",
+              "wants": "Completion of Floor III.",
+              "reward": "The Saul's Recommendation."
+            },
+            {
+              "id": "GUILDFORD_NPC",
+              "mark": "flavor",
+              "why": "Runs the Dungeon Hub races. They are a fun side activity but not part of the main dungeon progression.",
+              "reward": "Race rewards, including some Wither Essence."
+            }
+          ]
+        },
+        {
+          "t": "h",
+          "text": "What Ophelia sells that you should know"
+        },
+        {
+          "t": "p",
+          "text": "Ophelia's shop is where a lot of new players find their first dungeon upgrades. Her upgrade lines work like a ladder: you buy the first item for coins, then spend more coins plus the previous item to move up a tier. The first tier is cheap, the second costs far more, and the third costs millions."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Line",
+            "Tier 1",
+            "Tier 2",
+            "Tier 3"
+          ],
+          "rows": [
+            [
+              "Sword",
+              "[[CLEAVER]] (8,000 coins)",
+              "[[SUPER_CLEAVER]]",
+              "[[HYPER_CLEAVER]]"
+            ],
+            [
+              "Longbow",
+              "[[UNDEAD_BOW]] (80,000 coins)",
+              "[[SUPER_UNDEAD_BOW]]",
+              "[[DEATH_BOW]]"
+            ],
+            [
+              "Helmet",
+              "[[DARK_GOGGLES]] (80,000 coins)",
+              "[[SHADOW_GOGGLES]]",
+              "[[WITHER_GOGGLES]]"
+            ],
+            [
+              "Healer helmet",
+              "[[MENDER_HELMET]] (80,000 coins)",
+              "[[MENDER_FEDORA]]",
+              "[[MENDER_CROWN]]"
+            ],
+            [
+              "Chestplate",
+              "[[STONE_CHESTPLATE]] (80,000 coins)",
+              "[[METAL_CHESTPLATE]]",
+              "[[STEEL_CHESTPLATE]]"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "For the helmet, bow and armour lines, tier 2 costs 800,000 coins and tier 3 costs 5,000,000 coins on top of the item below it. The sword line starts cheaper, at 8,000 for the Cleaver, 80,000 for the Super Cleaver and 800,000 for the Hyper Cleaver, and then asks 5,000,000 for the [[GIANT_CLEAVER]]. These are the repo's current shop prices."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "The [[DUNGEONBREAKER]] costs only 500 Wither Essence and is a pickaxe that digs through walls inside the Catacombs, which makes secret hunting far faster. Buy it as soon as you have the essence, see [[#dungeons_secrets|secrets]]."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Do not buy the 5,000,000-coin upgrades while your gear is still on F1 to F3 drops. The coins go much further on [[#dungeons_gear|a real gear path]]."
+        },
+        {
+          "t": "items",
+          "title": "Ophelia and Malik highlights",
+          "ids": [
+            "DUNGEONBREAKER",
+            "INFINITE_SPIRIT_LEAP",
+            "SECRET_TRACKER",
+            "INFINIPOT",
+            "SUPERBOOM_TNT",
+            "WITHER_GOGGLES",
+            "GIANT_CLEAVER"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dungeons_level",
+      "title": "Catacombs level and Dungeon XP",
+      "summary": "The dungeon skill, how fast it grows, and why it makes your gear stronger.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Catacombs is a skill like Mining or Combat, but its xp only comes from dungeon runs. It caps at level 50. Each level gives you SkyBlock XP and, more importantly, boosts the stats of your dungeon gear and the damage of several abilities. That is why Catacombs level is the thing people compare when they ask whether you are ready for a floor."
+        },
+        {
+          "t": "p",
+          "text": "You earn Dungeon XP at the end of each run based on how well you did, not by killing mobs one by one. Failed runs and runs where you leave early earn little, and leaving before the boss dies reduces your score by 30%. A clean S or S+ run is therefore the best xp you can get from a floor."
+        },
+        {
+          "t": "p",
+          "text": "The first 5 successful completions of each day give a 40% xp bonus, so it is worth running your most valuable floors early in the day. Repeating a floor you have already beaten also adds bonus xp, with the bonus being strongest on the lower floors and smaller on the higher ones."
+        },
+        {
+          "t": "h",
+          "text": "How much xp each level takes"
+        },
+        {
+          "t": "p",
+          "text": "These cumulative totals come from the repo's leveling table, so you know what you are signing up for."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Catacombs level",
+            "Total xp needed"
+          ],
+          "rows": [
+            [
+              "1",
+              "50"
+            ],
+            [
+              "5",
+              "625"
+            ],
+            [
+              "9",
+              "3,045"
+            ],
+            [
+              "14",
+              "17,960"
+            ],
+            [
+              "19",
+              "97,640"
+            ],
+            [
+              "24",
+              "488,640"
+            ],
+            [
+              "28",
+              "1,684,640"
+            ],
+            [
+              "30",
+              "3,084,640"
+            ],
+            [
+              "36",
+              "17,559,640"
+            ],
+            [
+              "40",
+              "51,559,640"
+            ],
+            [
+              "50",
+              "569,809,640"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Look at the jump between level 24 and 36: you need roughly 17 million xp for the last Master Mode floor requirement, but reaching level 24 for F7 takes under half a million. Early levels fly by; late levels are a long grind and make most sense once you can reliably clear M-floors."
+        },
+        {
+          "t": "h",
+          "text": "Class xp is separate"
+        },
+        {
+          "t": "p",
+          "text": "Each of the five classes has its own level and its own xp, and you earn class xp only for the class you chose in that run. The class average is not the same as your Catacombs level, and several items key off one or the other, so read their tooltips. Items like [[SCARF_STUDIES]] add 2% extra class xp, which is a small but permanent gain for an accessory slot you may already be using."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "If you play several classes you can level them together by switching class each run. Do not worry about maxing every class, most players only truly level two or three."
+        },
+        {
+          "t": "hint",
+          "kind": "info",
+          "text": "[[ADAPTIVE_CHESTPLATE]] and the rest of the adaptive set get stronger every 5 Catacombs levels, a good example of how the level translates into real stats. See [[#dungeons_gear|the gear page]]."
+        },
+        {
+          "t": "items",
+          "title": "Items that help you level",
+          "ids": [
+            "SCARF_STUDIES",
+            "SCARF_THESIS",
+            "SCARF_GRIMOIRE",
+            "TRAINING_WEIGHTS",
+            "CATACOMBS_EXPERT_RING"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dungeons_classes",
+      "title": "The five classes",
+      "summary": "Healer, Mage, Berserk, Archer and Tank: what each does, which is easiest, and how to pick.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Before every run you pick one class. The class decides which passives and ultimate you have, what your role is in the group, and which bonus your class-aware dungeon gear gives you. Every class levels separately, and a class gets more powerful as its level rises."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Class",
+            "Role",
+            "Good for"
+          ],
+          "rows": [
+            [
+              "Berserk",
+              "Melee damage dealer",
+              "Players who like swinging a sword and being in the thick of it."
+            ],
+            [
+              "Archer",
+              "Bow damage dealer",
+              "Players who prefer range and have a good bow."
+            ],
+            [
+              "Mage",
+              "Magic damage through item abilities",
+              "Players with high Intelligence and ability items, they cast rather than swing."
+            ],
+            [
+              "Tank",
+              "Stays near the team and draws attacks",
+              "Players who like protecting others and have lots of health and defence."
+            ],
+            [
+              "Healer",
+              "Heals and supports the team",
+              "Players who want to keep everyone alive, especially useful on higher floors."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "A party can contain more than one of the same class, but most passives and ultimates are most effective when there is only one of each. In particular, the Berserk's Lust For Blood passive is only half as strong if there is more than one Berserk."
+        },
+        {
+          "t": "h",
+          "text": "Choosing a class"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Berserk: forgiving and easy, you hit things. The sensible first choice.",
+            "Archer: also easy, with the bonus that you can hit things from safety. A strong bow like [[LAST_BREATH]] or [[ITEM_SPIRIT_BOW]] makes this class shine.",
+            "Mage: needs Intelligence and ability items, it is powerful in a team that can protect you.",
+            "Tank: simple to play but your job is positioning, not damage. A good tank makes harder floors dramatically easier.",
+            "Healer: the most valuable support role. It also matters for reviving teammates on floors where natural respawn is turned off."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "The adaptive gear in the repo, [[STONE_BLADE|Adaptive Blade]], [[ADAPTIVE_BELT]] and the [[ADAPTIVE_CHESTPLATE|Adaptive armour]], gives a different bonus for each class, for example extra Strength for Berserk, extra Intelligence for Mage and extra Defence for Tank, so one set of gear works for whichever class you choose that day."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Ask in the party chat what class is missing instead of picking at random. A group with one Healer and one Tank clears far more safely than five Berserks."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "The class you pick determines which class levels, so do not queue as a class you do not want to level on a day when you are grinding xp."
+        },
+        {
+          "t": "items",
+          "title": "Class-friendly items",
+          "ids": [
+            "STONE_BLADE",
+            "ADAPTIVE_BELT",
+            "ADAPTIVE_CHESTPLATE",
+            "MENDER_HELMET",
+            "LESSER_ORB_OF_HEALING",
+            "SNIPER_BOW"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dungeons_secrets",
+      "title": "Rooms, secrets, puzzles and keys",
+      "summary": "What is in a dungeon, how secrets count towards your score, and the puzzles you meet.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "A dungeon is a grid of rooms. Most are fight rooms, but some are puzzle rooms, trap rooms, the fairy room, and the special Blood Room. You clear the dungeon by walking through every room you can, and each room cleared adds to your exploration score."
+        },
+        {
+          "t": "p",
+          "text": "A **secret** is anything you can find or collect hidden in a room, such as a chest, an essence skull, a bat, a wither essence block, or a lever that opens something. Every secret you find counts +1 towards your exploration score and may also give loot or a team-wide blessing."
+        },
+        {
+          "t": "h",
+          "text": "The two keys"
+        },
+        {
+          "t": "p",
+          "text": "Across the dungeon there are two guaranteed Wither Keys and one guaranteed Blood Key. The Wither Keys open locked doors, and the Blood Key opens the Blood Room, which sits just before the boss. In the Blood Room The Watcher summons Undead monsters you must kill before the boss room opens."
+        },
+        {
+          "t": "p",
+          "text": "A special fairy room drops [[REVIVE_STONE|Revive Stones]]. A dead player can revive by killing a fairy, and the stones let a teammate revive another."
+        },
+        {
+          "t": "h",
+          "text": "Puzzles"
+        },
+        {
+          "t": "p",
+          "text": "From F2 on you can meet puzzles like Higher or Lower, and F3 adds Boulder, Ice Fill and Ice Path, and F4 adds the Quiz. A failed puzzle costs score, so it is worth learning them one at a time. The Danger Room (trap room) also begins on F3."
+        },
+        {
+          "t": "h",
+          "text": "Tools that speed this up"
+        },
+        {
+          "t": "p",
+          "text": "The [[DUNGEONBREAKER]] lets you dig through blocks in the Catacombs, which opens shortcuts to secrets. The [[SECRET_TRACKER]] points to the nearest secret. The [[DEFUSE_KIT]] disarms traps and can grant a little extra Intelligence as you use it."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Do not treat secrets as an optional bonus. Finding enough of them is the cheapest way to reach an S rank, which unlocks better chests."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Do not open every secret chest alone while the rest of the party waits at the door. The clock is part of your score."
+        },
+        {
+          "t": "items",
+          "title": "Secrets helpers",
+          "ids": [
+            "DUNGEONBREAKER",
+            "SECRET_TRACKER",
+            "DEFUSE_KIT",
+            "REVIVE_STONE",
+            "INFLATABLE_JERRY",
+            "DUNGEON_TRAP"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dungeons_party",
+      "title": "Party finder and parties",
+      "summary": "How to find a group, what to put in your party note, and how to be a good group member.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "You can invite friends or use the Party Finder, which you open by talking to [[MORT_NPC]]. A party leader can list a note, a required Catacombs level and a floor. You can only set the Catacombs level requirement at or below your own level. The leader can also requeue instantly after a run finishes, which makes back-to-back runs smooth."
+        },
+        {
+          "t": "h",
+          "text": "Making a good listing"
+        },
+        {
+          "t": "list",
+          "items": [
+            "State the floor and your classes clearly.",
+            "Set a Catacombs level requirement that the floor can reasonably be cleared at, not one that locks everyone out.",
+            "Mention if you are carrying a new player, so people know what to expect."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Joining a party"
+        },
+        {
+          "t": "p",
+          "text": "Read the listing. Check that you meet the level, have the right gear for the floor, and that the class you want is not already taken. If you are new, say so in chat, most groups will be patient if you are honest."
+        },
+        {
+          "t": "hint",
+          "kind": "info",
+          "text": "The wiki notes that queueing retries up to 3 times if a dungeon fails to generate, so a failed start is not your fault."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Learn to leave politely: telling the party you have to go before the run begins is far better than leaving mid-boss and costing everyone 30% of their score."
+        },
+        {
+          "t": "items",
+          "title": "Party helpers",
+          "ids": [
+            "INFINITE_SPIRIT_LEAP",
+            "SPIRIT_LEAP",
+            "INFINIPOT"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dungeons_score",
+      "title": "Score, ranks and why they matter",
+      "summary": "How a run is scored, the S and S+ thresholds, and what to do to raise your score.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Your score is made of four parts: Skill, Exploration, Speed and Bonus. Skill drops with deaths and failed puzzles, Exploration goes up with room completion and secrets, Speed depends on how fast the run goes, and Bonus is a small extra for the floor and certain modifiers."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Rank",
+            "Score"
+          ],
+          "rows": [
+            [
+              "D",
+              "0 to 99"
+            ],
+            [
+              "C",
+              "100 to 159"
+            ],
+            [
+              "B",
+              "160 to 229"
+            ],
+            [
+              "A",
+              "230 to 269.4"
+            ],
+            [
+              "S",
+              "270 to 299"
+            ],
+            [
+              "S+",
+              "300 or more"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "The rank matters because it sets which chests you can open. You always get Wood, Gold and Diamond; an A opens Emerald, an S opens Obsidian, and on F5 and higher an S+ opens the Bedrock chest. The best items are in the higher chests, which is why serious players chase S and S+."
+        },
+        {
+          "t": "h",
+          "text": "How to raise your score"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Avoid deaths. A dead player costs the whole team skill points.",
+            "Find secrets; they add directly to exploration.",
+            "Do not waste time. The speed component rewards a steady pace, not rushing.",
+            "Finish puzzles correctly the first time."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "The [[GENERAL_MEDALLION]] is a dungeon accessory that rewards secrets, read its tooltip for the exact bonus."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Leaving before the boss dies lowers your score by 30%. Do not quit a run to join another one."
+        },
+        {
+          "t": "items",
+          "title": "Score items",
+          "ids": [
+            "GENERAL_MEDALLION",
+            "DUNGEON_CHEST_KEY"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dungeons_chests",
+      "title": "Chests, keys and Croesus",
+      "summary": "What you get at the end of a run, how chests are priced, and how Croesus saves chests you cannot afford.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "After the boss you can open one reward chest. The chest tiers are Wood, Gold, Diamond, Emerald, Obsidian and Bedrock. Each costs coins to open. On Floor I the base costs are free for Wood, then 25,000 for Gold, 50,000 for Diamond, 100,000 for Emerald and 250,000 for Obsidian, and the costs grow on later floors."
+        },
+        {
+          "t": "p",
+          "text": "A [[DUNGEON_CHEST_KEY]] lets you open a second chest in the same run. Always compare the loot and the cost: sometimes the cheapest chest with a good roll is the best value."
+        },
+        {
+          "t": "p",
+          "text": "If you cannot afford a chest right then, [[CROESUS_NPC]] in the Dungeon Hub lets you claim unclaimed chests from your completed runs later."
+        },
+        {
+          "t": "h",
+          "text": "Essence and the extras"
+        },
+        {
+          "t": "p",
+          "text": "Every chest also contains essence. The higher the chest, the more of [[ESSENCE_WITHER|Wither Essence]] and [[ESSENCE_UNDEAD|Undead Essence]] it holds. Obsidian chests and above also have a 2% chance to swap the essence for a music disc. See [[#essence|the essence chapter]]."
+        },
+        {
+          "t": "h",
+          "text": "How to choose a chest"
+        },
+        {
+          "t": "list",
+          "items": [
+            "If you have the key and the coins, open the highest chest you unlocked.",
+            "If you are saving for gear, a cheaper chest often has the same essence at a lower price.",
+            "Do not skip chest openings. The coins are the price of a roll on the item you want."
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "The [[#dungeons_rng|RNG meter]] lets you pick one item and raises your chance of getting it with every good run, so choose the item you actually want."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Do not leave unclaimed chests forever. Visit Croesus regularly."
+        },
+        {
+          "t": "items",
+          "title": "Chest loot",
+          "ids": [
+            "DUNGEON_CHEST_KEY",
+            "RECOMBOBULATOR_3000",
+            "FUMING_POTATO_BOOK",
+            "ESSENCE_WITHER",
+            "ESSENCE_UNDEAD"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dungeons_rng",
+      "title": "The RNG meter",
+      "summary": "How to aim your runs at a single item without relying on luck alone.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Dungeon loot is random, but the RNG meter bends the luck in your favour. For each floor you choose one drop to focus on. Every run that finishes with a high enough rank fills the meter, and once it is full you get the chosen drop guaranteed from a chest."
+        },
+        {
+          "t": "p",
+          "text": "The repo constants list the meter value of a run: an S+ counts for 300 points and an S counts for 189 points. The goals per item are in the same file. For example, Bonzo's Staff on F1 has a goal of 31,800, and 31,800 divided by 300 is 106 S+ runs, which matches the 1 in 106 chance the wiki lists, so the meter is a way to make that chance a certainty."
+        },
+        {
+          "t": "p",
+          "text": "This is why the best way to farm is to clear S+ every time on a floor you can do easily. Fewer failed or slow runs means the meter fills sooner."
+        },
+        {
+          "t": "h",
+          "text": "Example goals: Floor 1"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Drop",
+            "Meter goal",
+            "S+ runs to fill it"
+          ],
+          "rows": [
+            [
+              "[[BONZO_STAFF]]",
+              "31,800",
+              "106"
+            ],
+            [
+              "[[FUMING_POTATO_BOOK]]",
+              "15,900",
+              "53"
+            ],
+            [
+              "[[RECOMBOBULATOR_3000]]",
+              "10,599",
+              "36"
+            ],
+            [
+              "[[BONZO_MASK]]",
+              "10,599",
+              "36"
+            ],
+            [
+              "[[RED_NOSE]]",
+              "10,599",
+              "36"
+            ],
+            [
+              "[[BALLOON_SNAKE]]",
+              "7,950",
+              "27"
+            ],
+            [
+              "[[HOT_POTATO_BOOK]]",
+              "6,360",
+              "22"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Example goals: Floor 7"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Drop",
+            "Meter goal",
+            "S+ runs to fill it"
+          ],
+          "rows": [
+            [
+              "[[STORM_THE_FISH]]",
+              "411,180",
+              "1,371"
+            ],
+            [
+              "[[MAXOR_THE_FISH]]",
+              "411,180",
+              "1,371"
+            ],
+            [
+              "[[GOLDOR_THE_FISH]]",
+              "411,180",
+              "1,371"
+            ],
+            [
+              "[[NECRON_HANDLE]]",
+              "274,119",
+              "914"
+            ],
+            [
+              "[[SHADOW_WARP_SCROLL]]",
+              "205,590",
+              "686"
+            ],
+            [
+              "[[WITHER_SHIELD_SCROLL]]",
+              "205,590",
+              "686"
+            ],
+            [
+              "[[IMPLOSION_SCROLL]]",
+              "205,590",
+              "686"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Each of the tables shows only some items. The goals are higher for the rarest drops, so choosing them takes more runs."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Choose an item you will actually use or sell for a lot. A cheap item that you fill the meter on is a poor use of the meter."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Only S and S+ runs add to the meter. A sloppy A rank adds nothing."
+        },
+        {
+          "t": "items",
+          "title": "Popular meter targets",
+          "ids": [
+            "SHADOW_FURY",
+            "LAST_BREATH",
+            "PRECURSOR_EYE",
+            "GIANTS_SWORD",
+            "NECRON_HANDLE",
+            "LIVID_DAGGER",
+            "BONZO_STAFF"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dungeons_f1",
+      "title": "F1: Bonzo",
+      "summary": "The first floor, the Bonzo boss fight, and the loot that makes it worth farming early.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Floor I is the gentlest floor of the Catacombs, a tiny 4 by 5 dungeon that you need only Catacombs level 1 to enter. Its boss is Bonzo, a failed clown necromancer, and he summons Undead mobs to fight alongside him. Players revive on their own after about 50 seconds here, so you can afford to make a few mistakes while you learn."
+        },
+        {
+          "t": "h",
+          "text": "What to expect"
+        },
+        {
+          "t": "list",
+          "items": [
+            "A small map, so fewer rooms and a quick run.",
+            "Common undead fight rooms, a few puzzles, and the Blood Room before the boss.",
+            "Up to five post-boss chests, each costing coins; you can open one per run unless you have a [[DUNGEON_CHEST_KEY]]."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "How to handle the boss"
+        },
+        {
+          "t": "p",
+          "text": "Bonzo is a damage race: stay together, kill the Undead he summons, then focus him. Use your class abilities, a healer or a good armour set makes this almost trivial. Do not stand still in areas where he drops explosions."
+        },
+        {
+          "t": "h",
+          "text": "The loot"
+        },
+        {
+          "t": "p",
+          "text": "This floor is the exclusive source of [[BONZO_STAFF]], [[BONZO_MASK]] and the reforge stone [[RED_NOSE]]. The staff gives a ranged explosion for Intelligence builds, and the mask gives you a one-use death save, which is great on higher floors. The repo shows Floor I also rolls [[NECROMANCER_BROOCH]] and a set of enchanted books."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Drop",
+            "Meter goal",
+            "S+ runs to fill it"
+          ],
+          "rows": [
+            [
+              "[[BONZO_STAFF]]",
+              "31,800",
+              "106"
+            ],
+            [
+              "[[FUMING_POTATO_BOOK]]",
+              "15,900",
+              "53"
+            ],
+            [
+              "[[RECOMBOBULATOR_3000]]",
+              "10,599",
+              "36"
+            ],
+            [
+              "[[BONZO_MASK]]",
+              "10,599",
+              "36"
+            ],
+            [
+              "[[RED_NOSE]]",
+              "10,599",
+              "36"
+            ],
+            [
+              "[[BALLOON_SNAKE]]",
+              "7,950",
+              "27"
+            ],
+            [
+              "[[HOT_POTATO_BOOK]]",
+              "6,360",
+              "22"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "The table shows the biggest meter goals of this floor, with S+ runs counted at 300 points each. Use it to decide whether a drop is realistic to aim at, see [[#dungeons_rng|the RNG meter page]]."
+        },
+        {
+          "t": "items",
+          "title": "F1 drops",
+          "ids": [
+            "BONZO_STAFF",
+            "BONZO_MASK",
+            "RED_NOSE",
+            "BALLOON_SNAKE",
+            "NECROMANCER_BROOCH"
+          ]
+        },
+        {
+          "t": "p",
+          "text": "An example from the wiki: a Bonzo's Staff has a 0.94% first-roll chance from an Obsidian chest, which is roughly 1 in 106, and the RNG meter turns that into a guaranteed drop after about 106 S+ runs."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "F1 is quick. Use it to learn the dungeon basics and to farm the Bonzo's Mask for later floors."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Do not skip the lower floors. Their exclusives, such as the mask, are used on much higher floors."
+        },
+        {
+          "t": "p",
+          "text": "Next: [[#dungeons_f2|Floor II]], which asks for Catacombs level 3 and introduces Scarf."
+        }
+      ]
+    },
+    {
+      "id": "dungeons_f2",
+      "title": "F2: Scarf",
+      "summary": "Scarf and his minions, the first Adaptive gear, and a famous studies accessory.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Floor II needs Catacombs level 3 and a 5 by 5 map. The boss is Scarf, a student necromancer, who calls his minions: Undead Archer, Undead Mage, Undead Priest and Undead Warrior, and in pairs, eight in total. On this floor you also meet the Higher or Lower puzzle."
+        },
+        {
+          "t": "h",
+          "text": "Fighting Scarf"
+        },
+        {
+          "t": "p",
+          "text": "Treat the minions as the real fight. Kill them before they stack, prioritise the priest who heals, and then burst Scarf down. Players who rush Scarf while his minions are alive take avoidable damage."
+        },
+        {
+          "t": "h",
+          "text": "The loot"
+        },
+        {
+          "t": "p",
+          "text": "F2 gives the [[STONE_BLADE|Adaptive Blade]], [[ADAPTIVE_BELT]], the reforge stone [[RED_SCARF]], and the accessory [[SCARF_STUDIES]], which gives 2% more class xp. Four Studies combine into a [[SCARF_THESIS]], which is the step on the way to the [[SCARF_GRIMOIRE]]."
+        },
+        {
+          "t": "recipe",
+          "id": "SCARF_THESIS"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Drop",
+            "Meter goal",
+            "S+ runs to fill it"
+          ],
+          "rows": [
+            [
+              "[[RED_SCARF]]",
+              "18,900",
+              "63"
+            ],
+            [
+              "[[RECOMBOBULATOR_3000]]",
+              "9,450",
+              "32"
+            ],
+            [
+              "[[STONE_BLADE]]",
+              "9,450",
+              "32"
+            ],
+            [
+              "[[ADAPTIVE_BELT]]",
+              "6,300",
+              "21"
+            ],
+            [
+              "[[FUMING_POTATO_BOOK]]",
+              "6,300",
+              "21"
+            ],
+            [
+              "[[SCARF_STUDIES]]",
+              "4,725",
+              "16"
+            ],
+            [
+              "[[HOT_POTATO_BOOK]]",
+              "3,780",
+              "13"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "The table shows the biggest meter goals of this floor, with S+ runs counted at 300 points each. Use it to decide whether a drop is realistic to aim at, see [[#dungeons_rng|the RNG meter page]]."
+        },
+        {
+          "t": "items",
+          "title": "F2 drops",
+          "ids": [
+            "RED_SCARF",
+            "STONE_BLADE",
+            "ADAPTIVE_BELT",
+            "SCARF_STUDIES",
+            "NECROMANCER_BROOCH"
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "The Adaptive Blade is cheap on the auction house and gives a lot of value at this stage because it adapts to your class."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "If your party is missing a healer, do not tunnel Scarf. Kill the priest first."
+        },
+        {
+          "t": "p",
+          "text": "Next: [[#dungeons_f3|F3]]."
+        }
+      ]
+    },
+    {
+      "id": "dungeons_f3",
+      "title": "F3: The Professor",
+      "summary": "Guardians, the first full armour set and the introduction of permadeath.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Floor III needs Catacombs level 5. This floor is a turning point: players no longer revive automatically, new puzzles (Boulder, Ice Fill and Ice Path) arrive, and the Danger Room appears. The fairy room can now respawn fairies up to 4 times. The boss is The Professor and he fights alongside Guardians."
+        },
+        {
+          "t": "h",
+          "text": "New mobs"
+        },
+        {
+          "t": "p",
+          "text": "Expect Shadow Assassin and King Midas minibosses, Skeletor, Deathmite, and the Zombie Soldier and Zombie Knight, which replace the old grunts. Skeletons can merge into an Undead Skeleton when three die together."
+        },
+        {
+          "t": "h",
+          "text": "The loot"
+        },
+        {
+          "t": "p",
+          "text": "This floor is the origin of the [[ADAPTIVE_HELMET|Adaptive armour set]]: [[ADAPTIVE_HELMET]], [[ADAPTIVE_CHESTPLATE]], [[ADAPTIVE_LEGGINGS]] and [[ADAPTIVE_BOOTS]]. It also drops the [[SUSPICIOUS_VIAL]] reforge stone and the Last Stand ultimate enchant book."
+        },
+        {
+          "t": "p",
+          "text": "The Adaptive set grows with your Catacombs level. Every 5 levels each piece gains 2% stats and the set gives a bonus per class, for example +20 Strength on the chestplate for a Berserk, or +50 Intelligence for a Mage."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Drop",
+            "Meter goal",
+            "S+ runs to fill it"
+          ],
+          "rows": [
+            [
+              "[[ADAPTIVE_CHESTPLATE]]",
+              "26,100",
+              "87"
+            ],
+            [
+              "[[ADAPTIVE_LEGGINGS]]",
+              "26,100",
+              "87"
+            ],
+            [
+              "[[ADAPTIVE_HELMET]]",
+              "13,050",
+              "44"
+            ],
+            [
+              "[[ADAPTIVE_BOOTS]]",
+              "13,050",
+              "44"
+            ],
+            [
+              "[[FUMING_POTATO_BOOK]]",
+              "8,700",
+              "29"
+            ],
+            [
+              "[[RECOMBOBULATOR_3000]]",
+              "6,525",
+              "22"
+            ],
+            [
+              "[[NECROMANCER_BROOCH]]",
+              "6,525",
+              "22"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "The table shows the biggest meter goals of this floor, with S+ runs counted at 300 points each. Use it to decide whether a drop is realistic to aim at, see [[#dungeons_rng|the RNG meter page]]."
+        },
+        {
+          "t": "items",
+          "title": "F3 drops",
+          "ids": [
+            "ADAPTIVE_CHESTPLATE",
+            "ADAPTIVE_LEGGINGS",
+            "ADAPTIVE_HELMET",
+            "ADAPTIVE_BOOTS",
+            "NECROMANCER_BROOCH",
+            "SUSPICIOUS_VIAL"
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Without natural respawn, one death can stay a death. Keep a healer or a Revive Stone around."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "The Adaptive armour is the standard first dungeon set because it is class-flexible and gets better with levels."
+        },
+        {
+          "t": "p",
+          "text": "Next: [[#dungeons_f4|F4]]."
+        }
+      ]
+    },
+    {
+      "id": "dungeons_f4",
+      "title": "F4: Thorn",
+      "summary": "Spirit animals, the Spirit Bow fight and the Spirit armour and weapon family.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Floor IV needs Catacombs level 9 and a 6 by 5 map. The boss is Thorn, and his fight is unusual: you cannot hurt him with a normal weapon, only with the Spirit Bow."
+        },
+        {
+          "t": "h",
+          "text": "The fight, step by step"
+        },
+        {
+          "t": "steps",
+          "items": [
+            "Thorn summons Spirit Animals: bulls, wolves, bats, rabbits, chickens and sheep.",
+            "Kill 25 of them and a Spirit Bear spawns after about 3 seconds in the middle of the arena.",
+            "Kill the bear and it drops a Spirit Bow.",
+            "Shoot Thorn with the Spirit Bow; each hit stops him and after 3 hits he moves erratically.",
+            "It takes 4 Spirit Bow hits to kill him, which means 100 animals in total."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Kills made while the bear is spawning or alive do not count towards the next bear, so wait for it to die before you farm the next group."
+        },
+        {
+          "t": "h",
+          "text": "The animals"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Bull: charges players.",
+            "Wolf: swarms, and does 3.5 times damage to Tanks.",
+            "Bat: swarms in the air.",
+            "Rabbit: launches you, then flees.",
+            "Chicken: lightning, then becomes a knockback mine.",
+            "Sheep: charges and explodes."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "There is also a Frozen Adventurer miniboss in some dungeons, and a Quiz puzzle starts from this floor. Natural respawn is off, so a dead player needs a Revive Stone or a Healer."
+        },
+        {
+          "t": "h",
+          "text": "The loot"
+        },
+        {
+          "t": "p",
+          "text": "F4 is the floor of the Spirit family: [[SPIRIT_SWORD]], [[ITEM_SPIRIT_BOW|Spirit Shortbow]], [[THORNS_BOOTS|Spirit Boots]], the pet [[SPIRIT;4|Spirit]], and crafting parts [[SPIRIT_WING]], [[SPIRIT_BONE]] and [[SPIRIT_DECOY|Spirit Stone]]. The Spirit Stone is also the stone of the Spiritual bow reforge."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Drop",
+            "Meter goal",
+            "S+ runs to fill it"
+          ],
+          "rows": [
+            [
+              "[[SPIRIT_SWORD]]",
+              "24,899",
+              "83"
+            ],
+            [
+              "[[ITEM_SPIRIT_BOW]]",
+              "24,899",
+              "83"
+            ],
+            [
+              "[[THORNS_BOOTS]]",
+              "24,899",
+              "83"
+            ],
+            [
+              "[[SPIRIT_WING]]",
+              "12,449",
+              "42"
+            ],
+            [
+              "[[SPIRIT_BONE]]",
+              "12,449",
+              "42"
+            ],
+            [
+              "[[SPIRIT_DECOY]]",
+              "12,449",
+              "42"
+            ],
+            [
+              "[[RECOMBOBULATOR_3000]]",
+              "8,300",
+              "28"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "The table shows the biggest meter goals of this floor, with S+ runs counted at 300 points each. Use it to decide whether a drop is realistic to aim at, see [[#dungeons_rng|the RNG meter page]]."
+        },
+        {
+          "t": "items",
+          "title": "F4 drops",
+          "ids": [
+            "SPIRIT_SWORD",
+            "ITEM_SPIRIT_BOW",
+            "THORNS_BOOTS",
+            "SPIRIT_WING",
+            "SPIRIT_BONE",
+            "SPIRIT_DECOY"
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Assign roles: a few players kill animals, one or two shoot Thorn. Do not all run for the bear."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Do not chase animals into a wolf pack as a Tank. The wolves hit tanks 3.5 times harder."
+        },
+        {
+          "t": "p",
+          "text": "Next: [[#dungeons_f5|F5]]."
+        }
+      ]
+    },
+    {
+      "id": "dungeons_f5",
+      "title": "F5: Livid",
+      "summary": "Eight Endermen, one real Livid, and the Shadow Assassin set.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Floor V needs Catacombs level 14 and is a medium 6 by 5 dungeon. It is the first floor where the Bedrock chest opens, if you finish with an S+. The boss is Livid, and Fels is the only new mob. The Watcher can also give the undead he summons modifiers such as Speedy, Stormy, Healthy, Boomer, Stealthy and Golden."
+        },
+        {
+          "t": "h",
+          "text": "The Livid fight"
+        },
+        {
+          "t": "p",
+          "text": "Livid starts in the middle with eight Endermen. After a few seconds the party is briefly blinded and the Endermen all become Livid clones. Only one is real. You identify the real Livid by the colour of its name and the colour of the terracotta on the ceiling above."
+        },
+        {
+          "t": "p",
+          "text": "Killing a clone heals the others, and it comes back at full health after a few seconds, so only attack the real one. Clones throw swords (which teleports Livid to you), strafe with bows, dash, throw wither skulls, throw true damage potions and blindness clouds. When the real Livid dies, the fight is over."
+        },
+        {
+          "t": "h",
+          "text": "The loot"
+        },
+        {
+          "t": "p",
+          "text": "F5 drops the entire [[SHADOW_ASSASSIN_HELMET|Shadow Assassin]] set, [[SHADOW_ASSASSIN_CHESTPLATE]], [[SHADOW_ASSASSIN_LEGGINGS]], [[SHADOW_ASSASSIN_BOOTS]] and [[SHADOW_ASSASSIN_CLOAK]]. The full set grants +1 Strength for every mob you kill in the Catacombs, resetting after each run. It also drops [[SHADOW_FURY]], [[LAST_BREATH]], [[LIVID_DAGGER]], [[AOTE_STONE|Warped Stone]] and the power stone [[DARK_ORB]]."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Drop",
+            "Meter goal",
+            "S+ runs to fill it"
+          ],
+          "rows": [
+            [
+              "[[SHADOW_FURY]]",
+              "114,300",
+              "381"
+            ],
+            [
+              "[[LAST_BREATH]]",
+              "114,300",
+              "381"
+            ],
+            [
+              "[[SHADOW_ASSASSIN_CHESTPLATE]]",
+              "57,150",
+              "191"
+            ],
+            [
+              "[[AOTE_STONE]]",
+              "57,150",
+              "191"
+            ],
+            [
+              "[[LIVID_DAGGER]]",
+              "28,575",
+              "96"
+            ],
+            [
+              "[[SHADOW_ASSASSIN_LEGGINGS]]",
+              "22,860",
+              "77"
+            ],
+            [
+              "[[SHADOW_ASSASSIN_CLOAK]]",
+              "22,860",
+              "77"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "The table shows the biggest meter goals of this floor, with S+ runs counted at 300 points each. Use it to decide whether a drop is realistic to aim at, see [[#dungeons_rng|the RNG meter page]]."
+        },
+        {
+          "t": "items",
+          "title": "F5 drops",
+          "ids": [
+            "SHADOW_FURY",
+            "LAST_BREATH",
+            "SHADOW_ASSASSIN_CHESTPLATE",
+            "AOTE_STONE",
+            "LIVID_DAGGER",
+            "SHADOW_ASSASSIN_LEGGINGS",
+            "SHADOW_ASSASSIN_CLOAK",
+            "SHADOW_ASSASSIN_HELMET",
+            "SHADOW_ASSASSIN_BOOTS",
+            "DARK_ORB"
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Livid is a learning floor for reading the arena. Call out the colour when the blindness ends."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Do not attack clones. Each kill heals the others and wastes your time."
+        },
+        {
+          "t": "p",
+          "text": "Next: [[#dungeons_f6|F6]]."
+        }
+      ]
+    },
+    {
+      "id": "dungeons_f6",
+      "title": "F6: Sadan",
+      "summary": "Terracotta, giants, golems and the Necromancer Lord set.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Floor VI needs Catacombs level 19 and a 6 by 6 map. It is the floor of the necromancer line of items. Along the way, Mimics can appear when you claim a secret: kill one for a Mimic Fragment and bonus score."
+        },
+        {
+          "t": "h",
+          "text": "Phase 1: Terracotta"
+        },
+        {
+          "t": "p",
+          "text": "20 Terracotta warriors line a red carpet and shoot flower projectiles. Players standing above an attacking one take more damage. A killed Terracotta turns into a skull and revives after 10 seconds. A 120-second Interest Meter ticks down, and every kill removes 1 second. The phase ends when the meter runs out."
+        },
+        {
+          "t": "h",
+          "text": "Phase 2: The giants"
+        },
+        {
+          "t": "p",
+          "text": "Sadan summons four giants, each with a signature ability: the Diamond Giant copies [[GIANTS_SWORD]], L.A.S.R. fires an eye beam that never misses, Bigfoot stomps with knockback, and the Jolly Pink Giant tosses boulders. The phase ends when all four are dead."
+        },
+        {
+          "t": "h",
+          "text": "Phase 3: Sadan"
+        },
+        {
+          "t": "p",
+          "text": "Sadan fuses with The Giant One, who has all four giant abilities and hits much harder. Killing it ends the fight. In Master Mode mutant giants replace the normal ones."
+        },
+        {
+          "t": "h",
+          "text": "Sleeping Golems"
+        },
+        {
+          "t": "p",
+          "text": "Six Sleeping Golems wake into Woke Golems when attacked. They hit hard but drop [[GOLEM_POPPY|Ancient Roses]], which craft into the [[FLOWER_OF_TRUTH]], then the [[FEL_ROSE]], and finally the [[FELTHORN_REAPER]]."
+        },
+        {
+          "t": "recipe",
+          "id": "FLOWER_OF_TRUTH"
+        },
+        {
+          "t": "recipe",
+          "id": "FELTHORN_REAPER"
+        },
+        {
+          "t": "h",
+          "text": "The loot"
+        },
+        {
+          "t": "p",
+          "text": "The big prizes are [[PRECURSOR_EYE]], [[GIANTS_SWORD]], [[SUMMONING_RING]], [[NECROMANCER_SWORD]], [[SOULWEAVER_GLOVES]], and the Necromancer Lord armour with its Soul Whisper set bonus. The reforge stones [[SADAN_BROOCH]] and [[GIANT_TOOTH]] are exclusive here too."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Drop",
+            "Meter goal",
+            "S+ runs to fill it"
+          ],
+          "rows": [
+            [
+              "[[PRECURSOR_EYE]]",
+              "266,699",
+              "889"
+            ],
+            [
+              "[[GIANTS_SWORD]]",
+              "160,020",
+              "534"
+            ],
+            [
+              "[[NECROMANCER_LORD_CHESTPLATE]]",
+              "100,012",
+              "334"
+            ],
+            [
+              "[[SUMMONING_RING]]",
+              "80,010",
+              "267"
+            ],
+            [
+              "[[FEL_SKULL]]",
+              "53,339",
+              "178"
+            ],
+            [
+              "[[NECROMANCER_SWORD]]",
+              "40,005",
+              "134"
+            ],
+            [
+              "[[NECROMANCER_LORD_LEGGINGS]]",
+              "26,669",
+              "89"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "The table shows the biggest meter goals of this floor, with S+ runs counted at 300 points each. Use it to decide whether a drop is realistic to aim at, see [[#dungeons_rng|the RNG meter page]]."
+        },
+        {
+          "t": "items",
+          "title": "F6 drops",
+          "ids": [
+            "PRECURSOR_EYE",
+            "GIANTS_SWORD",
+            "NECROMANCER_LORD_CHESTPLATE",
+            "SUMMONING_RING",
+            "FEL_SKULL",
+            "NECROMANCER_SWORD",
+            "NECROMANCER_LORD_LEGGINGS",
+            "SOULWEAVER_GLOVES",
+            "NECROMANCER_LORD_HELMET",
+            "SADAN_BROOCH",
+            "GIANT_TOOTH",
+            "NECROMANCER_LORD_BOOTS"
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Kill Terracotta quickly. The shorter phase 1 is, the less time the team spends being shot."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Do not wake all golems at once. Plan which player takes each one."
+        },
+        {
+          "t": "p",
+          "text": "Next: [[#dungeons_f7|F7]], the final normal floor."
+        }
+      ]
+    },
+    {
+      "id": "dungeons_f7",
+      "title": "F7: The Wither Lords",
+      "summary": "Maxor, Storm, Goldor and Necron: the last normal floor and its legendary loot.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Floor VII needs Catacombs level 24. It is a large 6 by 6 dungeon with five boss stages; the Wither King is added in Master Mode only. Mobility items like Aspect of the End, Ender Pearls and Etherwarp do not work here, while Bonzo's Staff, the Jerry-chine Gun, Spring Boots, Spirit Leap and InfiniLeap do."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Phase",
+            "Core mechanic"
+          ],
+          "rows": [
+            [
+              "Maxor",
+              "Collect Energy Crystals through a parkour course, place them, and lure Maxor into the beam. He enrages after being hit."
+            ],
+            [
+              "Storm",
+              "Lure him under one of four pillars while a teammate activates the matching pressure pad. Giga Lightning kills anyone not under a working pillar."
+            ],
+            [
+              "Goldor",
+              "Finish terminals and devices, use levers, avoid his path. Players behind his path or past the gate early are killed."
+            ],
+            [
+              "Necron",
+              "Deal damage constantly while dodging Laser Walls and Nuclear Frenzy. He can always be damaged."
+            ],
+            [
+              "Wither King (M7)",
+              "Summon the king and dragons with corrupted relics, kill the dragons at their statues."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Storm is a famous run-ender: if no working pillar remains, the run softlocks and must be restarted. Count the pillars as you go."
+        },
+        {
+          "t": "h",
+          "text": "The loot"
+        },
+        {
+          "t": "p",
+          "text": "F7 is where the best normal-mode gear is. The [[WITHER_HELMET|Wither armour]] pieces ([[WITHER_HELMET]], [[WITHER_CHESTPLATE]], [[WITHER_LEGGINGS]], [[WITHER_BOOTS]]) and [[WITHER_CLOAK]] drop from chests, along with [[NECRON_HANDLE]], the scrolls [[IMPLOSION_SCROLL]], [[SHADOW_WARP_SCROLL]] and [[WITHER_SHIELD_SCROLL]], and the [[AUTO_RECOMBOBULATOR]]. The cheap [[WITHER_CATALYST]] and [[WITHER_BLOOD]] come from the same run."
+        },
+        {
+          "t": "p",
+          "text": "Combine them: a Necron's Handle plus 24 Wither Catalyst makes a [[NECRON_BLADE]], and with 8 L.A.S.R.'s Eyes you can craft a [[HYPERION]]."
+        },
+        {
+          "t": "recipe",
+          "id": "NECRON_BLADE"
+        },
+        {
+          "t": "recipe",
+          "id": "HYPERION"
+        },
+        {
+          "t": "p",
+          "text": "The Giant fragments ([[GIANT_FRAGMENT_DIAMOND]], [[GIANT_FRAGMENT_BIGFOOT]], [[GIANT_FRAGMENT_LASER]], [[GIANT_FRAGMENT_BOULDER]]) are named after Sadan's giants and are used with a Wither armour piece to craft the four lord sets: [[POWER_WITHER_CHESTPLATE|Necron]], [[SPEED_WITHER_HELMET|Maxor]], [[TANK_WITHER_HELMET|Goldor]] and [[WISE_WITHER_CHESTPLATE|Storm]]."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Drop",
+            "Meter goal",
+            "S+ runs to fill it"
+          ],
+          "rows": [
+            [
+              "[[STORM_THE_FISH]]",
+              "411,180",
+              "1,371"
+            ],
+            [
+              "[[MAXOR_THE_FISH]]",
+              "411,180",
+              "1,371"
+            ],
+            [
+              "[[GOLDOR_THE_FISH]]",
+              "411,180",
+              "1,371"
+            ],
+            [
+              "[[NECRON_HANDLE]]",
+              "274,119",
+              "914"
+            ],
+            [
+              "[[SHADOW_WARP_SCROLL]]",
+              "205,590",
+              "686"
+            ],
+            [
+              "[[WITHER_SHIELD_SCROLL]]",
+              "205,590",
+              "686"
+            ],
+            [
+              "[[IMPLOSION_SCROLL]]",
+              "205,590",
+              "686"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "The table shows the biggest meter goals of this floor, with S+ runs counted at 300 points each. Use it to decide whether a drop is realistic to aim at, see [[#dungeons_rng|the RNG meter page]]."
+        },
+        {
+          "t": "items",
+          "title": "F7 drops",
+          "ids": [
+            "STORM_THE_FISH",
+            "MAXOR_THE_FISH",
+            "GOLDOR_THE_FISH",
+            "NECRON_HANDLE",
+            "SHADOW_WARP_SCROLL",
+            "WITHER_SHIELD_SCROLL",
+            "IMPLOSION_SCROLL",
+            "AUTO_RECOMBOBULATOR",
+            "WITHER_CHESTPLATE",
+            "WITHER_LEGGINGS",
+            "WITHER_CATALYST",
+            "WITHER_CLOAK",
+            "WITHER_HELMET",
+            "WITHER_BLOOD"
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Learn each phase in a group that is patient. F7 is the floor where voice chat or clear call-outs matter."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Never stand behind Goldor's path or pass the gate before his terminals are done."
+        },
+        {
+          "t": "p",
+          "text": "Next: [[#dungeons_master|Master Mode]]."
+        }
+      ]
+    },
+    {
+      "id": "dungeons_master",
+      "title": "Master Mode",
+      "summary": "What changes after F7 and how the master floors scale.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Master Mode unlocks when you defeat Necron on F7. It reuses the same 7 floors but makes mobs and bosses vastly stronger, adds new items and unique mechanics, and raises the loot quality. Boss names get a MASTER prefix."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Floor",
+            "Catacombs level needed",
+            "New item"
+          ],
+          "rows": [
+            [
+              "M1",
+              "24",
+              "[[MASTER_SKULL_TIER_1]]"
+            ],
+            [
+              "M2",
+              "26",
+              "[[MASTER_SKULL_TIER_2]]"
+            ],
+            [
+              "M3",
+              "28",
+              "[[FIRST_MASTER_STAR]]"
+            ],
+            [
+              "M4",
+              "30",
+              "[[SECOND_MASTER_STAR]], [[SPIRIT_MASK]]"
+            ],
+            [
+              "M5",
+              "32",
+              "[[THIRD_MASTER_STAR]], [[DYE_LIVID]]"
+            ],
+            [
+              "M6",
+              "34",
+              "[[FOURTH_MASTER_STAR]]"
+            ],
+            [
+              "M7",
+              "36",
+              "[[FIFTH_MASTER_STAR]], [[DYE_NECRON]]"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Master Stars add +5% each up to five, for a total of +25% on top of the normal five stars. Read [[#essence_master|the master stars page]] for how to apply them."
+        },
+        {
+          "t": "p",
+          "text": "Master floors also have more reward in the higher chests, and the Bedrock chest unlocks automatically on M7. Because natural respawn is off and mobs deal huge damage, you need high Catacombs level, proper armour and a coordinated group."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Do not jump into M1 because the level is 24. A level 24 player with Floor 7 gear may handle early master floors, but the damage ramps hard. Test your build on the lower master floors first."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Master Skulls are tiered by floor and sit near the top of the chest loot."
+        },
+        {
+          "t": "items",
+          "title": "Master Mode items",
+          "ids": [
+            "MASTER_SKULL_TIER_1",
+            "FIRST_MASTER_STAR",
+            "SECOND_MASTER_STAR",
+            "THIRD_MASTER_STAR",
+            "FOURTH_MASTER_STAR",
+            "FIFTH_MASTER_STAR",
+            "SPIRIT_MASK",
+            "DYE_LIVID",
+            "DYE_NECRON"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dungeons_m1",
+      "title": "M1: Master Bonzo",
+      "summary": "M1: Master Bonzo: the boss, the mechanics, and what drops.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Master Mode floor 1 needs Catacombs level 24. The boss is Master Bonzo, listed at around 200 million health on the wiki. M1 adds the Master Skull Tier 1 to the Obsidian chest, with a chance of about 3.5% on its first roll, and a higher chance for Recombobulator 3000 than on F1."
+        },
+        {
+          "t": "p",
+          "text": "Do not underestimate Bonzo: the mechanics are the same as F1, only the numbers are far bigger. Use M1 to test whether your damage is enough."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Drop",
+            "Meter goal",
+            "S+ runs to fill it"
+          ],
+          "rows": [
+            [
+              "[[BONZO_STAFF]]",
+              "25,800",
+              "86"
+            ],
+            [
+              "[[FUMING_POTATO_BOOK]]",
+              "12,900",
+              "43"
+            ],
+            [
+              "[[MASTER_SKULL_TIER_1]]",
+              "8,600",
+              "29"
+            ],
+            [
+              "[[BONZO_MASK]]",
+              "8,600",
+              "29"
+            ],
+            [
+              "[[BALLOON_SNAKE]]",
+              "8,600",
+              "29"
+            ],
+            [
+              "[[RECOMBOBULATOR_3000]]",
+              "6,450",
+              "22"
+            ],
+            [
+              "[[RED_NOSE]]",
+              "6,450",
+              "22"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "The table shows the biggest meter goals of this floor, with S+ runs counted at 300 points each. Use it to decide whether a drop is realistic to aim at, see [[#dungeons_rng|the RNG meter page]]."
+        },
+        {
+          "t": "items",
+          "title": "M1 drops",
+          "ids": [
+            "BONZO_STAFF",
+            "MASTER_SKULL_TIER_1",
+            "BONZO_MASK",
+            "BALLOON_SNAKE",
+            "RED_NOSE",
+            "NECROMANCER_BROOCH"
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Back to [[#dungeons_f1|F1]] for the mechanics that M1 builds on, or [[#dungeons_master|the Master Mode page]]."
+        }
+      ]
+    },
+    {
+      "id": "dungeons_m2",
+      "title": "M2: Master Scarf",
+      "summary": "M2: Master Scarf: the boss, the mechanics, and what drops.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Master Mode floor 2 needs Catacombs level 26. Master Scarf has about 375 million health, and his four types of minions come in pairs, eight in total, each with tens of millions of health."
+        },
+        {
+          "t": "p",
+          "text": "Kill the priest first, the same as F2, but do it faster. The [[RED_SCARF]] has about the same low chance as on F2."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Drop",
+            "Meter goal",
+            "S+ runs to fill it"
+          ],
+          "rows": [
+            [
+              "[[RED_SCARF]]",
+              "18,600",
+              "62"
+            ],
+            [
+              "[[STONE_BLADE]]",
+              "9,300",
+              "31"
+            ],
+            [
+              "[[RECOMBOBULATOR_3000]]",
+              "6,199",
+              "21"
+            ],
+            [
+              "[[MASTER_SKULL_TIER_2]]",
+              "6,199",
+              "21"
+            ],
+            [
+              "[[ADAPTIVE_BELT]]",
+              "6,199",
+              "21"
+            ],
+            [
+              "[[FUMING_POTATO_BOOK]]",
+              "6,199",
+              "21"
+            ],
+            [
+              "[[SCARF_STUDIES]]",
+              "4,650",
+              "16"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "The table shows the biggest meter goals of this floor, with S+ runs counted at 300 points each. Use it to decide whether a drop is realistic to aim at, see [[#dungeons_rng|the RNG meter page]]."
+        },
+        {
+          "t": "items",
+          "title": "M2 drops",
+          "ids": [
+            "RED_SCARF",
+            "STONE_BLADE",
+            "MASTER_SKULL_TIER_2",
+            "ADAPTIVE_BELT",
+            "SCARF_STUDIES",
+            "NECROMANCER_BROOCH"
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Back to [[#dungeons_f2|F2]] for the mechanics that M2 builds on, or [[#dungeons_master|the Master Mode page]]."
+        }
+      ]
+    },
+    {
+      "id": "dungeons_m3",
+      "title": "M3: Master The Professor",
+      "summary": "M3: Master The Professor: the boss, the mechanics, and what drops.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Master Mode floor 3 needs Catacombs level 28. M3 is the first floor that drops the First Master Star, with about 2.5% first-roll chance in the Obsidian chest."
+        },
+        {
+          "t": "p",
+          "text": "Guardians are the key threat, and mistakes with them are punished harder than on F3."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Drop",
+            "Meter goal",
+            "S+ runs to fill it"
+          ],
+          "rows": [
+            [
+              "[[ADAPTIVE_CHESTPLATE]]",
+              "23,700",
+              "79"
+            ],
+            [
+              "[[ADAPTIVE_LEGGINGS]]",
+              "23,700",
+              "79"
+            ],
+            [
+              "[[FIRST_MASTER_STAR]]",
+              "11,850",
+              "40"
+            ],
+            [
+              "[[ADAPTIVE_HELMET]]",
+              "11,850",
+              "40"
+            ],
+            [
+              "[[ADAPTIVE_BOOTS]]",
+              "11,850",
+              "40"
+            ],
+            [
+              "[[FUMING_POTATO_BOOK]]",
+              "7,900",
+              "27"
+            ],
+            [
+              "[[RECOMBOBULATOR_3000]]",
+              "5,925",
+              "20"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "The table shows the biggest meter goals of this floor, with S+ runs counted at 300 points each. Use it to decide whether a drop is realistic to aim at, see [[#dungeons_rng|the RNG meter page]]."
+        },
+        {
+          "t": "items",
+          "title": "M3 drops",
+          "ids": [
+            "ADAPTIVE_CHESTPLATE",
+            "ADAPTIVE_LEGGINGS",
+            "FIRST_MASTER_STAR",
+            "ADAPTIVE_HELMET",
+            "ADAPTIVE_BOOTS",
+            "MASTER_SKULL_TIER_3",
+            "NECROMANCER_BROOCH",
+            "SUSPICIOUS_VIAL"
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Back to [[#dungeons_f3|F3]] for the mechanics that M3 builds on, or [[#dungeons_master|the Master Mode page]]."
+        }
+      ]
+    },
+    {
+      "id": "dungeons_m4",
+      "title": "M4: Master Thorn",
+      "summary": "M4: Master Thorn: the boss, the mechanics, and what drops.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Master Mode floor 4 needs Catacombs level 30. Spirit Bears need 30 kills instead of 25, and Thorn needs 6 Spirit Bow hits, so 180 animals in total. Spirit Mask, the helmet with a 3-second death save, only drops here."
+        },
+        {
+          "t": "p",
+          "text": "Charges and explosions hit far harder than on F4, with Spirit Sheep explosions reaching over a hundred thousand damage. Do not stand in the line of a bull."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Drop",
+            "Meter goal",
+            "S+ runs to fill it"
+          ],
+          "rows": [
+            [
+              "[[HOT_POTATO_BOOK]]",
+              "4,440",
+              "15"
+            ],
+            [
+              "[[RECOMBOBULATOR_3000]]",
+              "7,399",
+              "25"
+            ],
+            [
+              "[[MASTER_SKULL_TIER_3]]",
+              "7,399",
+              "25"
+            ],
+            [
+              "[[FUMING_POTATO_BOOK]]",
+              "7,399",
+              "25"
+            ],
+            [
+              "[[SECOND_MASTER_STAR]]",
+              "11,100",
+              "37"
+            ],
+            [
+              "[[SPIRIT_WING]]",
+              "11,100",
+              "37"
+            ],
+            [
+              "[[SPIRIT_BONE]]",
+              "11,100",
+              "37"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "The table shows the biggest meter goals of this floor, with S+ runs counted at 300 points each. Use it to decide whether a drop is realistic to aim at, see [[#dungeons_rng|the RNG meter page]]."
+        },
+        {
+          "t": "items",
+          "title": "M4 drops",
+          "ids": [
+            "MASTER_SKULL_TIER_3",
+            "SECOND_MASTER_STAR",
+            "SPIRIT_WING",
+            "SPIRIT_BONE",
+            "SPIRIT_DECOY",
+            "SPIRIT_SWORD",
+            "ITEM_SPIRIT_BOW",
+            "THORNS_BOOTS",
+            "SPIRIT_MASK"
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Back to [[#dungeons_f4|F4]] for the mechanics that M4 builds on, or [[#dungeons_master|the Master Mode page]]."
+        }
+      ]
+    },
+    {
+      "id": "dungeons_m5",
+      "title": "M5: Master Livid",
+      "summary": "M5: Master Livid: the boss, the mechanics, and what drops.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Master Mode floor 5 needs Catacombs level 32. Clones can now change both skin and ceiling colour, so the F5 trick is harder. The Third Master Star and Livid Dagger each have about a 0.29% first-roll chance in an Obsidian chest, and the Livid Dye is as rare as 1 in 5,000."
+        },
+        {
+          "t": "p",
+          "text": "Teams usually assign one player to call the colour and a second to confirm, which stops accidents."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Drop",
+            "Meter goal",
+            "S+ runs to fill it"
+          ],
+          "rows": [
+            [
+              "[[DARK_ORB]]",
+              "3,260",
+              "11"
+            ],
+            [
+              "[[FUMING_POTATO_BOOK]]",
+              "4,890",
+              "17"
+            ],
+            [
+              "[[SHADOW_ASSASSIN_BOOTS]]",
+              "6,520",
+              "22"
+            ],
+            [
+              "[[SHADOW_ASSASSIN_HELMET]]",
+              "9,780",
+              "33"
+            ],
+            [
+              "[[RECOMBOBULATOR_3000]]",
+              "16,300",
+              "55"
+            ],
+            [
+              "[[SHADOW_ASSASSIN_LEGGINGS]]",
+              "19,560",
+              "66"
+            ],
+            [
+              "[[SHADOW_ASSASSIN_CLOAK]]",
+              "19,560",
+              "66"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "The table shows the biggest meter goals of this floor, with S+ runs counted at 300 points each. Use it to decide whether a drop is realistic to aim at, see [[#dungeons_rng|the RNG meter page]]."
+        },
+        {
+          "t": "items",
+          "title": "M5 drops",
+          "ids": [
+            "DARK_ORB",
+            "SHADOW_ASSASSIN_BOOTS",
+            "SHADOW_ASSASSIN_HELMET",
+            "SHADOW_ASSASSIN_LEGGINGS",
+            "SHADOW_ASSASSIN_CLOAK",
+            "MASTER_SKULL_TIER_4",
+            "LIVID_DAGGER",
+            "SHADOW_ASSASSIN_CHESTPLATE",
+            "THIRD_MASTER_STAR",
+            "AOTE_STONE",
+            "SHADOW_FURY",
+            "LAST_BREATH",
+            "DYE_LIVID"
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Back to [[#dungeons_f5|F5]] for the mechanics that M5 builds on, or [[#dungeons_master|the Master Mode page]]."
+        }
+      ]
+    },
+    {
+      "id": "dungeons_m6",
+      "title": "M6: Master Sadan",
+      "summary": "M6: Master Sadan: the boss, the mechanics, and what drops.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Master Mode floor 6 needs Catacombs level 34. Mutant Giants combine all four giant abilities, and they respawn in the final phase. The Fourth Master Star has about 0.66% first-roll chance."
+        },
+        {
+          "t": "p",
+          "text": "Plan the golem roses early, because the Flower of Truth chain is the best way to get the Felthorn Reaper."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Drop",
+            "Meter goal",
+            "S+ runs to fill it"
+          ],
+          "rows": [
+            [
+              "[[PRECURSOR_EYE]]",
+              "270,800",
+              "903"
+            ],
+            [
+              "[[GIANTS_SWORD]]",
+              "135,400",
+              "452"
+            ],
+            [
+              "[[NECROMANCER_LORD_CHESTPLATE]]",
+              "101,550",
+              "339"
+            ],
+            [
+              "[[FOURTH_MASTER_STAR]]",
+              "81,240",
+              "271"
+            ],
+            [
+              "[[SUMMONING_RING]]",
+              "81,240",
+              "271"
+            ],
+            [
+              "[[MASTER_SKULL_TIER_4]]",
+              "81,240",
+              "271"
+            ],
+            [
+              "[[FEL_SKULL]]",
+              "54,160",
+              "181"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "The table shows the biggest meter goals of this floor, with S+ runs counted at 300 points each. Use it to decide whether a drop is realistic to aim at, see [[#dungeons_rng|the RNG meter page]]."
+        },
+        {
+          "t": "items",
+          "title": "M6 drops",
+          "ids": [
+            "PRECURSOR_EYE",
+            "GIANTS_SWORD",
+            "NECROMANCER_LORD_CHESTPLATE",
+            "FOURTH_MASTER_STAR",
+            "SUMMONING_RING",
+            "MASTER_SKULL_TIER_4",
+            "FEL_SKULL",
+            "NECROMANCER_SWORD",
+            "NECROMANCER_LORD_LEGGINGS",
+            "SOULWEAVER_GLOVES",
+            "NECROMANCER_LORD_HELMET",
+            "SADAN_BROOCH",
+            "GIANT_TOOTH",
+            "NECROMANCER_LORD_BOOTS"
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Back to [[#dungeons_f6|F6]] for the mechanics that M6 builds on, or [[#dungeons_master|the Master Mode page]]."
+        }
+      ]
+    },
+    {
+      "id": "dungeons_m7",
+      "title": "M7: Master The Wither King",
+      "summary": "M7: Master The Wither King: the boss, the mechanics, and what drops.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Master Mode floor 7 needs Catacombs level 36. M7 adds the Wither King and five dragons: Apex, Soul, Flame, Ice and Power. Keeping every dragon alive at once triggers an instant-kill hand, and Power's Mega TNT deals true damage if you do not interrupt it. The Bedrock chest unlocks automatically."
+        },
+        {
+          "t": "p",
+          "text": "This is the hardest content in the Catacombs. Corrupted Relics summon the king, so be sure the team knows who places which relic."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Drop",
+            "Meter goal",
+            "S+ runs to fill it"
+          ],
+          "rows": [
+            [
+              "[[PRECURSOR_GEAR]]",
+              "3,473",
+              "12"
+            ],
+            [
+              "[[HOT_POTATO_BOOK]]",
+              "5,210",
+              "18"
+            ],
+            [
+              "[[RECOMBOBULATOR_3000]]",
+              "8,336",
+              "28"
+            ],
+            [
+              "[[WITHER_CLOAK]]",
+              "8,683",
+              "29"
+            ],
+            [
+              "[[WITHER_HELMET]]",
+              "8,683",
+              "29"
+            ],
+            [
+              "[[WITHER_BLOOD]]",
+              "8,683",
+              "29"
+            ],
+            [
+              "[[WITHER_BOOTS]]",
+              "8,683",
+              "29"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "The table shows the biggest meter goals of this floor, with S+ runs counted at 300 points each. Use it to decide whether a drop is realistic to aim at, see [[#dungeons_rng|the RNG meter page]]."
+        },
+        {
+          "t": "items",
+          "title": "M7 drops",
+          "ids": [
+            "PRECURSOR_GEAR",
+            "WITHER_CLOAK",
+            "WITHER_HELMET",
+            "WITHER_BLOOD",
+            "WITHER_BOOTS",
+            "WITHER_CATALYST",
+            "WITHER_LEGGINGS",
+            "AUTO_RECOMBOBULATOR",
+            "WITHER_CHESTPLATE",
+            "FIFTH_MASTER_STAR",
+            "SHADOW_WARP_SCROLL",
+            "WITHER_SHIELD_SCROLL",
+            "IMPLOSION_SCROLL",
+            "MASTER_SKULL_TIER_5"
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Back to [[#dungeons_f7|F7]] for the mechanics that M7 builds on, or [[#dungeons_master|the Master Mode page]]."
+        }
+      ]
+    },
+    {
+      "id": "dungeons_gear",
+      "title": "Gear paths, stage by stage",
+      "summary": "What to wear and wield at each point of the dungeon ladder, with honest advice on when to move on.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Dungeon gear gets better with floors, and almost every set can be upgraded with stars (see [[#essence_stars|star upgrading]]). The stages below are a sensible order, not a law: if you drop a better piece earlier, wear it."
+        },
+        {
+          "t": "h",
+          "text": "Stage 1: F1 to F3"
+        },
+        {
+          "t": "p",
+          "text": "Wear whatever strong armour you already have and use a decent sword. The first dungeon goal is the [[ADAPTIVE_HELMET|Adaptive set]] from F3 plus the [[STONE_BLADE|Adaptive Blade]] and [[ADAPTIVE_BELT]] from F2, because they match any class and improve with Catacombs level. [[BONZO_MASK]] gives you a death save and is a cheap upgrade."
+        },
+        {
+          "t": "h",
+          "text": "Stage 2: F4 and F5"
+        },
+        {
+          "t": "p",
+          "text": "Spirit gear gives a fun mix: [[SPIRIT_SWORD]], [[ITEM_SPIRIT_BOW|Spirit Shortbow]] and [[THORNS_BOOTS|Spirit Boots]]. The [[SHADOW_ASSASSIN_CHESTPLATE|Shadow Assassin]] set from F5 rewards you with +1 Strength per kill and is the standard mid-game armour. For a weapon, [[SHADOW_FURY]] is a teleporting sword and [[LAST_BREATH]] is a bow that melts enemy defence."
+        },
+        {
+          "t": "h",
+          "text": "Stage 3: F6"
+        },
+        {
+          "t": "p",
+          "text": "The [[NECROMANCER_LORD_CHESTPLATE|Necromancer Lord set]] is a tanky armour with a Soul Whisper set bonus. [[PRECURSOR_EYE]] is a helmet with Health, Defence and Intelligence all at 222 and a laser. [[GIANTS_SWORD]] has a huge slam, and [[FELTHORN_REAPER]] is a longsword you craft from roses, see [[#dungeons_f6|F6]]."
+        },
+        {
+          "t": "h",
+          "text": "Stage 4: F7 and beyond"
+        },
+        {
+          "t": "p",
+          "text": "The [[WITHER_CHESTPLATE|Wither armour]] set is the dungeon endgame, and its lord variants are crafted from Giant fragments: [[POWER_WITHER_CHESTPLATE|Necron's]] for damage, [[SPEED_WITHER_CHESTPLATE|Maxor's]] for speed, [[TANK_WITHER_CHESTPLATE|Goldor's]] for tanks and [[WISE_WITHER_CHESTPLATE|Storm's]] for Intelligence. The Witherborn set bonus spawns a small wither minion every 30 seconds. For weapons, the [[NECRON_BLADE]] is crafted into [[HYPERION]], [[SCYLLA]], [[ASTRAEA]] or [[VALKYRIE]] by surrounding it with Giant fragments (open each item to see its exact recipe), and you add [[IMPLOSION_SCROLL]], [[SHADOW_WARP_SCROLL]] or [[WITHER_SHIELD_SCROLL]] with an anvil for an ability."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Stage",
+            "Armour",
+            "Weapon"
+          ],
+          "rows": [
+            [
+              "F1 to F3",
+              "[[ADAPTIVE_CHESTPLATE]]",
+              "[[STONE_BLADE]]"
+            ],
+            [
+              "F4 to F5",
+              "[[SHADOW_ASSASSIN_CHESTPLATE]]",
+              "[[SHADOW_FURY]] or [[LAST_BREATH]]"
+            ],
+            [
+              "F6",
+              "[[NECROMANCER_LORD_CHESTPLATE]]",
+              "[[GIANTS_SWORD]]"
+            ],
+            [
+              "F7",
+              "[[WITHER_CHESTPLATE]]",
+              "[[HYPERION]]"
+            ]
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Fuming Potato Books are dungeon-only items that let you improve an item beyond the Hot Potato limit, from 10 up to 15 upgrades. They are cheap value, see [[FUMING_POTATO_BOOK]]."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Do not buy an expensive weapon before you can use its ability. Check the Catacombs floor requirement in the tooltip."
+        },
+        {
+          "t": "items",
+          "title": "Armour sets",
+          "ids": [
+            "ADAPTIVE_CHESTPLATE",
+            "SHADOW_ASSASSIN_CHESTPLATE",
+            "NECROMANCER_LORD_CHESTPLATE",
+            "WITHER_CHESTPLATE",
+            "POWER_WITHER_CHESTPLATE",
+            "WISE_WITHER_CHESTPLATE"
+          ]
+        },
+        {
+          "t": "items",
+          "title": "Weapons",
+          "ids": [
+            "STONE_BLADE",
+            "SPIRIT_SWORD",
+            "SHADOW_FURY",
+            "LAST_BREATH",
+            "GIANTS_SWORD",
+            "NECRON_BLADE",
+            "HYPERION",
+            "LIVID_DAGGER"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dungeons_reforges",
+      "title": "Reforges for dungeon gear",
+      "summary": "The reforges that matter for dungeons, which item they go on, and where to find the stones.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Normal reforges from the blacksmith work on dungeon items, but several stones are only dropped inside the Catacombs. Stats grow with item rarity, and recombobulating a dungeon item raises its rarity and its reforge stats."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Reforge",
+            "Stone",
+            "Applies to",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Withered",
+              "[[WITHER_BLOOD]]",
+              "Melee weapons",
+              "At legendary rarity it gives 135 Strength and +1 Strength per Catacombs level."
+            ],
+            [
+              "Ancient",
+              "[[PRECURSOR_GEAR]]",
+              "Armour",
+              "Balanced stats, including 25 Strength and 12 Crit Chance at legendary."
+            ],
+            [
+              "Necrotic",
+              "[[NECROMANCER_BROOCH]]",
+              "Armour",
+              "150 Intelligence at legendary, for mage builds."
+            ],
+            [
+              "Giant",
+              "[[GIANT_TOOTH]]",
+              "Armour",
+              "180 Health at legendary, good for tanks and healers."
+            ],
+            [
+              "Empowered",
+              "[[SADAN_BROOCH]]",
+              "Armour",
+              "Health and Defence, plus 10 Mending in dungeons."
+            ],
+            [
+              "Spiritual",
+              "[[SPIRIT_DECOY|Spirit Stone]]",
+              "Bows",
+              "Strong Strength and Crit Damage for archers."
+            ],
+            [
+              "Fabled",
+              "[[DRAGON_CLAW]]",
+              "Swords",
+              "60 Strength and 40 Crit Damage at legendary."
+            ],
+            [
+              "Heroic",
+              "(blacksmith)",
+              "Swords",
+              "Strength, attack speed and Intelligence, good for ability swords."
+            ],
+            [
+              "Fierce",
+              "(blacksmith)",
+              "Armour",
+              "Strength, crit chance and crit damage."
+            ],
+            [
+              "Suspicious",
+              "[[SUSPICIOUS_VIAL]]",
+              "Melee weapons",
+              "Adds 15 damage to the item's base stats."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Other dungeon stones are [[RED_NOSE]] for helmets, [[RED_SCARF]] for chestplates and [[AOTE_STONE|Warped Stone]] for the Aspect of the End and Void."
+        },
+        {
+          "t": "h",
+          "text": "Simple rules"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Mages put Necrotic or Mythic on armour, Berserks and Archers choose Ancient or Fierce.",
+            "Swords use Withered if you can afford the stone, otherwise Heroic or Fabled.",
+            "Tanks and healers often take Giant."
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Check the item type before buying a stone. A bow stone on a sword does nothing."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "[[#reforges|The Reforges chapter]] lists every reforge with exact stats."
+        },
+        {
+          "t": "items",
+          "title": "Reforge stones",
+          "ids": [
+            "WITHER_BLOOD",
+            "PRECURSOR_GEAR",
+            "NECROMANCER_BROOCH",
+            "GIANT_TOOTH",
+            "SADAN_BROOCH",
+            "SPIRIT_DECOY",
+            "DRAGON_CLAW"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dungeons_pets",
+      "title": "Dungeon pets",
+      "summary": "Which pets help in the Catacombs and which ones to skip.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Pets matter in dungeons because they add stats and abilities without taking an item slot. The pet you choose is mostly about your class and your build, so read the tooltip and choose the one that raises your strongest stat."
+        },
+        {
+          "t": "list",
+          "items": [
+            "[[SPIRIT;4|Spirit]]: spawns to help you when you are a ghost and shortens the cooldowns of ghost abilities. If you are the first to die, it lowers the score penalty. It is a dungeon pet by design.",
+            "[[GOLDEN_DRAGON;4|Golden Dragon]]: a strong all-round damage pet, but its best bonuses relate to gold, not dungeons.",
+            "[[ENDER_DRAGON;4|Ender Dragon]]: Strength and Crit Damage, popular for melee builds.",
+            "[[WITHER_SKELETON;4|Wither Skeleton]]: deals more damage to Wither mobs and takes less from skeletal mobs, which suits F7 and the Wither Lords.",
+            "[[TURTLE;4|Turtle]]: Defence and buffs to teammates, great for tanks.",
+            "[[TIGER;4|Tiger]]: Strength, Crit and Ferocity for damage dealers."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "The [[SPIRIT;3|Epic Spirit]] pet still works when it is not summoned, so you can keep it in your pet list and still benefit from its perks while using another pet."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Level pets with [[#pets|the pets chapter]] before spending coins on rarer ones."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Do not use a farming pet in the Catacombs. Always swap before a run."
+        },
+        {
+          "t": "items",
+          "title": "Dungeon pets",
+          "ids": [
+            "SPIRIT;4",
+            "WITHER_SKELETON;4",
+            "ENDER_DRAGON;4",
+            "GOLDEN_DRAGON;4",
+            "TURTLE;4",
+            "TIGER;4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dungeons_tools",
+      "title": "Dungeon items and utility",
+      "summary": "Potions, leaps, trackers and other small things that make runs smoother.",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "[[SPIRIT_LEAP]] teleports you to a teammate and gives 1 second of immunity (cooldown 5 seconds). [[INFINITE_SPIRIT_LEAP|InfiniLeap]] is the upgraded version with a 2 second cooldown, sold by Malik for 25,000 Wither Essence.",
+            "[[SECRET_TRACKER]] points to the nearest secret and costs 100 Wither Essence at Malik.",
+            "[[DEFUSE_KIT]] defuses traps and can grant up to +10 Intelligence from successes.",
+            "[[TRAINING_WEIGHTS]] gives up to +50 Strength after you remove it from the inventory for 2 minutes.",
+            "[[REVIVE_STONE]] revives a dead teammate once.",
+            "[[INFLATABLE_JERRY]] and [[DUNGEON_DECOY]] are cheap distractions and utility items.",
+            "[[INFINIPOT]] auto-uses the selected dungeon potion at the start of a floor and buys it with coins if you lack it.",
+            "[[CATACOMBS_GOBBLER]] picks up mob drops at or below a chosen rarity and refunds some essence into your chests."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Dungeon potions are sold by [[OPHELIA_NPC]] from tier 1 for 5,000 coins up to tier 7 for 35,000 coins. Buy the highest tier you can afford before long runs."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Use [[#accessories|the accessories chapter]] for the Catacombs Expert Ring and other dungeon accessories."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Leap items are not toys. Using them with no warning can pull a teammate out of position."
+        },
+        {
+          "t": "items",
+          "title": "Utility",
+          "ids": [
+            "SPIRIT_LEAP",
+            "INFINITE_SPIRIT_LEAP",
+            "SECRET_TRACKER",
+            "DEFUSE_KIT",
+            "TRAINING_WEIGHTS",
+            "REVIVE_STONE",
+            "INFINIPOT",
+            "CATACOMBS_GOBBLER",
+            "CATACOMBS_EXPERT_RING"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dungeons_breaker",
+      "title": "The Dungeonbreaker",
+      "summary": "A cheap pickaxe that changes how you explore dungeons.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The [[DUNGEONBREAKER]] is a pickaxe you can buy from [[OPHELIA_NPC]] for 500 [[ESSENCE_WITHER|Wither Essence]]. Inside The Catacombs it can break blocks by spending charges: each block costs 1 charge, you can break up to 20 blocks at a time, they reappear after 10 seconds, and you regain 2 charges each second."
+        },
+        {
+          "t": "p",
+          "text": "That means you can cut straight through walls to reach secrets, skip long hallways, or reach the next room faster. It is the single best value purchase for players who want to raise their exploration score."
+        },
+        {
+          "t": "p",
+          "text": "The Wither Essence shop has a perk named Echos of the Lost, which, by its name, relates to secrets and the Dungeonbreaker. The repo lists it as costing 250, 500, 1,000, 2,000 and 5,000 essence across its 5 levels."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Learn the layout of rooms first. Digging randomly wastes charges."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Do not dig through walls that hide puzzle solutions. You can break a puzzle and cost your team score."
+        },
+        {
+          "t": "items",
+          "title": "Buy this",
+          "ids": [
+            "DUNGEONBREAKER",
+            "ESSENCE_WITHER"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dungeons_mistakes",
+      "title": "Mistakes and dungeon etiquette",
+      "summary": "What gets runs failed, what annoys other players, and how to be someone people want to run with.",
+      "blocks": [
+        {
+          "t": "h",
+          "text": "Costly mistakes"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Entering a floor you have not read about. Each floor has one or two mechanics that kill unprepared players.",
+            "Leaving a run early. It costs the whole party 30% of its score.",
+            "Dying on purpose or repeatedly to skip a fight.",
+            "Buying a gear upgrade you cannot use yet because of its floor requirement.",
+            "Opening the wrong chest. Check cost and loot before you pay.",
+            "Ignoring the Watcher's Undead in the Blood Room."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Etiquette"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Say hello and tell the group your class, level and experience.",
+            "Do not take someone else's class without asking.",
+            "Share kill rights: mob loot is split by who killed and who was nearby, so stay with the group.",
+            "Do not kick or insult new players. Everyone was new once.",
+            "Call out mechanics clearly: colours on F5, pillars on F7."
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "If you do not know a fight, say so before it starts. Teams on F4 and F7 will explain it."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Ask a friend to run F1 to F3 with you the first few times. Experience with clear communication beats gear."
+        },
+        {
+          "t": "p",
+          "text": "See [[#dungeons_party|parties]] and [[#dungeons_score|score]] for how these habits turn into rank."
+        }
+      ]
+    },
+    {
+      "id": "dungeons_next",
+      "title": "Where to go next",
+      "summary": "What follows dungeons and how to keep progressing.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Once you can clear F7 reliably, the natural next steps are Master Mode, [[#essence_worth|upgrading your gear with essence]], and the other endgame grinds. Many players go back and forth: dungeons give gear, then slayers and the [[#crimson|Crimson Isle]] give more stats."
+        },
+        {
+          "t": "list",
+          "items": [
+            "Push Master Mode floors one at a time starting from [[#dungeons_m1|M1]], using [[#dungeons_master|the Master Mode page]] to plan.",
+            "Start essence upgrades on your main weapon and armour at [[#essence|the Essence chapter]].",
+            "Finish the Catacombs levels to 50 with a high class level.",
+            "Look at [[#endgame|the endgame chapter]] for where dungeons fit into the late game."
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Keep checking the RNG meter for the item you want next."
+        },
+        {
+          "t": "p",
+          "text": "If you are still gathering gear, return to [[#dungeons_gear|the gear paths page]] and choose your next target."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "islands": {
+    "dynamic": "start", "hub": "hub", "winter": "spiders_den", "farming_1": "farming", "garden": "farming", "mining_1": "goldmine",
+    "mining_2": "goldmine", "combat_1": "spiders_den", "foraging_1": "park", "fishing_1": "park", "mining_3": "dwarven",
+    "combat_3": "end", "crystal_hollows": "crystal_hollows", "dungeon_hub": "dungeons", "dungeon": "dungeons",
+    "crimson_isle": "crimson", "kuudra": "crimson", "mineshaft": "glacite", "foraging_2": "foraging", "foraging_3": "foraging",
+    "lotus_atoll": "foraging", "safari": "foraging", "rift": "rift"
+  },
+  "rarityFloor": {
+    "COMMON": "start", "UNCOMMON": "hub", "RARE": "goldmine", "EPIC": "spiders_den", "LEGENDARY": "end", "MYTHIC": "crimson",
+    "DIVINE": "endgame", "SPECIAL": "start", "VERY_SPECIAL": "start", "ULTIMATE": "endgame", "ADMIN": "start"
+  },
+  "slayerLevels": ["hub", "spiders_den", "end", "end", "crimson", "crimson", "endgame", "endgame", "endgame"],
+  "skillLevels": [[1, "start"], [5, "hub"], [10, "goldmine"], [15, "spiders_den"], [20, "dwarven"], [25, "end"], [30, "crystal_hollows"], [40, "crimson"], [50, "endgame"]],
+  "keywords": [
+    {"re": "Catacombs|Dungeon|Wither |Necron|Sadan", "stage": "dungeons"},
+    {"re": "Floor (VI|VII)|Master Mode|Infernal|Fiery", "stage": "endgame"},
+    {"re": "Kuudra|Crimson Isle|Dojo", "stage": "crimson"},
+    {"re": "Crystal Hollows|Nucleus", "stage": "crystal_hollows"},
+    {"re": "Glacite|Mineshaft", "stage": "glacite"},
+    {"re": "Dwarven Mines|Mithril|Titanium|Heart of the Mountain", "stage": "dwarven"},
+    {"re": "The End|Enderman|Endermite|Zealot|Dragon", "stage": "end"},
+    {"re": "Spider|Tarantula|Arachne", "stage": "spiders_den"},
+    {"re": "The Park|Birch|Spruce", "stage": "park"},
+    {"re": "Farming Islands|Barn|Mushroom|Garden|Jacob", "stage": "farming"},
+    {"re": "Gold Mine|Deep Caverns|Golemforge|Obsidian Sanctuary", "stage": "goldmine"},
+    {"re": "Rift|Motes|Timecharm", "stage": "rift"},
+    {"re": "Galatea|Moonglade|Torrhus|Hunting|Lotus Atoll|Safari", "stage": "foraging"}
+  ]
+}

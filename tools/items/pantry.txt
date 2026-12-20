@@ -1,0 +1,538 @@
+; bottles that arent potions
+[expbottle]
+A=8af03a glow
+B=b8d4e4 gem
+C=a8743c leather
+D=c4ccd8 metal
+......kjjh......
+......jihg......
+.....fedddb.....
+......e~~c......
+.....ae~~ca.....
+...aaf~~~~caa...
+..af~~5544~~ca..
+.ae~55554443~cb.
+.f555W55444433c.
+.e55W5544443332.
+.e555544443332c.
+.ae5544443332ca.
+.ad4444333222ba.
+..aab33322211aa.
+....aaaaaaaa....
+................
+[GRAND_EXP_BOTTLE < expbottle]
+A=5ae84a glow
+@5,3
+qqpoon
+@6,9
+.W.
+W..
+[TITANIC_EXP_BOTTLE < expbottle]
+A=4ac8f8 glow
+D=d07c3c metal
+@5,2
+qqpoon
+.p~~n.
+@1,7
+qo
+.n
+@13,7
+on
+m.
+@6,8
+W..W
+.WW.
+.WW.
+W..W
+[COLOSSAL_EXP_BOTTLE < expbottle]
+A=c86af8 glow
+D=f6bc34 metal
+@5,0
+.4554.
+543322
+qqpoon
+.p~~n.
+@0,6
+.q
+qpo
+.on
+.n
+@13,6
+p.
+pon
+om
+m
+@4,13
+onnnnnnm
+.mmmmmm.
+@7,7
+WW
+.WWW
+WWWW
+WWW.
+.W
+[odonata < expbottle]
+A=d8f0c8 gem
+@1,6
+~~~~~~~~~~~~
+~~~~~~~~~~~~
+~~~~~~~~~~~~
+~~~~~~~~~~~~
+~~~~~~~~~~~~
+@0,6
+.ae~~~~~~~~~ca.
+.e~~~~~~~~~~~cb
+.f~~~~~~~~~~~~c
+.e~~~~~~~~~~~~c
+.e~~~~~~~~~~~~c
+.ae~~~~~~~~~~ca
+.ae~~~~~~~~~~ca
+..aa~~~~~~~~aa
+[BOTTLED_ODONATA < odonata]
+&dragonfly 4,5
+[EMPTY_ODONATA_BOTTLE < odonata]
+@4,12
+44..33.4
+[BOTTLE_OF_JYRRE < flask]
+A=b88a3a gem
+B=8a9a7a gem
+@6,9
+.eeee.
+eddddc
+edaadc
+.cccc.
+@3,8
+_
+[NEW_BOTTLE_OF_JYRRE < flask]
+A=f2b83a gem
+D=f2f0e4 cloth
+E=c83a2a cloth
+@3,9
+qqqqqqqqqo
+qppttuppoo
+qpttuuuppo
+qpptuuppoo
+[REFINED_BOTTLE_OF_JYRRE < flask3]
+A=ffce4a glow
+D=f6bc34 metal
+E=c82a5a gem
+@4,8
+...ss...
+..swvs..
+.swvvus.
+..suts..
+...ss...
+[BOTTLE_OF_NIGHTMARE < flask]
+A=3a1a5a gem
+B=a890c8 gem
+C=e03a5a glow
+@4,9
+k.....jk
+jk...kj.
+........
+i.i.i.i.
+.h.h.h..
+[FAKE_HEALTH_POT < flask]
+A=f02a3a gem
+&plus 5,8 A=ffffff
+[FUNGAL_TIP_JAR]
+; a jar for tips, the mushrooms moved in
+A=b8dcf4 gem
+B=ffc42a metal
+C=d040f0 gem
+D=fff0dc cloth
+.......gggg.....
+......gjkjig....
+......gijihg....
+.......gqog.....
+...00000qo0000..
+..05555544544330
+...0~~~~~~~~30..
+..05~~~~~~~~~30.
+..05~~gg~~~~~30.
+..04~gjig~db~20.
+..04~.qo~edcb20.
+..04~eddcbdcb20.
+..04edecdbcbb20.
+..04dcbddcbcb20.
+..03332222222210
+...00000000000..
+; something to eat
+[BOOSTER_COOKIE]
+A=e8a858 cloth
+B=b06a30 cloth
+C=4a2418 leather
+D=ff50d8 gem
+E=40e0f8 gem
+................
+.....222220.....
+...224444430....
+..244444jh30....
+.24jh333gg30....
+244ggq333ww30...
+2443333q333jh220
+243w33jh333gg430
+233333ggq333w320
+c133jh333333221a
+ab13gg333jhq21da
+.cb113w22gg11ea.
+.addb111111eeda.
+..aaddddddedaa..
+....aaaaaaaa....
+................
+[FREE_COOKIE]
+A=f0c878 cloth
+B=b8803c cloth
+C=5a3220 leather
+D=40e070 gem
+E=ffffff gem
+................
+.....222220.....
+...224444430....
+..244444jh30....
+.24jh333gg30....
+244ggq333ww30...
+2443333q333jh220
+243w33jh333gg430
+233333ggq333w320
+c133jh333333221a
+ab13gg333jhq21da
+.cb113w22gg11ea.
+.addb111111eeda.
+..aaddddddedaa..
+....aaaaaaaa....
+................
+[QUEST_COOKIE]
+A=e8903c cloth
+B=a04e1c cloth
+C=4a2210 leather
+D=ffe040 gem
+E=ffffff gem
+................
+.....222220.....
+...224444430....
+..244444jh30....
+.24jh333gg30....
+244ggq333ww30...
+2443333q333jh220
+243w33jh333gg430
+233333ggq333w320
+c133jh333333221a
+ab13gg333jhq21da
+.cb113w22gg11ea.
+.addb111111eeda.
+..aaddddddedaa..
+....aaaaaaaa....
+................
+[REFUND_COOKIE]
+A=b8a898 cloth
+B=7a6a60 cloth
+C=3a343c leather
+D=78a0e8 gem
+E=e0e0f0 gem
+................
+.....222220.....
+...224444430....
+..244444jh30....
+.24jh333gg30....
+244ggq333ww30...
+2443333q333jh220
+243w33jh333gg430
+233333ggq333w320
+c133jh333333221a
+ab13gg333jhq21da
+.cb113w22gg11ea.
+.addb111111eeda.
+..aaddddddedaa..
+....aaaaaaaa....
+................
+; a layered cake with three candles
+[NEW_YEAR_CAKE]
+A=fffaf4 cloth
+B=e8a04a leather
+C=f03a6a gem
+D=3a8af8 gem
+E=ffd03a glow
+................
+.....000000.....
+...0055555500...
+..055555555440..
+.05555555554440.
+0555555555444430
+0455555544444330
+0544555444444320
+0544ed44dd43cb30
+0e4eddd3ddccb3b0
+0333333322222220
+0eedddddccccbba0
+0deddddccccbbba0
+.0aaddccccbbaa0.
+...0000000000...
+................
+@3,0
+w..w..w
+x..x..x
+k..q..k
+j..p..j
+j..o..j
+i..o..i
+@2,5
+j
+@11,4
+q
+@13,6
+j
+@6,6
+w
+@3,7
+q..j...w..q
+@2,10
+jqwjqwjqwjqw
+[THE_CAKE]
+A=fff6ec cloth
+B=8a4a26 leather
+C=f02a3a gem
+................
+.....000000.....
+...0055555500...
+..055555555440..
+.05555555554440.
+0555555555444430
+0455555544444330
+0544555444444320
+0544ed44dd43cb30
+0e4eddd3ddccb3b0
+0333333322222220
+0eedddddccccbba0
+0deddddccccbbba0
+.0aaddccccbbaa0.
+...0000000000...
+................
+@5,2
+kj..kj
+ih..ih
+@2,4
+kj...kj...kj
+ih...ih...ih
+[carrotcandy]
+A=f2842a gem
+B=4ac03a leather
+C=f8f4ec cloth
+..........aa.aa.
+.........aedafda
+.......a.adcaeca
+......afdaecdca.
+.....0aecbaddaaa
+....055aadcaecca
+...055443abadda.
+..0554344320aa..
+..05544433220...
+.05434443320....
+.0554443320.....
+0544433320......
+054343320.......
+04433200........
+043200..........
+.000............
+[SIMPLE_CARROT_CANDY < carrotcandy]
+[GREAT_CARROT_CANDY < carrotcandy]
+@7,5
+jjj
+@5,8
+jjjj
+@3,11
+jjj
+[SUPERB_CARROT_CANDY < GREAT_CARROT_CANDY]
+A=f8c42a gem
+C=e83a4a cloth
+[ULTIMATE_CARROT_CANDY < GREAT_CARROT_CANDY]
+A=f04ad8 gem
+B=f2c83a metal
+C=8af0ff glow
+[NOT_VERY_MOLDY_BREAD]
+A=d89a4a leather
+B=6ab04a cloth
+................
+................
+......000000....
+....0055544440..
+...055243444430.
+..0552444424330.
+.05524444244320.
+.05244424444320.
+0544442444433320
+0544424443333320
+0444244433333330
+0444443333333320
+.03333333332220.
+..0222222222110.
+...0000000000...
+................
+[VERY_MOLDY_BREAD < NOT_VERY_MOLDY_BREAD]
+A=9a8a5a leather
+@6,4
+deed
+.cddc
+@2,7
+.ed
+eddc
+.ddcb
+..c
+@9,7
+.ed.
+eddcb
+cdcbb
+.bb
+@5,11
+d.cc.b
+@5,0
+..d
+d
+[DEAD_CAT_FOOD]
+; an open tin
+A=c8d0dc metal
+B=e03a44 cloth
+C=9a5a3a leather
+.....00000000...
+...055544443330.
+...054444433320.
+....0033333220..
+.00444gggg44400.
+05ggjjjiihhhg430
+04gjiiihhihgg330
+0544ggggggg43320
+0ff4444444333ba0
+0ffeeddddddccba0
+0feWedddddWdcba0
+0feWWWWWWWWdcba0
+0edWKWWWWKWccba0
+0edWWWKKWWWccba0
+.0ddWWWWWWccba0.
+..000000000000..
+[GREAT_WHITE_TOOTH_MEAL]
+; a bowl of ground up shark teeth
+A=8a5a34 leather
+B=f4f0e4 bone
+................
+.......a........
+......aea..a....
+..a...aed.aea...
+.aea.aeeda.ed...
+.aeda.eeda.edda.
+..eeda.eddaeddc.
+.aeeeddeeddeddca
+0055555555444400
+0544444444443320
+0444444444433320
+.04444444433320.
+.03444443333220.
+..033333332220..
+...0022222200...
+.....000000.....
+[MINING_PUMPKIN]
+; powder pie
+A=d8944a leather
+B=e8701a cloth
+C=5af0d8 glow
+................
+................
+.....000000.....
+...0054545400...
+..054eeeeee4530.
+.05eejeeeeded430
+05eeeeeejeeddd30
+04eeejeeeeeedd30
+05eeeeeeejeddd20
+04edeeejeeddd320
+0535dddddddd3430
+.03543434343430.
+.03323232323220.
+..022222222220..
+...0000000000...
+................
+; chests for storage, each size has more metal on it
+[storage]
+A=b07a3c leather
+B=8a90a0 metal
+C=e8ecf4 metal
+................
+....00000000000.
+...0fe55444dc330
+..0fe55444dc3310
+.0fe55444dc33210
+0000000000003210
+0fe44glg43dc0220
+0ed44gjg33cb0210
+00000gig00000110
+0fe54ghg44dc0b20
+0ed544g443cb0210
+0ed4444433cb0210
+0dc4444333ba020.
+0dc3333332ba00..
+0000000000000...
+................
+[SMALL_ENCHANTED_CHEST < storage]
+[MEDIUM_ENCHANTED_CHEST < storage]
+B=4ad84a metal
+[LARGE_ENCHANTED_CHEST < storage]
+A=9a6a44 leather
+B=3a7af8 metal
+[XLARGE_ENCHANTED_CHEST < storage]
+A=5a3470 leather
+B=b04af0 metal
+C=f0c8ff gem
+@3,10
+d
+@9,10
+d
+[XXLARGE_ENCHANTED_CHEST < storage]
+A=8a2030 leather
+B=f8c03a metal
+C=ff5a4a gem
+@3,3
+.kj
+@3,10
+d
+@9,10
+d
+@3,12
+dd
+@8,12
+dc
+[ELLE_SUPPLIES]
+; a crate strapped shut
+A=c08848 leather
+B=d8342c cloth
+C=fff0d0 cloth
+..000000000000..
+.05554aeed44430.
+05554aeedc444330
+0555aeeddc444330
+0000aeddca000000
+0554aeddca444430
+0544aeddca443320
+0eeeekkkkeeeddc0
+0dddkkijkkddccb0
+0cccdkkkkcccbba0
+0000aeddca000000
+0554aeddca444430
+0544adccba443320
+0433adccba333220
+0332adccba222210
+.00000000000000.
+[NEARLY_WHOLE_CARROT < carrotcandy]
+A=f07a1a leather
+@1,12
+__
+___
+@0,14
+____
+[HALF_EATEN_CARROT < carrotcandy]
+A=f07a1a leather
+@0,9
+______
+______
+___00
+___43
+___0
+____

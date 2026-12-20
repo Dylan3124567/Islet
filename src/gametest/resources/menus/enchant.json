@@ -1,0 +1,1438 @@
+{
+ "title": "Enchant Item",
+ "size": 90,
+ "slots": [
+  {
+   "slot": 0,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 1,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 2,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 3,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 4,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 5,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 6,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 7,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 8,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 9,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 10,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 11,
+   "stack": {
+    "id": "minecraft:enchanted_book",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Sharpness V",
+      "italic": false,
+      "color": "blue"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Sword enchant",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Increases melee damage dealt by ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "5% ",
+        "italic": false,
+        "color": "green"
+       },
+       {
+        "text": "per level.",
+        "italic": false,
+        "color": "gray"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Cost",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "8 Exp Levels",
+       "italic": false,
+       "color": "dark_aqua"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to apply!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 12,
+   "stack": {
+    "id": "minecraft:enchanted_book",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Critical V",
+      "italic": false,
+      "color": "blue"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Sword enchant",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Increases crit damage by ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "10% ",
+        "italic": false,
+        "color": "green"
+       },
+       {
+        "text": "per level.",
+        "italic": false,
+        "color": "gray"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Cost",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "8 Exp Levels",
+       "italic": false,
+       "color": "dark_aqua"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to apply!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 13,
+   "stack": {
+    "id": "minecraft:enchanted_book",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Giant Killer V",
+      "italic": false,
+      "color": "blue"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Sword enchant",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Increases damage by ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "0.1% ",
+        "italic": false,
+        "color": "green"
+       },
+       {
+        "text": "per health the target has above you.",
+        "italic": false,
+        "color": "gray"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Cost",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "10 Exp Levels",
+       "italic": false,
+       "color": "dark_aqua"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to apply!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 14,
+   "stack": {
+    "id": "minecraft:enchanted_book",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Looting III",
+      "italic": false,
+      "color": "blue"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Sword enchant",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Grants ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "+15% ",
+        "italic": false,
+        "color": "green"
+       },
+       {
+        "text": "mob drop chance per level.",
+        "italic": false,
+        "color": "gray"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Cost",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "6 Exp Levels",
+       "italic": false,
+       "color": "dark_aqua"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to apply!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 15,
+   "stack": {
+    "id": "minecraft:enchanted_book",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Fire Aspect II",
+      "italic": false,
+      "color": "blue"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Sword enchant",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Sets your enemies on fire for 3s.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Cost",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "4 Exp Levels",
+       "italic": false,
+       "color": "dark_aqua"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to apply!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 16,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 17,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 18,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 20,
+   "stack": {
+    "id": "minecraft:enchanted_book",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "First Strike IV",
+      "italic": false,
+      "color": "blue"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Sword enchant",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Deals ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "25% ",
+        "italic": false,
+        "color": "green"
+       },
+       {
+        "text": "more damage on the first hit.",
+        "italic": false,
+        "color": "gray"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Cost",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "9 Exp Levels",
+       "italic": false,
+       "color": "dark_aqua"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to apply!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 21,
+   "stack": {
+    "id": "minecraft:enchanted_book",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Vampirism V",
+      "italic": false,
+      "color": "blue"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Sword enchant",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Heals for ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "1% ",
+        "italic": false,
+        "color": "green"
+       },
+       {
+        "text": "of missing health per kill.",
+        "italic": false,
+        "color": "gray"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Cost",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "12 Exp Levels",
+       "italic": false,
+       "color": "dark_aqua"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to apply!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 22,
+   "stack": {
+    "id": "minecraft:enchanted_book",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Execute V",
+      "italic": false,
+      "color": "blue"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Sword enchant",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Deals ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "10% ",
+        "italic": false,
+        "color": "green"
+       },
+       {
+        "text": "more damage to low health targets.",
+        "italic": false,
+        "color": "gray"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Cost",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "9 Exp Levels",
+       "italic": false,
+       "color": "dark_aqua"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to apply!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 23,
+   "stack": {
+    "id": "minecraft:enchanted_book",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Lethality V",
+      "italic": false,
+      "color": "blue"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Sword enchant",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Reduces enemy defense by ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "5% ",
+        "italic": false,
+        "color": "green"
+       },
+       {
+        "text": "per level.",
+        "italic": false,
+        "color": "gray"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Cost",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "10 Exp Levels",
+       "italic": false,
+       "color": "dark_aqua"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to apply!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 24,
+   "stack": {
+    "id": "minecraft:enchanted_book",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Experience IV",
+      "italic": false,
+      "color": "blue"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Sword enchant",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Grants ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "+12% ",
+        "italic": false,
+        "color": "green"
+       },
+       {
+        "text": "combat XP.",
+        "italic": false,
+        "color": "gray"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Cost",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "7 Exp Levels",
+       "italic": false,
+       "color": "dark_aqua"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to apply!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 25,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 26,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 27,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 28,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 29,
+   "stack": {
+    "id": "minecraft:enchanted_book",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Life Steal III",
+      "italic": false,
+      "color": "blue"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Sword enchant",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Heals for ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "0.5% ",
+        "italic": false,
+        "color": "green"
+       },
+       {
+        "text": "of max health.",
+        "italic": false,
+        "color": "gray"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Cost",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "6 Exp Levels",
+       "italic": false,
+       "color": "dark_aqua"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to apply!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 30,
+   "stack": {
+    "id": "minecraft:enchanted_book",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Scavenger V",
+      "italic": false,
+      "color": "blue"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Sword enchant",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Gain ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "+0.3 ",
+        "italic": false,
+        "color": "green"
+       },
+       {
+        "text": "coins per kill.",
+        "italic": false,
+        "color": "gray"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Cost",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "9 Exp Levels",
+       "italic": false,
+       "color": "dark_aqua"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to apply!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 31,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 32,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 33,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 34,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 35,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 36,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 37,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 38,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 39,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 40,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 41,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 42,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 43,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 44,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 45,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 46,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 47,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 48,
+   "stack": {
+    "id": "minecraft:arrow",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Go Back",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      {
+       "text": "To Enchanting",
+       "italic": false,
+       "color": "gray"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 49,
+   "stack": {
+    "id": "minecraft:barrier",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Close",
+      "italic": false,
+      "color": "white"
+     }
+    }
+   }
+  },
+  {
+   "slot": 50,
+   "stack": {
+    "id": "minecraft:oak_sign",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Search",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Find an enchantment.",
+       "italic": false,
+       "color": "gray"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 51,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 52,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 53,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  }
+ ]
+}

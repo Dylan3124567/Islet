@@ -1,0 +1,266 @@
+package dylan.islet.menus;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNotNull;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertNull;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+
+import com.google.gson.JsonArray;
+import com.google.gson.JsonElement;
+import com.google.gson.JsonObject;
+import com.google.gson.JsonParser;
+import java.io.IOException;
+import java.nio.charset.StandardCharsets;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.HashSet;
+import java.util.Map;
+import java.util.Set;
+import java.util.TreeMap;
+import java.util.stream.Stream;
+import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Test;
+
+public class LayoutTest {
+    private static final int[] HEIGHTS = {240, 450, 900};
+    private static final String PANE = "minecraft:black_stained_glass_pane";
+
+    @BeforeAll
+    static void loadDesigns() throws IOException {
+        Map<String, JsonObject> files = new TreeMap<>();
+        try (Stream<Path> list = Files.list(Path.of("src/main/resources/assets/islet/menus"))) {
+            for (Path path : list.toList()) {
+                String name = path.getFileName().toString();
+                files.put(name.substring(0, name.length() - 5), JsonParser.parseString(Files.readString(path)).getAsJsonObject());
+            }
+        }
+        Designs.load(files);
+    }
+
+    private static String plain(JsonElement element) {
+        if (element.isJsonPrimitive()) return element.getAsString();
+        if (element.isJsonArray()) {
+            StringBuilder text = new StringBuilder();
+            for (JsonElement part : element.getAsJsonArray()) text.append(plain(part));
+            return text.toString();
+        }
+        JsonObject object = element.getAsJsonObject();
+        StringBuilder text = new StringBuilder(object.has("text") ? object.get("text").getAsString() : "");
+        if (object.has("extra")) text.append(plain(object.get("extra")));
+        return text.toString();
+    }
+
+    private static String name(JsonObject components, JsonObject stack) {
+        if (components.has("minecraft:custom_name")) return plain(components.get("minecraft:custom_name")).trim();
+        return stack.get("id").getAsString().replace("minecraft:", "");
+    }
+
+    private record Recorded(String title, List<Cell> cells) {
+    }
+
+    private static List<Recorded> recorded() throws IOException {
+        List<Recorded> menus = new ArrayList<>();
+        try (Stream<Path> list = Files.list(Path.of("src/gametest/resources/menus"))) {
+            for (Path path : list.toList()) {
+                JsonObject json = JsonParser.parseString(Files.readString(path, StandardCharsets.UTF_8)).getAsJsonObject();
+                int size = json.get("size").getAsInt() - 36;
+                Cell[] cells = new Cell[size];
+                for (JsonElement element : json.getAsJsonArray("slots")) {
+                    JsonObject slot = element.getAsJsonObject();
+                    int index = slot.get("slot").getAsInt();
+                    if (index >= size) continue;
+                    JsonObject stack = slot.getAsJsonObject("stack");
+                    JsonObject components = stack.has("components") ? stack.getAsJsonObject("components") : new JsonObject();
+                    List<String> lore = new ArrayList<>();
+                    JsonArray lines = components.has("minecraft:lore") ? components.getAsJsonArray("minecraft:lore") : new JsonArray();
+                    for (JsonElement line : lines) lore.add(plain(line));
+                    cells[index] = new Cell(index, false, stack.get("id").getAsString(), name(components, stack), lore);
+                }
+                List<Cell> list2 = new ArrayList<>();
+                for (int i = 0; i < size; i++) list2.add(cells[i] == null ? new Cell(i, true, "", "", List.of()) : cells[i]);
+                menus.add(new Recorded(json.get("title").getAsString().replaceAll("§.", "").trim(), list2));
+            }
+        }
+        return menus;
+    }
+
+    private static Cell item(int slot, String item, String name) {
+        return new Cell(slot, false, "minecraft:" + item, name, List.of());
+    }
+
+    //a menu the way skyblocker describes it: panes everywhere except the named slots
+    private static List<Cell> fake(int rows, Cell... named) {
+        List<Cell> cells = new ArrayList<>();
+        for (int i = 0; i < rows * 9; i++) cells.add(new Cell(i, false, PANE, "", List.of()));
+        for (Cell cell : named) cells.set(cell.slot(), cell);
+        return cells;
+    }
+
+    private static Cell air(int slot) {
+        return new Cell(slot, true, "", "", List.of());
+    }
+
+    private static List<Recorded> fakes() {
+        return List.of(
+            new Recorded("Anvil", fake(6, air(29), air(33), item(13, "anvil", "Combine Items"), item(22, "barrier", "Anvil"), item(49, "barrier", "Close"))),
+            new Recorded("Reforge Item", fake(6, air(13), item(22, "anvil", "Reforge Item"), item(48, "arrow", "Go Back"), item(49, "barrier", "Close"))),
+            new Recorded("Enchant Item", fake(6, air(19), item(20, "book", "Sharpness"), item(21, "book", "Looting"), item(23, "book", "Fire Aspect"), item(49, "barrier", "Close"))),
+            new Recorded("Bazaar", fake(6, item(10, "wheat", "Farming"), item(19, "cobblestone", "Mining"), item(28, "iron_sword", "Combat"), item(48, "arrow", "Go Back"), item(49, "barrier", "Close"), item(50, "oak_sign", "Search"))),
+            new Recorded("Auction House", fake(6, item(11, "gold_ingot", "Browse Auctions"), item(13, "golden_horse_armor", "Create Auction"), item(15, "book", "Manage Auctions"), item(49, "barrier", "Close"))),
+            new Recorded("Large Chest", fake(6, item(0, "stone", "Stone"))),
+            new Recorded("Minion Storage", real(2, item(0, "cobblestone", "Cobblestone"), item(5, "stick", "Stick"))),
+            new Recorded("Chest", real(3, item(4, "diamond", "Diamond")))
+        );
+    }
+
+    private static List<Cell> real(int rows, Cell... named) {
+        List<Cell> cells = new ArrayList<>();
+        for (int i = 0; i < rows * 9; i++) cells.add(air(i));
+        for (Cell cell : named) cells.set(cell.slot(), cell);
+        return cells;
+    }
+
+    @Test
+    void everyNamedSlotIsReachable() throws IOException {
+        List<Recorded> menus = recorded();
+        menus.addAll(fakes());
+        for (Recorded menu : menus) {
+            for (int height : HEIGHTS) {
+                int width = height * 16 / 9;
+                Designs.Design design = Designs.find(menu.title(), menu.cells());
+                if (design != null) {
+                    Layout layout = Layouts.design(design.spec(), new Builder(menu.cells(), menu.title(), width), height);
+                    assertNotNull(layout, menu.title());
+                    assertNull(layout.problem(menu.cells()), menu.title() + " own at " + height);
+                    //the button that does it has the name of the menu sometimes, it cant turn into the title
+                    for (Cell cell : menu.cells()) {
+                        Place place = layout.places.get(cell.slot());
+                        if (place != null && cell.row() > 0 && cell.name().equals(menu.title())) assertTrue(place.y > 24, menu.title() + " button at " + height);
+                    }
+                }
+                Layout plain = Layouts.plain(new Builder(menu.cells(), menu.title(), width), height);
+                if (plain != null) assertNull(plain.problem(menu.cells()), menu.title() + " plain at " + height);
+            }
+        }
+    }
+
+    @Test
+    void chestsWithoutPanesStayVanilla() {
+        for (Recorded menu : fakes()) {
+            if (menu.title().equals("Minion Storage") || menu.title().equals("Chest")) assertNull(Layouts.pick(menu.cells(), menu.title(), 1600, 900, true, true), menu.title());
+        }
+    }
+
+    //the titles look alike, a chapter isnt a bazaar page
+    @Test
+    void likeTitlesKeepTheirOwnDesign() throws IOException {
+        Map<String, String> icons = Map.of("Deep Caverns ➜ Chapter IV", "islet:icon/quests", "Farming ➜ Wheat", "islet:icon/bazaar", "Lift", "islet:icon/travel", "Bank", "islet:icon/bank");
+        int seen = 0;
+        for (Recorded menu : recorded()) {
+            if (!icons.containsKey(menu.title())) continue;
+            assertEquals(icons.get(menu.title()), Designs.find(menu.title(), menu.cells()).spec().getAsJsonObject("band").get("icon").getAsString(), menu.title());
+            seen++;
+        }
+        assertTrue(seen >= icons.size());
+    }
+
+    @Test
+    void menusWithPanesGetALayout() throws IOException {
+        for (Recorded menu : recorded()) assertNotNull(Layouts.pick(menu.cells(), menu.title(), 1600, 900, true, true), menu.title());
+    }
+
+    //a list that moves with the wheel has to show every named slot at some position
+    @Test
+    void scrollingReachesEverySlot() throws IOException {
+        for (Recorded menu : recorded()) {
+            for (int height : HEIGHTS) {
+                int width = height * 16 / 9;
+                Layout first = Layouts.pick(menu.cells(), menu.title(), width, height, true, true);
+                if (first == null || first.scrollArea == null) continue;
+                Set<Integer> seen = new HashSet<>();
+                for (int at = 0; at <= first.scrollMax; at++) {
+                    Layout layout = Layouts.pick(menu.cells(), menu.title(), width, height, true, true, at);
+                    assertNotNull(layout, menu.title());
+                    seen.addAll(layout.places.keySet());
+                }
+                for (Cell cell : menu.cells()) {
+                    if (!cell.air() && !cell.blank()) assertTrue(seen.contains(cell.slot()), menu.title() + " " + cell.name() + " at " + height);
+                }
+            }
+        }
+    }
+
+    //a page with fewer listings keeps the window the size it was
+    @Test
+    void windowStaysTheSameWhenThePageIsShort() throws IOException {
+        Map<String, Layout> sizes = new TreeMap<>();
+        for (Recorded menu : recorded()) {
+            if (menu.title().equals("Auctions Browser")) sizes.put(menu.cells().stream().filter(cell -> !cell.air() && !cell.blank()).count() + "", Layouts.pick(menu.cells(), menu.title(), 1600, 900, true, true));
+        }
+        assertTrue(sizes.size() >= 2);
+        Layout one = null;
+        for (Layout layout : sizes.values()) {
+            if (one != null) {
+                assertEquals(one.width, layout.width);
+                assertEquals(one.height, layout.height);
+            }
+            one = layout;
+        }
+    }
+
+    //other languages have longer words, 40 percent more letters on every name must not make text overlap
+    private static Cell longer(Cell cell) {
+        StringBuilder name = new StringBuilder();
+        for (String word : cell.name().split(" ")) name.append(word).append("e".repeat((int) Math.ceil(word.length() * 0.4))).append(' ');
+        return new Cell(cell.slot(), cell.air(), cell.item(), name.toString().trim(), cell.lore(), cell.real());
+    }
+
+    @Test
+    void textNeverOverlaps() throws IOException {
+        for (Recorded menu : recorded()) {
+            for (boolean stretched : new boolean[] {false, true}) {
+                List<Cell> cells = stretched ? menu.cells().stream().map(cell -> cell.air() || cell.blank() ? cell : longer(cell)).toList() : menu.cells();
+                for (int height : HEIGHTS) {
+                    Layout layout = Layouts.pick(cells, menu.title(), height * 16 / 9, height, true, true);
+                    if (layout == null) continue;
+                    for (int i = 0; i < layout.texts.size(); i++) {
+                        for (int k = i + 1; k < layout.texts.size(); k++) {
+                            assertFalse(layout.texts.get(i).touches(layout.texts.get(k)), menu.title() + " text " + layout.texts.get(i) + " overlaps " + layout.texts.get(k) + " at " + height + (stretched ? " longer" : ""));
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    @Test
+    void pricesFromLore() {
+        assertEquals(4350000, Money.of(List.of("Seller: x", "Buy it now: 4,350,000 coins")).coins(), 0.1);
+        assertEquals(641.9, Money.of(List.of("Price per unit: 641.9 coins")).coins(), 0.01);
+        Money items = Money.of(List.of("Cost", "4 Spider Eyes", "", "Click to trade!"));
+        assertEquals("4 Spider Eyes", items.text());
+        assertFalse(items.isCoins());
+        assertNull(Money.of(List.of("Click to view!")));
+        Money[] both = Money.pair(List.of("Buy price: 6.4 coins", "Sell price: 5.7 coins"));
+        assertEquals("5.7", both[1].text());
+    }
+
+    @Test
+    void currentValueFromLore() {
+        assertEquals("Highest Price", Selected.of(List.of("Select how to sort.", "", "\u25b6 Highest Price", "  Lowest Price")));
+        assertEquals("24 hours", Selected.of(List.of("Duration: 24 hours")));
+        assertNull(Selected.of(List.of("Click to view!")));
+    }
+
+    @Test
+    void progressFromLore() {
+        Progress percent = Progress.of(List.of("Fight mobs", "", "Progress to Level XII: 37.2%", "                          2,790.6/7.5k"));
+        assertEquals(0.372f, percent.fraction(), 0.001f);
+        Progress ratio = Progress.of(List.of("Progress to Level 7:", "                          96/100 XP"));
+        assertEquals(0.96f, ratio.fraction(), 0.001f);
+        assertNull(Progress.of(List.of("Level XII Rewards:", "  +0.5% Crit Chance")));
+    }
+}

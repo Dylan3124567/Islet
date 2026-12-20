@@ -1,0 +1,150 @@
+; travel scrolls, the picture is where it takes you and the rollers have the colour of that island
+[ARACHNE_SANCTUARY_TRAVEL_SCROLL < scroll]
+B=6a1a2a leather
+&spider 4,4 A=8a1a2a
+[SPIDERS_DEN_TOP_TRAVEL_SCROLL < scroll]
+B=5a5a62 leather
+&mountain 4,4 A=7a6a70 B=f0f0f4
+[DANGER_1_TRAVEL_SCROLL < scroll]
+B=5a3a3a leather
+&web 4,4 A=6a6a78
+[BASE_CAMP_TRAVEL_SCROLL < scroll]
+B=4a8ac0 leather
+&tent 4,4
+[BAYOU_TRAVEL_SCROLL < scroll]
+B=4a5a2a leather
+&croc 4,4
+[MURKWATER_TRAVEL_SCROLL < scroll]
+B=2a6a6a leather
+&nessie 4,4
+[LOTUS_ATOLL_TRAVEL_SCROLL < scroll]
+B=e08ab0 leather
+&lotus 4,4
+[BLAZE_FARM_TRAVEL_SCROLL < scroll]
+B=d87a1a leather
+&flame 4,4
+[SMOLDERING_CHAMBERS_TRAVEL_SCROLL < scroll]
+B=5a2a1a leather
+&tomb 4,4 A=6a4a44 B=f07a1a
+[DANGER_2_TRAVEL_SCROLL < scroll]
+B=a82a1a leather
+&volcano 4,4
+[DRAGONTAIL_TRAVEL_SCROLL < scroll]
+B=8a1a3a leather
+&dragon 4,4 A=d04a2a C=f0a03a
+[SCARLETON_TRAVEL_SCROLL < scroll]
+B=c82a4a leather
+&mushroom 4,4
+[NETHER_FORTRESS_BOSS_TRAVEL_SCROLL < scroll]
+B=3a1a1a leather
+&skull 4,4 A=d8a080
+[WASTELAND_TRAVEL_SCROLL < scroll]
+B=8a3a2a leather
+&tentacle 4,4
+[CRYSTAL_HOLLOWS_TRAVEL_SCROLL < scroll]
+B=8a4ac8 leather
+&cluster 4,4
+[CRYSTAL_NUCLEUS_TRAVEL_SCROLL < scroll]
+B=3ac0c8 leather
+&gem 4,4 A=d84af0
+[DANGER_3_TRAVEL_SCROLL < scroll]
+B=c8c88a leather
+&eye 4,4 A=3a6a5a B=8ae0b0 C=1a4a3a
+[DRAGON_NEST_TRAVEL_SCROLL < scroll]
+B=2a1a3a leather
+&egg 4,4 A=4a2a6a
+[VOID_SEPULTURE_TRAVEL_SCROLL < scroll]
+B=5a2a8a leather
+&ender 4,4
+[FARMING_1_TRAVEL_SCROLL < scroll]
+B=c8a03a leather
+&house 4,4
+[FARMING_2_TRAVEL_SCROLL < scroll]
+B=a8784a leather
+&mushroom 4,4 A=a8744a B=f0e0c8
+[TRAPPER_DEN_TRAVEL_SCROLL < scroll]
+B=b07a3a leather
+&trap 4,4 A=6a7080 C=b0622c
+[FORAGING_1_TRAVEL_SCROLL < scroll]
+B=3a7a2a leather
+&tree 4,4
+[FORAGING_2_TRAVEL_SCROLL < scroll]
+B=6a4a2a leather
+&axe 4,4
+[PARK_JUNGLE_TRAVEL_SCROLL < scroll]
+B=2a8a3a leather
+&palm 4,4
+[PARK_CAVE_TRAVEL_SCROLL < scroll]
+B=7a8a9a leather
+&wolf 4,4
+[PARK_SOUL_CAVE_TRAVEL_SCROLL < scroll]
+B=2a5a6a leather
+&soul 4,4 A=3ab8d0
+[PARK_SPIRIT_CAVE_TRAVEL_SCROLL < scroll]
+B=8a9ab8 leather
+&ghost 4,4 A=b8d0f0
+[RESTLESS_CAVE_TRAVEL_SCROLL < scroll]
+B=4a4a52 leather
+&cave 4,4
+[GLOWING_MUSHROOM_CAVE_TRAVEL_SCROLL < scroll]
+B=3a3a6a leather
+&mushroom 4,4 A=3ac8f0 B=d0f0ff
+[FORGE_TRAVEL_SCROLL < scroll]
+B=c8501a leather
+&anvil 4,4
+[MINING_1_TRAVEL_SCROLL < scroll]
+B=d8a82a leather
+&golem 4,4
+[MINING_2_TRAVEL_SCROLL < scroll]
+B=5a6a7a leather
+&pick 4,4 A=4ac8e0
+[MINING_3_TRAVEL_SCROLL < scroll]
+B=3a9a8a leather
+&mountain 4,4 A=5a9a98
+[HUB_CASTLE_TRAVEL_SCROLL < scroll]
+B=8a8e9a leather
+&castle 4,4
+[HUB_CRYPTS_TRAVEL_SCROLL < scroll]
+B=4a5a4a leather
+&tomb 4,4
+[HUB_DA_TRAVEL_SCROLL < scroll]
+B=2a2a34 leather
+&gavel 4,4
+[HUB_WIZARD_TOWER_TRAVEL_SCROLL < scroll]
+B=6a3ab8 leather
+&tower 4,4
+[RIFT_WIZARD_TOWER_TRAVEL_SCROLL < scroll]
+B=8a2ad0 leather
+&portal 4,4
+[MUSEUM_TRAVEL_SCROLL < scroll]
+B=c8a860 leather
+&museum 4,4 A=b8b0a0
+[TORRHUS_CANYON_TRAVEL_SCROLL < scroll]
+B=c86a3a leather
+&canyon 4,4
+[TORRHUS_SAFARI_ENTRANCE_TRAVEL_SCROLL < scroll]
+B=a89a4a leather
+&paw 4,4
+[TORRHUS_SPRINGS_TRAVEL_SCROLL < scroll]
+B=3aa0c8 leather
+&spring 4,4 C=8ab0c0
+[WILSON_ENGINEERING_PLANS]
+; a blueprint, a drill drawn in white lines
+A=2a62d0 cloth
+B=e8f0ff cloth
+000000000000aaa.
+055444444444afda
+054343434343aeca
+05444ff44444aeca
+0543f43f4343aeca
+0544f44f4444aeca
+0543ffffff43aeca
+0544f4444f44aeca
+0543f4343f43aeca
+05444ffff444aeca
+05434f3f4343adca
+044444ff4444adca
+043434ff4343adca
+033333333333adba
+000000000000aaa.
+................

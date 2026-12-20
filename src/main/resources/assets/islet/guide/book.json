@@ -1,0 +1,5 @@
+{
+  "journey": ["start", "hub", "farming", "goldmine", "spiders_den", "park", "dwarven", "end", "crystal_hollows", "dungeons", "crimson", "glacite", "foraging", "rift", "endgame"],
+  "systems": ["levels", "minions", "economy", "pets", "accessories", "reforges", "enchanting", "gemstones", "hotm", "slayers", "fishing", "garden", "attributes", "essence", "cookies_bits", "mayors", "events", "museum", "bestiary", "fairy_souls", "abiphone"],
+  "npcFiles": ["a", "b"]
+}

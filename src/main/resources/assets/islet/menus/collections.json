@@ -1,0 +1,1 @@
+{"title": "^Collections$", "inventory": "fit", "bar": true, "rest": {"type": "cards", "columns": 3, "bars": true, "fill": true, "center": true}, "width": 380, "blocks": [], "band": {"icon": "islet:icon/collections", "color": "green", "percent": true}}

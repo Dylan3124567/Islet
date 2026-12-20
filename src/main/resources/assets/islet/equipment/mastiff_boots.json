@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "islet:mastiff"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "islet:mastiff"
+   }
+  ]
+ }
+}

@@ -1,0 +1,346 @@
+; every attribute shard: attribute, colour of the crystal, whats in it and the motifs own colours
+[elemental]
+wind_elemental c8e8dc wind
+lightning_elemental f0c020 bolt
+light_elemental fff0b0 sun A=fff6c0
+stone_elemental a08a70 mountain A=c8b090 B=e8dcc8
+storm_elemental 6a7ab8 storm
+wood_elemental 8a6a34 bramble
+nature_elemental 5ab83a tree
+forest_elemental 1a8a4a leaf A=8ae05a
+shadow_elemental 4a2a6a eye A=2a1a3a B=c8a0f0 C=e03af0
+earth_elemental b0622c cluster A=e8a04a B=8ad04a
+snow_elemental d8ecfa flake
+torrent_elemental 2a9ad0 wave A=8ae0ff
+frost_elemental 7ab0ff flake A=aaf0ff
+fog_elemental a8b8c0 wind A=ffffff
+echo_of_elemental f07ad0 star A=fff0a0
+water_elemental 2a6ae0 drop
+[spider]
+spider_essence 8c1a2a spider A=c8a0b0
+battle_arachnid b04a1a spider A=e8a060 C=fff04a
+arthropod_fortune 3a3040 spider A=8a7a90 C=ff2020
+arachno f0701a spider A=ffc040 C=ff3010
+cocoon_chance 7a2ac0 web
+arachno_resistance 6a8a3a fangs A=5a4a50
+[reptile]
+echo_of_resistance 4a7a3a croc A=9ac85a
+hunters_suppress 3aa06a snake A=e8d04a
+echo_of_ruler 8a7a3a croc A=d0b860
+subterranean_fortune d08a4a lizard A=f0c070
+pure_reptile 6ab04a croc A=4a9a3a
+echo_of_boxes c0503a snake A=f09060
+hunters_grasp e8b030 cobra
+hunters_pressure 7a6a4a snake A=d8c080
+echo_of_echoes 2a7ac0 croc A=6ad0f0
+hunters_fangs 8ad03a fangs A=5a8a2a C=c8ff4a
+reptiloid f04aa0 lizard A=5af0a0
+echo_of_sharpening 5ac8a0 lizard A=c8f080
+echo_of_atomized 2a9a4a lizard A=ff9a4a
+echo_of_essence 6a5a48 lizard A=b0a080
+echo_of_wisdom 4a4ad8 dragon A=7aa0f8
+hunt_wisdom 3a6a8a turtle A=4a5a78 B=8ac0d8
+excellent_karma 1a4a9a nessie A=4a8ae0
+great_karma c03a2a crown
+loch_hook 3a8a7a nessie A=6ad0a0
+decent_karma f07a2a lizard A=ffb050
+good_karma 2a2a34 lizard A=ffd83a
+shell b08ad0 turtle A=d8a0e8 B=8a6ac0
+hunter_karma 8a8a7a turtle A=a8a890 B=5a8a5a
+lily_puncher 5ab03a turtle A=b8e05a B=3a8a3a
+cloak_improvement c89a4a turtle A=d8b060 B=8a9a5a
+[demon]
+wings_of_destiny f0a030 wing A=ffe8a0
+catacombs_explorer e03a5a clown
+pity 6a1a8a demon A=a03ad0
+echo_of_tracking 3a3a5a storm A=ff6a3a
+unlimited_energy a04af0 dragon A=d88aff
+zealot_tracker 2a6a5a eye
+matriarch_cubs ff6a2a soul A=ffc04a
+attack_speed c8202a flame
+unlimited_power 3a9a5a dragon A=5ae08a
+mending 2a3a8a tentacle A=4a5ad0 B=a0b8f8
+almighty b0283a dragon A=ff6a6a
+magmatic_ruler e05a2a ghast A=e0604a B=a83a2a
+star_bait ff8a1a fish A=ffb02a B=fff0a0
+[combat]
+veteran d8d0e8 dragon A=f4f0ff C=8a7ac0
+warrior 8a4a2a axe A=f0c84a
+blazing_resistance f8b02a flame
+dragon_essence 7a3ae0 egg A=3a2a5a
+skeletal_ruler 9ac0e0 skull A=d0ecff
+mythological_resistance c83a3a bull A=b0543a
+elite f0c030 dragon A=ffe070 C=a86a1a
+fortitude e0e0a0 golem B=5a3a7a
+blazing ff9a3a flame A=ffe04a B=ffffff
+catacombs_cap 5a7aa0 wolf A=c8d8f0
+ice_essence 8ae0f8 skull A=8ad0f0
+midas_touch f0b81a zombie A=f0c83a B=a8741a
+honey_serendipity c88a2a badger
+honey_speed f8c84a boar A=d89a3a
+mite_spawner ffb41a mite A=ffd860
+lifeline 5a4a9a knight A=8a7ad8
+king_of_greed d89a2a crown C=3ae0a0
+book_wisdom 2a3ad0 creeper A=4a6af0
+bone_font 4a6ae8 skull A=a0b8ff
+experience 1a5ac0 zombie A=3a7af0 B=1a2a8a
+ignition e8501a flame A=d82a1a B=ffa03a
+mythological_ruler 3a6a6a bow A=d83a3a
+mythological_fortune 8a5a3a bull A=6a3a2a B=ffe08a
+speed 3a2a5a boot A=8a6ad0 B=1a1228
+fragment_extract b8a890 wolf A=a07a5a B=e8d0b0
+slayer_discount ffe890 knight A=ffe08a C=ffffff
+visitor_compost d8b070 skull A=e8c888
+reborn f06ac0 crown A=ffd84a C=f04ad0
+mana_steal 5a8af0 slime A=7ab8ff
+undead_essence 4a6a3a zombie
+catacombs_graduate a82a3a skull C=ffffff
+dragon_shortbow_improvement 9a5ad8 eye C=ffb03a A=5a2a8a
+deadeye c8c0a8 arrow A=ece6d4
+sleepy_spread 7a90d0 moon
+combo 8a9ab0 wolf A=7a8aa0 B=ffffff
+big_game_hunter e8c070 cat A=e0b050 C=4a9af0
+atomized_mithril 3ac0a0 star A=8affe0
+life_recovery a01a3a heart
+undead_resistance 7a8a7a zombie A=8ab060 B=8a8e9a
+dominance e0e0f0 ghost A=ffffff
+wither_essence 2a2a38 skull A=5a5668
+breeze 5a6a7a skull A=7a8a9a
+yog_membrane d83a1a slime A=ff7a3a
+ender_resistance 5a3a8a ender
+ender a03ae0 ender A=3a2058 C=ffd04a
+undead 6a7a5a sword
+mutation_serendipity 8af04a zombie A=aaf06a B=5a2a8a
+[cave]
+deep_technique e0482a demon A=ff8a3a
+cavern_wisdom 5a4a7a spider A=a090c0 C=c86aff
+devouring_spread f04ac0 cluster A=ff8ae0 B=8af0d0
+veil a8c8d8 ghost A=f0fcff
+animal_resistance c8d8f0 wolf A=dce8ff B=ffffff
+rotten_pickaxe 6a7a4a pick
+quartz_speed f0e0e8 fangs A=d8a8b8 C=ffffff
+glossy_fortune 8a4ac0 worm A=c88af0
+scrap_chance a87848 gear A=d8a868
+atomized_glacite a0ecff cluster A=e0fcff B=6ac0f0
+refined_luck 8a8a8a worm A=b8b4b0
+mountain_climber 5a8a6a fist A=8ac08a
+subterranean_ruler 4a5ab8 soul A=8aa0ff
+fortunate_miner c0903a bat A=d8b070 C=fff04a
+fungy_luck b04ad0 mushroom A=d86af0 B=f0e0ff
+subterranean_resistance e8a0a0 worm A=ffc8c0
+atomized_crystals b06af8 gem A=d8a0ff
+dwarven_training 5a9a4a goblin
+pickaxe_cooldown 2a4a6a pick A=5ae0e0 B=3a2a3a
+[trash]
+infiltration b87a6a worm A=e89a8a
+bonus_pest_chance 9ab05a snail A=c8d88a B=7a8a3a
+filter_upgrade a08a6a mite A=d8c0a0
+sprayonator_serendipity 7a7480 mouse A=8a7a78
+aquatic_resistance 3a7a8a chest
+compost_speed 7a6a2a slime A=a89a3a
+pest_luck c8a070 mouse A=d8a870
+[arctic]
+frozen_fortune e8ecf8 goat
+freezing_spread 7a9ad8 bear A=a0b8e8 B=e8f0ff
+frozen_ruler b8e0f8 bear A=f4faff B=d0e0f0
+frozen_resistance 5ab0d8 fist A=c8f0ff
+cold_resistance 4a7ac8 bear A=5a8ad8 B=f4f8ff
+[ghost]
+arcane_ruler 9a4ae0 ghost A=d0a0ff
+faker b0803a mimic
+royal_riches f0b83a goblin A=e8b04a C=ff4a3a
+greenhouse_speed 3ac07a hourglass
+elusive_fortune 8ab8a0 ghost A=a8f0c8
+forest_serendipity e06ad8 fairy
+first_sweep 5a3aa0 ghost A=8a6af0
+special_upgrades c82af0 ender A=4a1a5a C=ffffff
+[water]
+bayou_treasure e0a04a tiki
+construct_ruler 4ab0a0 tiki A=6a9a8a C=f05a3a
+tiki_tracker 6a5a9a tiki A=8a6aa8 C=f0d03a
+construct_fortune 3a8ae0 tiki A=c88a54 C=ff8ad8
+echo_of_hunter 1a6a8a nessie A=2ab0a0
+double_hook b01a2a shark A=d83a3a B=f8d0b0
+humanoid_ruler 3a9a9a zombie A=5ab0a0 B=2a5a7a
+underwater_tracker 7a8ab0 fish A=8a90c0 B=d0d0e8
+yummy 8a3ad0 bubbles A=d0a0ff
+outstanding_fisher 2a7af0 crab A=4a9aff
+hunter 6a7a3a skull A=a8b880
+arcane_resistance e8f0d0 bubbles A=f0ffc8
+rabbit_crew f08a2a rabbit A=f0a040
+treasure_fisher d0e0f0 crab A=f0f8ff
+fishers_fortune 8a7a9a isopod
+aquatic_fortune 6a5a3a beetle A=8a7a4a
+gold_bait f0c040 fish A=ffd84a
+skeletal_resistance 8a8a6a skull A=c8c090
+deep_diving 5ad8f0 anchor
+crimson_essence e04a1a worm A=ff8a3a
+infection ff5a2a snail A=ffa040 B=8a2a1a
+great_treasure 3ad0a0 shrimp A=5af0b0
+blazing_fortune ffa02a flame A=ff5a1a
+golden_frog f8d84a fish A=fff08a B=ffffff
+ultimate_dna 4a2ab0 fish A=b08aff B=ff9af0
+fishing_experience 1a8ac8 crown A=8ae0ff C=ffffff
+boot_fisher c8b898 worm A=f0e4c8
+queenly_echo 9a2a6a cobra A=e05a9a B=ffd0e0
+lost_and_found f08070 fish A=ff9a80 B=ffe8e0
+witchs_fortune 5a2a7a eye A=3a8a4a C=f0e04a
+life_regeneration ffe86a fish A=fff8b0 B=ffffff
+foragers_fortune b0e0c0 wind A=e0fff0
+payback 4a8a8a bramble A=6ac0b0 B=f0f4f8
+animal_ruler 5aa07a tentacle A=5aa080 B=b0e8c0
+starborn ffb03a sun
+maximal_torment a03020 bull A=d8502a B=3a2a2a C=ffb04a
+thunder_speed 3ad8e8 bolt A=fff88a
+bayou_biter 3a5a2a snake A=7a9a3a
+essence_of_fossils c8b48a dino
+fishing_speed 2a5ad8 hydra
+titanoboa_tracker 4a9ac0 snake A=6ac8e8
+humanoid_ruler_new 2a7a6a wing A=8ae8d0
+spirit_axe 7a5a2a tree A=8ab04a
+flexible_fisher c85a7a bone A=f8e0e0
+lucky_rod 5a7a2a eel A=a8b83a B=f0f090
+eelastic 3a6a7a eel A=5a9ab0 B=d0f0f0
+trophy_hunter e0601a eel A=ff8a2a B=ffe06a
+charmed c0a02a cobra A=5ac0a0 B=f0f0b0
+[frog]
+battle_frog 5a9a2a frog A=8ac83a
+berry_mogul 8a2a5a frog A=c04a80 B=f8c0d8
+foraging_frog 3ab85a frog A=5ae07a B=ffe0a0
+berry_enjoyer 8a7a2a frog A=b0a03a B=f0e8b0
+lily_tracker f08ac0 lotus
+forest_trap 6a8a5a frog A=8aa870 B=d8e8c0
+combat_trap b89a78 frog A=d0b088 B=f4e8d0
+unity_is_strength 4ac8b0 frog A=6af0d0 B=e0fff0
+frog_legs 8a5a3a frog A=a8744a B=e8c898
+[fish]
+dwarven_serendipity 1a2a5a anglerfish A=5a7ab0
+forest_strength 3a7af0 tropical A=4a9aff B=ffffff
+cave_fishing 6a6a7a tropical A=a0a0b8 B=e8e8f0
+cheapstake c8a878 fish A=d8b890 B=fff4e0
+galatea_training f0581a tropical A=ff8a3a B=ffe08a
+greedy_goblin e8b020 tropical A=ffd040 B=ffffff
+crimson_serendipity d82a3a tropical A=ff5a4a B=ffffff
+lotus_trophy f090c8 tropical A=ffa8d8 B=f0fff0
+moonglade_serendipity 7a8a9a shark A=8a9aa8 B=f05a4a
+crystal_serendipity 3a3a8a fish A=7a7af0 B=c8c8ff
+winter_serendipity c8e8ff fish A=e0f8ff B=8ac0f0
+starlyn_training ffd02a tropical A=ffe86a B=f08a2a
+torrhus_serendipity 5a8ac8 ray
+lake_fishing 5ac8c0 tropical A=7ae8d8 B=f0fff8
+torrhus_diver d07a4a tropical A=f0a060 B=8ae0f0
+forest_fishing 3a9a3a tropical A=6ad05a B=f0f8a0
+bucket_lover f07a6a axolotl A=ff9a88 C=c83a4a
+echo_of_buckets f0c03a axolotl A=ffd860 C=e08a1a
+bucket_greed a0703a axolotl A=c89060 C=6a3a1a
+fisherman 2a2a4a squid A=5a5a98
+extreme_pressure 3ae0c0 squid A=6afae0
+diamond_frog 6ae0f8 squid A=8af4ff
+yeti_tracker a0b8e0 squid A=d0e4ff
+[bug]
+cavernous_tracker 7a7a80 mite A=a8a8b0 C=ff5a3a
+queen_tracker a84a2a ant
+beacon_zealot 6ae8f0 mite A=a0fcff C=1a6a8a
+lathering_greed e8a01a bee
+crop_bug 2a8a5a beetle
+cookie_eater c88a4a cookie
+groovy_radar 7a4a2a worm A=b06a3a
+pest_fortune 4a7a2a cricket
+garden_wisdom 2aa8c8 dragonfly
+visitor_dung 6a4a2a beetle A=5a3a2a
+solar_power d8f04a firefly
+fortunate_farmer 8a8aa0 fly
+visitor_honey f8b83a bee B=8a4a1a
+honey_haul ffd85a bee A=ffe888 B=5a3a1a
+fancy_visit e0f0f0 beetle A=c8e8f0 B=8aa8b8
+ticket_discount 3ac86a beetle A=6af08a
+pretty_clothes e02a2a ladybug
+buckle_fisher 9a9a4a isopod A=c0c068
+crop_speed c8b03a cricket A=e8d060
+lunar_power 8ac8f0 moth A=b8f0d8 C=f0e07a
+enchanted_farmer a05a5a mosquito A=d08a80
+pest_cooldown b8a078 moth
+honey_luck f0d048 bee C=f8a0d0
+insect_power 6ac83a mantis
+elusive_ruler 8a1a3a ant A=e04a5a
+honey_refill ffa81a crown C=3a2a1a
+miracle_chance f070e0 rainbow
+woodland_resistance 8a5a2a stag
+wart_eater b01a2a wart
+[bird]
+tree_lurker b88a6a wing A=e0b890
+airborne_resistance 3a8ae8 bird
+airborne_ruler 6ab8ff bird A=2a6af0 B=ffb88a
+owl_friend 8a9aa8 owl A=7a8a98
+pet_wisdom 4a3a3a hawk A=3a3440 B=f8f4f0
+fig_sharpening 3a3a50 bird A=4a4a68 B=5a5a78
+rare_bird a8a8b8 dodo
+battle_experience c0a078 hawk
+helix_collector 8a4a2a hawk A=b8683a
+mangrove_sharpening 7ab0d8 heron
+chop 2ad08a hummingbird
+kat_favorite 7a5a3a dodo A=9a7448 B=d8b890
+splendor e83a2a toucan A=f04a3a B=ffe04a C=3a3a48
+flying_fortune 4ad04a toucan A=5ae05a B=ffe86a C=f0b0a0
+mangrove_collector e8eef8 bird A=c8d8e8 B=ffffff
+fig_collector b09070 bird A=b08058 B=f0e0c8
+why_not_more f0a02a toucan
+helix_sharpening 9a4a5a hawk A=5a4040 B=f0a0a0
+forest_felling d82a3a bird A=3a3440 B=f04a3a
+[panda]
+animal_expertise f088b8 panda B=c03a7a
+strong_arms 5ab04a panda B=2a6a2a
+foraging_tracker f0e8f8 panda
+strong_legs f8a8d0 panda A=fff0f8 B=e070a8
+foraging_wisdom 8a5ad0 panda B=4a2a8a
+visitor_plant d8542a panda A=f0905a B=5a2420
+[shulker]
+tuning_box f0e070 shulker A=f0d84a
+bigger_box 6a6a7a shulker A=9a9aa8
+kuudra_box c82a1a shulker A=e0502a
+woodland_fortune a87a4a shulker A=c89a60
+catacomb_box 4a3a5a shulker A=6a5a80
+happy_box 3ac04a gift
+mossy_box 4a8a2a shulker A=6ab83a
+accessory_size f8c030 shulker A=ffd870
+sack_size c8a070 shulker A=e0c090
+gold_box ffe03a sun
+arcane_fortune 8a4ae8 shulker
+[phantom]
+forest_essence 8a2a3a phantom A=c04a5a C=ffd04a
+sky_high c81a2a phantom A=e83a4a C=ffffff
+moonglade_mastery ff9a3a phantom A=ffc05a C=ff3a1a
+nocturnal_animal f0602a phantom A=ff8a4a C=fff08a
+soul_snatcher f8d040 phantom A=ffe880 C=f04a2a
+[crime]
+legendary_rabbit_luck f0a83a cat A=f8c060
+egg_finder 2a2a3a mafia
+divine_rabbit_luck f04a9a mafia A=f8e0d0 B=c82a7a C=ffffff
+hitman_cooldown 6a6a78 mafia A=c8c0b8 B=5a5a68
+mythic_rabbit_luck 5ac0f0 rabbit A=e8d8c8
+[forest]
+floor_fortune 8a7a6a mouse A=a08a70 C=e0b8a0
+battle_tracker 5a5a68 badger
+bartender_discount a01a2a bat A=c83a4a C=ffffff
+chocolate_speed f0c8a0 rabbit A=f8e0c0
+rabbit_youth 7a4420 rabbit A=a06438 B=e8c8a0
+magic_find 3a2a30 bat A=8a5a50 C=ffa02a
+ghastly_distraction d8dce8 ghast
+axe_cooldown 7a5a3a tree A=a0703a B=5a3a1a
+torrhus_mastery e8641a fox
+flora f86aa8 rose A=ff8ac0
+foraging_speed d88a3a fox A=e89a4a
+tough_claws 6a4428 bear
+diurnal_animal a88a5a mouse A=b89868 C=8a5a3a
+critter_fortune b0743a axe A=d0d8e4
+cubic_fortune f8b020 slime A=ffc84a
+social_wisdom c8c0b0 goat
+visitor_bait 9a7a5a worm A=c89a78
+rekindle 4a5a3a bat A=7a9a5a C=ffe04a
+fiesta_fortune e04ad0 mouse A=c8b0a0 C=ff5ad0
+atomized_whispers 8a7058 isopod A=c09a70
+animal_fortune 9a5a3a boar
+slayer_progress 4a3a2a badger A=8a6a48 B=2a2020
+builder_discount d8a050 axe A=e0503a
+visitor_cheese e8d048 isopod A=c8a878
+mana_regeneration 4a8af8 star A=8ad0ff

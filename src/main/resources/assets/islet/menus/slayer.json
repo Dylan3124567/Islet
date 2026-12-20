@@ -1,0 +1,1 @@
+{"title": "^Slayer$", "inventory": "fit", "bar": true, "width": 320, "blocks": [{"type": "cards", "lore": "Slayer: LVL", "columns": 2, "fill": true, "bars": true, "title": "islet.menus.slayer.bosses"}], "rest": {"type": "cards", "columns": 2, "fill": true, "title": "islet.menus.more"}, "band": {"icon": "islet:icon/combat", "color": "red"}}

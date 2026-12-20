@@ -1,0 +1,57 @@
+; effect, bottle, colour, motif
+; good things in a fight
+absorption flask 2a5ae8 heart A=f8c83a
+adrenaline flask f02a5a heart A=ffffff
+agility flask 3ad0b0 wing A=f0fff8
+archery decanter 5a9a3a bow A=e0a860
+critical decanter c0305a target A=f04a4a
+damage flask 8a1030 bolt A=ff6a4a
+dodge decanter 6ab0e8 feather
+healing flask ff3a4a plus A=ffffff
+knockback flask d89a3a fist
+regeneration flask f05ac8 heart A=ffb0f0
+resistance flask 9a5a3a shield
+strength flask a81a1a fist A=ffd0a0
+true_defense decanter e8f0f8 shield A=f0f4f8
+; getting around
+speed flask 5ac8f8 wind A=ffffff
+jump_boost flask 4ae85a jump A=f4fff0
+rabbit flask d8a878 rabbit A=f0d8b8
+water_breathing flask 2a6ad8 bubbles A=e0f8ff
+fire_resistance flask f08a1a flame
+cold_resistance flask 9ae0f8 flake A=ffffff
+burning flask f85a1a flame A=c81a1a B=ff9a3a
+night_vision flask 2a2a9a moon
+invisibility flask b8bcd0 eye A=e0e4f0 B=ffffff C=8a90b0
+stamina flask f0d03a bolt A=ffffff
+haste flask e8d83a pick
+spelunker decanter 8a6a4a gem
+mana decanter 2a6af8 star A=a0e0ff
+rift_gravity decanter a03af0 portal
+; luck and skills
+magic_find decanter 4ad8f0 clover
+pet_luck decanter f07ad8 paw A=fff0f8
+harvest_harbinger jug 5ab03a scythe
+experience jug 9aff3a star A=f0ff8a
+alchemy_xp_boost jug e03ac0 bubbles A=ffd0f8
+combat_xp_boost jug c82a2a sword
+enchanting_xp_boost jug 7a3af0 tome
+farming_xp_boost jug d8b03a wheat
+fishing_xp_boost jug 2a9ae0 hook
+foraging_xp_boost jug 3a8a3a tree
+mining_xp_boost jug 6a7088 pick A=5ae0f0
+; from the dungeon
+dungeon urn 5a5a6a skull
+secrets urn c8a03a key
+spirit urn c8d8f0 soul A=ffffff
+wisp_ice urn 6ac8f8 soul A=e0f8ff
+mushed_glowy_tonic urn 3af0a0 mushroom A=8affd0 B=f0fff8
+stinky_cheese urn b8a83a cheese
+; bad news
+blindness urn 2a2430 blind
+poison urn 4a9a2a skull A=c8f08a
+slowness urn 6a7a8a snail
+stun urn e8e8f0 star A=ffd83a
+venomous urn 7ad01a fangs A=3a6a1a
+weakness urn 5a5a5a bone A=b0b0a8
+wounded urn 7a0a1a plus A=ff5a5a

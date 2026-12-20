@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "islet:item/pet_item_fishing_skill_boost_uncommon"
+ }
+}

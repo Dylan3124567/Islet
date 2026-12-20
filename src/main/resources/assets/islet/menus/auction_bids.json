@@ -1,0 +1,1 @@
+{"title": "^Your Bids$", "inventory": "fit", "bar": true, "width": 260, "blocks": [{"type": "cards", "slots": "10-43", "dense": true, "columns": 1, "fill": true, "value": "price", "visible": 5, "reserve": true, "title": "islet.menus.ah.bids", "line": "^Status:", "empty": "islet.menus.ah.none"}], "band": {"icon": "islet:icon/order", "color": "orange", "purse": true}}

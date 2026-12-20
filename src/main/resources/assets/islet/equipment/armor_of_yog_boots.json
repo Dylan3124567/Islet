@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "islet:armor_of_yog"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "islet:armor_of_yog"
+   }
+  ]
+ }
+}

@@ -1,0 +1,4349 @@
+{
+ "title": "(1/3) Loadouts",
+ "size": 90,
+ "slots": [
+  {
+   "slot": 0,
+   "name": "",
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     },
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     }
+    }
+   }
+  },
+  {
+   "slot": 1,
+   "name": "",
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     },
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     }
+    }
+   }
+  },
+  {
+   "slot": 2,
+   "name": "",
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     },
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     }
+    }
+   }
+  },
+  {
+   "slot": 3,
+   "name": "",
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     },
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     }
+    }
+   }
+  },
+  {
+   "slot": 4,
+   "name": "",
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     },
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     }
+    }
+   }
+  },
+  {
+   "slot": 5,
+   "name": "",
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     },
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     }
+    }
+   }
+  },
+  {
+   "slot": 6,
+   "name": "",
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     },
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     }
+    }
+   }
+  },
+  {
+   "slot": 7,
+   "name": "",
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     },
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     }
+    }
+   }
+  },
+  {
+   "slot": 8,
+   "name": "",
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     },
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     }
+    }
+   }
+  },
+  {
+   "slot": 9,
+   "name": "",
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     },
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     }
+    }
+   }
+  },
+  {
+   "slot": 10,
+   "name": "Empty Equipment Slot",
+   "stack": {
+    "id": "minecraft:light_gray_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Empty Equipment Slot",
+      "color": "gray",
+      "italic": false
+     },
+     "minecraft:lore": [
+      {
+       "text": "> Necklace",
+       "color": "dark_gray",
+       "italic": false
+      },
+      "",
+      {
+       "text": "Click to select!",
+       "color": "yellow",
+       "italic": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 11,
+   "name": "Glacite Helmet",
+   "stack": {
+    "id": "minecraft:packed_ice",
+    "count": 1,
+    "components": {
+     "minecraft:tooltip_display": {
+      "hidden_components": [
+       "minecraft:jukebox_playable",
+       "minecraft:painting/variant",
+       "minecraft:map_id",
+       "minecraft:fireworks",
+       "minecraft:attribute_modifiers",
+       "minecraft:unbreakable",
+       "minecraft:written_book_content",
+       "minecraft:banner_patterns",
+       "minecraft:trim",
+       "minecraft:potion_contents",
+       "minecraft:dyed_color",
+       "minecraft:charged_projectiles"
+      ]
+     },
+     "minecraft:custom_name": {
+      "text": "Glacite Helmet",
+      "color": "dark_purple",
+      "italic": false
+     },
+     "minecraft:lore": [
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Defense: ",
+         "color": "gray"
+        },
+        {
+         "text": "+70",
+         "color": "green"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "True Defense: ",
+         "color": "gray"
+        },
+        {
+         "text": "+5",
+         "color": "white"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Mining Speed: ",
+         "color": "gray"
+        },
+        {
+         "text": "+10",
+         "color": "gold"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Mining Fortune: ",
+         "color": "gray"
+        },
+        {
+         "text": "+5",
+         "color": "gold"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Speed: ",
+         "color": "gray"
+        },
+        {
+         "text": "+10",
+         "color": "white"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Gemstones: ",
+         "color": "gray"
+        },
+        {
+         "text": "[",
+         "color": "dark_gray"
+        },
+        {
+         "text": "",
+         "color": "gray"
+        },
+        {
+         "text": "] ",
+         "color": "dark_gray"
+        },
+        {
+         "text": "[",
+         "color": "dark_gray"
+        },
+        {
+         "text": "",
+         "color": "dark_gray"
+        },
+        {
+         "text": "]",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      "",
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Full Set Bonus: Expert Miner ",
+         "color": "gold"
+        },
+        {
+         "text": "(0/4)",
+         "color": "gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Grants ",
+         "color": "gray"
+        },
+        {
+         "text": "+2 Mining Speed ",
+         "color": "gold"
+        },
+        {
+         "text": "per Mining",
+         "color": "gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "Skill level unlocked.",
+       "color": "gray",
+       "italic": false
+      },
+      "",
+      {
+       "text": "This item can be reforged!",
+       "color": "dark_gray",
+       "italic": false
+      },
+      {
+       "text": "EPIC HELMET",
+       "color": "dark_purple",
+       "bold": true,
+       "italic": false
+      }
+     ],
+     "minecraft:custom_data": {
+      "uuid": "a3fe0b1a-859a-4aec-b484-bd831651b707",
+      "timestamp": 1751971841904,
+      "id": "GLACITE_HELMET"
+     },
+     "minecraft:tooltip_style": "hypixel_skyblock:epic"
+    }
+   }
+  },
+  {
+   "slot": 12,
+   "name": "",
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     },
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     }
+    }
+   }
+  },
+  {
+   "slot": 13,
+   "name": "",
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     },
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     }
+    }
+   }
+  },
+  {
+   "slot": 14,
+   "name": "Loadout 1",
+   "stack": {
+    "id": "minecraft:gray_dye",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Loadout 1",
+      "color": "green",
+      "italic": false
+     },
+     "minecraft:lore": [
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Helmet: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Chestplate: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Leggings: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Boots: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      "",
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Necklace: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Cloak: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Belt: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Gloves/Bracelet: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      "",
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Pet: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "HOTM: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "HOTF: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Power Stone: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Tuning Template Slot: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Favored Bait: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      "",
+      {
+       "text": "Right-click to edit",
+       "color": "yellow",
+       "italic": false
+      },
+      "",
+      {
+       "text": "You must customize this loadout",
+       "color": "red",
+       "italic": false
+      },
+      {
+       "text": "before you can equip it!",
+       "color": "red",
+       "italic": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 15,
+   "name": "Loadout 2",
+   "stack": {
+    "id": "minecraft:gray_dye",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Loadout 2",
+      "color": "green",
+      "italic": false
+     },
+     "minecraft:lore": [
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Helmet: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Chestplate: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Leggings: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Boots: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      "",
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Necklace: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Cloak: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Belt: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Gloves/Bracelet: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      "",
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Pet: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "HOTM: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "HOTF: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Power Stone: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Tuning Template Slot: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Favored Bait: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      "",
+      {
+       "text": "Right-click to edit",
+       "color": "yellow",
+       "italic": false
+      },
+      "",
+      {
+       "text": "You must customize this loadout",
+       "color": "red",
+       "italic": false
+      },
+      {
+       "text": "before you can equip it!",
+       "color": "red",
+       "italic": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 16,
+   "name": "Loadout 3",
+   "stack": {
+    "id": "minecraft:gray_dye",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Loadout 3",
+      "color": "green",
+      "italic": false
+     },
+     "minecraft:lore": [
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Helmet: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Chestplate: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Leggings: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Boots: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      "",
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Necklace: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Cloak: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Belt: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Gloves/Bracelet: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      "",
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Pet: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "HOTM: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "HOTF: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Power Stone: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Tuning Template Slot: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Favored Bait: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      "",
+      {
+       "text": "Right-click to edit",
+       "color": "yellow",
+       "italic": false
+      },
+      "",
+      {
+       "text": "You must customize this loadout",
+       "color": "red",
+       "italic": false
+      },
+      {
+       "text": "before you can equip it!",
+       "color": "red",
+       "italic": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 17,
+   "name": "",
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     },
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     }
+    }
+   }
+  },
+  {
+   "slot": 18,
+   "name": "",
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     },
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     }
+    }
+   }
+  },
+  {
+   "slot": 19,
+   "name": "Empty Equipment Slot",
+   "stack": {
+    "id": "minecraft:light_gray_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Empty Equipment Slot",
+      "color": "gray",
+      "italic": false
+     },
+     "minecraft:lore": [
+      {
+       "text": "> Cloak",
+       "color": "dark_gray",
+       "italic": false
+      },
+      "",
+      {
+       "text": "Click to select!",
+       "color": "yellow",
+       "italic": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 20,
+   "name": "Glacite Chestplate",
+   "stack": {
+    "id": "minecraft:leather_chestplate",
+    "count": 1,
+    "components": {
+     "minecraft:tooltip_display": {
+      "hidden_components": [
+       "minecraft:jukebox_playable",
+       "minecraft:painting/variant",
+       "minecraft:map_id",
+       "minecraft:fireworks",
+       "minecraft:attribute_modifiers",
+       "minecraft:unbreakable",
+       "minecraft:written_book_content",
+       "minecraft:banner_patterns",
+       "minecraft:trim",
+       "minecraft:potion_contents",
+       "minecraft:dyed_color",
+       "minecraft:charged_projectiles"
+      ]
+     },
+     "minecraft:unbreakable": {},
+     "minecraft:custom_name": {
+      "text": "Glacite Chestplate",
+      "color": "dark_purple",
+      "italic": false
+     },
+     "minecraft:lore": [
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Defense: ",
+         "color": "gray"
+        },
+        {
+         "text": "+150",
+         "color": "green"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "True Defense: ",
+         "color": "gray"
+        },
+        {
+         "text": "+10",
+         "color": "white"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Mining Speed: ",
+         "color": "gray"
+        },
+        {
+         "text": "+10",
+         "color": "gold"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Mining Fortune: ",
+         "color": "gray"
+        },
+        {
+         "text": "+5",
+         "color": "gold"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Speed: ",
+         "color": "gray"
+        },
+        {
+         "text": "+15",
+         "color": "white"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Gemstones: ",
+         "color": "gray"
+        },
+        {
+         "text": "[",
+         "color": "dark_gray"
+        },
+        {
+         "text": "",
+         "color": "gray"
+        },
+        {
+         "text": "] ",
+         "color": "dark_gray"
+        },
+        {
+         "text": "[",
+         "color": "dark_gray"
+        },
+        {
+         "text": "",
+         "color": "dark_gray"
+        },
+        {
+         "text": "]",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      "",
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Full Set Bonus: Expert Miner ",
+         "color": "gold"
+        },
+        {
+         "text": "(0/4)",
+         "color": "gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Grants ",
+         "color": "gray"
+        },
+        {
+         "text": "+2 Mining Speed ",
+         "color": "gold"
+        },
+        {
+         "text": "per Mining",
+         "color": "gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "Skill level unlocked.",
+       "color": "gray",
+       "italic": false
+      },
+      "",
+      {
+       "text": "This item can be reforged!",
+       "color": "dark_gray",
+       "italic": false
+      },
+      {
+       "text": "EPIC CHESTPLATE",
+       "color": "dark_purple",
+       "bold": true,
+       "italic": false
+      }
+     ],
+     "minecraft:custom_data": {
+      "uuid": "daa0967b-08dc-437f-8a47-6626d9cf76db",
+      "timestamp": 1752028105348,
+      "id": "GLACITE_CHESTPLATE"
+     },
+     "minecraft:dyed_color": 261368,
+     "minecraft:tooltip_style": "hypixel_skyblock:epic"
+    }
+   }
+  },
+  {
+   "slot": 21,
+   "name": "[Lvl 20] Iron Golem",
+   "stack": {
+    "id": "minecraft:player_head",
+    "count": 1,
+    "components": {
+     "minecraft:tooltip_display": {
+      "hidden_components": [
+       "minecraft:jukebox_playable",
+       "minecraft:painting/variant",
+       "minecraft:map_id",
+       "minecraft:fireworks",
+       "minecraft:attribute_modifiers",
+       "minecraft:unbreakable",
+       "minecraft:written_book_content",
+       "minecraft:banner_patterns",
+       "minecraft:trim",
+       "minecraft:potion_contents",
+       "minecraft:dyed_color",
+       "minecraft:charged_projectiles"
+      ]
+     },
+     "minecraft:custom_name": {
+      "text": "",
+      "extra": [
+       {
+        "text": "[Lvl 20] ",
+        "color": "gray"
+       },
+       {
+        "text": "Iron Golem",
+        "color": "white"
+       }
+      ],
+      "italic": false
+     },
+     "minecraft:lore": [
+      {
+       "text": "Mining Pet",
+       "color": "dark_gray",
+       "italic": false
+      },
+      "",
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Defense: ",
+         "color": "gray"
+        },
+        {
+         "text": "+20",
+         "color": "green"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Strength: ",
+         "color": "gray"
+        },
+        {
+         "text": "+10",
+         "color": "red"
+        }
+       ],
+       "italic": false
+      },
+      "",
+      {
+       "text": "Subterranean Battler",
+       "color": "gold",
+       "italic": false
+      },
+      {
+       "text": "Increases the stats of this Pet by",
+       "color": "gray",
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "10% ",
+         "color": "green"
+        },
+        {
+         "text": "while on  ",
+         "color": "gray"
+        },
+        {
+         "text": "Mining Islands",
+         "color": "gold"
+        },
+        {
+         "text": ".",
+         "color": "gray"
+        }
+       ],
+       "italic": false
+      },
+      "",
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Progress to Level 21: ",
+         "color": "gray"
+        },
+        {
+         "text": "93.6%",
+         "color": "yellow"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "                        ",
+         "color": "dark_green",
+         "bold": true,
+         "strikethrough": true
+        },
+        {
+         "text": " ",
+         "color": "white",
+         "bold": true,
+         "strikethrough": true
+        },
+        " ",
+        {
+         "text": "561.7",
+         "color": "yellow"
+        },
+        {
+         "text": "/",
+         "color": "gold"
+        },
+        {
+         "text": "600",
+         "color": "yellow"
+        }
+       ],
+       "italic": false
+      },
+      "",
+      {
+       "text": "Can be upgraded at Kat in The Hub!",
+       "color": "dark_gray",
+       "italic": false
+      },
+      {
+       "text": "COMMON PET",
+       "color": "white",
+       "bold": true,
+       "italic": false
+      }
+     ],
+     "minecraft:profile": {
+      "id": [
+       -1050170419,
+       1044987645,
+       -1517243057,
+       -338288209
+      ],
+      "properties": [
+       {
+        "name": "textures",
+        "value": "eyJ0aW1lc3RhbXAiOjE0OTg2ODk3NjgzNTAsInByb2ZpbGVJZCI6Ijc1N2Y5MGIyMjM0NDRiOGQ4ZGFjODI0MjMyZTJjZWNlIiwicHJvZmlsZU5hbWUiOiJNSEZfR29sZW0iLCJzaWduYXR1cmVSZXF1aXJlZCI6dHJ1ZSwidGV4dHVyZXMiOnsiU0tJTiI6eyJ1cmwiOiJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzg5MDkxZDc5ZWEwZjU5ZWY3ZWY5NGQ3YmJhNmU1ZjE3ZjJmN2Q0NTcyYzQ0ZjkwZjc2YzQ4MTlhNzE0In19fQ==",
+        "signature": "LKPNStMNLlbl1Ku+7Afr+eh86VgSlpOkldzdmzjisJjsulxAm5RO+scviC/i5ZkyB9Q17xjz6OvB7KSfP4n0zMHhdAglHk4yDM2NgvARB0D5xSchKKzkQfM9feFsbdQ6yxWz9BlDfvqCoY+l81ZeWuEtXJvzCSoeVDBCVc6RwgTiC2zwFNvTztdTqyG/GaMzcCJ35oyxt7N5fZL3SvSxjqa3WSQxe6uAYVuIoTaxTZUz0xgLpVTeSRLj5iDCTRkNKe5LYr55Diq4fsjXJpljnIeLQBrowQ8m1Cng2lQhYyun49ggWPbn5k5r4/1JDE8O+/C0XSesZLdlCGPFE2VUcA04kh2EwC2MhGoFTevHHbTPCT6DRKJx80AbWcFmKpV0w5Kpc9JlmB3all2Dm+aSOpsllCku1sTCXwKGNKZUhYB467Pr887TO5PVU7Cw8BMsFjSVzLSKo2N2ii90mWu5iLc5fYCckL8xZkx/eGoRjGD1/cPOwe+8l70xa0TTFqv9aa91S7xCe3UKjHFolIrVMyyfYuz3C89TLSfpNWHTzAD1IFzXGqoG1JpKjbRtnsA65tvkTjvww5FKjDuguTew72WLlXbsBU+Os3H5dpIFB9JWnkMXQVerJxqlcGhjGDuacOKRFSFiCA7OQs4zcmM+FqI/apfZ+XIKCFm/nv7dR48="
+       }
+      ]
+     },
+     "minecraft:custom_data": {
+      "petInfo": "{\"type\":\"GOLEM\",\"active\":true,\"exp\":5516.657833333378,\"tier\":\"COMMON\",\"hideInfo\":false,\"candyUsed\":0,\"uuid\":\"b3bc2d7d-a194-43e2-89da-76347e5e5cc2\",\"uniqueId\":\"690b731f-f748-4e12-9707-7ae3b027c895\",\"hideRightClick\":true,\"noMove\":false,\"petSoulbound\":false}",
+      "timestamp": 1797654867923,
+      "id": "PET",
+      "uuid": "b3bc2d7d-a194-43e2-89da-76347e5e5cc2"
+     },
+     "minecraft:tooltip_style": "hypixel_skyblock:common"
+    }
+   }
+  },
+  {
+   "slot": 22,
+   "name": "",
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     },
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     }
+    }
+   }
+  },
+  {
+   "slot": 23,
+   "name": "Loadout 4",
+   "stack": {
+    "id": "minecraft:gray_dye",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Loadout 4",
+      "color": "green",
+      "italic": false
+     },
+     "minecraft:lore": [
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Helmet: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Chestplate: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Leggings: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Boots: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      "",
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Necklace: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Cloak: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Belt: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Gloves/Bracelet: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      "",
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Pet: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "HOTM: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "HOTF: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Power Stone: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Tuning Template Slot: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Favored Bait: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      "",
+      {
+       "text": "Right-click to edit",
+       "color": "yellow",
+       "italic": false
+      },
+      "",
+      {
+       "text": "You must customize this loadout",
+       "color": "red",
+       "italic": false
+      },
+      {
+       "text": "before you can equip it!",
+       "color": "red",
+       "italic": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 24,
+   "name": "Loadout 5",
+   "stack": {
+    "id": "minecraft:gray_dye",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Loadout 5",
+      "color": "green",
+      "italic": false
+     },
+     "minecraft:lore": [
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Helmet: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Chestplate: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Leggings: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Boots: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      "",
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Necklace: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Cloak: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Belt: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Gloves/Bracelet: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      "",
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Pet: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "HOTM: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "HOTF: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Power Stone: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Tuning Template Slot: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Favored Bait: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      "",
+      {
+       "text": "Right-click to edit",
+       "color": "yellow",
+       "italic": false
+      },
+      "",
+      {
+       "text": "You must customize this loadout",
+       "color": "red",
+       "italic": false
+      },
+      {
+       "text": "before you can equip it!",
+       "color": "red",
+       "italic": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 25,
+   "name": "Loadout 6",
+   "stack": {
+    "id": "minecraft:gray_dye",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Loadout 6",
+      "color": "green",
+      "italic": false
+     },
+     "minecraft:lore": [
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Helmet: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Chestplate: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Leggings: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Boots: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      "",
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Necklace: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Cloak: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Belt: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Gloves/Bracelet: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      "",
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Pet: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "HOTM: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "HOTF: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Power Stone: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Tuning Template Slot: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Favored Bait: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      "",
+      {
+       "text": "Right-click to edit",
+       "color": "yellow",
+       "italic": false
+      },
+      "",
+      {
+       "text": "You must customize this loadout",
+       "color": "red",
+       "italic": false
+      },
+      {
+       "text": "before you can equip it!",
+       "color": "red",
+       "italic": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 26,
+   "name": "",
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     },
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     }
+    }
+   }
+  },
+  {
+   "slot": 27,
+   "name": "Power Stone",
+   "stack": {
+    "id": "minecraft:diamond",
+    "count": 1,
+    "components": {
+     "minecraft:tooltip_display": {
+      "hidden_components": [
+       "minecraft:painting/variant",
+       "minecraft:fireworks",
+       "minecraft:attribute_modifiers",
+       "minecraft:enchantments",
+       "minecraft:stored_enchantments",
+       "minecraft:trim",
+       "minecraft:charged_projectiles",
+       "minecraft:jukebox_playable",
+       "minecraft:map_id",
+       "minecraft:unbreakable",
+       "minecraft:written_book_content",
+       "minecraft:banner_patterns",
+       "minecraft:potion_contents",
+       "minecraft:dyed_color"
+      ]
+     },
+     "minecraft:custom_name": {
+      "text": "Power Stone",
+      "color": "green",
+      "italic": false
+     },
+     "minecraft:lore": [
+      {
+       "text": "Choose your selected Power Stone.",
+       "color": "gray",
+       "italic": false
+      },
+      "",
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Current: ",
+         "color": "gray"
+        },
+        {
+         "text": "Warrior",
+         "color": "green"
+        }
+       ],
+       "italic": false
+      },
+      "",
+      {
+       "text": "Stats:",
+       "color": "gray",
+       "italic": false
+      },
+      {
+       "text": "+32.4 Health",
+       "color": "red",
+       "italic": false
+      },
+      {
+       "text": "+11.57 Defense",
+       "color": "green",
+       "italic": false
+      },
+      {
+       "text": "+80.99 Strength",
+       "color": "red",
+       "italic": false
+      },
+      {
+       "text": "+23.14 Crit Chance",
+       "color": "blue",
+       "italic": false
+      },
+      {
+       "text": "+57.85 Crit Damage",
+       "color": "blue",
+       "italic": false
+      },
+      "",
+      {
+       "text": "Click to view!",
+       "color": "yellow",
+       "italic": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 28,
+   "name": "Empty Equipment Slot",
+   "stack": {
+    "id": "minecraft:light_gray_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Empty Equipment Slot",
+      "color": "gray",
+      "italic": false
+     },
+     "minecraft:lore": [
+      {
+       "text": "> Belt",
+       "color": "dark_gray",
+       "italic": false
+      },
+      "",
+      {
+       "text": "Click to select!",
+       "color": "yellow",
+       "italic": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 29,
+   "name": "Glacite Leggings",
+   "stack": {
+    "id": "minecraft:leather_leggings",
+    "count": 1,
+    "components": {
+     "minecraft:tooltip_display": {
+      "hidden_components": [
+       "minecraft:jukebox_playable",
+       "minecraft:painting/variant",
+       "minecraft:map_id",
+       "minecraft:fireworks",
+       "minecraft:attribute_modifiers",
+       "minecraft:unbreakable",
+       "minecraft:written_book_content",
+       "minecraft:banner_patterns",
+       "minecraft:trim",
+       "minecraft:potion_contents",
+       "minecraft:dyed_color",
+       "minecraft:charged_projectiles"
+      ]
+     },
+     "minecraft:unbreakable": {},
+     "minecraft:custom_name": {
+      "text": "Glacite Leggings",
+      "color": "dark_purple",
+      "italic": false
+     },
+     "minecraft:lore": [
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Defense: ",
+         "color": "gray"
+        },
+        {
+         "text": "+125",
+         "color": "green"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "True Defense: ",
+         "color": "gray"
+        },
+        {
+         "text": "+10",
+         "color": "white"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Mining Speed: ",
+         "color": "gray"
+        },
+        {
+         "text": "+10",
+         "color": "gold"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Mining Fortune: ",
+         "color": "gray"
+        },
+        {
+         "text": "+5",
+         "color": "gold"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Speed: ",
+         "color": "gray"
+        },
+        {
+         "text": "+15",
+         "color": "white"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Gemstones: ",
+         "color": "gray"
+        },
+        {
+         "text": "[",
+         "color": "dark_gray"
+        },
+        {
+         "text": "",
+         "color": "gray"
+        },
+        {
+         "text": "] ",
+         "color": "dark_gray"
+        },
+        {
+         "text": "[",
+         "color": "dark_gray"
+        },
+        {
+         "text": "",
+         "color": "dark_gray"
+        },
+        {
+         "text": "]",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      "",
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Full Set Bonus: Expert Miner ",
+         "color": "gold"
+        },
+        {
+         "text": "(0/4)",
+         "color": "gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Grants ",
+         "color": "gray"
+        },
+        {
+         "text": "+2 Mining Speed ",
+         "color": "gold"
+        },
+        {
+         "text": "per Mining",
+         "color": "gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "Skill level unlocked.",
+       "color": "gray",
+       "italic": false
+      },
+      "",
+      {
+       "text": "This item can be reforged!",
+       "color": "dark_gray",
+       "italic": false
+      },
+      {
+       "text": "EPIC LEGGINGS",
+       "color": "dark_purple",
+       "bold": true,
+       "italic": false
+      }
+     ],
+     "minecraft:custom_data": {
+      "uuid": "04d4c0ca-b876-402a-90b5-1d988656e581",
+      "timestamp": 1751923604501,
+      "id": "GLACITE_LEGGINGS"
+     },
+     "minecraft:dyed_color": 261368,
+     "minecraft:tooltip_style": "hypixel_skyblock:epic"
+    }
+   }
+  },
+  {
+   "slot": 30,
+   "name": "",
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     },
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     }
+    }
+   }
+  },
+  {
+   "slot": 31,
+   "name": "",
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     },
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     }
+    }
+   }
+  },
+  {
+   "slot": 32,
+   "name": "Loadout 7",
+   "stack": {
+    "id": "minecraft:gray_dye",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Loadout 7",
+      "color": "green",
+      "italic": false
+     },
+     "minecraft:lore": [
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Helmet: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Chestplate: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Leggings: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Boots: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      "",
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Necklace: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Cloak: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Belt: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Gloves/Bracelet: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      "",
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Pet: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "HOTM: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "HOTF: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Power Stone: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Tuning Template Slot: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Favored Bait: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      "",
+      {
+       "text": "Right-click to edit",
+       "color": "yellow",
+       "italic": false
+      },
+      "",
+      {
+       "text": "You must customize this loadout",
+       "color": "red",
+       "italic": false
+      },
+      {
+       "text": "before you can equip it!",
+       "color": "red",
+       "italic": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 33,
+   "name": "Loadout 8",
+   "stack": {
+    "id": "minecraft:gray_dye",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Loadout 8",
+      "color": "green",
+      "italic": false
+     },
+     "minecraft:lore": [
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Helmet: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Chestplate: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Leggings: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Boots: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      "",
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Necklace: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Cloak: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Belt: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Gloves/Bracelet: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      "",
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Pet: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "HOTM: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "HOTF: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Power Stone: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Tuning Template Slot: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Favored Bait: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      "",
+      {
+       "text": "Right-click to edit",
+       "color": "yellow",
+       "italic": false
+      },
+      "",
+      {
+       "text": "You must customize this loadout",
+       "color": "red",
+       "italic": false
+      },
+      {
+       "text": "before you can equip it!",
+       "color": "red",
+       "italic": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 34,
+   "name": "Loadout 9",
+   "stack": {
+    "id": "minecraft:gray_dye",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Loadout 9",
+      "color": "green",
+      "italic": false
+     },
+     "minecraft:lore": [
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Helmet: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Chestplate: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Leggings: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Boots: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      "",
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Necklace: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Cloak: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Belt: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Gloves/Bracelet: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      "",
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Pet: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "HOTM: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "HOTF: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Power Stone: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Tuning Template Slot: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Favored Bait: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      "",
+      {
+       "text": "Right-click to edit",
+       "color": "yellow",
+       "italic": false
+      },
+      "",
+      {
+       "text": "You must customize this loadout",
+       "color": "red",
+       "italic": false
+      },
+      {
+       "text": "before you can equip it!",
+       "color": "red",
+       "italic": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 35,
+   "name": "",
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     },
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     }
+    }
+   }
+  },
+  {
+   "slot": 36,
+   "name": "",
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     },
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     }
+    }
+   }
+  },
+  {
+   "slot": 37,
+   "name": "Empty Equipment Slot",
+   "stack": {
+    "id": "minecraft:light_gray_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Empty Equipment Slot",
+      "color": "gray",
+      "italic": false
+     },
+     "minecraft:lore": [
+      {
+       "text": "> Gloves",
+       "color": "dark_gray",
+       "italic": false
+      },
+      {
+       "text": "> Bracelet",
+       "color": "dark_gray",
+       "italic": false
+      },
+      "",
+      {
+       "text": "Click to select!",
+       "color": "yellow",
+       "italic": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 38,
+   "name": "Glacite Boots",
+   "stack": {
+    "id": "minecraft:leather_boots",
+    "count": 1,
+    "components": {
+     "minecraft:tooltip_display": {
+      "hidden_components": [
+       "minecraft:jukebox_playable",
+       "minecraft:painting/variant",
+       "minecraft:map_id",
+       "minecraft:fireworks",
+       "minecraft:attribute_modifiers",
+       "minecraft:unbreakable",
+       "minecraft:written_book_content",
+       "minecraft:banner_patterns",
+       "minecraft:trim",
+       "minecraft:potion_contents",
+       "minecraft:dyed_color",
+       "minecraft:charged_projectiles"
+      ]
+     },
+     "minecraft:unbreakable": {},
+     "minecraft:custom_name": {
+      "text": "Glacite Boots",
+      "color": "dark_purple",
+      "italic": false
+     },
+     "minecraft:lore": [
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Defense: ",
+         "color": "gray"
+        },
+        {
+         "text": "+70",
+         "color": "green"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "True Defense: ",
+         "color": "gray"
+        },
+        {
+         "text": "+5",
+         "color": "white"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Mining Speed: ",
+         "color": "gray"
+        },
+        {
+         "text": "+10",
+         "color": "gold"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Mining Fortune: ",
+         "color": "gray"
+        },
+        {
+         "text": "+5",
+         "color": "gold"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Speed: ",
+         "color": "gray"
+        },
+        {
+         "text": "+10",
+         "color": "white"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Gemstones: ",
+         "color": "gray"
+        },
+        {
+         "text": "[",
+         "color": "dark_gray"
+        },
+        {
+         "text": "",
+         "color": "gray"
+        },
+        {
+         "text": "] ",
+         "color": "dark_gray"
+        },
+        {
+         "text": "[",
+         "color": "dark_gray"
+        },
+        {
+         "text": "",
+         "color": "dark_gray"
+        },
+        {
+         "text": "]",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      "",
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Full Set Bonus: Expert Miner ",
+         "color": "gold"
+        },
+        {
+         "text": "(0/4)",
+         "color": "gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Grants ",
+         "color": "gray"
+        },
+        {
+         "text": "+2 Mining Speed ",
+         "color": "gold"
+        },
+        {
+         "text": "per Mining",
+         "color": "gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "Skill level unlocked.",
+       "color": "gray",
+       "italic": false
+      },
+      "",
+      {
+       "text": "This item can be reforged!",
+       "color": "dark_gray",
+       "italic": false
+      },
+      {
+       "text": "EPIC BOOTS",
+       "color": "dark_purple",
+       "bold": true,
+       "italic": false
+      }
+     ],
+     "minecraft:custom_data": {
+      "uuid": "82f7b04b-7506-444a-81ff-5fc4cf4ac952",
+      "timestamp": 1751957168953,
+      "id": "GLACITE_BOOTS"
+     },
+     "minecraft:dyed_color": 261368,
+     "minecraft:tooltip_style": "hypixel_skyblock:epic"
+    }
+   }
+  },
+  {
+   "slot": 39,
+   "name": "",
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     },
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     }
+    }
+   }
+  },
+  {
+   "slot": 40,
+   "name": "",
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     },
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     }
+    }
+   }
+  },
+  {
+   "slot": 41,
+   "name": "Loadout 10",
+   "stack": {
+    "id": "minecraft:gray_dye",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Loadout 10",
+      "color": "green",
+      "italic": false
+     },
+     "minecraft:lore": [
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Helmet: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Chestplate: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Leggings: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Boots: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      "",
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Necklace: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Cloak: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Belt: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Gloves/Bracelet: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      "",
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Pet: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "HOTM: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "HOTF: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Power Stone: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Tuning Template Slot: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Favored Bait: ",
+         "color": "gray"
+        },
+        {
+         "text": "None",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      "",
+      {
+       "text": "Right-click to edit",
+       "color": "yellow",
+       "italic": false
+      },
+      "",
+      {
+       "text": "You must customize this loadout",
+       "color": "red",
+       "italic": false
+      },
+      {
+       "text": "before you can equip it!",
+       "color": "red",
+       "italic": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 42,
+   "name": "Loadout 11 Locked",
+   "stack": {
+    "id": "minecraft:red_dye",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Loadout 11 Locked",
+      "color": "red",
+      "italic": false
+     },
+     "minecraft:lore": [
+      {
+       "text": "Unlock more slots from:",
+       "color": "gray",
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "▶ ",
+         "color": "dark_gray"
+        },
+        {
+         "text": "[MVP] ",
+         "color": "aqua"
+        },
+        {
+         "text": "- ",
+         "color": "dark_gray"
+        },
+        {
+         "text": "14 Slots ",
+         "color": "gold"
+        },
+        {
+         "text": "(includes previous ranks)",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "▶ ",
+         "color": "dark_gray"
+        },
+        {
+         "text": "[MVP",
+         "color": "aqua"
+        },
+        {
+         "text": "+",
+         "color": "red"
+        },
+        {
+         "text": "] ",
+         "color": "aqua"
+        },
+        {
+         "text": "- ",
+         "color": "dark_gray"
+        },
+        {
+         "text": "18 Slots ",
+         "color": "gold"
+        },
+        {
+         "text": "(includes previous ranks)",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "▶ ",
+         "color": "dark_gray"
+        },
+        {
+         "text": "Account Upgrades ",
+         "color": "green"
+        },
+        {
+         "text": "- ",
+         "color": "dark_gray"
+        },
+        {
+         "text": "9 Slots",
+         "color": "gold"
+        }
+       ],
+       "italic": false
+      },
+      "",
+      {
+       "text": "Unlock more slots from purchasing a",
+       "color": "red",
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "rank at ",
+         "color": "red"
+        },
+        {
+         "text": "store.hypixel.net ",
+         "color": "yellow"
+        },
+        {
+         "text": "or from",
+         "color": "red"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Elizabeth ",
+         "color": "light_purple"
+        },
+        {
+         "text": "at the ",
+         "color": "red"
+        },
+        {
+         "text": "Community Center",
+         "color": "aqua"
+        },
+        {
+         "text": "",
+         "color": "red"
+        }
+       ],
+       "italic": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 43,
+   "name": "Loadout 12 Locked",
+   "stack": {
+    "id": "minecraft:red_dye",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Loadout 12 Locked",
+      "color": "red",
+      "italic": false
+     },
+     "minecraft:lore": [
+      {
+       "text": "Unlock more slots from:",
+       "color": "gray",
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "▶ ",
+         "color": "dark_gray"
+        },
+        {
+         "text": "[MVP] ",
+         "color": "aqua"
+        },
+        {
+         "text": "- ",
+         "color": "dark_gray"
+        },
+        {
+         "text": "14 Slots ",
+         "color": "gold"
+        },
+        {
+         "text": "(includes previous ranks)",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "▶ ",
+         "color": "dark_gray"
+        },
+        {
+         "text": "[MVP",
+         "color": "aqua"
+        },
+        {
+         "text": "+",
+         "color": "red"
+        },
+        {
+         "text": "] ",
+         "color": "aqua"
+        },
+        {
+         "text": "- ",
+         "color": "dark_gray"
+        },
+        {
+         "text": "18 Slots ",
+         "color": "gold"
+        },
+        {
+         "text": "(includes previous ranks)",
+         "color": "dark_gray"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "▶ ",
+         "color": "dark_gray"
+        },
+        {
+         "text": "Account Upgrades ",
+         "color": "green"
+        },
+        {
+         "text": "- ",
+         "color": "dark_gray"
+        },
+        {
+         "text": "9 Slots",
+         "color": "gold"
+        }
+       ],
+       "italic": false
+      },
+      "",
+      {
+       "text": "Unlock more slots from purchasing a",
+       "color": "red",
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "rank at ",
+         "color": "red"
+        },
+        {
+         "text": "store.hypixel.net ",
+         "color": "yellow"
+        },
+        {
+         "text": "or from",
+         "color": "red"
+        }
+       ],
+       "italic": false
+      },
+      {
+       "text": "",
+       "extra": [
+        {
+         "text": "Elizabeth ",
+         "color": "light_purple"
+        },
+        {
+         "text": "at the ",
+         "color": "red"
+        },
+        {
+         "text": "Community Center",
+         "color": "aqua"
+        },
+        {
+         "text": "",
+         "color": "red"
+        }
+       ],
+       "italic": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 44,
+   "name": "Next Page",
+   "stack": {
+    "id": "minecraft:arrow",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Next Page",
+      "color": "green",
+      "italic": false
+     },
+     "minecraft:lore": [
+      {
+       "text": "Page 2",
+       "color": "yellow",
+       "italic": false
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 45,
+   "name": "",
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     },
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     }
+    }
+   }
+  },
+  {
+   "slot": 46,
+   "name": "",
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     },
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     }
+    }
+   }
+  },
+  {
+   "slot": 47,
+   "name": "",
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     },
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     }
+    }
+   }
+  },
+  {
+   "slot": 48,
+   "name": "",
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     },
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     }
+    }
+   }
+  },
+  {
+   "slot": 49,
+   "name": "Close",
+   "stack": {
+    "id": "minecraft:barrier",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Close",
+      "color": "red",
+      "italic": false
+     }
+    }
+   }
+  },
+  {
+   "slot": 50,
+   "name": "",
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     },
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     }
+    }
+   }
+  },
+  {
+   "slot": 51,
+   "name": "",
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     },
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     }
+    }
+   }
+  },
+  {
+   "slot": 52,
+   "name": "",
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     },
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     }
+    }
+   }
+  },
+  {
+   "slot": 53,
+   "name": "",
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     },
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     }
+    }
+   }
+  }
+ ]
+}

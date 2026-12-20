@@ -1,0 +1,1889 @@
+{
+ "entity/equipment/humanoid/abyssal": {
+  "rating": 5,
+  "edited": 0
+ },
+ "entity/equipment/humanoid/adaptive": {
+  "rating": 10,
+  "edited": 0
+ },
+ "entity/equipment/humanoid/angler": {
+  "rating": 8,
+  "edited": 3910121305
+ },
+ "entity/equipment/humanoid/anti_bite_scarf": {
+  "rating": 5,
+  "edited": 0
+ },
+ "entity/equipment/humanoid/anti_bite_scarf_2": {
+  "rating": 7,
+  "edited": 0
+ },
+ "entity/equipment/humanoid/arachne": {
+  "rating": 3,
+  "edited": 0
+ },
+ "entity/equipment/humanoid/armor_of_magma": {
+  "rating": 4,
+  "edited": 1544011769
+ },
+ "entity/equipment/humanoid/armor_of_the_resistance": {
+  "rating": 2,
+  "edited": 0
+ },
+ "entity/equipment/humanoid/armor_of_yog": {
+  "rating": 9,
+  "edited": 0
+ },
+ "entity/equipment/humanoid/aurora": {
+  "rating": 7,
+  "edited": 0
+ },
+ "entity/equipment/humanoid/backwater": {
+  "rating": 7,
+  "edited": 0
+ },
+ "entity/equipment/humanoid/bat_person": {
+  "rating": 6,
+  "edited": 0
+ },
+ "entity/equipment/humanoid/berserker": {
+  "rating": 10,
+  "edited": 0
+ },
+ "entity/equipment/humanoid/big_spring": {
+  "rating": 8,
+  "edited": 0
+ },
+ "entity/equipment/humanoid/bigger_spring": {
+  "rating": 8,
+  "edited": 0
+ },
+ "entity/equipment/humanoid/biohazard": {
+  "rating": 8,
+  "edited": 0
+ },
+ "entity/equipment/humanoid/biohazard_suit": {
+  "rating": 8,
+  "edited": 0
+ },
+ "entity/equipment/humanoid/blaze": {
+  "rating": 6,
+  "edited": 0
+ },
+ "entity/equipment/humanoid/boots_of_the_pack": {
+  "rating": 10,
+  "edited": 0
+ },
+ "entity/equipment/humanoid/bouncy": {
+  "rating": 6,
+  "edited": 330961406
+ },
+ "entity/equipment/humanoid/bronze_hunter": {
+  "rating": 7,
+  "edited": 0
+ },
+ "entity/equipment/humanoid/burning_aurora": {
+  "rating": 7,
+  "edited": 0
+ },
+ "entity/equipment/humanoid/burning_crimson": {
+  "rating": 6,
+  "edited": 0
+ },
+ "entity/equipment/humanoid/burning_fervor": {
+  "rating": 10,
+  "edited": 0
+ },
+ "entity/equipment/humanoid/burning_hollow": {
+  "rating": 8,
+  "edited": 0
+ },
+ "entity/equipment/humanoid/burning_terror": {
+  "rating": 6,
+  "edited": 2541962702
+ },
+ "entity/equipment/humanoid/cactus": {
+  "rating": 8,
+  "edited": 0
+ },
+ "entity/equipment/humanoid/canopy": {
+  "rating": 9,
+  "edited": 0
+ },
+ "entity/equipment/humanoid/cashmere_jacket": {
+  "rating": 9,
+  "edited": 0
+ },
+ "entity/equipment/humanoid/celeste": {
+  "rating": 8,
+  "edited": 0
+ },
+ "entity/equipment/humanoid/challenger": {
+  "rating": 9,
+  "edited": 0
+ },
+ "entity/equipment/humanoid/cheap_tuxedo": {
+  "rating": 9,
+  "edited": 0
+ },
+ "entity/equipment/humanoid/chestplate_of_the_pack": {
+  "rating": 10,
+  "edited": 0
+ },
+ "entity/equipment/humanoid/crypt_witherlord": {
+  "edited": 2551978928
+ },
+ "entity/equipment/humanoid/dctr_space_helm": {
+  "edited": 56164041
+ },
+ "entity/equipment/humanoid/divan": {
+  "rating": 10,
+  "edited": 0
+ },
+ "entity/equipment/humanoid/dueces_builder_clay": {
+  "rating": 1,
+  "edited": 0
+ },
+ "entity/equipment/humanoid/emerald_armor": {
+  "edited": 979265116
+ },
+ "entity/equipment/humanoid/end": {
+  "edited": 1147093086
+ },
+ "entity/equipment/humanoid/fancy_tuxedo": {
+  "edited": 1434926844
+ },
+ "entity/equipment/humanoid_leggings/abyssal": {
+  "rating": 3,
+  "edited": 0
+ },
+ "entity/equipment/humanoid_leggings/adaptive": {
+  "rating": 4,
+  "edited": 0
+ },
+ "entity/equipment/humanoid_leggings/angler": {
+  "rating": 6,
+  "edited": 0
+ },
+ "entity/equipment/humanoid_leggings/arachne": {
+  "rating": 4,
+  "edited": 1346477003
+ },
+ "entity/equipment/humanoid_leggings/armor_of_magma": {
+  "rating": 5,
+  "edited": 0
+ },
+ "entity/equipment/humanoid_leggings/armor_of_the_resistance": {
+  "rating": 3,
+  "edited": 0
+ },
+ "entity/equipment/humanoid_leggings/armor_of_yog": {
+  "rating": 8,
+  "edited": 0
+ },
+ "entity/equipment/humanoid_leggings/aurora": {
+  "rating": 6,
+  "edited": 0
+ },
+ "entity/equipment/humanoid_leggings/backwater": {
+  "rating": 4,
+  "edited": 0
+ },
+ "entity/equipment/humanoid_leggings/bat_person": {
+  "rating": 8,
+  "edited": 0
+ },
+ "entity/equipment/humanoid_leggings/berserker": {
+  "rating": 8,
+  "edited": 0
+ },
+ "entity/equipment/humanoid_leggings/biohazard": {
+  "rating": 10,
+  "edited": 0
+ },
+ "entity/equipment/humanoid_leggings/biohazard_suit": {
+  "rating": 10,
+  "edited": 0
+ },
+ "entity/equipment/humanoid_leggings/blaze": {
+  "rating": 9,
+  "edited": 0
+ },
+ "entity/equipment/humanoid_leggings/boots_of_the_pack": {
+  "rating": 4,
+  "edited": 0
+ },
+ "entity/equipment/humanoid_leggings/bouncy": {
+  "rating": 5,
+  "edited": 0
+ },
+ "entity/equipment/humanoid_leggings/bronze_hunter": {
+  "rating": 6,
+  "edited": 0
+ },
+ "entity/equipment/humanoid_leggings/burned_pants": {
+  "rating": 6,
+  "edited": 1259464378
+ },
+ "entity/equipment/humanoid_leggings/burning_aurora": {
+  "rating": 4,
+  "edited": 0
+ },
+ "entity/equipment/humanoid_leggings/burning_crimson": {
+  "rating": 9,
+  "edited": 0
+ },
+ "entity/equipment/humanoid_leggings/burning_fervor": {
+  "rating": 7,
+  "edited": 0
+ },
+ "entity/equipment/humanoid_leggings/burning_hollow": {
+  "rating": 9,
+  "edited": 0
+ },
+ "entity/equipment/humanoid_leggings/burning_terror": {
+  "rating": 5,
+  "edited": 0
+ },
+ "entity/equipment/humanoid_leggings/cactus": {
+  "rating": 6,
+  "edited": 0
+ },
+ "entity/equipment/humanoid_leggings/canopy": {
+  "rating": 6,
+  "edited": 0
+ },
+ "entity/equipment/humanoid_leggings/celeste": {
+  "rating": 7,
+  "edited": 0
+ },
+ "entity/equipment/humanoid_leggings/challenger": {
+  "rating": 8,
+  "edited": 0
+ },
+ "entity/equipment/humanoid_leggings/charlie_trousers": {
+  "rating": 7,
+  "edited": 0
+ },
+ "entity/equipment/humanoid_leggings/cheap_tuxedo": {
+  "rating": 9,
+  "edited": 0
+ },
+ "entity/equipment/humanoid_leggings/chestplate_of_the_pack": {
+  "rating": 4,
+  "edited": 0
+ },
+ "entity/equipment/humanoid_leggings/chicken_leggs": {
+  "rating": 8,
+  "edited": 0
+ },
+ "entity/equipment/humanoid_leggings/creeper": {
+  "rating": 8,
+  "edited": 4207710435
+ },
+ "entity/equipment/humanoid_leggings/divan": {
+  "rating": 10,
+  "edited": 0
+ },
+ "gui/sprites/icon/menu": {
+  "rating": 1,
+  "edited": 0
+ },
+ "gui/sprites/quest/marker": {
+  "rating": 1,
+  "edited": 0
+ },
+ "gui/sprites/slot/belt": {
+  "rating": 5,
+  "edited": 0
+ },
+ "gui/sprites/slot/cloak": {
+  "rating": 1,
+  "edited": 0
+ },
+ "gui/sprites/slot/gloves": {
+  "rating": 3,
+  "edited": 0
+ },
+ "gui/sprites/slot/necklace": {
+  "rating": 3,
+  "edited": 0
+ },
+ "gui/sprites/slot/pet": {
+  "rating": 3,
+  "edited": 0
+ },
+ "item/abyssal_boots": {
+  "edited": 2336573091
+ },
+ "item/abyssal_chestplate": {
+  "edited": 1300981836
+ },
+ "item/abyssal_leggings": {
+  "edited": 4162374092
+ },
+ "item/adaptive_boots": {
+  "rating": 5,
+  "edited": 0
+ },
+ "item/adaptive_chestplate": {
+  "rating": 9,
+  "edited": 0
+ },
+ "item/adaptive_leggings": {
+  "rating": 7,
+  "edited": 1918946146
+ },
+ "item/agaricus_soup": {
+  "rating": 4,
+  "edited": 162813536
+ },
+ "item/agarimoo_tongue": {
+  "rating": 2,
+  "edited": 0
+ },
+ "item/alert_flare": {
+  "rating": 2,
+  "edited": 2355408543
+ },
+ "item/all_in_aloe_fragment": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/ananke_feather": {
+  "edited": 3869412733
+ },
+ "item/ancient_claw": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/angler_boots": {
+  "edited": 576594515
+ },
+ "item/angler_chestplate": {
+  "rating": 5,
+  "edited": 1725157329
+ },
+ "item/angler_helmet": {
+  "rating": 6,
+  "edited": 0
+ },
+ "item/angler_leggings": {
+  "rating": 2,
+  "edited": 0
+ },
+ "item/anti_bite_scarf": {
+  "rating": 4,
+  "edited": 0
+ },
+ "item/anti_bite_scarf_2": {
+  "rating": 6,
+  "edited": 0
+ },
+ "item/arachne_boots": {
+  "rating": 4,
+  "edited": 0
+ },
+ "item/arachne_chestplate": {
+  "rating": 2,
+  "edited": 465265869
+ },
+ "item/arachne_leggings": {
+  "rating": 4,
+  "edited": 1369786290
+ },
+ "item/archaeologist_compass": {
+  "rating": 5,
+  "edited": 0
+ },
+ "item/archer_ultimate_ability": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/armor_of_magma_boots": {
+  "rating": 2,
+  "edited": 3092677562
+ },
+ "item/armor_of_magma_chestplate": {
+  "rating": 1,
+  "edited": 3885701145
+ },
+ "item/armor_of_magma_helmet": {
+  "rating": 1,
+  "edited": 1839297575
+ },
+ "item/armor_of_magma_leggings": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/armor_of_the_resistance_boots": {
+  "rating": 3,
+  "edited": 2000454319
+ },
+ "item/armor_of_the_resistance_chestplate": {
+  "rating": 5,
+  "edited": 3260941349
+ },
+ "item/armor_of_the_resistance_leggings": {
+  "rating": 4,
+  "edited": 3889247267
+ },
+ "item/armor_of_yog_boots": {
+  "rating": 7,
+  "edited": 0
+ },
+ "item/armor_of_yog_chestplate": {
+  "rating": 8,
+  "edited": 0
+ },
+ "item/armor_of_yog_helmet": {
+  "rating": 3,
+  "edited": 3430565171
+ },
+ "item/armor_of_yog_leggings": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/attribute_shard_accessory_size": {
+  "rating": 6,
+  "edited": 0
+ },
+ "item/attribute_shard_airborne_resistance": {
+  "rating": 7,
+  "edited": 0
+ },
+ "item/attribute_shard_airborne_ruler": {
+  "rating": 8,
+  "edited": 0
+ },
+ "item/attribute_shard_almighty": {
+  "rating": 5,
+  "edited": 0
+ },
+ "item/attribute_shard_good_karma": {
+  "rating": 9,
+  "edited": 0
+ },
+ "item/attribute_shard_zealot_tracker": {
+  "rating": 10,
+  "edited": 0
+ },
+ "item/aurora_boots": {
+  "rating": 4,
+  "edited": 0
+ },
+ "item/aurora_chestplate": {
+  "rating": 3,
+  "edited": 1400082283
+ },
+ "item/aurora_leggings": {
+  "rating": 6,
+  "edited": 1475014455
+ },
+ "item/auto_smelter": {
+  "rating": 2,
+  "edited": 0
+ },
+ "item/autowand_sleeve": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/axe_preview": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/backwater_boots": {
+  "rating": 3,
+  "edited": 2946098692
+ },
+ "item/backwater_chestplate": {
+  "rating": 5,
+  "edited": 0
+ },
+ "item/backwater_leggings": {
+  "rating": 4,
+  "edited": 0
+ },
+ "item/barry_pen": {
+  "rating": 5,
+  "edited": 3116115343
+ },
+ "item/bat_firework": {
+  "rating": 1,
+  "edited": 1762505404
+ },
+ "item/bat_person_boots": {
+  "rating": 2,
+  "edited": 1909578123
+ },
+ "item/bat_person_chestplate": {
+  "rating": 4,
+  "edited": 0
+ },
+ "item/bat_person_leggings": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/bat_the_fish": {
+  "rating": 2,
+  "edited": 0
+ },
+ "item/battle_disc": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/bedwars_wool": {
+  "rating": 4,
+  "edited": 0
+ },
+ "item/berberis_blowgun": {
+  "rating": 2,
+  "edited": 0
+ },
+ "item/berberis_fuel_injector": {
+  "edited": 1150885071
+ },
+ "item/berserker_boots": {
+  "rating": 4,
+  "edited": 0
+ },
+ "item/berserker_chestplate": {
+  "rating": 8,
+  "edited": 0
+ },
+ "item/berserker_leggings": {
+  "rating": 7,
+  "edited": 0
+ },
+ "item/big_spring_boots": {
+  "rating": 9,
+  "edited": 0
+ },
+ "item/bigger_spring_boots": {
+  "rating": 9,
+  "edited": 0
+ },
+ "item/bigger_teeth": {
+  "rating": 5,
+  "edited": 0
+ },
+ "item/biohazard_boots": {
+  "rating": 7,
+  "edited": 0
+ },
+ "item/biohazard_leggings": {
+  "rating": 7,
+  "edited": 0
+ },
+ "item/biohazard_suit": {
+  "rating": 9,
+  "edited": 0
+ },
+ "item/birch_forest_biome_stick": {
+  "rating": 2,
+  "edited": 2806650139
+ },
+ "item/blaze_boots": {
+  "rating": 6,
+  "edited": 0
+ },
+ "item/blaze_chestplate": {
+  "rating": 5,
+  "edited": 4174083199
+ },
+ "item/blaze_leggings": {
+  "rating": 2,
+  "edited": 0
+ },
+ "item/block_zapper": {
+  "rating": 2,
+  "edited": 0
+ },
+ "item/bloodbadge": {
+  "rating": 5,
+  "edited": 0
+ },
+ "item/bonzo_fragment": {
+  "rating": 1,
+  "edited": 1188828736
+ },
+ "item/book_of_progression": {
+  "rating": 6,
+  "edited": 0
+ },
+ "item/booster_cookie": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/boots_of_the_pack": {
+  "rating": 3,
+  "edited": 0
+ },
+ "item/bouncy_boots": {
+  "rating": 3,
+  "edited": 942039644
+ },
+ "item/bouncy_chestplate": {
+  "rating": 3,
+  "edited": 3990702084
+ },
+ "item/bouncy_helmet": {
+  "rating": 5,
+  "edited": 660485275
+ },
+ "item/bouncy_leggings": {
+  "rating": 7,
+  "edited": 0
+ },
+ "item/bridge_egg": {
+  "rating": 2,
+  "edited": 4147477930
+ },
+ "item/bronze_hunter_boots": {
+  "rating": 3,
+  "edited": 2517299634
+ },
+ "item/bronze_hunter_chestplate": {
+  "rating": 4,
+  "edited": 0
+ },
+ "item/bronze_hunter_helmet": {
+  "rating": 6,
+  "edited": 0
+ },
+ "item/bronze_hunter_leggings": {
+  "rating": 5,
+  "edited": 0
+ },
+ "item/burned_pants": {
+  "rating": 5,
+  "edited": 4038587382
+ },
+ "item/burning_aurora_boots": {
+  "rating": 2,
+  "edited": 0
+ },
+ "item/burning_aurora_chestplate": {
+  "rating": 6,
+  "edited": 0
+ },
+ "item/burning_aurora_leggings": {
+  "rating": 8,
+  "edited": 0
+ },
+ "item/burning_crimson_boots": {
+  "rating": 7,
+  "edited": 0
+ },
+ "item/burning_crimson_chestplate": {
+  "rating": 8,
+  "edited": 3622295165
+ },
+ "item/burning_crimson_leggings": {
+  "rating": 4,
+  "edited": 470700904
+ },
+ "item/burning_fervor_boots": {
+  "rating": 7,
+  "edited": 0
+ },
+ "item/burning_fervor_chestplate": {
+  "rating": 9,
+  "edited": 0
+ },
+ "item/burning_fervor_leggings": {
+  "rating": 8,
+  "edited": 0
+ },
+ "item/burning_hollow_boots": {
+  "rating": 4,
+  "edited": 0
+ },
+ "item/burning_hollow_chestplate": {
+  "rating": 6,
+  "edited": 0
+ },
+ "item/burning_hollow_leggings": {
+  "rating": 3,
+  "edited": 1217043035
+ },
+ "item/burning_terror_boots": {
+  "rating": 4,
+  "edited": 1350657599
+ },
+ "item/burning_terror_chestplate": {
+  "rating": 6,
+  "edited": 2612789207
+ },
+ "item/burning_terror_leggings": {
+  "rating": 8,
+  "edited": 0
+ },
+ "item/cactus_boots": {
+  "rating": 7,
+  "edited": 0
+ },
+ "item/cactus_chestplate": {
+  "rating": 8,
+  "edited": 0
+ },
+ "item/cactus_helmet": {
+  "rating": 4,
+  "edited": 916712128
+ },
+ "item/cactus_leggings": {
+  "rating": 7,
+  "edited": 0
+ },
+ "item/caducous_feeder": {
+  "rating": 2,
+  "edited": 0
+ },
+ "item/caducous_stem": {
+  "rating": 3,
+  "edited": 3538563164
+ },
+ "item/cake_soul": {
+  "rating": 1,
+  "edited": 4221897115
+ },
+ "item/canopy_boots": {
+  "rating": 4,
+  "edited": 4258123599
+ },
+ "item/canopy_chestplate": {
+  "rating": 2,
+  "edited": 105363639
+ },
+ "item/canopy_leggings": {
+  "rating": 4,
+  "edited": 3224651985
+ },
+ "item/carnival_dart_tube": {
+  "rating": 2,
+  "edited": 0
+ },
+ "item/cashmere_jacket": {
+  "rating": 8,
+  "edited": 0
+ },
+ "item/celeste_boots": {
+  "rating": 4,
+  "edited": 0
+ },
+ "item/celeste_chestplate": {
+  "rating": 3,
+  "edited": 2641684410
+ },
+ "item/celeste_helmet": {
+  "rating": 2,
+  "edited": 754357695
+ },
+ "item/celeste_leggings": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/century_party_invitation": {
+  "edited": 4082166451
+ },
+ "item/challenger_boots": {
+  "rating": 2,
+  "edited": 0
+ },
+ "item/challenger_chestplate": {
+  "rating": 5,
+  "edited": 0
+ },
+ "item/challenger_leggings": {
+  "rating": 2,
+  "edited": 0
+ },
+ "item/charlie_trousers": {
+  "rating": 2,
+  "edited": 2173006557
+ },
+ "item/cheap_tuxedo_boots": {
+  "rating": 2,
+  "edited": 0
+ },
+ "item/cheap_tuxedo_chestplate": {
+  "rating": 5,
+  "edited": 0
+ },
+ "item/cheap_tuxedo_leggings": {
+  "rating": 6,
+  "edited": 0
+ },
+ "item/chestplate_of_the_pack": {
+  "rating": 9,
+  "edited": 0
+ },
+ "item/chicken_leggs": {
+  "rating": 4,
+  "edited": 0
+ },
+ "item/cocoa_net": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/compactor": {
+  "rating": 3,
+  "edited": 0
+ },
+ "item/compass_talisman": {
+  "rating": 4,
+  "edited": 0
+ },
+ "item/corrupted_nether_star": {
+  "rating": 1,
+  "edited": 1557889347
+ },
+ "item/coven_seal": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/creeper_leggings": {
+  "rating": 6,
+  "edited": 0
+ },
+ "item/crown_of_greed": {
+  "rating": 4,
+  "edited": 2489661778
+ },
+ "item/crypt_witherlord_boots": {
+  "edited": 1248775466
+ },
+ "item/crypt_witherlord_chestplate": {
+  "edited": 3840657705
+ },
+ "item/crypt_witherlord_helmet": {
+  "edited": 2109391828
+ },
+ "item/crypt_witherlord_leggings": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/crystal_boots": {
+  "edited": 2377761082
+ },
+ "item/crystal_chestplate": {
+  "rating": 3,
+  "edited": 0
+ },
+ "item/crystal_leggings": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/daedalus_stick": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/dark_pebble": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/dark_queens_soul_drop": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/dctr_space_helm": {
+  "rating": 1,
+  "edited": 3596532605
+ },
+ "item/dead_bush_of_love": {
+  "rating": 2,
+  "edited": 0
+ },
+ "item/dead_cat_detector": {
+  "rating": 3,
+  "edited": 1615865085
+ },
+ "item/dead_cat_food": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/defuse_kit": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/desert_biome_stick": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/diamond_hunter_boots": {
+  "edited": 2982350583
+ },
+ "item/diamond_hunter_helmet": {
+  "rating": 1,
+  "edited": 4183532722
+ },
+ "item/diamond_refinery": {
+  "rating": 2,
+  "edited": 0
+ },
+ "item/digested_mosquito": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/digested_mosquito_pulling_0": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/digested_mosquito_pulling_1": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/digested_mosquito_pulling_2": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/dirty_rug": {
+  "rating": 3,
+  "edited": 0
+ },
+ "item/divan_boots": {
+  "rating": 9,
+  "edited": 1953104004
+ },
+ "item/divan_chestplate": {
+  "rating": 10,
+  "edited": 0
+ },
+ "item/divan_leggings": {
+  "rating": 7,
+  "edited": 0
+ },
+ "item/draconic_blade": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/dueces_builder_clay": {
+  "rating": 1,
+  "edited": 2561243825
+ },
+ "item/dungeon_disc_2": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/dungeon_disc_3": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/dungeon_disc_5": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/dwarven_emerald_hammer": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/dwarven_gold_hammer": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/dwarven_metal_detector": {
+  "rating": 1,
+  "edited": 3609291008
+ },
+ "item/editor_pencil": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/egg_the_fish": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/elle_supplies": {
+  "edited": 3326292456
+ },
+ "item/emerald_armor_boots": {
+  "edited": 3416295445
+ },
+ "item/emerald_armor_chestplate": {
+  "edited": 317506293
+ },
+ "item/emerald_armor_helmet": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/emmett_pointer": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/emperor_robes": {
+  "edited": 1705544117
+ },
+ "item/empty_odonata_bottle": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/enchanted_book_ultimate_legion": {
+  "edited": 144709898
+ },
+ "item/end_biome_stick": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/end_boots": {
+  "edited": 1938487800
+ },
+ "item/end_chestplate": {
+  "edited": 3465033871
+ },
+ "item/endstone_rose": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/etalptsehc_nori": {
+  "edited": 3196937274
+ },
+ "item/eternal_crystal": {
+  "rating": 3,
+  "edited": 0
+ },
+ "item/eternal_hoof": {
+  "rating": 7,
+  "edited": 0
+ },
+ "item/exceedingly_comfy_sneakers": {
+  "edited": 2513851145
+ },
+ "item/extreme_bingo_card": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/fairy_flute": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/fairy_helmet": {
+  "edited": 1855853972
+ },
+ "item/fallen_star_boots": {
+  "edited": 3752887837
+ },
+ "item/fallen_star_leggings": {
+  "edited": 1402000575
+ },
+ "item/fancy_tuxedo_boots": {
+  "edited": 1601368344
+ },
+ "item/fancy_tuxedo_chestplate": {
+  "edited": 1531986203
+ },
+ "item/farm_armor_helmet": {
+  "rating": 1,
+  "edited": 3712338439
+ },
+ "item/farm_suit_boots": {
+  "edited": 3113067149
+ },
+ "item/farm_suit_helmet": {
+  "edited": 1899516243
+ },
+ "item/farmer_boots": {
+  "edited": 592407972
+ },
+ "item/fel_rose": {
+  "rating": 2,
+  "edited": 0
+ },
+ "item/fervor_boots": {
+  "edited": 2316227755
+ },
+ "item/festive_frisbee": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/fiery_hollow_chestplate": {
+  "edited": 3916245309
+ },
+ "item/fiery_terror_boots": {
+  "edited": 3402475260
+ },
+ "item/final_destination_boots": {
+  "edited": 961224691
+ },
+ "item/fire_soul": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/firework_rocket": {
+  "rating": 1,
+  "edited": 478123280
+ },
+ "item/flame_breaker_helmet": {
+  "edited": 1114276260
+ },
+ "item/flaming_chestplate": {
+  "edited": 2019655161
+ },
+ "item/flycatcher_upgrade": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/forest_biome_stick": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/foul_flesh": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/free_cookie": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/fresh_spring_water": {
+  "edited": 3434700040
+ },
+ "item/frozen_water_pungi": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/game_fixer": {
+  "rating": 2,
+  "edited": 0
+ },
+ "item/gemstone_powder_tier_1": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/gemstone_powder_tier_2": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/gemstone_powder_tier_3": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/ghost_throwing_axe": {
+  "rating": 3,
+  "edited": 0
+ },
+ "item/glacite_helmet": {
+  "edited": 2047892650
+ },
+ "item/gold_claws": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/gold_hunter_boots": {
+  "edited": 453063502
+ },
+ "item/grandmas_knitting_needle": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/grappling_hook": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/grappling_hook_cast": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/great_carrot_candy": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/great_spook_chestplate": {
+  "edited": 548441250
+ },
+ "item/great_spook_helmet": {
+  "edited": 3443886585
+ },
+ "item/great_white_tooth_meal": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/gunthesizer_lichen": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/half_eaten_carrot": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/harvesting_sword": {
+  "rating": 2,
+  "edited": 0
+ },
+ "item/heavy_helmet": {
+  "edited": 3980657927
+ },
+ "item/helianthus_boots": {
+  "edited": 4159959829
+ },
+ "item/helianthus_leggings": {
+  "edited": 1084368247
+ },
+ "item/helix_armor_boots": {
+  "edited": 3671733902
+ },
+ "item/helmet_of_the_pack": {
+  "edited": 2105280857
+ },
+ "item/hilt_of_revelations": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/holy_dragon_boots": {
+  "edited": 2549983935
+ },
+ "item/horsezooka": {
+  "rating": 5,
+  "edited": 0
+ },
+ "item/icebreaker": {
+  "rating": 5,
+  "edited": 0
+ },
+ "item/juicy_healing_melon": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/kat_bouquet": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/kat_flower": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/key_a": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/key_b": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/key_c": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/key_d": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/key_f": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/key_fragment": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/key_s": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/key_to_kat_soul": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/key_x": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/kloonboat": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/lapis_legacy_disc": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/large_enchanted_chest": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/larva_silk": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/living_metal": {
+  "rating": 6,
+  "edited": 1204979001
+ },
+ "item/living_metal_anvil": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/lucky_hoof": {
+  "rating": 7,
+  "edited": 0
+ },
+ "item/luscious_healing_melon": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/lush_lily_pad": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/mage_dungeon_ability_2": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/magical_lava_bucket": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/magical_milk_bucket": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/magical_staff": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/magical_water_bucket": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/marsh_spore_soup": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/medium_enchanted_chest": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/melody_hair": {
+  "rating": 3,
+  "edited": 0
+ },
+ "item/menu_accessories": {
+  "rating": 1,
+  "edited": 2832039035
+ },
+ "item/menu_auction": {
+  "rating": 2,
+  "edited": 396880943
+ },
+ "item/menu_bank": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/menu_bestiary": {
+  "rating": 3,
+  "edited": 0
+ },
+ "item/menu_bits": {
+  "rating": 3,
+  "edited": 0
+ },
+ "item/menu_boss": {
+  "rating": 1,
+  "edited": 3130362260
+ },
+ "item/menu_close": {
+  "edited": 1318123212
+ },
+ "item/menu_combat": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/menu_confirm": {
+  "edited": 676049599
+ },
+ "item/menu_craft": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/menu_enchanting": {
+  "rating": 2,
+  "edited": 3084043071
+ },
+ "item/menu_equipment": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/menu_farming": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/menu_filter": {
+  "rating": 2,
+  "edited": 0
+ },
+ "item/menu_fishing": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/menu_foraging": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/menu_gift": {
+  "rating": 3,
+  "edited": 2946534534
+ },
+ "item/menu_guide": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/menu_home": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/menu_hub": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/menu_loadouts": {
+  "rating": 2,
+  "edited": 0
+ },
+ "item/menu_lock": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/menu_mining": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/menu_minion": {
+  "rating": 5,
+  "edited": 0
+ },
+ "item/menu_museum": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/menu_next": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/menu_order": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/menu_pets": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/menu_potionbag": {
+  "rating": 2,
+  "edited": 0
+ },
+ "item/menu_potions": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/menu_previous": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/menu_profile": {
+  "rating": 6,
+  "edited": 1021238089
+ },
+ "item/menu_purse": {
+  "rating": 3,
+  "edited": 3891948287
+ },
+ "item/menu_recipes": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/menu_runecrafting": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/menu_search": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/menu_skills": {
+  "rating": 1,
+  "edited": 3115933588
+ },
+ "item/menu_social": {
+  "rating": 1,
+  "edited": 714724453
+ },
+ "item/menu_sort": {
+  "rating": 1,
+  "edited": 3367885320
+ },
+ "item/menu_storage": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/menu_taming": {
+  "rating": 6,
+  "edited": 0
+ },
+ "item/menu_trade": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/menu_travel": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/menu_trophy": {
+  "rating": 1,
+  "edited": 3828610201
+ },
+ "item/menu_wardrobe": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/menu_warp": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/menu_withdraw": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/mesa_biome_stick": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/mining_pumpkin": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/mithril_powder_tier_1": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/mithril_powder_tier_2": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/mithril_powder_tier_3": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/mushroom_biome_stick": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/mysterious_crop": {
+  "rating": 3,
+  "edited": 0
+ },
+ "item/mysterious_meat": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/nearly_whole_carrot": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/nether_biome_stick": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/new_year_cake": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/nightmare_nullifier": {
+  "edited": 3268314171
+ },
+ "item/not_very_moldy_bread": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/old_boot": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/overchewed_detritus": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/patrice_sword": {
+  "rating": 3,
+  "edited": 3271673490
+ },
+ "item/pet_item_big_teeth_common": {
+  "rating": 1,
+  "edited": 3108801499
+ },
+ "item/pet_item_big_teeth_epic": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/pet_item_big_teeth_legendary": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/pet_item_big_teeth_rare": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/pet_item_big_teeth_uncommon": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/pet_item_exp_share_drop": {
+  "rating": 3,
+  "edited": 0
+ },
+ "item/pet_item_flying_pig": {
+  "rating": 1,
+  "edited": 2683862597
+ },
+ "item/pet_item_iron_claws_common": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/pet_item_iron_claws_epic": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/pet_item_iron_claws_legendary": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/pet_item_iron_claws_rare": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/pet_item_iron_claws_uncommon": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/pet_item_lucky_clover": {
+  "rating": 1,
+  "edited": 638977895
+ },
+ "item/pet_item_lucky_clover_drop": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/pet_item_saddle": {
+  "rating": 1,
+  "edited": 174715043
+ },
+ "item/pet_item_sharpened_claws_common": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/pet_item_sharpened_claws_epic": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/pet_item_sharpened_claws_legendary": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/pet_item_sharpened_claws_rare": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/pet_item_sharpened_claws_uncommon": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/pet_item_tier_boost": {
+  "rating": 2,
+  "edited": 2570794485
+ },
+ "item/pet_item_vampire_fang": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/plasma_nucleus": {
+  "edited": 924159675
+ },
+ "item/plastic_shovel": {
+  "edited": 454537380
+ },
+ "item/potato_silver_medal": {
+  "edited": 2127287732
+ },
+ "item/prince_crown_jewel": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/quest_cookie": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/random_firework": {
+  "rating": 1,
+  "edited": 2089707870
+ },
+ "item/red_thornleaf": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/refund_cookie": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/revenge": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/rift_bucket": {
+  "edited": 229244010
+ },
+ "item/safari_belt": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/serrated_claws": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/shiny_rod": {
+  "rating": 3,
+  "edited": 0
+ },
+ "item/shiny_rod_cast": {
+  "rating": 3,
+  "edited": 0
+ },
+ "item/small_enchanted_chest": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/spare_wood_pickaxe": {
+  "rating": 3,
+  "edited": 0
+ },
+ "item/speedster_helmet": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/spooky_pie": {
+  "rating": 3,
+  "edited": 0
+ },
+ "item/starlight_boots": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/starlight_chestplate": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/starlight_helmet": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/super_furnace": {
+  "rating": 3,
+  "edited": 0
+ },
+ "item/superb_carrot_candy": {
+  "rating": 2,
+  "edited": 0
+ },
+ "item/sword_of_live_reloading": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/syphoner": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/throwing_axe": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/tiny_hammer": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/tree_hook": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/trio_contacts_addon": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/tuning_fork": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/ultimate_carrot_candy": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/very_moldy_bread": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/very_scientific_paper": {
+  "edited": 988858149
+ },
+ "item/warning_flare": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/wedding_ring_0": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/wedding_ring_1": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/winter_disc": {
+  "rating": 1,
+  "edited": 0
+ },
+ "item/wizard_breadcrumbs": {
+  "rating": 2,
+  "edited": 0
+ },
+ "item/yellow_rock": {
+  "rating": 1,
+  "edited": 0
+ },
+ "gui/sprites/icon/accessories": {
+  "edited": 2832039035
+ },
+ "gui/sprites/icon/auction": {
+  "edited": 396880943
+ },
+ "gui/sprites/icon/boss": {
+  "edited": 3130362260
+ },
+ "gui/sprites/icon/close": {
+  "edited": 1318123212
+ },
+ "gui/sprites/icon/confirm": {
+  "edited": 676049599
+ },
+ "gui/sprites/icon/enchanting": {
+  "edited": 3084043071
+ },
+ "gui/sprites/icon/gift": {
+  "edited": 2946534534
+ },
+ "gui/sprites/icon/profile": {
+  "edited": 1021238089
+ },
+ "gui/sprites/hud/purse": {
+  "edited": 3891948287
+ },
+ "gui/sprites/icon/purse": {
+  "edited": 3891948287
+ },
+ "gui/sprites/icon/skills": {
+  "edited": 3115933588
+ },
+ "gui/sprites/icon/social": {
+  "edited": 714724453
+ },
+ "gui/sprites/icon/sort": {
+  "edited": 3367885320
+ },
+ "gui/sprites/icon/trophy": {
+  "edited": 3828610201
+ }
+}

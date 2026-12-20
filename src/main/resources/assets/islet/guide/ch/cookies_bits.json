@@ -1,0 +1,325 @@
+{
+  "id": "cookies_bits",
+  "part": "systems",
+  "title": "Booster Cookie and Bits",
+  "summary": "The Booster Cookie, Bits, the Community Shop, and the free versus paid ways to get them.",
+  "icon": "BOOSTER_COOKIE",
+  "pages": [
+    {
+      "id": "cookies_bits",
+      "title": "Booster Cookie and Bits overview",
+      "summary": "What the Booster Cookie and Bits are, why they matter and what to read next.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The **Booster Cookie** is a 4-day consumable that gives a bundle of convenience and stat perks, and it is also the only way to earn **Bits**, the currency of the Community Shop. Bits cannot be bought directly and you cannot earn them without a cookie. If you only play a little or do not want to spend real money, there are still free routes, and this chapter covers them."
+        },
+        {
+          "t": "p",
+          "text": "In short: the cookie keeps your coins when you die, lets you use the /bazaar, /ah and /accessorybag commands from anywhere, gives you extra Wisdom and Magic Find, and drip-feeds Bits to you every half hour. Bits then buy a mix of cheap useful items and expensive luxury ones, such as [[ACCESSORY_ENRICHMENT]], the [[BITS_TALISMAN]], [[GOD_POTION]] and [[KISMET_FEATHER]]."
+        },
+        {
+          "t": "h",
+          "text": "The pages"
+        },
+        {
+          "t": "list",
+          "items": [
+            "[[#cookies_bits_cookie|The Booster Cookie]] lists the effects and durations.",
+            "[[#cookies_bits_earning|Earning Bits]] explains the fame ranks and the Bits pool.",
+            "[[#cookies_bits_shop|The Community Shop]] has the shop list and what is worth buying first.",
+            "[[#cookies_bits_free|Free and paid options]] covers the free cookies, Gems and ranks."
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Do not spend real money before you know what you want. The free cookies and Elizabeth's free upgrades let you try the system first."
+        },
+        {
+          "t": "items",
+          "title": "The items you will see most",
+          "ids": [
+            "BOOSTER_COOKIE",
+            "FREE_COOKIE",
+            "QUEST_COOKIE",
+            "BITS_TALISMAN",
+            "ACCESSORY_ENRICHMENT",
+            "GOD_POTION",
+            "KISMET_FEATHER",
+            "MINION_STORAGE_EXPANDER",
+            "HYPER_CATALYST",
+            "KAT_FLOWER"
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Bits connect to other systems: enrichments in [[#accessories_upgrades]], the Experimentation Table in [[#enchanting_skill]], minions in [[#minions]] and the coin economy in [[#economy]]."
+        }
+      ]
+    },
+    {
+      "id": "cookies_bits_cookie",
+      "title": "The Booster Cookie",
+      "summary": "What it does for 4 days and how to use it well.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Eating a [[BOOSTER_COOKIE]] starts a 4-day timer that keeps running while you are offline, and eating more extends it. It is a Legendary consumable. According to the wiki mirror, while it is active you get:"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Bits, paid out every half hour while you have unspent Bits in the pool.",
+            "+25 to all Skill Wisdom stats and +10 Magic Find.",
+            "Your coins are kept when you die.",
+            "Flight on your private island and in the Garden, and you cannot be kicked for being AFK there.",
+            "Quick commands from anywhere: /ah, /bazaar (/bz), /bank, /accessorybag (/ab), /anvil, /hex, /etable (/et), /potionbag (/pb), /quiver, /timepocket (/tb), /call and /show.",
+            "The ability to sell items directly through a menu, and to insta-sell your Material stash.",
+            "A small Chocolate Factory production bonus, and potion toggle options."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "That list is why the cookie is worth more than its stat bonus. The quick commands save a lot of walking, and keeping coins on death takes away the biggest early-game risk. Check the item page of the cookie in the gallery for the current effects, because the game changes them."
+        },
+        {
+          "t": "h",
+          "text": "Free versions"
+        },
+        {
+          "t": "p",
+          "text": "The repo has several versions of the cookie: [[FREE_COOKIE]], [[QUEST_COOKIE]] and a refund version. These can only be used by the player who got them, and cannot be sold to the Bazaar, Auction House or NPCs, or kept in the ender chest."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Do not let the cookie run out in the middle of a risky run if you rely on coin protection. The timer keeps going while you are offline."
+        },
+        {
+          "t": "npcs",
+          "rows": [
+            {
+              "id": "ELIZABETH_NPC",
+              "mark": "worth",
+              "why": "She hands out the free cookies and sells cookies for Gems, and also runs the free profile upgrades.",
+              "wants": "Gems for bought cookies, or finishing a security quest for the free ones.",
+              "reward": "Booster Cookies and Community Shop upgrades."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cookies_bits_earning",
+      "title": "Earning Bits",
+      "summary": "The Bits pool, Fame ranks and what changes the speed.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Bits come from the cookie, not from killing anything. When you eat one, a base of 4,800 Bits is added to a pool, multiplied by your **Bits multiplier**. The game then pays you a fixed fraction of the cookie (about 5.2% every 30 minutes) while you are online. Logging in after being away gives you one batch no matter how long you were gone, so you cannot save up offline payouts."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Fame Rank",
+            "Fame needed",
+            "Bits multiplier",
+            "Bits per cookie"
+          ],
+          "rows": [
+            [
+              "New Player",
+              "none",
+              "1.0x",
+              "4,800"
+            ],
+            [
+              "Settler",
+              "20,000",
+              "1.1x",
+              "5,280"
+            ],
+            [
+              "Citizen",
+              "80,000",
+              "1.2x",
+              "5,760"
+            ],
+            [
+              "Patron",
+              "800,000",
+              "1.6x",
+              "7,680"
+            ],
+            [
+              "Ambassador",
+              "10,000,000",
+              "2.0x",
+              "9,600"
+            ],
+            [
+              "Paragon",
+              "500,000,000",
+              "2.4x",
+              "11,520"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Fame is a separate score that you earn by spending Bits and by other long-term progress, so your multiplier slowly rises as you play. Museum milestones add another +1% each (see [[#museum]]). Task rewards such as dungeon floors, Arachne and Jacob's contests draw from the pool rather than adding Bits on top, so they speed the payout up but do not give you more in total."
+        },
+        {
+          "t": "p",
+          "text": "In plain terms: one cookie every 4 days gives you 4,800 Bits at the base rate, which is about 1,200 Bits a day. The [[BITS_TALISMAN]] helps you collect them faster (the item lore says a 10% chance to double each gain), but its main value is in the Accessory Power it adds, see [[#accessories]]."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "A cookie takes roughly 10 hours to pay out fully, so eat your next cookie before the old pool empties if you want a continuous flow."
+        }
+      ]
+    },
+    {
+      "id": "cookies_bits_shop",
+      "title": "The Community Shop and what to buy",
+      "summary": "What the shop sells and which items are worth your Bits first.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The prices below are from the wiki mirror and change over time, so check them in the game before you save for something. I list the items as buy-first, buy-later and skip-for-now, based purely on what they cost and what the repo says they do."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Item",
+            "Bits (mirror)",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "[[HYPER_CATALYST]] upgrade",
+              "300",
+              "Upgrades a Catalyst for minions, see [[#minions_upgrades]]"
+            ],
+            [
+              "[[KAT_FLOWER]]",
+              "500",
+              "Speeds pet upgrades at Kat, see [[#pets]]"
+            ],
+            [
+              "[[GOD_POTION]]",
+              "1,500",
+              "Lets you use many potion effects for a long time"
+            ],
+            [
+              "[[KISMET_FEATHER]]",
+              "1,350",
+              "Re-roll a dungeon chest"
+            ],
+            [
+              "[[MINION_STORAGE_EXPANDER]]",
+              "1,500",
+              "Makes minion storage chests bigger, see [[#minions_upgrades]]"
+            ],
+            [
+              "[[HEAT_CORE]]",
+              "3,000",
+              "Pet upgrade item for Kat"
+            ],
+            [
+              "[[ACCESSORY_ENRICHMENT]]",
+              "5,000",
+              "+1 Tuning Point or an enrichment on an accessory"
+            ],
+            [
+              "[[BITS_TALISMAN]]",
+              "15,000",
+              "An accessory that helps you earn Bits"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "What to buy first"
+        },
+        {
+          "t": "list",
+          "items": [
+            "**Minion Storage X-pender and Hyper Catalyst upgrades**: cheap, and they do more for your minions the more you place.",
+            "**Kismet Feathers** and **God Potions** if you are in dungeons or doing long sessions.",
+            "**Accessory Enrichments** once you have Legendary or Mythic accessories (see [[#accessories_upgrades]]).",
+            "**The Bits Talisman** when you have a lot of spare Bits and a free slot in your bag."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "What to skip early"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Sacks, Builder's Wand and Abicases are much more expensive for what they give you before the late game.",
+            "Dyes and cosmetic items, unless you like the look.",
+            "Any item you could buy cheaply on the Bazaar for coins."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "The Tuning Templates from [[MAXWELL_NPC]] (10,000 Bits each, up to 8) and the Experimentation Table resets also use Bits, according to the mirror, see [[#enchanting_skill]]."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Do not buy something just because it is the most expensive. Check what a Bits item is worth in coins first, because converting Bits to coins is almost never the right move."
+        }
+      ]
+    },
+    {
+      "id": "cookies_bits_free",
+      "title": "Free and paid options",
+      "summary": "Free cookies, SkyBlock Gems, ranks and the Hypixel Store.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The cheapest way into the cookie system is free: Elizabeth gives one untradeable Booster Cookie per account, and the Security Hall quest gives another per profile (see the item lore on [[FREE_COOKIE]] and [[QUEST_COOKIE]]). That is enough to learn how Bits work without spending anything."
+        },
+        {
+          "t": "h",
+          "text": "Paying for cookies"
+        },
+        {
+          "t": "p",
+          "text": "Cookies are bought with **SkyBlock Gems**, which are bought with real money in the Hypixel Store. The mirror says one cookie costs 325 Gems, six cost 1,950 and twelve cost 3,900 (a small discount for packs), and that you can buy up to 192 a day. Gem bundles range from 700 Gems for 7.49 dollars up to 17,000 for 149.99. Check these in the game's own store, because they change."
+        },
+        {
+          "t": "p",
+          "text": "Cookies are also sold on the Bazaar, bought with coins, and the mirror says it is the one store item the mirror lists there on every profile. That means you can buy a cookie with coins you earned in the game, which is how many players keep one running for free."
+        },
+        {
+          "t": "h",
+          "text": "Ranks"
+        },
+        {
+          "t": "p",
+          "text": "The Community Shop also lists Hypixel ranks from VIP up to MVP++. I could not confirm the SkyBlock-specific perks or prices of each rank, so check the in-game store. They change the chat tag and a few quality-of-life features, and I did not find anything that is required to progress."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Never buy anything from a website or a person that promises cheap Gems or cookies. The only safe places are the in-game store and the Bazaar."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "If you are on a tight budget, buy cookies with coins on the Bazaar once the price makes sense to you, and only spend Bits on the cheap, useful items first."
+        },
+        {
+          "t": "p",
+          "text": "Continue with [[#economy]] to learn how to earn the coins, and [[#accessories]] to spend the Bits."
+        }
+      ]
+    }
+  ]
+}

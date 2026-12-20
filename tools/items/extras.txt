@@ -1,0 +1,1373 @@
+; what the item list has on top of hypixels own, mostly from events
+[BINGBOW]
+A=f0384a metal
+B=ffd23a metal
+C=f4f4ff cloth
+:bow
+:look
+......AAAAAA....
+....AAAAAAAAB...
+...AAA....BBBB..
+..AAA......CB...
+..AA......C.....
+.AA......C......
+BBB.....C.......
+BBBB...C........
+BBB...C.........
+.AA..C..........
+.AA.C...........
+..ABB...........
+..BBBB..........
+...BB...........
+................
+................
+@2,2
+...5....
+..5.....
+.5......
+[BINGHOE]
+A=ffd23a metal
+B=f0384a leather
+C=ffffff bone
+:hand
+:look
+................
+....AAAAAAAA....
+..AAAAAAAAAAAA..
+.AAAAA..AAABAA..
+.AAA......BBB...
+.AA......BBB....
+.A......BBB.....
+.......BBB......
+......BBB.......
+.....BBB........
+....BBB.........
+...BBB..........
+..BBB...........
+.BBB............
+.BB.............
+................
+@7,8
+j
+[BINGOLIBUR]
+; the sword nobody could pull out
+A=ffe070 metal
+B=f0384a gem
+C=c8842a metal
+:hand
+:look
+.............AAA
+............AAAA
+...........AAAAA
+..........AAAAA.
+.........AAAAA..
+........AAAAA...
+.......AAAAA....
+CC....AAAAA.....
+CCC..AAAAA......
+.CCCAAAAA.......
+..CCCAAA........
+..CBBCC.........
+.CCBBCCC........
+CCC..CCCC.......
+CCC....CC.......
+CC..............
+@6,3
+.......54
+......54.
+.....54..
+....54...
+...54....
+..54.....
+.54......
+54.......
+[BINGONIMBUS_2000]
+A=ffd23a metal
+B=f0384a leather
+C=3ad0ff gem
+:hand
+:look
+................
+....AAAAAAA.....
+..AAAAAAAAAA....
+.AAAAAAAAAAAA...
+.AA....AAACCAA..
+........BCCCAA..
+.......BBBCAAAA.
+......BBB..AAAA.
+.....BBB....AAA.
+....BBB.....AAA.
+...BBB......AAA.
+..BBB.......AA..
+.BBB.........A..
+BBB.............
+BB..............
+................
+[BINGO_ROD]
+A=f0384a leather
+B=ffd23a metal
+C=e8ecf8 cloth
+:rod
+:look
+.............AA.
+............AAAC
+...........AAA.C
+..........BAA..C
+.........AAB...C
+........AAA....C
+.......AAA.....C
+......BAA......C
+.....AAB......BB
+....AAA.......BB
+...AAA.BB.......
+..BBB.BBBB......
+.BBBB.BBBB......
+BBB....BB.......
+BB..............
+................
+:cast
+@13,0
+___
+___
+___
+___
+___
+___
+___
+___
+___
+___
+@12,0
+.AA.
+AAA
+[BINGO_LAVA_ROD < BINGO_ROD]
+A=8a1a1a leather
+B=ff8a1a glow
+C=ffb84a glow
+[BLAZETEKK_HAM]
+; meat with a logo burned in
+A=e8784a cloth
+B=f4ead8 bone
+C=8a2a1a leather
+:look
+................
+......AAAAAA....
+....AAAAAAAAAA..
+...AAAAAAAAAAAA.
+..AAAAAAAAAAAAA.
+..AAAAAAAAAAAAAA
+..AAAAAAAAAAAAAA
+..AAAAAAAAAAAAAA
+..AAAAAAAAAAAAA.
+...AAAAAAAAAAAA.
+...AAAAAAAAAAA..
+..BBAAAAAAAAA...
+.BBBBAAAAA......
+BBBBB...........
+BBBB............
+.BB.............
+@6,3
+..hh...
+.hhhh..
+.h..hh.
+hh.h.h.
+hhhh.h.
+.hh.hh.
+..hhh..
+[CAMPAIGN_POSTER]
+; vote for somebody
+A=f4ead0 cloth
+B=3a6ae0 cloth
+C=f0384a cloth
+D=e8b088 fur
+:look
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+ABBBBBBBBBBBBBBA
+ABBBBBBBBBBBBBBA
+ABBBBDDDDDDBBBBA
+ABBBBDDDDDDBBBBA
+ABBBBDDDDDDBBBBA
+ABBBBDDDDDDBBBBA
+ABBBBDDDDDDBBBBA
+ABBBCCCCCCCCBBBA
+ABBCCCCCCCCCCBBA
+AAAAAAAAAAAAAAAA
+CCCCCCCCCCCCCCCC
+CCCCCCCCCCCCCCCC
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+@6,5
+K..K
+....
+.nn.
+@3,12
+4.4.44.444
+[DREAMSPIRE_TORCH]
+A=4ad0ff glow
+B=f4f8ff bone
+C=8a6ae8 gem
+:look
+.......AA.......
+......AAA..A....
+...A..AAAA.A....
+...AA.AAAAAAA...
+...AAAAAAAAAA...
+....AAAAAAAAA...
+....AAAAAAAA....
+.....AAAAAA.....
+....CCCCCCCC....
+....CCCCCCCC....
+.....BBBBBB.....
+.....BBBBBB.....
+......BBBB......
+......BBBB......
+......BBBB......
+.......BB.......
+@6,4
+.BB.
+BBBB
+BBBB
+.BB.
+[DWARVEN_IRON_HAMMER]
+A=b4bccc metal
+B=9a5a30 leather
+C=6a4a3a metal
+:hand
+:look
+....AAAA........
+...AAAAAAA......
+..AAAAAAAAAA....
+.AAAAAAAAAAAAA..
+AAAAAAAAAAAAAAA.
+AAAAACCAAAAAAAA.
+.AAAACCCAAAAAA..
+..AAABBCC.AAA...
+...A.BBBB..A....
+....BBBB........
+...BBBB.........
+..BBBB..........
+.BBBB...........
+BBBB............
+BBB.............
+.B..............
+@3,4
+.1..1
+1..
+[ENCHANTED_NOOK_BARN_SKIN]
+; a barn in a bottle of purple light
+A=9a3ae0 cloth
+B=e8c8ff cloth
+C=3a1a6a leather
+:look
+.......AA.......
+.....AAAAAA.....
+...AAAAAAAAAA...
+.AAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+.BBBBBBBBBBBBBB.
+.BBBBBBBBBBBBBB.
+.BBBBBBBBBBBBBB.
+.BBBAAAAAAAABBB.
+.BBBAACAACAABBB.
+.BBBAAACCAAABBB.
+.BBBAAACCAAABBB.
+.BBBAACAACAABBB.
+.BBBAAAAAAAABBB.
+................
+@6,6
+hhhh
+hgih
+hhhh
+[END_BARN_SKIN < ENCHANTED_NOOK_BARN_SKIN]
+A=2a2040 cloth
+B=eae6a8 bone
+C=c050ff glow
+[MELON_BARN_SKIN < ENCHANTED_NOOK_BARN_SKIN]
+A=f0384a cloth
+B=5ac03a cloth
+C=f4f0c0 bone
+[FARMING_CONTEST_DISPLAY]
+; a board with the best harvest on it
+A=b8783a leather
+B=e8c04a cloth
+C=3a7a3a cloth
+:look
+BB............BB
+BB............BB
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AACCCCCCCCCCCCAA
+AACCCCCCCCCCCCAA
+AACCCCCCCCCCCCAA
+AACCCCCCCCCCCCAA
+AACCCCCCCCCCCCAA
+AACCCCCCCCCCCCAA
+AACCCCCCCCCCCCAA
+AACCCCCCCCCCCCAA
+AACCCCCCCCCCCCAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAA..........AAA
+:
+&wheat 4,4
+[FREE_WILL_REFUND]
+; a brain for a minion, returned
+A=ff9ac0 fur
+B=3ad0ff glow
+C=b8c0d0 metal
+:look
+....AAA..AAA....
+..AAAAAAAAAAAA..
+.AAAAAA0AAAAAAA.
+.AAAAAA0AAAAAAA.
+AAAAAAA0AAAAAAAA
+AAAAAAA0AAAAAAAA
+AAAAAAA0AAAAAAAA
+AAAAAAA0AAAAAAAA
+.AAAAAA0AAAAAAA.
+.AAAAAA0AAAAAAA.
+..AAAAA0AAAAAA..
+...CCCCCCCCCC...
+...CCCCCCCCCC...
+....CCCCCCCC....
+.....B.BB.B.....
+.....B.BB.B.....
+@2,3
+.11.
+1..1
+..1.
+.1..
+1..1
+.11.
+@10,3
+.11.
+1..1
+.1..
+..1.
+1..1
+.11.
+[FUDGE_MINT_CORE]
+; green mint with a soft middle
+A=4ad8a0 cloth
+B=6a3a1a leather
+:look
+.....AAAAAA.....
+...AAAAAAAAAA...
+..AAAAAAAAAAAA..
+.AAAAAAAAAAAAAA.
+.AAABBBBBBBBAAA.
+AAABBBBBBBBBBAAA
+AAABBBBBBBBBBAAA
+AAABBBBBBBBBBAAA
+AAABBBBBBBBBBAAA
+AAABBBBBBBBBBAAA
+AAABBBBBBBBBBAAA
+.AAABBBBBBBBAAA.
+.AAAAAAAAAAAAAA.
+..AAAAAAAAAAAA..
+...AAAAAAAAAA...
+.....AAAAAA.....
+@5,6
+ee...
+e....
+; old scrolls with a sign
+[glyph]
+A=d8b880 leather
+B=5a2ac0 glow
+:look
+.AAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+.AAAAAAAAAAAAAA.
+@0,2
+1111111111111111
+@0,13
+1111111111111111
+[GLYPH_CONCLAMATUS < glyph]
+:look
+@4,4
+BBBBBBBB
+BB....BB
+BB.BB.BB
+BB.BB.BB
+BB....BB
+.BBBBBB.
+...BB...
+...BB...
+[GLYPH_FIRMITAS < glyph]
+B=3a6ad0 glow
+:look
+@4,4
+BBBBBBBB
+BB....BB
+BB.BB.BB
+BB.BB.BB
+BB.BB.BB
+BB....BB
+.BB..BB.
+..BBBB..
+[GLYPH_FORTIS < glyph]
+B=d02a2a glow
+:look
+@4,4
+...BB...
+B..BB..B
+BB.BB.BB
+BBBBBBBB
+...BB...
+...BB...
+.BBBBBB.
+BB....BB
+[GLYPH_PERNIMIUS < glyph]
+B=2a9a4a glow
+:look
+@4,4
+BB....BB
+BBB..BBB
+..BBBB..
+...BB...
+...BB...
+..BBBB..
+BBB..BBB
+BB....BB
+[GLYPH_POTENTIA < glyph]
+B=e08a1a glow
+:look
+@4,4
+....BBB.
+...BBB..
+..BBB...
+.BBBBBB.
+...BBBB.
+...BBB..
+..BBB...
+.BBB....
+[GLYPH_ROBUR < glyph]
+B=8a4a1a glow
+:look
+@4,4
+BBBBBB..
+BB...BB.
+BB...BB.
+BBBBBB..
+BBBB....
+BB.BBB..
+BB..BBB.
+BB...BBB
+[GLYPH_VALIDUS < glyph]
+B=1a9ab0 glow
+:look
+@4,4
+BB....BB
+BB....BB
+.BB..BB.
+.BB..BB.
+..BBBB..
+BB.BB.BB
+BBBBBBBB
+.BB..BB.
+[GLYPH_VIS < glyph]
+B=b02a9a glow
+:look
+@4,4
+..BBBB..
+.BB..BB.
+BB.BB.BB
+B.BBBB.B
+B.BBBB.B
+BB.BB.BB
+.BB..BB.
+..BBBB..
+[GREAT_SPOOK_REFORGING_MANUAL]
+A=5a2a8a leather
+B=f4ead0 bone
+C=ff8a1a glow
+:look
+................
+.AAAAAAAAAAAAA..
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+BBBBBBBBBBBBBBB.
+BBBBBBBBBBBBBBB.
+.AAAAAAAAAAAAAA.
+................
+@1,2
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+@4,3
+...CC....
+.CCCCCCC.
+CCCCCCCCC
+CmmCCCmmC
+CCCCCCCCC
+CCmCmCmCC
+.CmmmmmC.
+..CCCCC..
+[HERRING_THE_FISH]
+A=8ab4d8 metal
+B=e8f4ff bone
+C=ffc84a cloth
+:look
+................
+..........AAA...
+.A......AAAA....
+.AA..AAAAAAAAA..
+.AAAAAAAAAAAAAA.
+..AAAAAAAAAAAAAA
+...AAAAAAAAAAAAA
+..AABBBBBBBBAAAA
+.AAABBBBBBBBBAA.
+.AA..BBBBBBBBB..
+.A......AAA.....
+.........AA.....
+................
+................
+................
+................
+@12,5
+WK
+@3,5
+1.1.1.1.
+.1.1.1
+[HOE_OF_NO_TILLING]
+A=ffd23a metal
+B=8a5228 leather
+C=f0283a gem
+:hand
+:look
+................
+....AAAAAAAA....
+..AAAAAAAAAAAA..
+.AAAAA..AAABAA..
+.AAA......BBB...
+.AA......BBB....
+........BBB.....
+...CCCCBBB......
+..CC..BBCC......
+.CCC.BBB.CC.....
+.C.CCBB..CC.....
+.C..CCC..CC.....
+.CCBBCCC.CC.....
+.BBB...CCC......
+.BB.CCCCC.......
+................
+[NOISY_PEARL]
+A=2a9a8a gem
+B=c850ff glow
+:look
+.B....AAAA....B.
+BB..AAAAAAAA..BB
+B..AAAAAAAAAA..B
+B.AAAAAAAAAAAA.B
+..AAAAAAAAAAAA..
+.AAAAAAAAAAAAAA.
+.AAAABBBBBBAAAA.
+.AAABBBBBBBBAAA.
+.AAABBBaaBBBAAA.
+.AAAABBBBBBAAAA.
+.AAAAAAAAAAAAAA.
+..AAAAAAAAAAAA..
+B.AAAAAAAAAAAA.B
+B..AAAAAAAAAA..B
+BB..AAAAAAAA..BB
+.B....AAAA....B.
+[NOVICE_SKULL]
+A=8a8a94 bone
+B=ffc42a metal
+C=4affa0 glow
+:look
+...AAAAAAAAAA...
+..AAAAAAAAAAAA..
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+..AAAAAAAAAAAA..
+...AAAAAAAAAA...
+...AAAAAAAAAA...
+...AAAAAAAAAA...
+....AAAAAAAA....
+................
+................
+@3,5
+000..000
+0CC..CC0
+0CC..CC0
+.00..00.
+@11,5
+.0
+.0
+@7,9
+00
+@4,12
+4.44.44
+; little wonders from the rift, they stand on a brass foot
+[charm]
+A=c8902a metal
+B=3a7aff gem
+C=f4f4ff bone
+:look
+....BBBBBBBB....
+..BBBBBBBBBBBB..
+.BBBBBBBBBBBBBB.
+.BBBBBBBBBBBBBB.
+.BBBBBBBBBBBBBB.
+.BBBBBBBBBBBBBB.
+.BBBBBBBBBBBBBB.
+.BBBBBBBBBBBBBB.
+.BBBBBBBBBBBBBB.
+..BBBBBBBBBBBB..
+...BBBBBBBBBB...
+....AAAAAAAA....
+.....AAAAAA.....
+...AAAAAAAAAA...
+..AAAAAAAAAAAA..
+................
+[RIFT_TROPHY_CHICKEN_N_EGG < charm]
+B=8a6a4a gem
+:
+&egg 4,2 flat
+[RIFT_TROPHY_CITIZEN < charm]
+B=c07a4a gem
+:
+&smile 4,2 flat
+[RIFT_TROPHY_LAZY_LIVING < charm]
+B=3a5ae0 gem
+:
+&eye 4,2 flat
+[RIFT_TROPHY_MIRRORED < charm]
+B=c8f0ff gem
+:
+&soul 4,2 flat
+[RIFT_TROPHY_MOUNTAIN < charm]
+B=2a3aa0 gem
+:
+&moon 4,2 flat
+[RIFT_TROPHY_SLIME < charm]
+B=3a7a3a gem
+:
+&slime 4,2 flat
+[RIFT_TROPHY_VAMPIRIC < charm]
+B=8a1020 gem
+:
+&fangs 4,2 flat
+[RIFT_TROPHY_WYLDLY_SUPREME < charm]
+B=2a6a3a gem
+:
+&leaf 4,2 flat
+[SIRIUS_BOOK]
+A=2a2a5a leather
+B=f4ead0 bone
+C=ffe04a glow
+:look
+................
+.AAAAAAAAAAAAA..
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+BBBBBBBBBBBBBBB.
+BBBBBBBBBBBBBBB.
+.AAAAAAAAAAAAAA.
+................
+@4,2
+....C....
+....C....
+...CCC...
+CCCCCCCCC
+.CCCCCCC.
+..CCCCC..
+.CCC.CCC.
+CC.....CC
+[SKYBLOCK_BINGO_POINT]
+A=f0384a gem
+B=ffd23a metal
+C=ffffff bone
+:look
+....BBBBBBBB....
+..BBBBBBBBBBBB..
+.BBBBBBBBBBBBBB.
+.BBBBBBBBBBBBBB.
+BBBBAAAAAAAABBBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBAAAAAAAAAABBB
+BBBBAAAAAAAABBBB
+.BBBBBBBBBBBBBB.
+.BBBBBBBBBBBBBB.
+..BBBBBBBBBBBB..
+....BBBBBBBB....
+@5,5
+kkkkk.
+kk..kk
+kkkkk.
+kk..kk
+kk..kk
+kkkkk.
+[SKYBLOCK_CORPSE_LAPIS]
+; somebody who stayed in the mineshaft
+A=a8d8f8 gem
+B=2a4ad0 metal
+C=e8b088 fur
+:look
+...BBBBBBBBBB...
+..BBBBBBBBBBBB..
+..BBBBBBBBBBBB..
+..BBCCCCCCCCBB..
+..BBCCCCCCCCBB..
+..BBCCCCCCCCBB..
+...CCCCCCCCCC...
+AA..CCCCCCCC..AA
+AAABBBBBBBBBBAAA
+AAAABBBBBBBBAAAA
+AAAAABBBBBBAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+.AAAAAAAAAAAAAA.
+................
+................
+@5,4
+K.KK.K
+.K..K.
+K.KK.K
+[SKYBLOCK_DESERT_WHISPERS]
+A=ffa83a glow
+B=fff0c0 glow
+:look
+......AAA.......
+....AAAAAAA.....
+...AAAA..AAA....
+..AAAA....AA....
+..AAA...AAAA....
+..AAA..AAAA.....
+..AAAA......AA..
+...AAAAAAAAAAAA.
+....AAAAAAAAAAAA
+..AA....AAAAAAAA
+.AAAAA......AAAA
+AAAAAAA...AAAAA.
+AAA.AAAAAAAAAA..
+AAA...AAAAAAA...
+.AAAAA..........
+..AAA...........
+[SKYBLOCK_FOREST_WHISPERS < SKYBLOCK_DESERT_WHISPERS]
+A=3ad0a8 glow
+[SKYBLOCK_KERNEL]
+A=ffc82a gem
+B=f4ead0 bone
+:look
+......BBBB......
+....BBBBBBBB....
+...BBAAAAAABB...
+..BAAAAAAAAAAB..
+..AAAAAAAAAAAA..
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+..AAAAAAAAAAAA..
+..AAAAAAAAAAAA..
+...AAAAAAAAAA...
+....AAAAAAAA....
+.....AAAAAA.....
+......AAAA......
+.......AA.......
+@4,5
+55.
+5..
+[SKYBLOCK_NORTH_STAR]
+A=d8ecff gem
+:look
+.......AA.......
+.......AA.......
+......AAAA......
+......AAAA......
+.....AAAAAA.....
+....AAAAAAAA....
+..AAAAAAAAAAAA..
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+..AAAAAAAAAAAA..
+....AAAAAAAA....
+.....AAAAAA.....
+......AAAA......
+......AAAA......
+.......AA.......
+.......AA.......
+[SKYBLOCK_MOTE]
+A=c050ff glow
+B=ffd0ff glow
+:look
+................
+......AAAA......
+....AAAAAAAA....
+...AAAAAAAAAA...
+..AAAAAAAAAAAA..
+..AAABBBBBBAAA..
+.AAABBBBBBBBAAA.
+.AAABBBBBBBBAAA.
+.AAABBBBBBBBAAA.
+.AAABBBBBBBBAAA.
+..AAABBBBBBAAA..
+..AAAAAAAAAAAA..
+...AAAAAAAAAA...
+....AAAAAAAA....
+......AAAA......
+................
+[SKYBLOCK_PELT]
+A=b8784a fur
+B=f0d8b0 fur
+:look
+.AA..........AA.
+AAAA...AA...AAAA
+AAAAA.AAAA.AAAAA
+.AAAAAAAAAAAAAA.
+..AAAAAAAAAAAA..
+..AAABBBBBBAAA..
+..AABBBBBBBBAA..
+..AABBBBBBBBAA..
+..AABBBBBBBBAA..
+..AABBBBBBBBAA..
+..AAABBBBBBAAA..
+.AAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAAA
+AAAA..AAAA..AAAA
+AAA....AA....AAA
+.A.....AA.....A.
+; dust on a heap
+[powder]
+A=3ad08a gem
+B=c0ffe0 glow
+:look
+................
+................
+.......AA.......
+......AAAA......
+.....AAAAAA.....
+....AAAAAAA.....
+....AAAAAAAA....
+...AAAAAAAAAA...
+..AAAAAAAAAAAA..
+..AAAAAAAAAAAA..
+.AAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+.AAAAAAAAAAAAAA.
+................
+@2,5
+....5...1...
+...1.....5..
+..5...5.....
+.1..1...1.5.
+5..5......1.
+.1....1.5...
+..5.1....1.5
+[SKYBLOCK_POWDER_MITHRIL < powder]
+[SKYBLOCK_POWDER_GEMSTONE < powder]
+A=ff4ac8 gem
+[SKYBLOCK_POWDER_GLACITE < powder]
+A=6ac8ff gem
+[SKYBLOCK_RANDOM_SKILL_XP]
+A=a0f02a glow
+B=f8ffd0 glow
+:look
+................
+.....AAAAA......
+...AAAAAAAAA....
+..AAAAAAAAAAA...
+..AAAAAAAAAAA...
+.AAAAAAAAAAAAA..
+.AAAAAAAAAAAAA..
+.AAAAAAAAAAAAA..
+.AAAAAAAAAAAAA..
+.AAAAAAAAAAAAA..
+..AAAAAAAAAAA...
+..AAAAAAAAAAA...
+...AAAAAAAAA....
+.....AAAAA......
+................
+................
+@5,3
+.000.
+00.00
+...00
+..00.
+.00..
+.....
+.00..
+[SPELLING_STICK]
+; a pencil, kind of
+A=ffc83a cloth
+B=ff8aa8 cloth
+C=f0d8b0 leather
+D=3a3a4a leather
+:hand
+:look
+................
+............BB..
+...........BBBB.
+..........DDBBB.
+.........AADDB..
+........AAAAD...
+.......AAAAA....
+......AAAAA.....
+.....AAAAA......
+....AAAAA.......
+...AAAAA........
+..CAAAA.........
+..CCAA..........
+.DCCC...........
+.DD.............
+................
+@4,4
+......5
+.....5.
+....5..
+...5...
+..5....
+.5.....
+[MEDIOCRE_FISH_DRAWING]
+A=f4f0e4 cloth
+B=4a4a6a cloth
+:look
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+@2,4
+b...bbbbb...
+bb.b.....b..
+b.b.....b.b.
+b.b........b
+b.b....bbbb.
+bb.b.....b..
+b...bbbbb...
+[SPLENDID_FISH_DRAWING < MEDIOCRE_FISH_DRAWING]
+B=ff8a2a cloth
+C=3aa8f0 cloth
+D=ffd23a metal
+:look
+DDDDDDDDDDDDDDDD
+DCCCCCCCCCCCCCCD
+DCCCCCCCCCCCCCCD
+DCCCCCCCCCCCCCCD
+DCCCCCCCCCCCCCCD
+DCCCCCCCCCCCCCCD
+DCCCCCCCCCCCCCCD
+DCCCCCCCCCCCCCCD
+DCCCCCCCCCCCCCCD
+DCCCCCCCCCCCCCCD
+DCCCCCCCCCCCCCCD
+DCCCCCCCCCCCCCCD
+DCCCCCCCCCCCCCCD
+DCCCCCCCCCCCCCCD
+DCCCCCCCCCCCCCCD
+DDDDDDDDDDDDDDDD
+@2,4
+.....BBB....
+B..BBBBBBB..
+BBBBBBBBBBB.
+.BBBBBBBBBBB
+BBBBBBBBBBB.
+B..BBBBBBB..
+.....BB.....
+@11,6
+K
+[THE_SOUP_PAINTING]
+; tomato
+A=ffd23a metal
+B=f0384a cloth
+C=f4f4f8 bone
+D=3a4a8a cloth
+:look
+AAAAAAAAAAAAAAAA
+ADDDDDDDDDDDDDDA
+ADDDDDDDDDDDDDDA
+ADDDCCCCCCCCDDDA
+ADDDBBBBBBBBDDDA
+ADDDBBBBBBBBDDDA
+ADDDBBBBBBBBDDDA
+ADDDBBAAAABBDDDA
+ADDDCCAAAACCDDDA
+ADDDCCCCCCCCDDDA
+ADDDCBCBCBCCDDDA
+ADDDCCCCCCCCDDDA
+ADDDCCCCCCCCDDDA
+ADDDDDDDDDDDDDDA
+ADDDDDDDDDDDDDDA
+AAAAAAAAAAAAAAAA
+[WARDEN_ART]
+A=6a4a2a leather
+B=0a3a4a cloth
+C=3af0e0 glow
+D=1a6a78 cloth
+:look
+AAAAAAAAAAAAAAAA
+ABBBBBBBBBBBBBBA
+ABDDBBBBBBBBDDBA
+ABCDDBBBBBBDDCBA
+ABBDDDDDDDDDDBBA
+ABBBDDDDDDDDBBBA
+ABBBDDDDDDDDBBBA
+ABBBDDDDDDDDBBBA
+ABBBDDDDDDDDBBBA
+ABBDDDDDDDDDDBBA
+ABBDDCDCCDCDDBBA
+ABBDDCDCCDCDDBBA
+ABBDDDDDDDDDDBBA
+ABBDDDDDDDDDDBBA
+ABBBBBBBBBBBBBBA
+AAAAAAAAAAAAAAAA
+[WET_NAPKIN]
+A=e8f0f8 cloth
+B=6ab8f0 gem
+C=8a94b0 cloth
+:look
+...AAAAAAAAAA...
+.AAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+.AAAAAAAAAAAAAAA
+.AAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAAA
+.AAAAAAAAAAAAAAA
+..AAAAAAAAAAAA..
+....BB...BB.....
+.....B..........
+@3,3
+h.hh.h.h
+........
+hh.h.hhh
+........
+h.hhh...
+[ALCHEMIST_RECIPE]
+A=f0dcb0 cloth
+B=8a3ad0 gem
+C=5a4a3a cloth
+:look
+..AAAAAAAAAAAA..
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+..AAAAAAAAAAAA..
+@4,2
+..hhhh..
+...44...
+...44...
+..BBBB..
+.BBBBBB.
+BBBBBBBB
+.BBBBBB.
+........
+hh.hhh.h
+........
+h.hh.hhh
+; dungeon abilities, hypixel uses bedrock for them
+[EXPLOSIVE_SHOT_ABILITY]
+A=ff6a1a glow
+B=ffe87a glow
+C=c8d0e0 metal
+D=8a5a30 leather
+:look
+....AAAAA.......
+..AAAAAAAAA.....
+.AAABBBBBAAA....
+.AABBBBBBBAA....
+AABBBBBBBBBAA...
+AABBBCCCBBBAA...
+AABBBCCCBBBAA...
+AABBBCCDBBBAA...
+.AABBBBDDDAA....
+.AAABBBBDDDA....
+..AAAAAAADDD....
+....AAAAA.DDD...
+...........DDD..
+............DDDC
+.............DCC
+............CCC.
+[THUNDERSTORM_ABILITY]
+A=5a6488 cloth
+B=ffe04a glow
+C=6ac0ff gem
+:look
+.....AAAAA......
+...AAAAAAAAA....
+..AAAAAAAAAAAA..
+.AAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+.AAAAAAAAAAAAAA.
+......BBBB......
+.C...BBBB...C...
+.C..BBBB....C.C.
+...BBBBBBB....C.
+.C...BBBB..C....
+.C..BBBB...C....
+....BBB.......C.
+...BBB........C.
+...B............
+[RAGNAROK_ABILITY]
+; everything burns and the axe is why
+A=c8d0dc metal
+B=ff5a1a glow
+C=8a5228 leather
+D=ffd84a glow
+:look
+.B....BB....B...
+BB...BBBB..BBB..
+BBB.BBDDBBBBDBB.
+.AAAABDDCBAAAAB.
+AAAAAABDCAAAAAA.
+AAAAAAACCAAAAAAA
+AAAAAAACCAAAAAAA
+AAAAAAACCAAAAAAA
+AAAAAAACCAAAAAAA
+.AAAAAACCAAAAAA.
+..AAA..CC..AAA..
+.......CC.......
+.......CC.......
+.......CC.......
+.......CC.......
+.......CC.......
+[CASTLE_OF_STONE]
+A=9a9aa8 bone
+B=4a5ac8 cloth
+:look
+.AA...AAAA...AA.
+AAAA..AAAA..AAAA
+AAAA..AAAA..AAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+.AAAAAAAAAAAAAA.
+................
+................
+@6,7
+.00.
+0000
+0000
+0000
+0000
+0000
+@1,5
+KK..........KK
+KK..........KK
+@1,9
+11...1..1...11
+...11....11...
+1..........1..
+; what you click to get out of something
+[stop]
+A=e8303c metal
+B=ffffff bone
+:look
+....AAAAAAAA....
+..AAAAAAAAAAAA..
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+..AAAAAAAAAAAA..
+....AAAAAAAA....
+@4,4
+BB....BB
+BBB..BBB
+.BBBBBB.
+..BBBB..
+..BBBB..
+.BBBBBB.
+BBB..BBB
+BB....BB
+[CANCEL_PARKOUR_ITEM CANCEL_RACE_ITEM CANCEL_WIZARDMAN_RACE_ITEM LEAVE_CHALLENGE_BUTTON < stop]
+[SUPER_LEECH_MODIFIER]
+A=6a1a3a fur
+B=ff4a6a gem
+C=f8f0e8 bone
+:look
+................
+.....AAAAAA.....
+...AAAAAAAAAA...
+..AAAAAAAAAAAA..
+.AAAAAAAAAAAAAA.
+.AAAA0BBBB0AAAA.
+AAAA0BBBBBB0AAAA
+AAAABBBBBBBBAAAA
+AAAABBBKKBBBAAAA
+AAAABBBKKBBBAAAA
+AAAABBBBBBBBAAAA
+AAAA0BBBBBB0AAAA
+.AAAA0BBBB0AAAA.
+..AAAAAAAAAAAA..
+...AAAAAAAAAA...
+.....AAAAAA.....
+@5,6
+.kkkk.
+k....k
+......
+......
+k....k
+.kkkk.
+[BOOK_OF_STATS]
+A=3a5ac8 leather
+B=f4ead0 bone
+C=5af08a glow
+:look
+................
+.AAAAAAAAAAAAA..
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAA.
+BBBBBBBBBBBBBBB.
+BBBBBBBBBBBBBBB.
+.AAAAAAAAAAAAAA.
+................
+@4,3
+.......CC
+.......CC
+....CC.CC
+....CC.CC
+.CC.CC.CC
+.CC.CC.CC
+.CC.CC.CC
+.CC.CC.CC
+[CACTUS_FLOWER]
+A=ff6ab0 gem
+B=ffe04a cloth
+C=5aa03a cloth
+:look
+......AA........
+.AA..AAAA..AA...
+AAAA.AAAA.AAAA..
+AAAAAAAAAAAAAA..
+.AAAAAAAAAAAA...
+..AAABBBBAAAA...
+AAAABBBBBBAAAAA.
+AAAABBBBBBAAAAA.
+AAAABBBBBBAAAAA.
+..AAABBBBAAAA...
+.AAAAAAAAAAAAA..
+AAAAAAAAAAAAAA..
+AAAA.AAAA.AAAA..
+.AA.CAAAAC.AA...
+..CCC.AA.CCC....
+...CC....CC.....
+[HELMET_OF_LIVE_RELOADING]
+A=3ad0f0 gem
+B=ffe04a glow
+C=2a5a7a metal
+:look
+................
+................
+...AAAAAAAAAA...
+..AAAAAAAAAAAA..
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+.AAAA000000AAAA.
+.AAA00000000AAA.
+.CCC........CCC.
+.CCC........CCC.
+................
+................
+................
+@5,3
+.BBBB.
+BB..BB
+B...BB
+BB.BBB
+.BB...

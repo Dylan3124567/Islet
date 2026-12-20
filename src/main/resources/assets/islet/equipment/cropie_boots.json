@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "islet:cropie"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "islet:cropie"
+   }
+  ]
+ }
+}

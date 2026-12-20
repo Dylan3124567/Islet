@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "islet:moogma"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "islet:moogma"
+   }
+  ]
+ }
+}

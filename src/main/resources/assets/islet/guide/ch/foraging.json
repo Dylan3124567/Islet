@@ -1,0 +1,176 @@
+{
+  "id": "foraging",
+  "part": "journey",
+  "title": "Foraging: Galatea and Beyond",
+  "summary": "Leave the Park for Galatea: Moonglade Marsh, Torrhus Canyon, giant trees, the Hunting skill and the fishing island of Lotus Atoll.",
+  "icon": "TREECAPITATOR_AXE",
+  "level": [60, 160],
+  "pages": [
+    {
+      "id": "foraging_overview",
+      "title": "Foraging today",
+      "summary": "Why foraging stopped being only the Park, and what is new.",
+      "blocks": [
+        {"t": "p", "text": "Foraging used to mean standing in [[#park]] and chopping logs. That is where you still start, but the skill has since grown into its own region of islands, with big trees, its own talent tree and a whole new skill (Hunting) beside it. The current game data names these places **Moonglade Marsh** and **Torrhus Canyon**, both part of an archipelago the community wiki calls Galatea."},
+        {"t": "p", "text": "Foraging here is closer to a crafted activity than to the old click and wait. You break trees in the right order, in a group, for a gift chest. You hunt and trap mobs for shards. You turn Forest Essence into permanent upgrades. If you enjoyed the progression of mining in [[#hotm]], you will recognise the pattern."},
+        {"t": "hint", "kind": "info", "text": "I could not confirm every detail of the latest Foraging update from a source I could read. Where this chapter gives a number, it comes from the item data or from the community wiki. Where it says 'the wiki says', check the in game menu before you spend coins on it."},
+        {"t": "h", "text": "Pages in this chapter"},
+        {"t": "list", "items": [
+          "[[#foraging_start]] tells you how to get there and what to do first.",
+          "[[#foraging_trees]] explains trees, tree gifts and the Heart of the Forest.",
+          "[[#foraging_hunting]] covers the Hunting skill, shards and the tools.",
+          "[[#foraging_agatha]] is about Agatha, Starlyn contests and Moonglade's money.",
+          "[[#foraging_lotus]] covers Lotus Atoll and its frogs, a fishing island.",
+          "[[#foraging_npcs]] lists the NPCs worth your time.",
+          "[[#foraging_mistakes]] collects the mistakes and gives the next step."
+        ]},
+        {"t": "p", "text": "Come here after you have a decent weapon and a few skill levels, around the middle of the game. If you are not there yet, go through [[#park]], [[#dwarven]] and [[#dungeons]] first. When you are done, [[#endgame]] shows where the game leads."}
+      ]
+    },
+    {
+      "id": "foraging_start",
+      "title": "Getting there and first steps",
+      "summary": "Requirements, the first quests and what to bring.",
+      "blocks": [
+        {"t": "p", "text": "Galatea is reached from the Park. The community wiki says you need Foraging level 12 for the first island, Moonglade Marsh, and Foraging 12 plus Heart of the Forest level 4 for the second island, Torrhus Canyon. If a portal refuses you, the message tells you what is missing."},
+        {"t": "steps", "items": [
+          "Level your Foraging skill to 12 in the Park, see [[#levels_skills]].",
+          "Go through the Galatea portal and arrive at Moonglade Marsh.",
+          "Talk to [[HINA_NPC]], who unlocks the Heart of the Forest and the quest chapters of the island.",
+          "Visit [[AURYON_NPC]] to learn the lasso and [[DAX_NPC]] to learn huntraps, which are the start of Hunting.",
+          "Chop your first trees. Fig trees on the upper marsh are the easiest.",
+          "Collect Forest Essence and spend it with [[ROSEMARY_NPC]], see [[#foraging_trees]]."
+        ]},
+        {"t": "npcs", "rows": [
+          {"id": "HINA_NPC", "mark": "required", "why": "She starts the island chapters and unlocks the Heart of the Forest, which the second island needs.", "reward": "Quest chapters and the Heart of the Forest."},
+          {"id": "HELIA_NPC", "mark": "required", "why": "She is her counterpart on Torrhus Canyon and unlocks the chapters of that island.", "reward": "Chapters for Torrhus Canyon."},
+          {"id": "AURYON_NPC", "mark": "required", "why": "He teaches the lasso, the tool you need to start hunting forest mobs."}
+        ]},
+        {"t": "h", "text": "What to bring"},
+        {"t": "list", "items": [
+          "A good axe. The [[TREECAPITATOR_AXE]] is a classic, and the island also gives its own axes, such as the [[FIGSTONE_AXE]].",
+          "Foraging Wisdom and Foraging Fortune gear, such as the [[MOONGLADE_ARTIFACT]] and friends, and a pet that helps your foraging, see [[#pets]].",
+          "A weapon you trust, since the islands have strong mobs, see [[#dungeons]].",
+          "An empty inventory and a sack. Logs add up fast, and the [[BEGINNER_FORAGING_SACK]] keeps them."
+        ]},
+        {"t": "hint", "kind": "tip", "text": "A group makes this region easier. Tree gifts scale with participation, so chopping with friends gets everyone the full reward."}
+      ]
+    },
+    {
+      "id": "foraging_trees",
+      "title": "Trees, tree gifts and the Heart of the Forest",
+      "summary": "The new way to chop wood.",
+      "blocks": [
+        {"t": "p", "text": "The islands have three kinds of large trees. Each has a toughness value and a correct order in which its parts must be cut. Cutting in the wrong order gives 50 percent fewer logs, so learn the order of each tree before you chop."},
+        {"t": "table", "head": ["Tree", "Where", "Cut order"], "rows": [
+          ["Fig", "Upper Moonglade Marsh", "Trunk, then branches"],
+          ["Mangrove", "Murkwater Loch in Moonglade Marsh", "Branches, then trunk, then roots"],
+          ["Helix", "Torrhus Canyon", "Beige logs, then red logs"]
+        ]},
+        {"t": "p", "text": "Fig has a toughness of 10, mangrove 50 and helix 150, which tells you the order of difficulty. Their logs are [[ENCHANTED_FIG_LOG]], [[ENCHANTED_MANGROVE_LOG]] and [[ENCHANTED_HELIX_LOG]] once enchanted."},
+        {"t": "h", "text": "Tree gifts"},
+        {"t": "p", "text": "When a Fig, Mangrove or Helix tree is cut down completely, the people who helped receive a **tree gift**. Rewards grow with how much of the tree you broke, and you reach all rewards once you have broken a third of it. This is why chopping together is better than chopping alone. The item [[SKYBLOCK_FIG_TREE_GIFTS]] shows what a fig gift is."},
+        {"t": "h", "text": "Heart of the Forest"},
+        {"t": "p", "text": "The Heart of the Forest is the foraging counterpart to [[#hotm|Heart of the Mountain]]. It has its own levels (8 in the game data), you earn its XP from foraging activities, and you spend Forest Essence in the island shops to unlock perks. It also gates access to Torrhus Canyon, as described in [[#foraging_start]]."},
+        {"t": "npcs", "rows": [
+          {"id": "ROSEMARY_NPC", "mark": "worth", "why": "She sells permanent perks for Forest Essence, which makes her the best use of the essence you collect.", "wants": "[[ESSENCE_FOREST]]", "reward": "Foraging perks."},
+          {"id": "FORAGER_DANIEL_NPC", "mark": "worth", "why": "He teaches you how to cut Helix trees properly, which is hard to guess alone."}
+        ]},
+        {"t": "hint", "kind": "warn", "text": "Do not start on a helix tree before you have read the cut order. A wrong cut wastes half of the logs and the time you spent."}
+      ]
+    },
+    {
+      "id": "foraging_hunting",
+      "title": "Hunting",
+      "summary": "A new skill built on shards.",
+      "blocks": [
+        {"t": "p", "text": "Hunting is a skill of its own, with a level cap of 50. You gain Hunting XP by capturing mobs, catching critters, and fusing or charming shards. Each level gives Hunting Fortune, Charm Chance and SkyBlock XP, and level 15 unlocks the Critter Safari. A shard is a collectible that gives you an attribute, see [[#attributes]]."},
+        {"t": "p", "text": "There are five ways to get a shard, each with its own tool."},
+        {"t": "table", "head": ["Method", "Tool you need", "How it works"], "rows": [
+          ["Forest", "A lasso, starting with the [[ABYSMAL_LASSO]]", "Cast it, then wait for the stamina bar to run out and the REEL prompt to appear"],
+          ["Water", "A fishing net, starting with the [[BASIC_FISHING_NET]]", "Some mobs are caught immediately, others lose health first"],
+          ["Combat", "A huntaxe, starting with the [[VENATOR_GENESIS]], and a pocket black hole", "The axe brings the mob down to almost nothing, then the black hole captures it"],
+          ["Charm", "A charming effect such as Salt", "Killing a mob while it is active gives a small chance of its shard"],
+          ["Trap", "A huntrap, starting with the [[RETIA_BASICA]]", "You place it where mobs hold shards and wait"]
+        ]},
+        {"t": "p", "text": "The XP depends on the rarity of the shard: according to the wiki, a legendary shard gives 1,000 Hunting XP from hunting, 10 times that from charming, and a smaller amount from fusing. Getting level 50 takes a lot of work, so expect it to be a long term goal."},
+        {"t": "items", "title": "Hunting tools", "ids": ["ABYSMAL_LASSO", "VINERIP_LASSO", "BASIC_FISHING_NET", "GIGANTIC_FISHING_NET", "VENATOR_GENESIS", "SILVA_DOMINUS", "SMALL_POCKET_BLACK_HOLE", "RETIA_BASICA", "HUNTING_TOOLKIT"]},
+        {"t": "npcs", "rows": [
+          {"id": "DAX_NPC", "mark": "required", "why": "He teaches huntraps, one of the five methods."},
+          {"id": "TEDDY_NPC", "mark": "worth", "why": "He teaches you how to hunt certain creatures, and is a good first stop for shard tips."},
+          {"id": "DAVID_HUNTERBOROUGH_NPC", "mark": "worth", "why": "His trap and salt hunt milestones give extra Hunting XP.", "reward": "Hunting XP milestones."}
+        ]},
+        {"t": "p", "text": "Hunting also shows up in the [[#museum_categories|Museum]] with 25 items, and the [[#bestiary_overview|Bestiary]] has special brackets for shards. The more shards you collect, the stronger your attribute build, see [[#attributes]]."}
+      ]
+    },
+    {
+      "id": "foraging_agatha",
+      "title": "Agatha and Starlyn contests",
+      "summary": "A daily task board that pays Heart of the Forest XP.",
+      "blocks": [
+        {"t": "p", "text": "[[AGATHA_NPC]] stands at Murkwater Loch in Moonglade Marsh. She hosts the **Starlyn Contests**, daily foraging tasks that were added in 2025. Finishing them gives you Heart of the Forest XP and Agatha's coupons, which you spend in her shop. She also sells many foraging items, so she is the single most useful NPC in the marsh once you have the basics."},
+        {"t": "npcs", "rows": [
+          {"id": "AGATHA_NPC", "mark": "worth", "why": "The daily contests are a steady source of Heart of the Forest XP and coupons, and her shop is large.", "wants": "Contest tasks, done each day.", "reward": "[[AGATHA_COUPON]] and shop items such as [[STARLYN_PRIZE]]."},
+          {"id": "MIRIA_NPC", "mark": "worth", "why": "She introduces the contests on Torrhus Canyon and has a large shop.", "reward": "Shop items for Torrhus Canyon."}
+        ]},
+        {"t": "hint", "kind": "tip", "text": "Do the daily contest at the start of a play session. It is short and it gives you an early boost in Heart of the Forest XP, which is what unlocks the second island."},
+        {"t": "p", "text": "The wiki also describes frogs. These are not Agatha's: they belong to the fishing island of [[#foraging_lotus]]. There is a frog pet, see [[FROG;0]], and the Treefrog shard, [[ATTRIBUTE_SHARD_FORAGING_FROG;1]]. I could not confirm a special quest that links Agatha to the frog, so I left it out."}
+      ]
+    },
+    {
+      "id": "foraging_lotus",
+      "title": "Lotus Atoll and the frogs",
+      "summary": "A fishing island in the same family of updates.",
+      "blocks": [
+        {"t": "p", "text": "Lotus Atoll is listed in the game data as an island of its own, but the wiki treats it as a **fishing** island. To reach it you need Fishing level 10, then you talk to [[RESEARCHER_GILBERT_NPC]] in Backwater Bayou and use the ship navigator, which lists it as the second island. Read [[#fishing]] for the bigger picture."},
+        {"t": "list", "items": [
+          "**Chapters:** [[RESEARCHER_BETTY_NPC]] lists 47 tasks in total. When you finish all of them you earn the Pearl of the Lotus, a permanent Trophy Chance bonus.",
+          "**Trophy frogs:** 12 species, each in bronze, silver, gold and diamond tiers. Hand them to [[RESEARCHER_RIBERY_NPC]] for Lotus.",
+          "**Lotus collection:** unlocks recipes such as [[FROGGLES]], which also reveal wormholes.",
+          "**Weather:** rain and blossoming periods change the catch rates.",
+          "**Sea creatures:** Atoll Croaker, Lotus Guardian, gorF, Drowned Captain, Puddle Jumper and Frog Prince."
+        ]},
+        {"t": "npcs", "rows": [
+          {"id": "RESEARCHER_RIBERY_NPC", "mark": "required", "why": "He runs the trophy frog trades and the Lotus collection rewards, so he is the centre of the island."},
+          {"id": "RESEARCHER_BETTY_NPC", "mark": "worth", "why": "She holds the list of chapters, 47 tasks that end with a permanent bonus."},
+          {"id": "LOTUS_EATER_NPC", "mark": "flavor", "why": "He appears after you throw 4 Frogcoins into the cave's pool, and sells a Frogspawn bucket."}
+        ]},
+        {"t": "p", "text": "The island has 6 fairy souls, see [[#fairy_souls_where]]."}
+      ]
+    },
+    {
+      "id": "foraging_npcs",
+      "title": "NPCs worth your time",
+      "summary": "A quick list of who to talk to on the foraging islands.",
+      "blocks": [
+        {"t": "npcs", "rows": [
+          {"id": "SAWYER_NPC", "mark": "worth", "why": "He sells the Foraging Fortune Booster, a plain upgrade for a skill you will use constantly.", "reward": "Foraging Fortune Booster."},
+          {"id": "MAXIM_NPC", "mark": "worth", "why": "He sells booster upgrades for the foraging boosters, which keeps them useful at higher levels."},
+          {"id": "ANT_NPC", "mark": "worth", "why": "He sells minion upgrade stones for foraging minions.", "reward": "Tier XII Foraging Minion Upgrade Stones."},
+          {"id": "FORAGER_ROWAN_NPC", "mark": "flavor", "why": "He owns a sloth pet and is more of a story NPC."},
+          {"id": "KIARA_NPC", "mark": "flavor", "why": "An Abiphone contact on Moonglade Marsh, worth adding for the XP, see [[#abiphone_contacts]]."},
+          {"id": "KYSHA_NPC", "mark": "flavor", "why": "Another Abiphone contact on the marsh."},
+          {"id": "SAFARI_MANAGER_NPC", "mark": "flavor", "why": "He manages the Critter Safari, which opens at Hunting level 15."}
+        ]},
+        {"t": "p", "text": "The marsh and the canyon have many more NPCs than this. Most are quest givers whose stories add up to the island chapters, so talk to anyone with a quest marker once, and move on."}
+      ]
+    },
+    {
+      "id": "foraging_mistakes",
+      "title": "Mistakes and the next step",
+      "summary": "What to avoid, and where to go afterwards.",
+      "blocks": [
+        {"t": "hint", "kind": "warn", "text": "Chopping a tree in the wrong order gives 50 percent fewer logs. Read the cut order of each kind before you start, see [[#foraging_trees]]."},
+        {"t": "hint", "kind": "warn", "text": "Do not sell your first shards. Many are needed for fusion and for your attribute build, see [[#attributes]]."},
+        {"t": "hint", "kind": "warn", "text": "Do not go to the second island with an under levelled Heart of the Forest. You will be stopped at the portal, and you lose time walking back."},
+        {"t": "list", "items": [
+          "Do not skip the daily Starlyn contest, it is the easiest XP of the Heart of the Forest.",
+          "Do not forget the sack for logs, or your inventory fills in minutes.",
+          "Do not chop alone if friends are around. Tree gifts depend on participation."
+        ]},
+        {"t": "h", "text": "Where to go next"},
+        {"t": "p", "text": "Once you can chop and hunt comfortably, add the new skill to your routine instead of switching to it. Keep going with [[#dungeons]] for gear and [[#crimson]] for the late game, or go to [[#endgame]] to see how all of it fits together."}
+      ]
+    }
+  ]
+}

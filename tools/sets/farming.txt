@@ -1,0 +1,883 @@
+[FARM_SUIT]
+; straw hat, red checks, denim, muddy boots
+A=4a5c9a cloth
+B=d8b04a metal
+C=d32a22 cloth check
+D=f0c84a cloth
+E=4a3424 leather
+:hat straw
+A=ecd272 cloth weave
+B=c8281e cloth
+@2,9
+5
+@11,6
+4
+5
+:chest overalls
+@5,7
+111111
+144441
+@9,6
+.q
+qo
+:back
+@3,5
+.bb.
+.bb.
+:legs pants
+B=4a5c9a cloth
+@3,8
+eeb
+dcb
+@3,12
+4443
+@10,12
+4333
+:boots waders
+A=7a4c2c leather
+B=5a3a24 leather
+@1,10
+tt
+@12,11
+st
+:boot
+@0,5
+t.s.t.t..s.t.t.s
+[FARM_ARMOR]
+; stuffed and tied like a hay bale, straw sticking out everywhere
+A=e8c640 cloth ribs
+B=a8641e leather
+C=b83222 cloth
+D=f6e08a cloth
+E=a8641e leather
+:hat box
+A=e8c640 cloth weave
+@4,3
+bb
+bb
+bb
+@10,3
+bb
+bb
+bb
+@0,1
+.4.5..4...3..4
+:face
+@1,0
+bb..bb
+bb..bb
+bb..bb
+:side
+@2,0
+bb..
+bb..
+bb..
+bb..
+bb..
+bb..
+bb..
+bb..
+:nape
+@1,0
+bb..bb
+bb..bb
+bb..bb
+bb..bb
+bb..bb
+bb..bb
+bb..bb
+bb..bb
+:chest vest
+B=e8c640 cloth
+@5,1
+..db..
+hcddbh
+ihhhhg
+.ihhg.
+..hg..
+@0,7
+4.3
+@13,8
+3.2
+:front
+@0,0
+hd....dh
+ihhhhhhg
+.ihhhhg.
+..ihhg..
+...hg...
+:back
+@0,1
+hihhhhih
+.ihhhhh.
+..ihhh..
+...hh...
+:legs pants
+B=a8641e leather
+@3,13
+4_3_4
+@9,13
+4_3_4
+@3,7
+ttt
+@10,7
+tss
+:boots boots
+A=a8641e leather
+B=e8c640 cloth
+@1,3
+.5.4.5
+@9,3
+4.5.3.
+[FARMER]
+; work boots with a wheat ear pressed into the leather
+A=b5581c leather
+B=6b3a1c leather
+D=f2d060 cloth
+:boots tall
+B=6b3a1c leather
+@3,6
+.qp
+qp.
+@3,8
+qo.
+@10,6
+qp.
+.qp
+@11,8
+on
+[RANCHERS]
+; black riding boots, star spurs, fancy stitching
+A=2b2426 leather
+B=c83a28 cloth
+C=c9ccd4 metal
+D=f2c84a metal
+:boots high
+B=8c2a1e leather
+@3,3
+p4p
+4p4
+p.p
+@10,3
+o3o
+3o3
+o.o
+@7,9
+jk
+hi
+@7,11
+g
+:boot
+@5,1
+pp
+[MELON]
+; a tater sack: burlap, rope belt and sprouting eyes
+A=d3a65c cloth weave
+B=8c5c24 leather
+C=7a4e26 leather
+D=7fb83c cloth
+E=8c5c24 leather
+:chest tunic
+A=ecc47c cloth weave
+@5,9
+1...
+@4,5
+1......1
+....1...
+@2,2
+p
+q
+@9,11
+pn
+1
+:front
+@0,3
+.q.43...
+.p133.q.
+...33.1.
+.1......
+@5,8
+pn
+.1
+:back
+@2,2
+1...1
+..1..
+:legs shorts
+A=c8973a cloth weave
+@4,5
+1
+@3,8
+0_0__
+@9,8
+0__0_
+:boots bandaged
+A=9a5a1e leather
+@4,3
+p.
+no
+@12,4
+p
+[CROPIE]
+; overgrown melon rind breastplate with the red showing
+A=2f7d34 leather ribs
+B=9fd05a cloth
+C=e2384a cloth
+D=1a1216 cloth
+E=94451f leather
+:chest carapace
+A=2f7d34 leather ribs
+@4,4
+bjjjjjjb
+aijiiiha
+.bijihb.
+..bihb..
+...bb...
+@5,5
+p.p.p
+..p..
+:front
+@0,2
+bjjjjjjb
+aijpijha
+.bipihb.
+..bihb..
+...bb...
+:legs greaves
+A=8f4420 leather
+B=9fd05a cloth
+@3,8
+jih
+@10,8
+ihg
+:boots boots
+A=bb6535 leather
+B=2f7d34 leather
+[SQUASH]
+; dark gourd plates, curling tendrils, a blossom at the collar
+A=1c6b34 leather ribs
+B=f2b632 cloth
+C=e07a1c cloth
+D=7fd04a cloth
+:chest dragon
+A=14602c leather
+@0,0
+n...............
+no.............o
+.no..........on.
+@6,3
+deed
+ceec
+.cc.
+@4,8
+p......n
+.p....n.
+:legs puffy
+A=1a7034 leather
+B=7fd04a cloth
+@4,5
+c
+@11,8
+b
+:boots slippers
+A=1f7a3a leather
+B=7fd04a cloth
+C=f2b632 cloth
+[FERMENTO]
+; somebody is brewing in there, barrel staves and green bubbles
+A=8a5a2c leather bark
+B=5a5e62 metal
+C=58890c cloth
+D=b6f03c glow
+:same chest legs boots
+:chest tabard
+A=8a5a2c leather
+C=58890c leather
+@4,3
+bbccccbb
+@5,5
+4b3b4b
+@4,8
+bccccccb
+@5,9
+4b3b4b
+@6,11
+qp
+:front
+@0,1
+34b34b43
+34b34b43
+34bqpb43
+34bppb43
+34b34b43
+34b34b43
+bccccccb
+34b34b43
+34b34b43
+bccccccb
+:back
+@0,0
+34b34b43
+34b34b43
+bccccccb
+34b34b43
+34b34b43
+34b34b43
+bccccccb
+34b34b43
+34b34b43
+bccccccb
+:legs puffy
+A=6a9c1b cloth
+B=8a5a2c leather
+@4,5
+q.
+.p
+@11,8
+p
+:boots waders
+A=83b03b leather
+B=8a5a2c leather
+@4,4
+q
+.
+p
+@12,6
+q
+[HELIANTHUS]
+; a sunflower opened over iron, petals for shoulders
+A=8f979c metal
+B=ffd21c cloth
+C=5a3416 cloth
+D=4fa838 cloth
+:chest plate
+@0,0
+.d.d........d.c.
+eeded......ededc
+deeedd....ddddcb
+cddccb....bcccba
+bcccb......bccba
+@5,3
+.dcdc.
+dhhhhc
+cihihd
+dhhhhc
+cdcdcb
+.ocnb.
+..on..
+:front
+@0,0
+dd....dd
+.dcddcd.
+dchhhhcd
+.ihiihi.
+dchhhhcd
+.dcddcd.
+..oddn..
+:back
+@1,1
+dcddcd
+chhhhc
+dhiihd
+chhhhc
+dcddcd
+.dcnd.
+...n..
+..on..
+:arm
+@0,0
+deededeededd
+dddcdddcdddc
+c.c.c.c.c.c.
+:legs puffy
+A=f0c818 cloth
+B=4fa838 cloth
+@3,4
+hh
+:boots sabatons
+B=ffd21c cloth
+@2,9
+d
+d
+[PUMPKIN]
+; sprout: a young pumpkin, stem collar, leaves on the toes
+A=f0901e leather ribs
+B=4f9a34 cloth
+C=2c1a10 cloth
+D=8fd04a cloth
+:chest carapace
+A=f59a26 leather
+@6,0
+.pn.
+.no.
+bnob
+@4,4
+i.4454.h
+hi.44.hg
+....5...
+.h.hh.h.
+.hhhhhh.
+:front
+@0,0
+bb....bb
+.bb..bb.
+.i....i.
+.hi..ih.
+........
+h..hh..h
+.hhhhhh.
+..h..h..
+:back
+@2,0
+.nn.
+onno
+.oo.
+:legs puffy
+A=f2800e leather
+B=4f9a34 cloth
+:boots boots
+A=b8541a leather
+B=4f9a34 cloth
+@1,3
+.p.p.o
+@9,3
+p.o.n.
+[MUSHROOM]
+; red cap, white spots, pale gills under the hem
+A=d4241c cloth
+B=f0e4cc cloth
+C=ffffff cloth
+D=f0e4cc cloth
+:hat mushroom
+:chest poncho
+B=f0e4cc cloth
+@3,4
+jj...ji.
+jk..jki.
+@5,8
+.ij...hi.
+.ii....i.
+@2,7
+jj
+:legs shorts
+A=f0e4cc cloth
+B=d4241c cloth
+@4,4
+h
+:boots boots
+A=d4241c cloth
+B=f0e4cc cloth
+@3,8
+j
+@1,10
+j
+@12,9
+ii
+[CACTUS]
+; hollowed out cactus, needles left on
+A=3fa43a leather ribs
+B=8fd05a cloth
+C=f4f0d8 bone
+D=f07ab8 cloth
+E=2b6b2c leather
+:hat box
+@1,1
+k...k....k...k
+@0,5
+k
+@15,7
+j
+@6,0
+.qp.
+qpon
+:chest vest
+B=8fd05a cloth
+@1,2
+j...j......j..j
+@4,5
+j...j...
+@6,8
+j...j
+@4,12
+j...j..j
+@9,1
+qp
+pn
+:legs pants
+@2,4
+j
+@5,6
+j
+@10,5
+.j
+@3,9
+j
+@12,9
+j
+:boots sandals
+A=3fa43a leather
+B=8a6a3c leather
+[LEAFLET]
+; leaves tied together in a hurry
+A=4fc047 cloth
+B=2f7a32 cloth
+C=8a5f34 leather
+D=d8e86a cloth
+E=8a5f34 leather
+:hat leaves
+:chest vest
+B=2f7a32 cloth
+@3,4
+.2.bb.2b..
+b.b..b..b.
+..2bb..b..
+@4,10
+2.bb.2.b
+.b..b.b.
+:legs shorts
+B=2f7a32 cloth
+@3,3
+b.2b..b.2b
+.b..2b..b.
+@3,8
+_2_2
+@9,8
+2_2_
+:boots sandals
+B=8a5f34 leather
+[GROWTH]
+; bark plates with fresh shoots pushing through
+A=2f9a3a cloth
+B=7a5230 leather bark
+C=5a3a22 leather
+D=b8f06a glow
+E=5a3a22 leather
+:hat wreath
+@6,2
+.po.
+..o.
+:chest tabard
+C=7a5230 leather bark
+@6,4
+.qo.
+q.on
+.pn.
+..n.
+.n..
+:front
+@0,4
+...on...
+:back
+@2,1
+q..o
+.po.
+..n.
+.n..
+:legs greaves
+B=7a5230 leather bark
+@4,10
+q
+:boots boots
+A=7a5230 leather bark
+B=2f9a3a cloth
+@1,9
+p
+[CANOPY]
+; a rangers poncho under the treetops, brown boots
+A=0f6a34 cloth
+B=5fae4a cloth
+C=3a2410 leather
+:chest cape
+@5,3
+.b..b.
+@3,5
+b.1b..b.1b
+:legs pants
+A=1a7a2a cloth
+B=3a2410 leather
+@3,4
+..b
+.b.
+b..
+@10,9
+b.
+.b
+@2,2
+BBBBBBBBBBBB
+@3,7
+BBB
+@10,7
+BBB
+:boots tall
+A=4a2c14 leather
+B=0f6a34 cloth
+[FIG]
+; figmail, purple fruit scales on green cloth
+A=6b3a8a leather scale
+B=1c9759 cloth
+C=e2748a cloth
+D=f4d8a0 cloth
+:chest scale
+B=1c9759 cloth
+C=1c9759 cloth
+@5,10
+.hjjh.
+@6,4
+.bb.
+cjkb
+cpjb
+.bb.
+:front
+@2,2
+.bb.
+cjkb
+bpjb
+.bb.
+:back
+@2,2
+.bb.
+cdcb
+bdcb
+.bb.
+:legs mail
+A=1c9759 cloth
+C=6b3a8a leather
+:boots boots
+A=1c9759 cloth
+B=6b3a8a leather
+[HELIX_ARMOR]
+; bark twisted round and round like rope, the boots have the same dark bands
+A=e0561a leather
+C=3c2a3e leather
+D=4fc4bc glow
+:same around
+:chest shirt
+:legs pants
+:boots tall
+B=3c2a3e leather
+:icon chest
+................
+..000......000..
+.05540....04330.
+0555440..0443320
+0554443003443320
+0ih0554444330hg0
+04305ih444330320
+.00044ihh433000.
+...05544ihg30...
+...0ih5544ih0...
+...044ih54430...
+...05544ihh30...
+...0hh5544ih0...
+....0ihh4330....
+.....000000.....
+................
+:icon legs
+................
+..iiihhhhhgggg..
+..055544443320..
+..0ih544443ih0..
+..055ih443hg20..
+..055440033320..
+..0ih40..03ih0..
+..05ih0..0hg20..
+..05540..03320..
+..0ih40..03ih0..
+..05ih0..0hg20..
+..05540..03320..
+..0ih30..03hg0..
+..04430..03210..
+..00000..00000..
+................
+[RABBIT]
+; soft white coat with a bob tail and big feet
+A=d4d8e0 fur fur
+B=ffffff fur
+C=f2a8bc cloth
+E=b08a6a leather
+:chest vest
+@6,2
+.hh.
+hiih
+.hh.
+:back
+@2,8
+.de.
+deed
+cddc
+:legs shorts
+@4,5
+5
+:boots claws
+C=f2a8bc cloth
+@0,9
+4
+44
+[BERSERKER]
+; war paint on bare skin, fur on the shoulders, hot orange
+A=f08a24 leather
+B=7a3c1c fur fur
+C=3a2018 leather
+D=ffe04a glow
+E=c8281e cloth
+:chest harness
+@0,1
+.bcdb......ccb.
+bcddcb....cdccbb
+bdcdcb....ccdcba
+.bcbb......cbba.
+@4,4
+v......u
+.v....u.
+:back
+@0,0
+cd....dc
+dcc..ccd
+@3,4
+uu
+tt
+:legs shorts
+A=ffa526 leather
+B=3a2018 leather
+@3,4
+u
+tu
+@11,5
+u
+t
+:boots fluffy
+A=ffc41f leather
+B=7a3c1c fur
+[SPEEDSTER]
+; running gear, sugar white with a blue racing stripe
+A=e6f6f4 cloth
+B=2a9ad8 cloth
+C=c83a3a cloth
+D=ffffff glow
+:hat cowl
+@4,3
+5555BBBB
+D=ffd24a glow
+:chest shirt
+@4,6
+BBBBBBBB
+@4,8
+hhhhhhhh
+:back
+@0,5
+BBBBBBBB
+........
+hhhhhhhh
+@3,0
+bb
+:arm
+@0,1
+bbbbbbbbbbbb
+:legs pants
+B=2a9ad8 cloth
+@2,3
+.c
+.c
+.c
+.c
+.c
+.c
+.c
+.c
+.c
+@12,3
+b
+b
+b
+b
+b
+b
+b
+b
+b
+:boots sneakers
+C=c83a3a cloth
+:icon hat
+.....000000.....
+...0055ed4400...
+..05555ed444430.
+.05555feed444330
+.05555feedd44330
+055555feedd44330
+0555500000000330
+05550mrrqqqppm30
+05540mrWqqpppm20
+04440mqqpppoom20
+0444400000000320
+0eeddd0....0ddc0
+.033330....03330
+..03320....0320.
+...000......00..
+................
+[POTATO_CROWN]
+; king of the potato war
+A=f2c430 metal
+B=b08848 leather
+C=7a5a2a leather
+D=d8aa5c leather
+:hat crown
+@6,3
+.qqo
+qqpoo
+opKpm
+@2,10
+qonqponqponm
+@7,1
+.in.
+.hi.
+:icon hat
+................
+.....mmmm.......
+.mm.mrqqpm..mm..
+mrqmmqqKqpmmqpm.
+mqpm0mpqpm0mpom.
+.mm00.mmm.00mm..
+.0540.0540.0430.
+.05540555404330.
+.05555544443330.
+.0544rq44qp4320.
+.0444on44on3320.
+.04444444433320.
+.00000000000000.
+.0eeddddcccbbb0.
+.00000000000000.
+................
+[BIOHAZARD BIOHAZARD_SUIT]
+; yellow rubber, taped seams, the sign on the chest
+A=f5b40e leather
+B=3a3a3c leather
+C=2a2a2c leather
+D=1e1e20 metal
+:chest suit
+@4,3
+...KK...
+..K44K..
+.K.KK.K.
+.KK..KK.
+K..KK..K
+KK.KK.KK
+.K....K.
+:front
+@0,1
+........
+...KK...
+..K44K..
+..KKKK..
+.K.KK.K.
+KKK..KKK
+K.K..K.K
+.K....K.
+:legs puffy
+B=3a3a3c leather
+@3,7
+cccc
+@9,7
+bbbb
+:boots waders
+A=3a3a3c leather
+B=f5b40e leather

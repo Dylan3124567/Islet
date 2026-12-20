@@ -1,0 +1,385 @@
+; every dragon wears its own cut, not the same hide in eight colours
+[OLD_DRAGON]
+; worn out ivory hide, one horn snapped off, moss in the cracks
+A=e2d29a bone scale
+B=8c7040 leather
+C=a98748 bone
+D=6f8f3e cloth
+:chest dragon
+@13,0
+___
+0__
+@1,4
+.n
+no
+@4,6
+1.
+.1
+1.
+@10,9
+.1
+1.
+.1
+@9,12
+no
+:front
+@2,2
+jkki
+ihhg
+jkji
+ihhg
+jjji
+hhgg
+jiih
+hhgg
+.hg.
+@6,8
+no
+n.
+@0,5
+n
+o
+:back
+@1,1
+1....n
+.1..no
+..1..n
+.n.1..
+no..1.
+:arm
+@1,2
+no
+.n
+:legs plates
+@3,4
+.1
+1.
+@11,7
+no
+n.
+@10,11
+1
+:boots claws
+@3,6
+1
+@11,8
+no
+[STRONG_DRAGON]
+; a muscle cuirass with spiked shoulders
+A=cf1f3c metal
+B=f2b632 metal
+C=6e1620 leather
+D=ffe27a glow
+:chest plate
+@0,0
+.d.c........c.b.
+.c.b.1....1.c.b.
+@4,3
+34311432
+45542553
+44532443
+34421432
+12211221
+34431432
+12211221
+34431432
+12211221
+bdpqpobb
+:front
+@0,2
+45444433
+44432443
+34432433
+23321332
+33433322
+33432332
+23432322
+22332221
+cdpqpobb
+:back
+@0,2
+45444433
+44432443
+34422433
+33432332
+23432332
+23332322
+23332222
+12222211
+:legs greaves
+A=d9811a metal
+@4,2
+..pqpo..
+@3,5
+5
+@10,5
+4
+:boots sabatons
+A=eec327 metal
+B=cf1f3c metal
+@1,8
+.d
+d1
+[WISE_DRAGON]
+; a scholar dragon, scaled robe with an open eye on it
+A=22bcc6 cloth scale
+B=e6f4ff metal
+C=1b5f9e cloth
+D=9a5cff gem
+:chest robe
+@0,3
+.e
+e.5
+@14,3
+.d
+5.c
+@5,9
+.bddc.
+bdnpdb
+bdonWb
+.bccb.
+:front
+@1,7
+.bddb.
+bdnpdb
+bdonWb
+.bccb.
+:back
+@2,1
+.dd.
+.cc.
+..d.
+.dd.
+.cc.
+:arm
+@1,1
+ed
+.c
+:legs skirt
+@2,9
+..h..hh..h..
+.hih.ih.hih.
+hiiihiihiiih
+@6,1
+.dnpb
+:boots tall
+@3,6
+no
+@11,6
+on
+[SUPERIOR_DRAGON]
+; the golden king of them, ember wings on the shoulders and a heart stone
+A=efc916 metal scale
+B=fff0a8 metal
+C=dd5216 metal
+D=ff3a2a gem
+:chest dragon
+@0,0
+k..............i
+jk............ih
+hjk..........ihg
+ghj1........0hgg
+gg1..........0gg
+@5,3
+cdccdb
+dmnnmc
+cnqpnb
+cmpomb
+bdmmcb
+.bccb.
+:front
+@1,1
+cdddddcb
+dmnnmc
+cnqpnb
+cmpomb
+bdmmcb
+.bccb.
+:back
+@0,0
+jk....kj
+hjk..kjh
+.hjkkjh.
+..hjjh..
+...hh...
+:arm
+@0,0
+ijkkkkjijiih
+hijjjjihiihh
+ghijjihghhgg
+3h4ih4h33g3h
+234444333332
+233343323322
+cddeeddcccbb
+b..cc..bb..b
+:legs tassets
+@6,2
+.pn.
+@6,3
+.om.
+:boots claws
+A=ee6a18 metal
+B=efc916 metal
+C=fff0a8 bone
+[YOUNG_DRAGON]
+; light white mail with small sky wings, made for running
+A=dbe3f1 metal
+B=6fb2f6 cloth
+C=8c98b8 metal
+D=fff3a0 gem
+:chest scale
+@4,4
+e......d
+eed..dcb
+.ddedcb.
+..cpoa..
+...nm...
+:back
+@0,1
+de....ed
+cde..edc
+.cdeedc.
+.b.cc.b.
+b..bb..b
+:legs mail
+@3,10
+d
+cd
+@11,10
+.d
+dc
+:boots boots
+@0,4
+e.
+ed
+.dc
+..b
+@13,4
+.d
+dc
+cb.
+b..
+:boot
+@0,1
+.ede
+ddcd
+.cb.
+[HOLY_DRAGON]
+; green mail under a healers tabard
+A=e9efd8 cloth
+B=ffd85a metal
+C=2f9e46 metal scale
+D=3fdc58 glow
+:chest tabard
+@6,3
+.qp.
+qqpp
+.qp.
+.qo.
+:back
+@2,2
+.qp.
+qqpp
+qqpp
+.qp.
+.qp.
+.po.
+:legs mail
+A=2f9e46 metal scale
+C=e9efd8 cloth
+D=ffd85a metal
+:boots tall
+A=2f9e46 metal scale
+[UNSTABLE_DRAGON]
+; cracked shell with lightning running through
+A=8d1fc4 gem
+B=3a1458 leather
+C=3a1458 leather
+D=ffe23c glow
+:chest carapace
+@0,0
+.p............o.
+..p..........p..
+@5,2
+....qp
+...qp.
+..qpp.
+.qppp.
+...qp.
+..qp..
+.qp...
+.p....
+p.....
+@2,4
+p.
+.o
+@12,4
+.p
+o.
+:back
+@1,0
+....qp
+...qp.
+..qppp
+...qp.
+..qp..
+..p...
+.p....
+:arm
+@1,1
+.p.
+p..
+.p.
+:legs plates
+@4,4
+.q
+q.
+.p
+o.
+@11,7
+q.
+.p
+p.
+:boots claws
+C=ffe23c glow
+@3,6
+q.
+.p
+@11,5
+p.
+.q
+[PROTECTOR_DRAGON]
+; thick stone grey plates, a shield riveted on the chest
+A=96958c metal
+B=5c5a55 metal
+C=46423a leather
+D=d2b866 metal
+:chest plate
+@0,2
+1.5
+@14,2
+.1
+@4,3
+.nnnnnn.
+.npqpon.
+.npppon.
+.npp1on.
+.no1pom.
+..nopm..
+...nm...
+:back
+@0,3
+bddccddb
+bd....cb
+bc....cb
+bdccccbb
+:legs tassets
+D=d2b866 metal
+B=d2b866 metal
+:boots sabatons
+@2,5
+.p
+@3,8
+p
+@11,8
+o

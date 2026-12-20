@@ -1,0 +1,1 @@
+{"title": "^Community Shop$", "inventory": "fit", "bar": true, "width": 290, "blocks": [{"type": "cards", "slots": "0-44", "dense": true, "skipBar": true, "columns": 2, "fill": true, "value": "price", "title": "islet.menus.community.upgrades"}], "band": {"icon": "minecraft:emerald", "color": "lime"}}

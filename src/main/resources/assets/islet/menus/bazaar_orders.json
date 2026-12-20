@@ -1,0 +1,1 @@
+{"title": "^(Your|Co-op) Bazaar Orders$", "inventory": "fit", "bar": true, "width": 340, "blocks": [{"type": "cards", "slots": "10-43", "dense": true, "columns": 2, "fill": true, "bars": true, "value": "price", "visible": 4, "reserve": true, "title": "islet.menus.bz.orders"}], "band": {"icon": "islet:icon/order", "color": "gold", "purse": true}}

@@ -1,0 +1,1270 @@
+{
+  "AGATHA_NPC": {
+    "mark": "worth",
+    "why": "Runs the Starlyn Contests that award points for Foraging and Hunting, and sells frog pets and talismans for coupons.",
+    "wants": "Agatha Coupons",
+    "reward": "[[FROG;0]], the Moonglade Talisman line and [[SHINIEST]]",
+    "tip": "Buy the talisman, ring and artifact in order, each upgrade needs the one before."
+  },
+  "ALABASTER_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "A regular of the Shifted Tavern who only drops a hint about who hands out the Stability Elixir, so nothing here is needed for progress."
+  },
+  "ALAN_NPC": {
+    "mark": "flavor",
+    "why": "Appears in David Hunterborough's Hunting quest where you have to speak with everyone, and gives nothing else we could confirm."
+  },
+  "ALATAR_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "Stands in the Wizard Tower and explains how time flows differently in the Rift, which is lore with no reward that we could confirm."
+  },
+  "ALBERT_NPC": {
+    "mark": "worth",
+    "why": "Sells the Small and Medium Pocket Black Holes, which pick up items for you.",
+    "wants": "coins, [[FIG_LOG]] and enchanted logs",
+    "reward": "[[SMALL_POCKET_BLACK_HOLE]] and [[MEDIUM_POCKET_BLACK_HOLE]]"
+  },
+  "ALCHEMAGE_NPC": {
+    "mark": "worth",
+    "why": "Gives you the Alchemist's Staff and 250 Reputation in return for a list of items, one of the bigger one-off reputation payouts on the Mage side.",
+    "wants": "various items he asks for",
+    "reward": "250 Mage Reputation and the Alchemist's Staff"
+  },
+  "ALCHEMIST_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Brews the Anti-Morph Potion, which Seraphine needs to be turned back, so he is a step in the Village Plaza quest chain.",
+    "wants": "[[RIFT_BUCKET]], 64 [[RIFTWART_ROOTS]], 8 [[LARVA_SILK]] and 4 [[CADUCOUS_EXTRACT]]",
+    "reward": "[[ANTI_MORPH_POTION]]",
+    "tip": "Buy the bucket from Plumber Joe first, since the potion cannot be made without it."
+  },
+  "ALWIN_NPC": {
+    "mark": "worth",
+    "why": "The blacksmith of Scarleton, who upgrades and salvages items for you."
+  },
+  "AMAURY_NPC": {
+    "mark": "worth",
+    "why": "Sells the Canopy armor set and the Decent Axe in the marsh.",
+    "wants": "coins",
+    "reward": "[[CANOPY_HELMET]], [[CANOPY_CHESTPLATE]] and [[DECENT_AXE]]"
+  },
+  "ANDREA_NPC": {
+    "mark": "worth",
+    "why": "Gives the Safari Belt and explains the Critter Safari milestones.",
+    "reward": "the Safari Belt"
+  },
+  "ANT_NPC": {
+    "mark": "worth",
+    "why": "Sells the Tier XII foraging minion upgrade stones for logs.",
+    "wants": "coins and 1024 enchanted logs",
+    "reward": "[[GENERATOR_UPGRADE_STONE_OAK_12]]"
+  },
+  "AN_NPC": {
+    "mark": "worth",
+    "why": "Sells basic Nether materials to Barbarian faction members for a few coins each, with Red Sand as the special item.",
+    "reward": "[[BLAZE_ROD]], [[GHAST_TEAR]] and Red Sand"
+  },
+  "ARANYA_NPC": {
+    "mark": "flavor",
+    "why": "Stands high up near the Kuudra area and I could not confirm any shop or quest from her."
+  },
+  "ARBADAK_NPC": {
+    "mark": "flavor",
+    "why": "One of three Scarleton residents who drop the same time-travel hint towards the Kuudra Loremaster, nothing is given directly."
+  },
+  "ARBA_NPC": {
+    "mark": "flavor",
+    "why": "Repeats the time-travel hint that points at the Kuudra Loremaster, but gives no reward herself."
+  },
+  "ARCHIE_NPC": {
+    "mark": "worth",
+    "why": "Spends Safari essence on perks and upgrades such as the Morning Dew and the Growth VII book.",
+    "wants": "Safari essence",
+    "reward": "[[MORNING_DEW]] and [[GROWTH;7]]"
+  },
+  "ARCH_NPC": {
+    "mark": "flavor",
+    "why": "A resident of the Stronghold region and no role is listed on the wiki."
+  },
+  "ARGOFAY_BRANCHSTRUTTER_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "One of the Argofays wandering the treetops of the Wyld Woods with no known quest or shop, so it is atmosphere only."
+  },
+  "ARGOFAY_BUGHUNTER_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Runs a small quest where he trades gear for bugs he wants to collect, and the rewards are Rift movement items.",
+    "wants": "[[LARVA_SILK]] for the stick and 8 [[BOTTLED_ODONATA]] for the belt",
+    "reward": "[[SILKWIRE_STICK]] and [[SILKRIDER_SAFETY_BELT]]"
+  },
+  "ARGOFAY_BUGSHOPPER_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Sells the tools for the bug-catching part of the Wyld Woods: a hook for Larva Silk, a bottle for Odonata and a toolkit that is needed for later steps.",
+    "reward": "[[LARVA_HOOK]], [[EMPTY_ODONATA_BOTTLE]] and [[HARMONIOUS_SURGERY_TOOLKIT]]",
+    "tip": "Odonata bottles cost Shame Crux plus Motes, so farm Shies before you shop."
+  },
+  "ARGOFAY_DOORHOLDER_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Stands at the top of the Mountaintop and gives access to the Walk of Fame, the late area with the Enigma and Shen games."
+  },
+  "ARGOFAY_SERIALBATHER_RIFT_NPC": {
+    "mark": "worth",
+    "why": "The only source of the Stability Elixir, which the Shifted Tavern regulars keep hinting at, and it costs just 1 Shame Crux.",
+    "reward": "[[RIFT_STABILITY_ELIXIR]]"
+  },
+  "ARGOFAY_SONFATHER_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "Watches over his unhatched son and tells you about it, which is lore only."
+  },
+  "ARGOFAY_TENCOUNTER_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "A joke character who counts to 10 and does nothing else we could confirm."
+  },
+  "ARGOFAY_THREEBROTHER_1_RIFT_NPC": {
+    "mark": "worth",
+    "why": "One of three brothers you must all talk to before the Wyld Sword can be bought, and any one of them can sell it afterwards.",
+    "wants": "talk to all three brothers, then 333 Motes and 3 [[SHAME_CRUX]]",
+    "reward": "[[WYLD_SWORD]]",
+    "tip": "The order of the brothers does not matter."
+  },
+  "ARGOFAY_THREEBROTHER_2_RIFT_NPC": {
+    "mark": "worth",
+    "why": "One of three brothers you must all talk to before the Wyld Sword can be bought, and any one of them can sell it afterwards.",
+    "wants": "talk to all three brothers, then 333 Motes and 3 [[SHAME_CRUX]]",
+    "reward": "[[WYLD_SWORD]]",
+    "tip": "The order of the brothers does not matter."
+  },
+  "ARGOFAY_THREEBROTHER_3_RIFT_NPC": {
+    "mark": "worth",
+    "why": "One of three brothers you must all talk to before the Wyld Sword can be bought, and any one of them can sell it afterwards.",
+    "wants": "talk to all three brothers, then 333 Motes and 3 [[SHAME_CRUX]]",
+    "reward": "[[WYLD_SWORD]]",
+    "tip": "The order of the brothers does not matter."
+  },
+  "ARGOFAY_TRAFFICKER_1_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Sells one piece of the Wyld Armor set, the leggings, which are the part you need to complete the set bonus.",
+    "wants": "1000 Motes",
+    "reward": "[[WYLD_LEGGINGS]]"
+  },
+  "ARGOFAY_TRAFFICKER_2_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Sells the cheapest piece of the Wyld Armor set, the boots, for just 50 Motes.",
+    "wants": "50 Motes",
+    "reward": "[[WYLD_BOOTS]]"
+  },
+  "ARGOFAY_TRAFFICKER_3_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Sells the Wyld chestplate, which is also an ingredient for an upgrade sold by Dr. Emmett in the Mirrorverse.",
+    "wants": "2000 Motes",
+    "reward": "[[WYLD_CHESTPLATE]]"
+  },
+  "ARGOFAY_TRAFFICKER_4_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Sells the Wyld helmet from his treehouse, the last piece of the first Rift armor set.",
+    "wants": "1000 Motes",
+    "reward": "[[WYLD_HELMET]]"
+  },
+  "ARGOFAY_TRAILBLAZER_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "Cracks a joke about bees in the Wyld Woods and has no shop or quest."
+  },
+  "ARGOFAY_TREEMERGER_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "Is half stuck in a tree and cannot remember how, which is a pure gag."
+  },
+  "ARORA_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "Sits in the Shifted Tavern and chats with the other regulars, so nothing is gained by talking to her."
+  },
+  "ASHERA_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "A Shifted Tavern regular who hints at who supplies the Stability Elixir, but gives no reward herself."
+  },
+  "AURYON_NPC": {
+    "mark": "flavor",
+    "why": "One of the villagers David Hunterborough sends you to talk to during his Hunting quest."
+  },
+  "AVIAR_NPC": {
+    "mark": "flavor",
+    "why": "A Barbarian-side resident whose role is not listed anywhere we could check."
+  },
+  "AVORIUS_NPC": {
+    "mark": "worth",
+    "why": "Gives 5 Mage Reputation for a Cup of Blood, once every 3 days, so he is a slow but cheap daily rep source.",
+    "wants": "a Cup of Blood",
+    "reward": "5 Mage Reputation"
+  },
+  "BAAR_NPC": {
+    "mark": "worth",
+    "why": "Barbarian-side twin of Alchemage who gives the Alchemist's Staff and 250 Reputation for a list of items.",
+    "wants": "various items he asks for",
+    "reward": "250 Barbarian Reputation and the Alchemist's Staff"
+  },
+  "BANKER_BONSAI_NPC": {
+    "mark": "worth",
+    "why": "The bank access NPC of the marsh, so you can bank without teleporting back."
+  },
+  "BARBARIAN_DUKE_X_MINIBOSS": {
+    "mark": "worth",
+    "why": "Not a talker but a miniboss in the outskirts of Dragontail, killed for Crimson Isle drops and progress."
+  },
+  "BARBARIAN_EMISSARY_NPC": {
+    "mark": "worth",
+    "why": "The faction shop for Barbarians, selling Kuudra keys with Red Sand and the Thornleaf Scythe.",
+    "wants": "coins, [[ENCHANTED_RED_SAND]] and [[CORRUPTED_NETHER_STAR]] for keys",
+    "reward": "[[KUUDRA_TIER_KEY]] to [[KUUDRA_INFERNAL_TIER_KEY]] and [[THORNLEAF_SCYTHE]]",
+    "tip": "Pick the faction first, because the Mage emissary sells the same keys for Mycelium instead."
+  },
+  "BARRY_RIFT_NPC": {
+    "mark": "worth",
+    "why": "The overwhelmed leader of Village Plaza, whose complaint list is a quest chain that ends in the Barry Pen and ties to the Citizen Timecharm.",
+    "wants": "solve the complaints of the protesters",
+    "reward": "[[BARRY_PEN]]",
+    "tip": "Keep the pen, since the Old Election Box wants it for the timecharm."
+  },
+  "BARTER_NPC": {
+    "mark": "worth",
+    "why": "Opens the Bazaar for you from Dragontail so you do not need to go back to the hub."
+  },
+  "BEEKEEPER_BARTHOLOMEW_NPC": {
+    "mark": "worth",
+    "why": "Explains honeyhives, honeybuzzes and honeycombs, so he is the intro to the bee system."
+  },
+  "BELANOR_NPC": {
+    "mark": "worth",
+    "why": "Gives access to the Bank in Scarleton, handy for storing coins before dangerous runs."
+  },
+  "BIRDWATCHER_TIM_NPC": {
+    "mark": "flavor",
+    "why": "Talks about the nearby birdfeeder and gives nothing."
+  },
+  "BLACKSMITH_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "Only has a small role in Detective Amog's murder investigation and sells nothing."
+  },
+  "BLADESOUL_MINIBOSS": {
+    "mark": "worth",
+    "why": "A miniboss in the Stronghold and a fight for the Crimson Isle drops."
+  },
+  "BORIS_NPC": {
+    "mark": "flavor",
+    "why": "A named resident of the marsh, and no role is listed on the wiki."
+  },
+  "BRIAN_NPC": {
+    "mark": "worth",
+    "why": "Offers a multi-tier challenge in the marsh."
+  },
+  "BROMM_NPC": {
+    "mark": "worth",
+    "why": "Opens the Auction House in Dragontail, so you can trade without leaving the isle."
+  },
+  "BRUTO_NPC": {
+    "mark": "worth",
+    "why": "Gives access to the Bank from the Dragontail side."
+  },
+  "BRUUH_NPC": {
+    "mark": "worth",
+    "why": "Sells a Fairy Soul for 1000000 coins, which is a rare way to buy one instead of finding it.",
+    "reward": "a Fairy Soul"
+  },
+  "CARLY_NPC": {
+    "mark": "flavor",
+    "why": "Shows which sea creatures can be caught on the island."
+  },
+  "CARROLYN_NPC": {
+    "mark": "worth",
+    "why": "Takes big stacks of crops for permanent stat bonuses, which is a good long-term sink for farmers.",
+    "wants": "3000 of various crops",
+    "reward": "stat bonuses"
+  },
+  "CHARLIE_NPC": {
+    "mark": "worth",
+    "why": "Sends new players to collect birch logs and rewards Charlie's Trousers and a travel scroll to The Park for 64 birch logs.",
+    "wants": "64 [[LOG-2]]",
+    "reward": "Charlie's Trousers and a park travel scroll"
+  },
+  "CHEF_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Hosts the Hot Dog Contest in the West Village, which is the way to an Enigma Soul.",
+    "reward": "an Enigma Soul"
+  },
+  "CHESTER_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "Another Shifted Tavern regular with a hint about the Stability Elixir supplier and no reward."
+  },
+  "CHIEF_SCORN_NPC": {
+    "mark": "worth",
+    "why": "The leader of the Barbarian Faction, who you talk to as part of the faction questline and for the reputation rewards."
+  },
+  "CHIHAI_NPC": {
+    "mark": "flavor",
+    "why": "A parent in Dragontail who watches her children Chak, Chuk and Etc, so it is flavor."
+  },
+  "CHIPPER_MCPICKAXE_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Sells the Anti-Sentient Pickaxe on the Mountaintop, which is the tool for the late Rift mining content.",
+    "wants": "24999 Motes",
+    "reward": "[[ANTI_SENTIENT_PICKAXE]]"
+  },
+  "COLORE_NPC": {
+    "mark": "flavor",
+    "why": "Talks about the parts of Scarleton and gives you nothing else."
+  },
+  "CORAL_NPC": {
+    "mark": "worth",
+    "why": "Gives a task to show her 15 different fish.",
+    "wants": "15 different fish"
+  },
+  "CORM_NPC": {
+    "mark": "flavor",
+    "why": "A Barbarian-faction resident with no shop or quest that we could verify."
+  },
+  "COSMO_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Sends you to the Dolphin Trainer, which is the start of the Dolphin parkour that leads to an Enigma Soul."
+  },
+  "COWBOY_NICK_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Hands out the Horsezooka, which you use to shoot Half-Eaten Carrots for his hungry rabbits.",
+    "reward": "Horsezooka"
+  },
+  "CRAG_NPC": {
+    "mark": "flavor",
+    "why": "Stands next to the Kuudra gate and I could not confirm any shop or quest from him."
+  },
+  "CRYPTOSIS_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Sells an Enigma Soul in Village Plaza, which makes it a direct way to upgrade the Enigma Cloak.",
+    "wants": "10 [[SCRIBE_CRUX]] and 15000 Motes",
+    "reward": "[[SKYBLOCK_ENIGMA_SOUL]]"
+  },
+  "CYNDARIN_NPC": {
+    "mark": "flavor",
+    "why": "A Mage-faction resident without a role on the wiki."
+  },
+  "DACKINORU_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "A Shifted Tavern regular who hints at the Stability Elixir supplier and gives nothing else."
+  },
+  "DAMIA_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Runs the Shen auctions in the Rift auction house where you can place a bid on an item."
+  },
+  "DAVID_HUNTERBOROUGH_NPC": {
+    "mark": "required",
+    "why": "Teaches Hunting through his quest and sells the Hunting Toolkit, so he is the entry to the Hunting skill.",
+    "wants": "talk to the marsh hunters in his quest",
+    "reward": "[[HUNTING_TOOLKIT]] for 1000000 coins"
+  },
+  "DAX_NPC": {
+    "mark": "flavor",
+    "why": "Another stop in David Hunterborough's Hunting quest with no confirmed shop of his own."
+  },
+  "DEAN_NPC": {
+    "mark": "flavor",
+    "why": "Appears in the Mage Council discussion of the stolen research during the faction questline, so it is a scene rather than a service."
+  },
+  "DEER_RIFT_NPC": {
+    "mark": "worth",
+    "why": "The wiki says you have to talk to Deer after crossing the Photon Pathway before the château area opens, but I could not confirm more than that."
+  },
+  "DEFUNCT_WIZARDMAN_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "Only appears after the Wizardman quest is finished and says a few lines, so it is lore."
+  },
+  "DESPERATE_ENGINEER_NPC": {
+    "mark": "worth",
+    "why": "Sells the Moody Grappleshot for a huge price, so only wealthy players with a need for fast travel should visit.",
+    "wants": "3700000 coins",
+    "reward": "[[MOODY_GRAPPLESHOT]]"
+  },
+  "DETECTIVE_AMOG_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Starts the reverse-murder quests, a chain that also leads to Master Tactician Fink's weapon and to Amog's wallet.",
+    "wants": "help with the case before the murder happens",
+    "reward": "progress towards the wallet"
+  },
+  "DISINFESTOR_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "One of the four Infested House residents, this one is Kat's cousin and only gives lore."
+  },
+  "DORY_NPC": {
+    "mark": "flavor",
+    "why": "Explains how to reach the bottom of Torrhus Springs, a tip rather than a service."
+  },
+  "DRAKUU_NPC": {
+    "mark": "worth",
+    "why": "Sells the Kuudra Follower Artifact, a very expensive late accessory that needs a large pile of mycelium and red sand.",
+    "wants": "100000000 coins, 1024 [[ENCHANTED_MYCELIUM]], 1024 [[ENCHANTED_RED_SAND]] and 64 [[KUUDRA_TEETH]]",
+    "reward": "[[KUUDRA_FOLLOWER_ARTIFACT]]"
+  },
+  "DR_HIBBLE_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Also known as Dr. Edwin, he opens the way into Leeches Lair for the Leech Supreme fight."
+  },
+  "DR_PHEAR_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Gets you back out of Leeches Lair to the Lagoon Hut, which saves a long walk."
+  },
+  "EDELIS_NPC": {
+    "mark": "flavor",
+    "why": "Tells you about the Statue of the Hero in Scarleton and nothing more."
+  },
+  "ELECTION_WORKER_CREED_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "He is one of seven election workers in Village Plaza, a background character in the Barry story."
+  },
+  "ELECTION_WORKER_DUST_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "An election worker who stands by the old voting booths with no task for you."
+  },
+  "ELECTION_WORKER_FRANKIE_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "An election worker at the plaza, there only for the Barry gag."
+  },
+  "ELECTION_WORKER_HARRIETTE_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "An election worker who stands near the voting area and has no useful line for progress."
+  },
+  "ELECTION_WORKER_SOMA_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "One of the plaza election workers, good for a joke and nothing more."
+  },
+  "ELECTION_WORKER_STAIN_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "An election worker at the old election booths and a non-quest extra."
+  },
+  "ELECTION_WORKER_VIOLETTA_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "An election worker in the plaza crowd who gives no quest or reward."
+  },
+  "ELISE_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Stands in the Wizard Tower and grants access to the Rift Gallery, where many Rift quests start."
+  },
+  "ELLE_NPC": {
+    "mark": "required",
+    "why": "She starts the Crimson Isle main questline before you pick a faction, so you cannot progress the isle without talking to her."
+  },
+  "ELMAR_NPC": {
+    "mark": "worth",
+    "why": "Opens the Auction House in Scarleton."
+  },
+  "EZEKIEL_NPC": {
+    "mark": "worth",
+    "why": "Sells brews and consumables in Scarleton, including soup and a premium drink that cost mushroom spores.",
+    "wants": "[[MUSHROOM_SPORE]] for the soup and premium drink",
+    "reward": "[[HOT_CHOCOLATE]], [[BLACK_COFFEE]], [[MARSH_SPORE_SOUP]] and [[SCARLETON_PREMIUM]]"
+  },
+  "FAFNIR_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "The tavern regular who actually names the Stability Elixir supplier, which is a hint rather than a reward."
+  },
+  "FAIRYLOSOPHER_NPC": {
+    "mark": "worth",
+    "why": "Lives in the Fairylosophy Tower of the château and sells an Enigma Soul.",
+    "wants": "10000 Motes and 32 [[SPLATTER_CRUX]]",
+    "reward": "[[SKYBLOCK_ENIGMA_SOUL]]"
+  },
+  "FINPLEX_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "Sells Zoop the Fish for 99999 Motes, and I could not confirm any use for it beyond that.",
+    "reward": "[[ZOOP_THE_FISH]]"
+  },
+  "FORAGER_DANIEL_NPC": {
+    "mark": "worth",
+    "why": "Teaches how to cut Helix Trees, which you need for the foraging line here."
+  },
+  "FORAGER_ROWAN_NPC": {
+    "mark": "flavor",
+    "why": "Owns a Sloth Pet and mentions it."
+  },
+  "FREDDY_NPC": {
+    "mark": "worth",
+    "why": "Teaches how to hunt certain creatures and sells hints on critter locations."
+  },
+  "GARLACIUS_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "A Shifted Tavern regular with a Stability Elixir hint and no reward."
+  },
+  "GNYL_NPC": {
+    "mark": "flavor",
+    "why": "A Barbarian-side resident without a confirmed role."
+  },
+  "GRANDMA_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "Grumbles about the old price of the Booster Cookie, pure flavor."
+  },
+  "GRELIUS_NPC": {
+    "mark": "flavor",
+    "why": "Guards the Throne Room with Krevius and has no quest."
+  },
+  "GRIS_NPC": {
+    "mark": "worth",
+    "why": "Gives the Barbarian quest to bring him a Heavy Pearl, which moves the faction line forward.",
+    "wants": "a Heavy Pearl",
+    "reward": "faction reputation"
+  },
+  "GROG_NPC": {
+    "mark": "worth",
+    "why": "The Dragontail barista who sells the same brews as Ezekiel and a few Barbarian specialties.",
+    "wants": "[[RED_THORNLEAF]] and coins for the tea",
+    "reward": "[[HOT_CHOCOLATE]], [[BLACK_COFFEE]], [[RED_THORNLEAF_TEA]] and [[SCORNCLAW_BREW]]"
+  },
+  "GUNTHER_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Runs the Rift Race in the West Village, and the race feeds the boot upgrade that ends in the Exceedingly Comfy Sneakers.",
+    "wants": "finish the race",
+    "reward": "race rewards and [[GUNTHER_SNEAKERS]]"
+  },
+  "GUSTAVE_NPC": {
+    "mark": "worth",
+    "why": "Starts the Woods Racing quest in the Spruce Woods and gives rewards when you finish."
+  },
+  "HATTIE_NPC": {
+    "mark": "worth",
+    "why": "Explains how hotspots work."
+  },
+  "HELIA_NPC": {
+    "mark": "required",
+    "why": "Unlocks the chapters of Torrhus Canyon, which are the guided progression of the island."
+  },
+  "HILDA_NPC": {
+    "mark": "worth",
+    "why": "Sells the Tier XII upgrade for the Mage-side combat minions, which makes her the only way to get these top tiers.",
+    "wants": "the tier 11 minion, coins and a pile of enchanted materials",
+    "reward": "[[GHAST_GENERATOR_12]], [[BLAZE_GENERATOR_12]] and four more Nether minions"
+  },
+  "HINA_NPC": {
+    "mark": "required",
+    "why": "Unlocks the Heart of the Forest and gives access to the Chapters, which are the guided progression of this area."
+  },
+  "HONEY_NPC": {
+    "mark": "worth",
+    "why": "Introduces the Tree Protection Agency and honeycombs, a small quest start."
+  },
+  "HOODED_OCCULTIST_NPC": {
+    "mark": "flavor",
+    "why": "Walks around a fountain and has no role."
+  },
+  "HOUND_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "Only tells you to get the Wyld Armor, which the Traffickers already sell."
+  },
+  "HUNTER_BILLY_NPC": {
+    "mark": "worth",
+    "why": "Gives a random attribute shard inside the Critter Safari.",
+    "reward": "a random attribute shard"
+  },
+  "HUNTER_DENNIS_NPC": {
+    "mark": "worth",
+    "why": "Gives a random attribute shard inside the Critter Safari.",
+    "reward": "a random attribute shard"
+  },
+  "HUNTER_HARRY_NPC": {
+    "mark": "worth",
+    "why": "Gives a random attribute shard inside the Critter Safari.",
+    "reward": "a random attribute shard"
+  },
+  "HUNTER_JASPER_NPC": {
+    "mark": "flavor",
+    "why": "Explains how to hunt Scrappy."
+  },
+  "HUNTER_JEAN_NPC": {
+    "mark": "worth",
+    "why": "Shows which sea creatures can be caught on the island."
+  },
+  "HUNTER_LENNARD_NPC": {
+    "mark": "flavor",
+    "why": "Talks about sparkling critters and their rarity."
+  },
+  "HUNTER_LUIGI_NPC": {
+    "mark": "flavor",
+    "why": "A Safari hunter whose role I could not confirm."
+  },
+  "HUNTER_MCNEIL_NPC": {
+    "mark": "flavor",
+    "why": "Describes the nearby fishing hotspot and nothing else."
+  },
+  "HUNTER_REEVES_NPC": {
+    "mark": "flavor",
+    "why": "A Safari hunter whose role I could not confirm."
+  },
+  "HUNTER_TOBIAS_NPC": {
+    "mark": "worth",
+    "why": "Introduces the Critterdex and runs the Bell quest, so he is the tutorial of the Safari."
+  },
+  "HUNTRESS_ALISSA_NPC": {
+    "mark": "flavor",
+    "why": "A Safari huntress whose role I could not confirm."
+  },
+  "HUNTRESS_MELISSA_NPC": {
+    "mark": "flavor",
+    "why": "A Safari huntress whose role I could not confirm."
+  },
+  "IGOR_NPC": {
+    "mark": "worth",
+    "why": "The blacksmith of Dragontail, who upgrades and salvages items."
+  },
+  "IGRUPAN_NPC": {
+    "mark": "worth",
+    "why": "Gives a Mage questline task to find 5 chickens and later to kill Chickzilla."
+  },
+  "INVERTED_SIRIUS_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Lets you carry Rift-transferable items out of the dimension after you help him out of his predicament, a link between the Rift and the normal game.",
+    "wants": "solve his predicament behind his shack"
+  },
+  "JACQUELLE_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "The happy version of Jacquelle, who stays near her house and has nothing to sell."
+  },
+  "JAEGER_NPC": {
+    "mark": "flavor",
+    "why": "One of the quest stops for the Hunting questline and nothing more is known."
+  },
+  "JERRY_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "Jokes that he shows up everywhere, a pure gag."
+  },
+  "JINE_NPC": {
+    "mark": "flavor",
+    "why": "Talks about the view from their house in Dragontail, which is flavor."
+  },
+  "JOEY_MCPIZZA_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Takes part in the West Village Hot Dog Contest, which Chef hosts and which pays out an Enigma Soul."
+  },
+  "JONESY_NPC": {
+    "mark": "worth",
+    "why": "Shows the chapters of Backwater Bayou."
+  },
+  "JOYFUL_VIKING_NPC": {
+    "mark": "worth",
+    "why": "Runs the Viking shop with the Raider Sword and the Experience IV book, after a short quest.",
+    "wants": "coins",
+    "reward": "[[RAIDER_AXE]], [[VIKING_TEAR]] and a jungle travel scroll"
+  },
+  "JUNKER_JOEL_NPC": {
+    "mark": "required",
+    "why": "The main shop of the Bayou where junk becomes gear, from the Junk Sinker to the Backwater armor and the Treasure Hook.",
+    "wants": "Rusty Coins, busted belt buckles and old leather boots",
+    "reward": "[[JUNK_SINKER]], [[BACKWATER_HELMET]], [[TREASURE_HOOK]] and [[LUCK_OF_THE_SEA;6]]",
+    "tip": "Upgrade your Angler gear here since it needs the Angler pieces as ingredients."
+  },
+  "KAT_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Trades vacuumed vermin for items, and she is the way to the Disinfestor Gloves and the Vermin Belt.",
+    "wants": "Flies, Spiders and Silverfish from the vacuum",
+    "reward": "[[DISINFESTOR_GLOVES]], [[VERMIN_BELT]] and [[RIFT_FERRET;3]]",
+    "tip": "Her Enigma Soul needs the house to be cleaned first."
+  },
+  "KAUS_NPC": {
+    "mark": "worth",
+    "why": "Duels you 7 times to prepare you for fighting Rollim, which is part of the faction path."
+  },
+  "KAY_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Turns Lil' Pads into Motes or papers in the Black Lagoon, so she doubles as a small income source.",
+    "wants": "[[LIL_PAD]]",
+    "reward": "[[SKYBLOCK_MOTE]]"
+  },
+  "KERAN_NPC": {
+    "mark": "flavor",
+    "why": "Protests about Sulphur next to Prie, a background gag."
+  },
+  "KHEHARAD_NPC": {
+    "mark": "flavor",
+    "why": "Sells nothing and gives no quest, per the wiki."
+  },
+  "KIARA_NPC": {
+    "mark": "worth",
+    "why": "Sells shards, mostly reptile and amphibian ones that are useful for fusion.",
+    "wants": "coins from 100000",
+    "reward": "[[ATTRIBUTE_SHARD_PURE_REPTILE;1]] and [[ATTRIBUTE_SHARD_EELASTIC;1]]"
+  },
+  "KREVIUS_NPC": {
+    "mark": "flavor",
+    "why": "Guards the Throne Room together with Grelius and has no quest for you."
+  },
+  "KUTRAL_NPC": {
+    "mark": "flavor",
+    "why": "Talks with Nall about a four-digit code for a secret Abiphone shop, which is a clue rather than a service."
+  },
+  "KUUDRA_ARCHEOLOGIST_NPC": {
+    "mark": "worth",
+    "why": "Lets you earn the Kuudra Follower Leggings under certain conditions."
+  },
+  "KUUDRA_BELIEVER_NPC": {
+    "mark": "worth",
+    "why": "Takes coin donations at the Plhlegblast Pool, and a big donation makes the Weird Sailor appear who lets you fish up the Wet Napkin.",
+    "wants": "1000000 coins as a donation"
+  },
+  "KUUDRA_GATEKEEPER_NPC": {
+    "mark": "flavor",
+    "why": "Stands next to the Kuudra gate, but I could not confirm his exact role on the wiki."
+  },
+  "KUUDRA_LOREMASTER_NPC": {
+    "mark": "worth",
+    "why": "Rewards the Kuudra Follower Boots under certain conditions, after you follow the time-travel hints of Arba, Arbadak and Mazakala."
+  },
+  "KYSHA_NPC": {
+    "mark": "flavor",
+    "why": "Is one of the hunters David Hunterborough tells you to visit."
+  },
+  "LASEA_NPC": {
+    "mark": "worth",
+    "why": "Gives the Barbarian quest to catch a Skeleton Fish and a Flyfish.",
+    "wants": "a Skeleton Fish and a Flyfish",
+    "reward": "faction reputation"
+  },
+  "LAZARUS_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "A Shifted Tavern regular who just points you towards the Stability Elixir."
+  },
+  "LORAS_NPC": {
+    "mark": "flavor",
+    "why": "A named resident of the marsh with no confirmed role."
+  },
+  "LOTUS_EATER_NPC": {
+    "mark": "worth",
+    "why": "Appears after you throw 4 Frogcoin into the water of his cave and sells the Frogspawn Bucket.",
+    "wants": "[[CONDENSED_WATER_LILY]] and Lotus diamonds",
+    "reward": "[[BUCKET_OF_FROGSPAWN]]"
+  },
+  "LYS_NPC": {
+    "mark": "worth",
+    "why": "Sells all the lamps, which are for decoration only, and the Rainbow Lamp costs the most.",
+    "wants": "150000 coins per lamp, 250000 for the rainbow one",
+    "reward": "[[LAMP_RAINBOW]]"
+  },
+  "MADAME_ELEANOR_Q_GOLDSWORTH_II_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Grants access to the Wizardman Bureau once you hold the Celestial Timecharm."
+  },
+  "MADAME_ELEANOR_Q_GOLDSWORTH_IX_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Sets the fishing quest for Eleanor's Tunic on the Mountaintop."
+  },
+  "MADAME_ELEANOR_Q_GOLDSWORTH_I_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Sets the mining quest for Eleanor's Slippers on the Mountaintop."
+  },
+  "MADAME_ELEANOR_Q_GOLDSWORTH_VII_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Sets the foraging quest for Eleanor's Trousers on the Mountaintop."
+  },
+  "MADAME_ELEANOR_Q_GOLDSWORTH_V_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Sets the farming quest for Eleanor's Cap on the Mountaintop."
+  },
+  "MADAME_ELEANOR_Q_GOLDSWORTH_X_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Sets the combat quest and sells Shen's Ringalia, the ring needed to enter the Cerebral Citadel.",
+    "wants": "25000 Motes, 64 [[PUFF_CRUX]], 20 each of [[YOUNGITE]], [[TIMITE]], [[OBSOLITE]] and a [[DISINFESTOR_GLOVES]]",
+    "reward": "[[SHENS_RINGALIA]]"
+  },
+  "MADDOX_THE_SLAYER_RIFT_NPC": {
+    "mark": "worth",
+    "why": "The Rift version of Maddox who starts the Vampire Slayer quests, so go here for that slayer line."
+  },
+  "MAGE_EMISSARY_NPC": {
+    "mark": "worth",
+    "why": "The faction shop for Mages with Kuudra keys paid in mycelium, experience bottles and the Spore Harvester.",
+    "wants": "coins plus [[ENCHANTED_MYCELIUM]] for keys",
+    "reward": "[[KUUDRA_TIER_KEY]], [[SPORE_HARVESTER]], [[GRAND_EXP_BOTTLE]] and [[TITANIC_EXP_BOTTLE]]",
+    "tip": "Pick the faction first, since the Barbarian emissary pays in red sand."
+  },
+  "MAGE_OUTLAW_MINIBOSS": {
+    "mark": "worth",
+    "why": "A miniboss in the courtyard of Scarelton, killed for drops rather than talked to."
+  },
+  "MARTHOS_NPC": {
+    "mark": "worth",
+    "why": "The Dragontail minion shop that sells the Tier XII Barbarian-side combat minions, including the Red Sand minion.",
+    "wants": "the tier 11 minion and coins",
+    "reward": "[[RED_SAND_GENERATOR_12]] and [[GHAST_GENERATOR_12]]"
+  },
+  "MARTIN_NPC": {
+    "mark": "flavor",
+    "why": "A named resident of the marsh with no confirmed role."
+  },
+  "MASTER_TACTICIAN_FINK_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Sells the Tactician's Murder Weapon during Detective Amog's first quest, so you cannot skip him in that chain.",
+    "wants": "[[LEECH_SWORD]] and 500 Motes",
+    "reward": "[[TACTICIAN_MURDER_WEAPON]]"
+  },
+  "MASTER_TACTICIAN_FUNK_NPC": {
+    "mark": "worth",
+    "why": "Sells the Tactician's Sword and the Wood Singularity in the Savanna Woodland.",
+    "wants": "coins and 320 of each enchanted log for the singularity",
+    "reward": "[[TACTICIAN_SWORD]] and [[WOOD_SINGULARITY]]"
+  },
+  "MASTER_TAO_NPC": {
+    "mark": "worth",
+    "why": "The Dojo instructor who runs the challenges used to upgrade the White Belt towards the Black Belt."
+  },
+  "MAXIM_NPC": {
+    "mark": "worth",
+    "why": "Sells booster upgrades such as the Uncommon Foraging Fortune upgrade for rare ingredients.",
+    "wants": "[[FIGSTONE]], [[MANGCORE]] and [[HELIXIS]]",
+    "reward": "[[FORAGING_FORTUNE_BOOSTER_UNCOMMON]]"
+  },
+  "MAZAKALA_NPC": {
+    "mark": "flavor",
+    "why": "Drops the same time-travel hint as Arba and Arbadak but gives no reward."
+  },
+  "MELANCHOLIC_VIKING_NPC": {
+    "mark": "flavor",
+    "why": "The sad twin of the shop Viking and the one you talk to to start his short quest."
+  },
+  "MELODY_NPC": {
+    "mark": "worth",
+    "why": "Introduces the Harp and asks for 512 acacia logs to fix it, and she sells items and gives Melody's Shoes.",
+    "wants": "512 [[LOG_2]]",
+    "reward": "Melody's Shoes"
+  },
+  "MIRIA_NPC": {
+    "mark": "worth",
+    "why": "Hosts the Torrhus Starlyn Contests and sells shards, a sloth pet and the Torrhus talismans for coupons.",
+    "wants": "Miria Coupons",
+    "reward": "[[SLOTH;0]], [[TORRHUS_ARTIFACT]] and [[WINDING_IVY]]"
+  },
+  "MOLBERT_NPC": {
+    "mark": "worth",
+    "why": "Asks for 512 jungle logs on Jungle Island and rewards the Mole Hat.",
+    "wants": "512 [[LOG-3]]",
+    "reward": "the Mole Hat"
+  },
+  "MOLE_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Talk to him and walk the full circle around the Colosseum to earn an Enigma Soul."
+  },
+  "MOLLIM_NPC": {
+    "mark": "worth",
+    "why": "Gives a Rainbow II Enchanted Book after a Titanic Experience Bottle is splashed on them.",
+    "wants": "a splashed [[TITANIC_EXP_BOTTLE]]",
+    "reward": "a Rainbow II book"
+  },
+  "MOTES_GRUBBER_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Eats Rift items in exchange for Motes, so he is how you cash in the loot you get in the Rift.",
+    "reward": "[[SKYBLOCK_MOTE]]",
+    "tip": "There are several grubbers around the Rift, so sell wherever you are."
+  },
+  "MUSHROOM_GUY_NPC": {
+    "mark": "flavor",
+    "why": "Hints that the mushrooms nearby lead to an Enigma Soul in a tree, which is a clue rather than a reward."
+  },
+  "NALL_NPC": {
+    "mark": "flavor",
+    "why": "Talks with Kutral about the secret Abiphone shop code, which is a clue only."
+  },
+  "NEMO_NPC": {
+    "mark": "worth",
+    "why": "Sells the Snorkeling set and the Respiration IV book for sea lumies.",
+    "wants": "coins and 32 [[SEA_LUMIES]] for the book",
+    "reward": "[[SNORKELING_HELMET]] and [[RESPIRATION;4]]"
+  },
+  "NENE_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "Says he wants to go fishing, a flavor line with no quest we could confirm."
+  },
+  "ODEN_NPC": {
+    "mark": "flavor",
+    "why": "Is one of the villagers visited for the Hunting quest."
+  },
+  "ODEXAR_NPC": {
+    "mark": "worth",
+    "why": "Asks you to fish up a Volcanic Stonefish as part of the Mage faction questline.",
+    "wants": "a Volcanic Stonefish",
+    "reward": "faction progress"
+  },
+  "ODGER_NPC": {
+    "mark": "required",
+    "why": "The only way to turn trophy fish into rewards, so trophy fishing needs him for its armor, teeth and sacks.",
+    "wants": "trophy fish turned in by tier",
+    "reward": "[[ODGERS_BRONZE_TOOTH]], the Hunter armors and the trophy sacks",
+    "tip": "Buy the [[STARTER_LAVA_ROD]] here if you have no lava rod yet."
+  },
+  "OEN_NPC": {
+    "mark": "flavor",
+    "why": "Muses that the world is a simulation, which is just flavor."
+  },
+  "OFFEA_NPC": {
+    "mark": "flavor",
+    "why": "Talks about her husband Alwin and nothing else."
+  },
+  "OLD_ELECTION_BOX_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Trades the Barry Pen for the SkyBlock Citizen Timecharm, one of the Rift Timecharms.",
+    "wants": "[[BARRY_PEN]] and 16 [[SCRIBE_CRUX]]",
+    "reward": "[[RIFT_TROPHY_CITIZEN]]"
+  },
+  "OLD_SHAMAN_NYKO_NPC": {
+    "mark": "worth",
+    "why": "Sells True Essence and the True Protection I book in the Howling Cave.",
+    "reward": "[[TRUE_ESSENCE]] and [[TRUE_PROTECTION;1]]"
+  },
+  "OLD_TIMER_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Introduces Timite, Youngite and Obsolite and the Time Gun on the Mountaintop, which you need for Shen's Ringalia."
+  },
+  "PABLO_NPC": {
+    "mark": "worth",
+    "why": "Pays 25 Mage Reputation every 2 days for flowers.",
+    "wants": "flowers",
+    "reward": "25 Mage Reputation"
+  },
+  "PAM_NPC": {
+    "mark": "flavor",
+    "why": "Walks around Dragontail and only chats."
+  },
+  "PHASER_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "No role is known for Phaser beyond standing in the Rift, so treat him as flavor."
+  },
+  "PLENK_NPC": {
+    "mark": "flavor",
+    "why": "Tells you he is an architect and offers no quest."
+  },
+  "PLUMBER_JOE_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Sells the Plumber's Bucket, which the Alchemist needs for the Anti-Morph Potion, and the Super Scorcher.",
+    "wants": "1000 Motes for the bucket, 5000 Motes for the scorcher",
+    "reward": "[[RIFT_BUCKET]] and [[SUPER_SCORCHER]]"
+  },
+  "POMTAIR_NPC": {
+    "mark": "worth",
+    "why": "Gives 50 Barbarian Reputation for 1 Enchanted Bone Meal per day, a cheap daily rep source.",
+    "wants": "1 [[ENCHANTED_BONE_MEAL]] per day",
+    "reward": "50 Barbarian Reputation"
+  },
+  "PORC_NPC": {
+    "mark": "flavor",
+    "why": "Mentions the campfire sounds in Dragontail, which is atmosphere only."
+  },
+  "PORHTAL_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Unlocks fast travel to many Rift locations once you find his eyes, which saves a lot of walking.",
+    "wants": "find his eyes around the Rift"
+  },
+  "POUNCE_NPC": {
+    "mark": "flavor",
+    "why": "A named resident of the marsh with no confirmed role."
+  },
+  "PRIE_NPC": {
+    "mark": "flavor",
+    "why": "Rests from protesting about Sulphur, a gag character."
+  },
+  "PROTESTER_CREED_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Complains that Barry will not hand out 300 Motes, which is part of the complaint list you solve for Barry."
+  },
+  "PROTESTER_DUST_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "Complains about gambling mistakes Barry will not fix, a gag in the same complaint list."
+  },
+  "PROTESTER_FRANKIE_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "Complains about lag, one of the protesters whose problems Barry hands you."
+  },
+  "PROTESTER_HARRIETTE_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "Worries that jumping will become illegal, another gag complaint from Barry's list."
+  },
+  "PROTESTER_SOMA_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "Complains about taxes, a protester you deal with for Barry's quest."
+  },
+  "PROTESTER_STAIN_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "Complains that nothing has been done right, a protester of Barry's quest."
+  },
+  "PROTESTER_VIOLETTA_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "Complains that the math homework is too hard, a protester of Barry's quest."
+  },
+  "QUEEN_NYX_NPC": {
+    "mark": "worth",
+    "why": "The leader of the Mage Faction in the Throne Room, who takes your Letter of Recommendation and gives her Abiphone contact at 12000 Mage Reputation."
+  },
+  "REED_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Is stranded at the Lagoon Hut and is the contact for the Rift Boat, which needs materials from several Rift areas.",
+    "wants": "boat materials from the Wyld Woods, Dreadfarm, Village Plaza and the Living Cave"
+  },
+  "RESEARCHER_BETTY_NPC": {
+    "mark": "worth",
+    "why": "Shows the chapters of the Lotus Atoll."
+  },
+  "RESEARCHER_GILBERT_NPC": {
+    "mark": "required",
+    "why": "Can join your ship crew after Fishing 10, which is needed to travel to the Lotus Atoll.",
+    "wants": "Fishing 10"
+  },
+  "RESEARCHER_JESSICA_NPC": {
+    "mark": "flavor",
+    "why": "Gives hints about getting Tewtil shards."
+  },
+  "RESEARCHER_KAY_NPC": {
+    "mark": "worth",
+    "why": "Launches you up to the Lotus Highlands."
+  },
+  "RESEARCHER_LILY_NPC": {
+    "mark": "worth",
+    "why": "Introduces wormholes, froggles and the Reality Hopper."
+  },
+  "RESEARCHER_RIBERY_NPC": {
+    "mark": "worth",
+    "why": "Introduces trophy frogs and sells frog sacks, the thesis books and the travel scroll.",
+    "wants": "coins",
+    "reward": "[[LOTUS_ATOLL_TRAVEL_SCROLL]], [[BRONZE_TROPHY_FROG_SACK]] and [[RIBBIT_THE_FISH]]"
+  },
+  "RESEARCHER_TAY_NPC": {
+    "mark": "worth",
+    "why": "Sends you back down from the Lotus Highlands to the atoll."
+  },
+  "RESEARCHER_TIMMY_NPC": {
+    "mark": "flavor",
+    "why": "Tells you when the rain starts and stops."
+  },
+  "RESEARCHER_TINA_NPC": {
+    "mark": "worth",
+    "why": "Explains Lotus and Trophy Chance."
+  },
+  "RHANORA_NPC": {
+    "mark": "flavor",
+    "why": "Talks about her pet cats, which is a setup for the joke about Seffea."
+  },
+  "RODDY_NPC": {
+    "mark": "worth",
+    "why": "Lets you apply rod parts to your fishing rods."
+  },
+  "ROGER_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Sells a travel scroll to the Rift, which is a quick way back in if you do not want to use the portal.",
+    "wants": "5000 Motes",
+    "reward": "[[RIFT_WIZARD_TOWER_TRAVEL_SCROLL]]"
+  },
+  "ROLLIM_NPC": {
+    "mark": "worth",
+    "why": "Fights you 7 times as part of the faction path, mirroring Kaus on the other side."
+  },
+  "ROSEMARY_NPC": {
+    "mark": "worth",
+    "why": "Runs the shop where Forest essence is spent on boosters, bait and mods.",
+    "wants": "Forest essence",
+    "reward": "[[FROGS_SPIRIT_SCROLL]] and [[WOODEN_BAIT]]"
+  },
+  "ROY_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Sells an Enigma Soul in the Lagoon Hut for Deadgehog Spines and Motes.",
+    "wants": "8 [[DEADGEHOG_SPINE]] and 4000 Motes",
+    "reward": "[[SKYBLOCK_ENIGMA_SOUL]]"
+  },
+  "RULENOR_NPC": {
+    "mark": "flavor",
+    "why": "Asks for 10000 coins to take a picture, a coin sink with no gameplay reward."
+  },
+  "RYAN_NPC": {
+    "mark": "worth",
+    "why": "Introduces the Trials of Fire in the Dark Thicket."
+  },
+  "SAD_JACQUELLE_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Wants help finding her cat, and finishing it unlocks the Montezuma Pet.",
+    "wants": "find the Montezuma soul pieces",
+    "reward": "the Montezuma pet"
+  },
+  "SAFARI_MANAGER_NPC": {
+    "mark": "required",
+    "why": "Lets you into the Critter Safari in exchange for safari tickets, so he is the entrance.",
+    "wants": "Safari Tickets"
+  },
+  "SAFARI_RECEPTIONIST_NPC": {
+    "mark": "worth",
+    "why": "Introduces the Critter Safari at the front desk."
+  },
+  "SAFARI_SHILL_NPC": {
+    "mark": "flavor",
+    "why": "Promotes the Starlyn Contests and the Critter Safari."
+  },
+  "SALVAGE_OLD_ATTRIBUTES_NPC": {
+    "mark": "worth",
+    "why": "Salvages old attribute items, so check it before you throw away old gear."
+  },
+  "SANGER_NPC": {
+    "mark": "worth",
+    "why": "Sells elusive shards for coins.",
+    "wants": "coins from 250000",
+    "reward": "[[ATTRIBUTE_SHARD_SLAYER_PROGRESS;1]] and [[ATTRIBUTE_SHARD_BATTLE_TRACKER;1]]"
+  },
+  "SAWYER_NPC": {
+    "mark": "worth",
+    "why": "Sells the common Foraging Fortune Booster for coins.",
+    "wants": "50000 coins",
+    "reward": "[[FORAGING_FORTUNE_BOOSTER]]"
+  },
+  "SEFFEA_NPC": {
+    "mark": "flavor",
+    "why": "Hints about stealing Rhanora's cats and nothing beyond that."
+  },
+  "SELENAR_NPC": {
+    "mark": "worth",
+    "why": "Opens the Bazaar from Scarleton."
+  },
+  "SERAPHINE_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Was detransfigured and needs the Anti-Morph Potion, and she sells the Detransfigured Face afterwards.",
+    "wants": "[[ANTI_MORPH_POTION]]",
+    "reward": "[[DETRANSFIGURED_MASK]] for 1500 Motes and an Agaricus cap"
+  },
+  "SEYMOUR_RIFT_NPC": {
+    "mark": "worth",
+    "why": "The tailor who sells the Exceedingly Comfy Sneakers, a lifelong Rift item.",
+    "wants": "49999 Motes and [[GUNTHER_SNEAKERS]]",
+    "reward": "[[EXCEEDINGLY_COMFY_SNEAKERS]]"
+  },
+  "SHANIA_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Asks for crops gathered with the Wand of Farming in the Dreadfarm and rewards a Proto-Chicken, and finishing her quest lets you pop balloons alone.",
+    "reward": "a Proto-Chicken"
+  },
+  "SHIFTED_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Runs the tavern bar and sells the Speed, Jump and Strength Elixirs for Shame Crux and Motes.",
+    "wants": "5 [[SHAME_CRUX]] each plus Motes",
+    "reward": "[[RIFT_SPEED_ELIXIR]], [[RIFT_JUMP_ELIXIR]] and [[RIFT_STRENGTH_ELIXIR]]"
+  },
+  "SIRIH_NPC": {
+    "mark": "worth",
+    "why": "Gives 10 Barbarian Reputation when you turn them back into a Piglin and tells stories.",
+    "wants": "turn them back into a Piglin",
+    "reward": "10 Barbarian Reputation"
+  },
+  "SORCERER_OKRON_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Holds a giant fireball still and sends you to collect glyphs and cast the warding spells that protect the house.",
+    "wants": "collect glyphs and cast the warding spells"
+  },
+  "STRUX_NPC": {
+    "mark": "flavor",
+    "why": "Owns the pet magma cube Maggie and is lore only."
+  },
+  "SUN_GECKO_BOSS": {
+    "mark": "worth",
+    "why": "An optional boss in the Time Chamber whose essence is the currency of the Sun Gecko Essence Shop.",
+    "reward": "Sun Gecko essence"
+  },
+  "SUN_GECKO_ESSENCE_SHOP_NPC": {
+    "mark": "worth",
+    "why": "Trades Sun Gecko essence for talismans and a spare Enigma Soul, so the Time Chamber fight pays off here.",
+    "wants": "essence from the Sun Gecko",
+    "reward": "[[COMBO_MANIA_TALISMAN]], [[GRANDMAS_KNITTING_NEEDLE]] and [[SUPER_LEECH_MODIFIER]]"
+  },
+  "SUUS_NPC": {
+    "mark": "worth",
+    "why": "Pays 40 Barbarian Reputation every 2 days if you find a toy for Turd.",
+    "wants": "a toy for Turd",
+    "reward": "40 Barbarian Reputation"
+  },
+  "SWOOP_NPC": {
+    "mark": "worth",
+    "why": "Teaches the basics of Foraging, so he is the start of the foraging tutorial."
+  },
+  "TALIA_NPC": {
+    "mark": "flavor",
+    "why": "A named resident of the marsh with no confirmed role."
+  },
+  "TAYLOR_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "Only shows up in the first reverse-murder scene, so she is an extra."
+  },
+  "TEDDY_NPC": {
+    "mark": "flavor",
+    "why": "A named resident of the marsh with no confirmed role."
+  },
+  "TEL_KAR_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Tells you about the Rift and reveals an Enigma Soul after a long dialog, which makes him a cheap soul.",
+    "wants": "stay for the full dialog"
+  },
+  "TILUS_NPC": {
+    "mark": "flavor",
+    "why": "A named resident of the marsh with no confirmed role."
+  },
+  "TREEHUGGER_TIMOTHY_NPC": {
+    "mark": "flavor",
+    "why": "Says that the tree behind him cannot be broken, a joke."
+  },
+  "TRUU_NPC": {
+    "mark": "flavor",
+    "why": "Says that she wants peace in the world and nothing else."
+  },
+  "TTEMME_RD_RIFT_NPC": {
+    "mark": "worth",
+    "why": "This is Dr. Emmett written backwards, who guides the Mirrorverse puzzles and sells items in the last room and gives 60000 Motes once.",
+    "reward": "[[ETALPTSEHC_NORI]] and an Enchanted Book Bundle"
+  },
+  "TYBALT_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "A Shifted Tavern regular who chats with the others and offers no reward."
+  },
+  "UBIK_VON_NEUMANN_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Runs three number and choice games on the Mountaintop, each of which gives an Enigma Soul."
+  },
+  "UDEL_NPC": {
+    "mark": "worth",
+    "why": "Sells the Abiphones, so go here for any phone from the X up to the Flip+ models.",
+    "wants": "coins from 500000 up to 100000000",
+    "reward": "[[ABIPHONE_XIV_ENORMOUS]] and [[ABIPHONE_FLIP_PLUS_LUNAR]]"
+  },
+  "ULYN_NPC": {
+    "mark": "worth",
+    "why": "Sells basic Nether materials to Mage faction members such as blaze rods and wart for a few coins each.",
+    "reward": "[[BLAZE_ROD]], [[GHAST_TEAR]] and [[MYCEL]]"
+  },
+  "VAERI_NPC": {
+    "mark": "flavor",
+    "why": "A named resident of the marsh with no confirmed role."
+  },
+  "VANESSA_NPC": {
+    "mark": "worth",
+    "why": "Sells rain for 5000 coins per minute in the Birch Park, which is handy for the right farming and fishing needs.",
+    "wants": "5000 coins per minute"
+  },
+  "VELYNA_NPC": {
+    "mark": "flavor",
+    "why": "Talks about visions she sees in the flames and that is all."
+  },
+  "VESUVIUS_NPC": {
+    "mark": "flavor",
+    "why": "Stands near the Kuudra gate and I could not verify a role."
+  },
+  "VREIKE_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "A Shifted Tavern regular who also hints at the Stability Elixir supplier."
+  },
+  "VULCAN_NPC": {
+    "mark": "flavor",
+    "why": "Stands near the Kuudra gate and I could not verify a role."
+  },
+  "WEIRD_WIZARD_RIFT_NPC": {
+    "mark": "worth",
+    "why": "Unlocks the Rift Guide, which tracks your tasks across the dimension."
+  },
+  "YOINK_NPC": {
+    "mark": "flavor",
+    "why": "Talks about growing his own Nether Wart."
+  },
+  "YOSHUA_RIFT_NPC": {
+    "mark": "flavor",
+    "why": "Only reflects on existence in the West Village, so it is lore."
+  },
+  "ZIRI_NPC": {
+    "mark": "worth",
+    "why": "Restores lost Crimson Isle Abiphone contacts, which matters if you wiped your phone."
+  }
+}

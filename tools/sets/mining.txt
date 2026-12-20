@@ -1,0 +1,1302 @@
+[MINER_OUTFIT]
+; a prospectors dusty overalls, lamp on the hat, dirt on the knees
+A=6f6a52 cloth
+B=b98a3e metal
+C=b5533a cloth check
+D=fff08a glow
+E=4a3424 leather
+:chest overalls
+@5,7
+1v1111
+.u.ss.
+:legs pants
+A=6f6a52 cloth
+B=4a3424 leather
+@3,8
+ss
+.s
+@10,7
+s.
+ss
+:boots boots
+A=5a4030 leather
+B=8c6b48 leather
+[TANK_MINER]
+; a pressure suit with a drill plate, made to go deep
+A=3fa7a6 metal
+B=c9d4d6 metal
+C=2a3c44 leather
+D=ffd24a glow
+E=2a3c44 metal
+:chest suit
+@5,3
+1cddb1
+cdnpcb
+dnWqpb
+cnpqpb
+bcnpbb
+1bbba1
+:back
+@1,2
+tuut
+tvvttutt
+tvutvvtt
+tuutvutt
+tuttutts
+:legs plates
+B=c9d4d6 metal
+:boots waders
+B=c9d4d6 metal
+[HARDENED_DIAMOND]
+; one big brilliant in the middle of cut plates, steel holds them together
+A=4fd3e2 gem
+B=56616e metal
+C=1d6f86 metal
+D=c9fbff gem
+:hat great
+:chest plate
+:legs plates
+:boots sabatons
+:icon hat
+................
+......0000......
+....005rq400....
+...05544rq4330..
+..0555544q43320.
+..0555444443320.
+..0544444433220.
+..0eeddccccbba0.
+..05XXXdcXXX320.
+..04XXXdcXXX310.
+..0434XcbX33210.
+..0443XXXX33210.
+...0443XX3320...
+....000..000....
+................
+................
+:icon chest
+................
+.000........000.
+05550......04430
+0555540..0444320
+0554443003443320
+0443344rq4333210
+0dcb34rrqp33bba0
+.aaa04rqpo30aaa.
+....05qqpo20....
+....054qp320....
+....0edcccb0....
+....05443320....
+....05433220....
+.....044320.....
+......0000......
+................
+:icon legs
+................
+..aaaaaaaaaaaa..
+..aeeddrqccbba..
+..055444q33320..
+..055544333320..
+..055440033320..
+..05540..03320..
+..04430..03220..
+..aedca..adcba..
+..arqba..aqpba..
+..05540..03320..
+..05440..03320..
+..05430..03220..
+..04430..03210..
+..00000..00000..
+................
+:icon boots
+................
+................
+................
+................
+..aaaaa..aaaaa..
+..aedca..adcba..
+..05540..04320..
+..05440..04320..
+..05430..03320..
+.055430..043320.
+0555440..0443320
+05rq430..04qp320
+0443330..0433210
+aaaaaaa..aaaaaaa
+................
+................
+:side
+@4,2
+44
+33
+:nape
+@3,3
+rq
+qp
+[PERFECT_1]
+; tier one is a clean diamond set, every tier after it earns one more thing
+A=35cfd0 gem
+B=b8683a metal
+C=14505a leather
+D=ffffff gem
+:hat helm
+:chest plate
+:legs greaves
+:boots sabatons
+[PERFECT_2 < PERFECT_1]
+:hat
+@7,6
+qp
+on
+:chest
+@7,5
+qp
+on
+[PERFECT_3 < PERFECT_2]
+:chest
+@6,10
+qp.p
+:legs
+@4,8
+q
+@11,8
+p
+[PERFECT_4 < PERFECT_3]
+B=c3cdd8 metal
+C=3a4654 metal chain
+:chest
+@5,4
+d....c
+[PERFECT_5 < PERFECT_4]
+:chest
+@2,3
+qp
+on
+@12,3
+qp
+on
+:boots
+@4,5
+q
+@11,5
+p
+[PERFECT_6 < PERFECT_5]
+:chest
+@5,3
+d....c
+.d..c.
+..dc..
+:back
+@1,1
+d....d
+.d..d.
+..dd..
+:legs
+@4,2
+d.qp.c
+@3,4
+d
+@12,4
+c
+[PERFECT_7 < PERFECT_6]
+B=f0bd3a metal
+C=5c4416 leather
+:hat
+@2,5
+1
+@6,1
+.dd.
+dqpc
+[PERFECT_8 < PERFECT_7]
+:chest
+@0,0
+.51........41.
+.5............
+@0,0
+.5............4.
+:arm
+@1,0
+qp
+on
+:legs
+@3,10
+dqb
+@10,10
+cpa
+[PERFECT_9 < PERFECT_8]
+:chest
+@5,8
+dccccb
+.dqpb.
+..on..
+:boots
+@0,9
+.5
+d5
+@14,9
+4.
+4c
+[PERFECT_10 < PERFECT_9]
+D=c77bff gem
+:hat
+@3,0
+5...55...4
+54..54..43
+:face
+@3,0
+qp
+@3,3
+qp
+on
+[PERFECT_11 < PERFECT_10]
+:chest
+@0,0
+d5d........c4c..
+@0,2
+d
+@15,2
+b
+:back
+@2,4
+dccb
+dqpb
+donb
+.bb.
+:legs
+@2,5
+d
+d
+@13,5
+b
+b
+[PERFECT_12 < PERFECT_11]
+B=ffe9a0 glow
+:chest
+@4,11
+W
+@10,9
+W
+:boots
+@1,11
+W
+[PERFECT_13 < PERFECT_12]
+A=7ff0f4 gem
+D=ff6ad0 gem
+:hat
+@1,2
+W
+@13,1
+W
+@7,0
+qp
+:chest
+@5,10
+.qWWp.
+@1,1
+W
+@14,1
+W
+:legs
+@3,12
+W
+[MINERAL]
+; pale plates with raw ore still showing through
+A=b9d3f2 metal
+B=6f86a8 metal
+C=d7a83a metal
+D=e0564a gem
+E=3fbf7a gem
+:chest plate
+@4,3
+.i..q...
+jh..np..
+....m..v
+.ux...ut
+.tt.k...
+...ji.q.
+:back
+@1,2
+.v..ji
+ut..h.
+...q..
+k.np.x
+ji...u
+:arm
+@1,1
+jp
+.n
+:legs greaves
+@4,5
+q
+@11,10
+v
+@3,11
+j
+:boots sabatons
+@4,7
+v
+@11,9
+j
+[GLOSSY_MINERAL]
+; polished amethyst stone, wet looking streaks of light
+A=5c14b4 metal
+B=b98cff metal
+C=2a0a58 metal
+D=f7e0ff gem
+:chest carapace
+@4,8
+.pq.....
+pq......
+@8,11
+.pq
+pq.
+@5,2
+....q.
+...q..
+..q..p
+.q..p.
+:back
+@1,1
+....q.
+...q..
+..q..p
+.q..p.
+....p.
+:legs plates
+@4,4
+.q
+q.
+@10,7
+.p
+p.
+@4,10
+.p
+p.
+:boots tall
+B=b98cff metal
+@3,9
+q
+.q
+[LAPIS_ARMOR]
+; quilted lapis with gold flecks, a lantern for a head
+A=2440c8 cloth quilt
+B=e8c048 metal
+C=1a2470 leather
+D=b8fff0 glow
+E=1a2470 leather
+:hat box
+@3,3
+c.c..c..c.
+.cc.cc.cc.
+:chest tunic
+@4,5
+d......c
+@2,4
+d
+@6,10
+d...c
+..d..
+:legs pants
+@4,5
+d
+@11,8
+c
+@4,10
+c
+:boots boots
+A=1a2470 leather
+[EMERALD_ARMOR]
+; a merchants scale mail, one fat emerald in gold
+A=18b84c gem
+B=f0c040 metal
+C=0c5a2c leather
+D=7dffa0 gem
+:hat box
+B=0c5a2c metal
+@3,3
+.5544444422.
+54bbbbbb322.
+@4,9
+1bbbb1
+:chest scale
+@5,3
+cdddcb
+cdqqpcb
+cdqppcb
+cnpponb
+.cnonb.
+..cbb..
+:front
+@1,1
+.cddb.
+cdqqcb
+cqqppb
+cnpponb
+.cnonb
+..cb..
+:back
+@2,2
+.dc.
+dqpc
+conb
+.cb.
+:legs mail
+@4,2
+....dc
+:boots tall
+[CRYSTAL]
+; light goes in white and comes out in every colour
+A=ece4fa gem
+B=ff9ad0 gem
+C=8fe0ff gem
+D=fff3a0 gem
+:hat spikes
+@5,5
+BB..CC
+B...C.
+:chest crystal
+@1,1
+BBB
+BBBB
+.BBBB
+..BBB
+@10,2
+.CCCCC
+CCCCC
+CCCC
+@6,7
+.DD.
+.DDD
+DDD
+DD
+@5,11
+.CC.
+CCC
+@10,9
+BB
+B
+:back
+@1,2
+.b...h
+b...hi
+..p..i
+.po...
+:legs plates
+B=8fe0ff gem
+@3,3
+CCCC
+CCC
+CC
+@9,3
+BBBB
+.BBB
+..BB
+@3,8
+BB
+BBB
+BBBB
+@10,9
+CCC
+CCC
+CC
+@4,12
+DD
+@11,12
+DD
+:boots claws
+C=ff9ad0 gem
+B=8fe0ff gem
+[GLACITE]
+; packed ice grown into plates, icicles off every edge
+A=58dcf4 gem
+B=f2fdff fur
+C=1f7fb4 gem
+D=ffffff gem
+:hat box
+A=5ad8f0 cloth
+C=1c3358 cloth
+:side
+@0,0
+33444455
+33344445
+33334444
+hhhhiiii
+hhhhhiii
+hhhhhhii
+33333444
+22333344
+:face
+@0,0
+55554443
+55544433
+54444332
+jjiiiihh
+i______h
+iiihhhhh
+55444433
+44433332
+:nape
+@0,0
+34444443
+33444333
+33333332
+hhijjhhh
+hhjjihhh
+hhhihhhh
+33333332
+22333322
+:chest plate
+@0,5
+1eddc1
+1e1d1c
+01010.
+@10,5
+0dccb0
+0d1c1b
+.0.010
+@5,13
+d.cc.b
+d..c..
+@3,14
+11a11a1a11
+:front
+@0,9
+eddeedde
+e.d.e.dd
+..d...e.
+:arm
+@0,3
+eeddeeddeedd
+e.d.d.e.e.d.
+..d...d...e.
+:back
+@3,2
+qp
+qp
+op
+on
+.n
+:legs greaves
+@3,9
+d.c
+d..
+@10,9
+c.b
+..b
+:boots fluffy
+[GOBLIN]
+; whatever the goblins found, hide, rags and one stolen plate
+A=4f9a3c leather
+B=9a6b3e leather
+C=d9b23a metal
+D=c23a2e cloth
+E=6b4526 leather
+:chest jerkin
+@1,3
+iih
+ihhg
+@9,7
+no
+mn
+@4,10
+BB
+CB
+@0,5
+.bb
+@6,3
+bb1
+.bb
+@3,13
+0_0__0
+:front
+@0,1
+E..
+@5,5
+no
+mn
+@0,8
+BB
+bB
+:back
+@1,2
+.hi.
+hiih
+.hh.
+....nn
+...noo
+:arm
+@0,0
+ihhiihhiihhi
+hhhhhhhhhhhh
+bbbbbbbbbbbb
+:legs shorts
+A=6b4526 leather
+B=4f9a3c leather
+@3,4
+no
+@2,9
+0_0_0
+@9,9
+0_0_0
+:boots bandaged
+A=b79a68 cloth
+@4,4
+BBB
+@9,4
+BBB
+[HEAT]
+; foundry suit in silver foil with a hot visor
+A=a8acb2 metal
+B=ef8a24 metal
+C=3a3638 leather
+D=ffae38 gem
+:hat dive
+:chest suit
+@4,4
+4.nm.2
+@1,3
+5
+.5
+@11,5
+pq
+@5,11
+onpo
+:back
+@1,2
+1111
+:legs puffy
+B=3a3638 leather
+@3,5
+BBB
+@10,5
+BBB
+:boots waders
+B=ef8a24 metal
+:icon hat
+....00000000....
+..005555544400..
+.05555444444330.
+.05554444444330.
+0555444444443320
+0554aaaaaaaaa320
+054aammmmmmmaa20
+054amrrqqqppma20
+044amrWqpppoma20
+044amqqppoooma20
+044aammmmmmmaa20
+0344aaaaaaaaa210
+.03444g3g3g3220.
+.03333g3g3g2220.
+..003333222200..
+....00000000....
+[FLAMEBREAKER]
+; the cheap copy, burnt black and shedding coal
+A=45413f metal chain
+B=8a4a22 leather
+C=2a2624 metal chain
+D=e0651e glow
+E=2a2624 leather
+:hat helm
+@4,4
+..1.X
+@5,9
+.n....o.
+:chest tabard
+@6,4
+n..1
+.X.n
+1..X
+@6,10
+.o1.
+:legs mail
+@4,8
+p
+@3,11
+X
+:boots bandaged
+A=3a3432 leather
+@4,10
+p
+[FLAME_BREAKER]
+; fireproof mail, a flame split down the middle
+A=8f8a86 metal chain
+B=f29a28 metal
+C=5a2c14 leather
+D=ffca48 glow
+:hat great
+@5,6
+p.
+@10,6
+p
+:chest scale
+@5,3
+..q.b.
+.qp1pb
+qpp1pp
+opo1oo
+.oo1o.
+..n1..
+:front
+@1,1
+.q..b.
+qp.bpb
+qpp.pp
+opo1oo
+.oo1o.
+..n1..
+:back
+@2,2
+q..p
+qppo
+opon
+.on.
+:legs mail
+D=ffca48 glow
+:boots sabatons
+[SORROW]
+; ghost mail that never dries, a tear on every plate
+A=7f9aa6 cloth chain
+B=c4dbe2 metal
+C=3c5260 cloth
+D=5fe8e0 glow
+:hat hood
+@6,8
+p..p
+o..o
+@6,10
+.oo.
+:face
+@1,4
+.p..p.
+.o..o.
+:chest robe
+@6,8
+.q..
+.pp.
+opqp
+oppo
+.oo.
+:back
+@3,2
+q.
+pp
+pq
+oo
+:legs skirt
+@4,7
+q....p..
+p....o.q
+.......p
+:boots bandaged
+A=5c7480 cloth
+@11,9
+p
+@3,7
+p
+[DIVAN]
+; the jewellers own gold, all five gem slots filled
+A=f2c230 metal
+B=e6283c gem
+C=2f7cf0 gem
+D=3fe07a gem
+E=b04cf0 gem
+:chest plate
+A=f2c230 metal
+@4,3
+....11..
+.11dc11.
+.1dfcb1.
+.1ccba1.
+..1bb1..
+1k1..1q1
+1h1441m1
+.1.wv.1.
+...tt...
+@3,13
+0223333210
+@1,5
+aaa
+@12,5
+aaa
+@2,3
+xv
+tt
+@12,3
+wv
+tt
+@1,7
+12
+@13,7
+21
+@1,8
+21
+@13,8
+12
+:front
+@1,1
+.1dc1.
+1dfcb1
+1ccba1
+.1bb1.
+@0,6
+kj.qp.wv
+ih.on.ut
+:back
+@1,1
+1xwvt1
+xwwvvt
+.wvvt.
+..vt..
+....
+jh..qn
+:arm
+@1,0
+kj
+ih
+44
+cb
+:legs greaves
+@4,1
+1kj1
+1ih1
+@3,7
+4q4
+qpn
+4n4
+@10,7
+4q3
+qpn
+3n2
+@3,13
+44
+:boots sabatons
+@4,5
+fd
+cb
+@10,5
+dc
+cb
+@1,12
+3333
+@11,12
+3332
+[ARMOR_OF_YOG]
+; a furnace you can wear, the fire door is on the chest
+A=b2380c metal
+B=4a3a38 metal
+C=241614 leather
+D=ffc23a glow
+:hat great
+@3,6
+XqpXXc.XXqpX
+@3,9
+XpXo..pXoX
+:chest plate
+@4,4
+bbbbbbbb
+bKKKKKKb
+bqKpqKqb
+bKpKKpKb
+bpqpqqpb
+abbbbbba
+:back
+@0,1
+.dc..cb.
+.KK..KK.
+.dc..cb.
+.dc..cb.
+.dc..cb.
+.ba..ba.
+:legs plates
+B=4a3a38 metal
+@4,5
+qp
+@11,8
+po
+:boots sabatons
+@3,6
+KqK
+@10,6
+KpK
+[MITHRIL_COAT]
+; thin as a shirt, harder than dragon scales
+A=b8d8da metal chain
+B=e6f6f4 metal
+C=3f8f8c metal
+:chest sweater
+@6,2
+ChhC
+.hh.
+@4,3
+d......c
+.d....c.
+..d..c..
+...dc...
+@4,12
+hhhhhhhg
+:back
+@0,10
+hhhhhhhh
+[OBSIDIAN]
+; volcanic glass, it weeps violet where it cracked
+A=231a38 gem
+B=3c2c60 gem
+C=120c20 gem
+D=b054ff glow
+:chest crystal
+A=2a2044 gem
+@4,3
+...p....
+..po....
+..o...p.
+.n...po.
+....po..
+....o.o.
+..p...n.
+.o......
+:back
+@1,1
+..p...
+.po.p.
+.o..o.
+n..po.
+...o..
+..n...
+[GOLEM_ARMOR]
+; the village guard, vines up one side and a poppy
+A=cfc8bc bone
+B=8d8378 bone
+C=a39a8e bone
+D=5c9a3a cloth
+E=d8342c cloth
+:chest carapace
+@3,4
+p
+pn
+.o
+.on
+..p
+..on
+...p
+...n
+@10,4
+wv
+tn
+.o
+:back
+@0,1
+p.....o.
+.n...on.
+.on..p..
+..p.on..
+..nno...
+...p....
+:arm
+@1,0
+p.
+.n
+on
+.p
+:legs plates
+B=8d8378 bone
+@3,5
+n
+.p
+n.
+@11,9
+p
+on
+:boots sabatons
+B=8d8378 bone
+@4,7
+n
+[ROSETTA]
+; light blue mail under a rose tabard, petals on the knees
+A=d8f4f2 cloth
+B=3fa8a4 metal
+C=5fd0cc metal scale
+D=e0355a cloth
+E=3f8a3c cloth
+:hat plume
+A=5fd0cc metal
+:chest tabard
+@6,3
+.qp.
+qnpo
+poqn
+.nn.
+.v..
+@7,8
+uv
+t.
+:back
+@2,2
+.qp.
+qnpo
+poqn
+.nn.
+.v..
+.uv.
+:legs mail
+A=5fd0cc metal
+C=d8f4f2 cloth
+@3,7
+npo
+@10,7
+on
+:boots boots
+A=5fd0cc metal
+[SQUIRE]
+; plain training mail, dented, the first armor that feels like armor
+A=9da2aa metal chain
+B=7a5a38 leather
+C=6c727c metal
+D=c9a04a metal
+E=7a5a38 leather
+:hat helm
+A=9da2aa metal chain
+:chest tunic
+@5,4
+d....c
+.d..c.
+..dc..
+@9,6
+.1
+10
+:back
+@1,1
+d....d
+.d..d.
+..dd..
+.d..d.
+d....d
+:legs mail
+C=7a5a38 leather
+:boots boots
+A=6a6a6e leather
+[MERCENARY]
+; paid by the kill, coin pouch on the belt and a red bandana
+A=b4b8bc metal
+B=a8281e cloth
+C=7a4e2c leather
+D=f4cc44 metal
+E=5a3a22 leather
+:hat cowl
+A=7f858c metal
+@3,3
+BBBBBBBBBB
+@2,4
+BBBBBBBBBBBB
+:face
+@0,1
+BBBBBBBB
+cccccccc
+:side
+@0,1
+BBBBBBBB
+bccccccc
+:nape
+@0,1
+BBBBBBBB
+ccccbccc
+...cb...
+....b...
+:chest jerkin
+@0,1
+.hhhh
+hjjihg
+@3,9
+.......ihh
+.......qpg
+.......hhg
+:back
+@1,8
+hh
+ih
+:legs mail
+B=7a4e2c leather
+:boots tall
+A=7a4e2c leather
+:icon hat
+....00000000....
+..005555544400..
+.05555554444330.
+0555554444443330
+aaaaaaaaaaaaaaaa
+afeeeeddddddccba
+aeeddddddccccbba
+aaaaaaaaaaaaaeca
+05KKKKK44KKKKaba
+04KrqKK44KrqKaca
+044KKK0440KKKaba
+0544440330320...
+.0440440330220..
+.0330330220220..
+..00.00..00.0...
+................
+[CELESTE]
+; dawn coloured dress with a crescent and little stars
+A=f79ad8 cloth
+B=fff0c8 metal
+C=c57cf0 cloth
+D=fff6b0 glow
+:hat hood
+A=c98ce8 cloth
+@7,2
+.q
+p.
+:chest robe
+@1,2
+.CCC....CCCC.
+CCCC....CCCCC
+CCC......CCCC
+@5,8
+.qqp..
+qq..q.
+qq....
+.qqpp.
+@3,6
+q
+@12,12
+q
+@4,14
+C.CC.CC.
+:back
+@2,2
+.qp.
+qp..
+qp..
+.qp.
+:legs skirt
+A=f79ac6 cloth
+@2,10
+CCCCCCCCCCCC
+CCCCCCCCCCCC
+CCCCCCCCCCCC
+@6,4
+.qq..
+qq...
+qq..q
+.qqp.
+@3,8
+q
+@11,9
+q
+@4,12
+q....p
+:boots slippers
+A=f79ac6 cloth
+B=fff0c8 metal
+[STARLIGHT]
+; wizards star cape, gold dust falls off the hem
+A=8a1cc8 cloth
+B=f6c842 metal
+C=3a0f70 cloth
+D=fff2a0 glow
+:hat hood
+.........1110...
+.......1154320..
+......155320310.
+.....15543200b0.
+.....1544320....
+....1554q3210...
+....15443q320...
+...1554433320...
+...1feddcccb0...
+..1edcbbbbaab0..
+.11554443332200.
+1554443q33322210
+0143433322221100
+..000000000000..
+:face
+@0,3
+dddddddd
+44444444
+:side
+@0,3
+bccccccd
+33444444
+@0,5
+________
+________
+________
+:nape
+@0,3
+cccccccc
+44444444
+________
+________
+________
+:chest cape
+@5,4
+.q..p.
+@2,7
+q...p...q.p
+@3,9
+..p...q...
+:back
+@2,3
+.q..
+qWqp
+.p..
+:legs puffy
+A=f6c842 metal
+B=8a1cc8 cloth
+@4,5
+q
+:boots slippers
+[STAR]
+; navy night with a gold star that fills the chest
+A=1c2c6e cloth
+B=f2c23c metal
+C=d99a24 metal scale
+D=ffe68a gem
+E=d99a24 metal
+:hat crown
+A=f2c23c metal
+B=1c2c6e cloth
+:chest tabard
+@5,3
+..qp..
+.qqpo.
+qqqpoo
+.qppo.
+.po.o.
+@4,8
+bcddccbb
+:front
+@0,1
+...qp...
+..qqpo..
+qqqqpooo
+.qqppo..
+.qpoo...
+.po..o..
+:back
+@1,2
+..qp..
+qqqpoo
+.qppo.
+.p..o.
+:legs mail
+A=1c2c6e cloth
+:boots sabatons
+A=f2c23c metal
+B=1c2c6e cloth
+:icon hat
+................
+.00....00....00.
+0qp0..0qp0..0qp0
+.00.00.00.00.00.
+.050ab0540ab030.
+.0540b0550b0430.
+.05540555404330.
+.00000000000000.
+.0eeee0rr0dddc0.
+.0eddmrrqpmdcb0.
+.0dddmmqpmmccb0.
+.0ddcmpmmommbb0.
+.00000000000000.
+.05544444433220.
+..000000000000..
+................

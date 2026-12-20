@@ -1,0 +1,597 @@
+; the fish the admins hand out, and the ones somebody already cooked
+[BAT_THE_FISH]
+A=5a3e88 leather
+B=9a74c8 leather
+C=ff4a4a glow
+..........aa....
+.......a.aeda...
+..00..aeaeedca..
+..0400aedeedccaa
+..05540aeddcaa.a
+.0555444aaca..00
+05gk554444300540
+05gj554444430540
+0555544444433430
+0WKWKW4444433330
+0KKKKKK444330320
+.0WKW44433320030
+..0444333220..00
+...0000ab000....
+.......aba......
+........a.......
+[CENTURY_THE_FISH < fish]
+A=f0b82a leather
+B=fff0b0 leather
+C=d82a3a metal
+@6,8
+K.KK.KK.
+K.K.K.K.
+K.KK.KK.
+@3,8
+K
+@6,1
+..g..
+.gig.
+gijig
+[CHILL_THE_FISH < fish]
+A=4ab8e8 leather
+B=f0faff leather
+@1,7
+KKKKKKK
+KeKKKeK
+.K...K.
+@4,11
+K
+[CHILL_THE_FISH_2 < fish]
+A=8ad8f0 leather
+B=ffffff leather
+C=e03a4a cloth
+@1,7
+KKKKKKK
+KeKKKeK
+@7,5
+ih
+jh
+ih
+jh
+ih
+jih
+.hih
+..hg
+[CLOWN_THE_FISH < fish]
+A=f0781a leather
+B=ffffff leather
+C=e81a2a gem
+@3,8
+K
+@5,5
+ee
+fe
+fe
+fe
+fe
+ed
+dd
+@10,5
+ee
+fe
+ed
+ed
+dd
+@0,8
+jh
+hg
+[CLUCK_THE_FISH < fish]
+A=f4f0e4 fur
+B=ffffff fur
+C=e0302a cloth
+D=f2a82a bone
+@3,8
+K
+@5,1
+.ih.ih
+ijhijh
+.ijiih
+..hhh.
+@0,9
+qo
+nm
+@2,11
+ih
+h
+@4,13
+.n..n..
+nnm.nnm
+[DIAMOND_THE_FISH < fish]
+A=4ae0e8 gem
+B=e0ffff gem
+@3,8
+K
+@5,6
+5.5.4.
+.5.4.4
+5.4.4.
+.4.4.3
+[DUST_THE_FISH < fish]
+A=d0b890 leather speck
+B=f0e4d0 leather
+@3,8
+K
+[EGG_THE_FISH]
+A=f4e4c4 bone
+B=ffa83a leather
+......0000......
+....00554400....
+...0555544430...
+..055555444330..
+..055554444330aa
+.05KK54444330afa
+.05KW54444333aea
+.055554444333eda
+.05444aa44333dca
+.0444aeda3332eda
+.0444aedca332aea
+..0444aca3220afa
+..044444333220aa
+...0433333220...
+....00322200....
+......0000......
+[EON_THE_FISH < fish]
+A=6a3ad8 leather
+B=8af0e8 gem
+C=fff2a0 glow
+@3,8
+W
+@5,6
+j..j..
+..e..e
+j..j..
+.e..e.
+@6,2
+.e.e
+@1,4
+j
+@14,11
+j
+[EXPERIMENT_THE_FISH < fish]
+A=7ab04a leather
+B=c8d8a0 leather
+C=8a929e metal
+D=f0f03a glow
+@3,8
+p
+@6,5
+K.K.K
+.KKK.
+K.K.K
+@7,8
+K
+KK
+K
+@8,2
+.jh
+.ih
+jiih
+@11,10
+K
+KK
+K
+[FILET_O_FORTUNE]
+; a fillet with golden skin
+A=f88a4a leather
+B=ffe4c8 cloth
+C=ffc02a metal
+................
+.......000000...
+.....00554d4400.
+....0554d4444d30
+...0554d4444d430
+..0554d4444d4330
+.0554d4444d44330
+.054d4444d44330h
+055d4444d44330hg
+0d44444d44330hg.
+0444d4433330hg..
+044d443330hhg...
+.0d3330hhhgg....
+..000hhggg......
+....ggg.........
+................
+[FISH_FOOD]
+; a shaker tin with a fish on the front
+A=2a8ad0 metal
+B=e8ecf4 metal
+C=f0a83a leather
+....000000......
+...0b0b0b00.....
+..0edddddcb0....
+..0ccccccbb0....
+..00000000000...
+..05444443330...
+..05444443330...
+..05444443330...
+..05444443330...
+..05444443330...
+..05444443330...
+..04333332220...
+..0edddddcb0.h..
+..0aaaaaaa0.i.j.
+...0000000.j.h.i
+............i.h.
+&fish 3,5 A=f0a83a
+[FLAVOR_PACKED_FISH < fish]
+A=e8481a leather
+B=ffc87a leather
+C=ffe03a glow
+@3,8
+K
+@5,6
+j..h..
+..j...
+h..j.h
+.j....
+@7,0
+.j..
+jk.j
+.jkj
+[FOSSIL_THE_FISH]
+; all bones, stuck in a slab
+A=8a7660 bone
+B=fff4d4 bone
+...0000000000...
+.00555444444300.
+0554444444444330
+05444e4e4e44ae30
+054fee4e4e44ae30
+04feee4e4e4aed30
+0feKKeeeeeeeed30
+0eeKKedddddddd30
+0aeeed4d4d4aec30
+04aded4d4d44ad30
+0440ad4d4d44ad30
+0444433c3c333320
+0433333333333220
+.02222222222220.
+..000000000000..
+................
+[GABAGOOL_THE_FISH < fish]
+A=d8586a leather
+B=f8d0c0 leather
+@3,8
+K
+@5,5
+e..d...
+.ed..e.
+..e.d..
+e...ed.
+.d.e..d
+[GIFT_THE_FISH < fish]
+A=3aa84a cloth
+B=8ae08a cloth
+C=e8303a cloth
+@3,8
+K
+@7,4
+hh
+ih
+jh
+ih
+jh
+ih
+hh
+@5,8
+jjjjhhhh
+@4,1
+.jj..jj.
+jhij.jhi
+.jjijih.
+...hh...
+[GRIZZLY_BAIT < fish]
+A=e86a4a leather
+B=f8d8c8 leather
+C=b03a2a leather
+@3,8
+K
+@5,6
+h.h.h.
+.h.h.h
+h.h.h.
+@0,9
+h
+h
+[NOPE_THE_FISH < fish]
+A=9aa0ac leather
+B=d8dce4 leather
+C=e81a1a glow
+@3,8
+K
+@5,4
+jj....ii
+.jj..ii.
+..jjii..
+...ji...
+..iihh..
+.ii..hh.
+ii....hh
+[OOPS_THE_FISH]
+; belly up
+A=6aa0e0 leather
+B=f0f4f8 leather
+................
+......000.......
+.....054200..000
+...00ffeed0.0540
+..0ffeeed4400430
+.0fee44444334330
+05K4K44434333420
+055K444443333320
+05K4K4443432430.
+.044444433220430
+..00444333200430
+....03333320.030
+.....0232320..0.
+......00000.....
+................
+................
+[PARTY_THE_FISH < fish]
+A=c85af0 leather
+B=fff0a0 leather
+C=f8d03a cloth
+D=3ad0e0 cloth
+@3,8
+K
+@4,0
+..W...
+..p...
+.jpj..
+.pjjp.
+jjppjj
+[PRE_DIGESTION_FISH < fish]
+A=7a9a5a leather
+B=a8c88a leather
+C=b0e83a gem
+@3,8
+K
+@5,4
+jjjjj
+iiiiiih
+i.ii.ih
+..i...h
+@2,12
+i.i..i
+i....h
+@5,9
+K.K
+[RIBBIT_THE_FISH < fish]
+A=5ac03a leather
+B=e8f4a0 leather
+@1,4
+.000
+0WW0
+0WK0
+@6,3
+.00.
+0WW0
+0WK0
+@3,8
+4
+@1,10
+KKKKK
+[ROCK_THE_FISH < fish]
+A=8a8c94 bone
+B=b4b6bc bone
+C=6a6c74 bone
+@3,8
+K
+@5,5
+h.hh..
+hh..hh
+..h...
+h..hh.
+.hh..h
+@5,11
+h..h
+[SEWER_FISH < fish]
+A=7a7a3a leather
+B=a89a5a leather
+C=8ab83a gem
+D=c8ccd4 metal
+@3,8
+K
+@6,2
+.mmm.
+mqpom
+mpnnm
+@5,6
+i..i.
+.i...
+@3,12
+i..i
+h..i
+...h
+[SHRIMP_THE_FISH]
+A=f87a5a leather
+B=ffd0b8 leather
+.0...0..........
+..0...0.00000...
+...0..005544400.
+....00554e444430
+..0005544e44e430
+.055K54440e44e30
+0555444400.0e430
+.0004440...04e30
+..0.0.0.....0e30
+.0..0.0....04e30
+..........00e430
+.....0000044e320
+..0004e44e4e320.
+.0ed4e44e333220.
+.0de0333322200..
+..00.000000.....
+[SINGING_FISH < fish]
+A=4a9a6a leather
+B=c8e0b0 leather
+C=8a5a30 leather
+D=ff6ad0 glow
+@0,0
+.gggggggggggggg.
+gjiiiiiiiiiiiihg
+gihhhhhhhhhhhhhg
+gihhhh
+gihh
+gih
+gi
+@13,4
+hg
+hg
+hg
+@0,14
+ghhhhhhhhhhhhhhg
+.gggggggggggggg.
+@0,12
+gih
+gihh
+@12,12
+hhg
+hhhg
+@3,8
+K
+@1,9
+KK
+@10,1
+.ppp
+.p.p
+pp.p
+...p
+[SKELETON_THE_FISH]
+A=f0ead4 bone
+................
+................
+........0.0.0...
+...0000050504000
+..05554050404050
+.055554040404054
+055KK44040404043
+054KK45555544443
+0444443333333330
+0444443030302043
+.040433030302032
+..03033030302020
+...0000030302000
+........0.0.0...
+................
+................
+[SNOWFLAKE_THE_FISH < fish]
+A=b8e8fa gem
+B=ffffff gem
+C=ffffff cloth
+@3,8
+K
+@5,5
+j..j..j
+.j.j.j.
+..jjj..
+jjjkjjj
+..jjj..
+.j.j.j.
+[SPOOK_THE_FISH < fish]
+A=f0801a leather ribs
+B=ffb85a leather
+C=4a8a2a cloth
+@2,7
+KK
+KK
+@6,7
+KK
+KK
+@2,10
+KKKKKK
+.K.K.
+@7,1
+.ih
+hh.
+ih.
+[STEW_THE_FISH]
+; somebody is still in there
+A=9a6030 leather
+B=f0a83a cloth
+C=4a9af0 leather
+................
+................
+................
+....aaaaaaaa....
+..aaeededdccaa..
+.aeedeeddddccca.
+0aeeeededddccba0
+05aadddddccbaa30
+0554aaaaaaaa3320
+0545544444333210
+.05444544333210.
+.04444443333210.
+..044433332210..
+...0033222100...
+.....000000.....
+................
+@3,0
+.gg....gg.
+gkjg..gkig
+gkkjggkjig
+.gkjjjjig.
+..gkjjig..
+..gkjihg..
+..gjjihg..
+...ihhg...
+[SWAMP_THE_FISH < fish]
+A=4a7a3a leather
+B=8aa85a leather
+C=5ac04a cloth
+D=f49ac8 cloth
+@3,8
+K
+@5,3
+.ijjjj.
+ijjihjjh
+.hiiih.
+@8,1
+.q.
+qpo
+.o.
+@3,12
+h..i.h
+[VOODOO_DOLL]
+; button eyes and two pins
+A=c89058 cloth weave
+C=f03a3a gem
+D=d0d8e4 metal
+.....00000......
+....0554430..gg.
+...0554444300kjg
+...05K44K430.gqg
+...054444330.p..
+....0KWK330.p...
+.000003330..000.
+0554455444005440
+0544454ii4455430
+.00044jhh443300.
+.gg.0544443300..
+gkjp04K4K4330...
+.gg.055443330...
+...05540.04430..
+...04430.04330..
+...00000.00000..
+[VOODOO_DOLL_WILTED < VOODOO_DOLL]
+A=7a6478 cloth weave
+C=b04aff glow
+[ZOOP_THE_FISH < fish]
+A=f8e03a leather
+B=ffffff leather
+C=4ad0ff glow
+@3,8
+K
+@7,5
+..hh
+.hj
+hjjh
+..jh
+.jh
+.h

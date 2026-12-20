@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "islet:great_spook"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "islet:great_spook"
+   }
+  ]
+ }
+}

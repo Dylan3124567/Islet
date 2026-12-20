@@ -1,0 +1,415 @@
+[
+ {
+  "id": "getting_started",
+  "name": "Getting Started",
+  "category": "main",
+  "island": "dynamic",
+  "npc": "",
+  "story": "The very first tasks on your private island, before you head out into the Hub. Jerry chats to you afterwards, but that is not part of the quest.",
+  "npcs": [
+   "Jerry"
+  ],
+  "place": "Private Island",
+  "requires": [],
+  "steps": [
+   {
+    "text": "Break an oak log",
+    "npc": ""
+   },
+   {
+    "text": "Craft a crafting table",
+    "npc": ""
+   },
+   {
+    "text": "Craft a wooden pickaxe",
+    "npc": ""
+   }
+  ],
+  "rewards": []
+ },
+ {
+  "id": "fairy_souls",
+  "name": "Find all Fairy Souls",
+  "category": "main",
+  "island": "hub",
+  "npc": "Tia the Fairy",
+  "story": "Fairy souls are hidden all over the world. Tia the Fairy explains them and hands out the rewards.",
+  "npcs": [
+   "Tia the Fairy"
+  ],
+  "place": "Everywhere",
+  "requires": [],
+  "steps": [
+   {
+    "text": "Find fairy souls around the islands",
+    "npc": ""
+   },
+   {
+    "text": "Talk to Tia the Fairy to claim your rewards",
+    "npc": "Tia the Fairy"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "SkyBlock XP"
+   },
+   {
+    "text": "Backpack slots"
+   }
+  ]
+ },
+ {
+  "id": "auctioneer",
+  "name": "Auctioneer",
+  "category": "main",
+  "island": "hub",
+  "npc": "",
+  "story": "A short visit to the Auction House. You can use the auction house without finishing it.",
+  "npcs": [
+   "Auction Master"
+  ],
+  "place": "Auction House",
+  "requires": [
+   "Visit the Hub Island"
+  ],
+  "steps": [
+   {
+    "text": "Talk to the Auction Master",
+    "npc": "Auction Master"
+   }
+  ],
+  "rewards": []
+ },
+ {
+  "id": "saving_up",
+  "name": "Saving Up",
+  "category": "main",
+  "island": "hub",
+  "npc": "",
+  "story": "The Banker in the Village explains the bank and asks you to put coins in.",
+  "npcs": [
+   "Banker"
+  ],
+  "place": "Village, Bank",
+  "requires": [
+   "Visit the Hub Island"
+  ],
+  "steps": [
+   {
+    "text": "Talk to the Banker in the Village",
+    "npc": "Banker"
+   },
+   {
+    "text": "Deposit coins at the bank",
+    "npc": "Banker"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "10 Coins",
+    "icon": "SKYBLOCK_COIN"
+   },
+   {
+    "text": "5 SkyBlock XP"
+   }
+  ]
+ },
+ {
+  "id": "library_card",
+  "name": "Library Card",
+  "category": "main",
+  "island": "hub",
+  "npc": "",
+  "story": "The Librarian wants to see you use the enchanting table.",
+  "npcs": [
+   "Librarian"
+  ],
+  "place": "Library",
+  "requires": [
+   "Visit the Hub Island"
+  ],
+  "steps": [
+   {
+    "text": "Talk to the Librarian in the Library",
+    "npc": "Librarian"
+   },
+   {
+    "text": "Enchant an item",
+    "npc": "Librarian"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "110 Enchanting XP"
+   },
+   {
+    "text": "5 SkyBlock XP"
+   }
+  ]
+ },
+ {
+  "id": "hub_explorer",
+  "name": "Hub Explorer",
+  "category": "main",
+  "island": "hub",
+  "npc": "",
+  "story": "Walk to 13 spots around the Hub Island to see it all.",
+  "npcs": [],
+  "place": "Hub Island",
+  "requires": [
+   "Visit the Hub Island"
+  ],
+  "steps": [
+   {
+    "text": "Visit the Auction House, Bank, Library and Village",
+    "npc": ""
+   },
+   {
+    "text": "Visit the Colosseum, Coal Mine, Forest and Farm",
+    "npc": ""
+   },
+   {
+    "text": "Visit the Graveyard, Wilderness, Mountain, Ruins and Unincorporated",
+    "npc": ""
+   }
+  ],
+  "rewards": [
+   {
+    "text": "50 Coins",
+    "icon": "SKYBLOCK_COIN"
+   },
+   {
+    "text": "5 SkyBlock XP"
+   }
+  ]
+ },
+ {
+  "id": "time_to_mine",
+  "name": "Time to Mine",
+  "category": "main",
+  "island": "hub",
+  "npc": "Blacksmith",
+  "story": "Your first mining errand. The Blacksmith asks for coal, and shows you reforging afterwards.",
+  "npcs": [
+   "Blacksmith"
+  ],
+  "place": "Mining District, Coal Mine, Gold Mine",
+  "requires": [
+   "Visit the Hub Island"
+  ],
+  "steps": [
+   {
+    "text": "Talk to the Blacksmith in the Mining District, he wants 10 coal",
+    "npc": "Blacksmith"
+   },
+   {
+    "text": "Mine coal ore until you have 10 coal",
+    "npc": ""
+   },
+   {
+    "text": "Talk to the Blacksmith again to unlock reforging",
+    "npc": "Blacksmith"
+   },
+   {
+    "text": "Travel to the Gold Mine",
+    "npc": ""
+   }
+  ],
+  "rewards": [
+   {
+    "text": "110 Mining XP"
+   },
+   {
+    "text": "5 SkyBlock XP"
+   }
+  ]
+ },
+ {
+  "id": "first_harvest",
+  "name": "First Harvest",
+  "category": "main",
+  "island": "hub",
+  "npc": "Farmer Rigby",
+  "story": "Farmer Rigby needs wheat from the field next to the farm.",
+  "npcs": [
+   "Farmer Rigby"
+  ],
+  "place": "Farm, The Barn",
+  "requires": [
+   "Visit the Hub Island"
+  ],
+  "steps": [
+   {
+    "text": "Talk to Farmer Rigby at the Farm",
+    "npc": "Farmer Rigby"
+   },
+   {
+    "text": "Collect 10 wheat and give it to Farmer Rigby",
+    "npc": "Farmer Rigby"
+   },
+   {
+    "text": "Travel to The Barn",
+    "npc": ""
+   }
+  ],
+  "rewards": [
+   {
+    "text": "Rookie Hoe",
+    "icon": "ROOKIE_HOE"
+   },
+   {
+    "text": "110 Farming XP"
+   },
+   {
+    "text": "5 SkyBlock XP"
+   }
+  ]
+ },
+ {
+  "id": "fishing_tutorial",
+  "name": "Fishing Tutorial",
+  "category": "main",
+  "island": "hub",
+  "npc": "Fisherwoman Enid",
+  "story": "Enid hands you a fishing rod and shows you how to use it.",
+  "npcs": [
+   "Fisherwoman Enid"
+  ],
+  "place": "Village",
+  "requires": [
+   "Visit the Hub Island"
+  ],
+  "steps": [
+   {
+    "text": "Talk to Fisherwoman Enid in the Village and take the fishing rod",
+    "npc": "Fisherwoman Enid"
+   },
+   {
+    "text": "Catch a fish",
+    "npc": ""
+   },
+   {
+    "text": "Talk to Fisherwoman Enid again",
+    "npc": "Fisherwoman Enid"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "1,000 Coins",
+    "icon": "SKYBLOCK_COIN"
+   },
+   {
+    "text": "10 Fishing XP"
+   },
+   {
+    "text": "5 SkyBlock XP"
+   }
+  ]
+ },
+ {
+  "id": "foraging_tutorial",
+  "name": "Foraging Tutorial",
+  "category": "main",
+  "island": "hub",
+  "npc": "Lumber Jack",
+  "story": "The Lumber Jack teaches you to chop trees and opens the way to The Park.",
+  "npcs": [
+   "Lumber Jack"
+  ],
+  "place": "Foraging Camp",
+  "requires": [
+   "Visit the Hub Island"
+  ],
+  "steps": [
+   {
+    "text": "Talk to the Lumber Jack at the Foraging Camp",
+    "npc": "Lumber Jack"
+   },
+   {
+    "text": "Collect 20 oak logs",
+    "npc": ""
+   },
+   {
+    "text": "Bring the logs to the Lumber Jack",
+    "npc": "Lumber Jack"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "Promising Axe",
+    "icon": "PROMISING_AXE"
+   },
+   {
+    "text": "1,000 Coins",
+    "icon": "SKYBLOCK_COIN"
+   },
+   {
+    "text": "150 Foraging XP"
+   },
+   {
+    "text": "5 SkyBlock XP"
+   },
+   {
+    "text": "Access to The Park"
+   }
+  ]
+ },
+ {
+  "id": "time_to_strike",
+  "name": "Time to Strike",
+  "category": "main",
+  "island": "hub",
+  "npc": "Bartender",
+  "story": "The Bartender hands you a sword and sends you from the Graveyard to Spider's Den.",
+  "npcs": [
+   "Bartender",
+   "Haymitch"
+  ],
+  "place": "Combat Settlement, Graveyard, Spider's Den",
+  "requires": [
+   "Visit the Hub Island"
+  ],
+  "steps": [
+   {
+    "text": "Talk to the Bartender in the Combat Settlement and take the Undead Sword",
+    "npc": "Bartender"
+   },
+   {
+    "text": "Kill 10 graveyard zombies or zombie villagers",
+    "npc": ""
+   },
+   {
+    "text": "Talk to the Bartender again and head to Spider's Den",
+    "npc": "Bartender"
+   },
+   {
+    "text": "Arrive in Spider's Den",
+    "npc": ""
+   },
+   {
+    "text": "Talk to Haymitch",
+    "npc": "Haymitch"
+   },
+   {
+    "text": "Enter the Spider Mound and collect a string and a spider eye",
+    "npc": ""
+   }
+  ],
+  "rewards": [
+   {
+    "text": "Undead Sword",
+    "icon": "UNDEAD_SWORD"
+   },
+   {
+    "text": "100 Coins",
+    "icon": "SKYBLOCK_COIN"
+   },
+   {
+    "text": "125 Combat XP"
+   },
+   {
+    "text": "5 SkyBlock XP"
+   }
+  ]
+ }
+]

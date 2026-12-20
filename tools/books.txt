@@ -1,0 +1,166 @@
+; enchant, cover, colour, motif
+; swords
+sharpness weapon c02a2a sword
+smite weapon d8b03a skull A=fff8e0
+bane_of_arthropods weapon 6a2a5a spider
+critical weapon a81a4a target
+cleave weapon c85a2a axe A=f0d8c8
+first_strike weapon e0a02a fist
+triple_strike weapon d8702a fist A=ffe0a0
+giant_killer weapon 5a7a3a boot A=c88a4a
+titan_killer weapon 3a5a8a golem
+execute weapon 4a4a52 gavel
+prosecute weapon 5a3a2a gavel C=e04a3a
+lethality weapon 8a0a1a skull A=ffb0a8
+life_steal weapon b01a3a heart
+vampirism weapon 6a0a2a bat
+syphon weapon 2a8a9a drop A=f03a4a
+mana_steal weapon 2a4ac8 star A=8ad0ff
+venomous weapon 5a9a1a fangs A=3a5a1a C=a0f03a
+thunderlord weapon 3a4ab8 bolt
+thunderbolt weapon e0c02a bolt A=ffffff
+fire_aspect weapon d84a12 flame
+knockback weapon 8a6a4a wind
+looting_new weapon c89a2a chest
+scavenger weapon a87a2a coin
+luck weapon 2a9a4a clover
+experience weapon 7ac82a star A=e0ff5a
+vicious weapon 7a1a1a wolf A=c8ccd8 B=ffffff
+ender_slayer weapon 5a2a9a ender
+dragon_hunter weapon 7a4ac8 dragon A=e84a8a
+cubism weapon 8ac03a cube
+champion weapon e0b83a crown
+telekinesis tool 9a5ae0 fist A=e0b8ff
+smoldering weapon 8a2a0a flame A=8a1a0a B=ff7a2a
+tabasco weapon e0381a pepper A=ffb03a
+cayenne armor c8281a pepper A=ff5a3a
+chance bow 3a9a7a clover A=8af08a
+overload bow f0681a bolt A=fff0a0
+divine_gift weapon f0e0a0 gift
+hecatomb armor 7a2a3a skull A=e0b0b0
+infinite_quiver bow 6a5a8a arrow
+power bow c83a5a bow
+punch bow a8684a fist
+flame bow e86a1a flame A=ffb02a B=ffffff
+piercing bow 4a7aa8 arrow A=f8e06a
+snipe bow 4a5a6a target
+aiming bow 2a7a6a eye C=f04a3a
+toxophilite bow 3a9a3a bow A=e8c86a
+impaling sea 3a8ac8 anchor
+spiked_hook sea 5a6a8a hook
+; armor
+protection armor 3a6ad0 shield
+blast_protection armor 6a6a72 rocket
+fire_protection armor e0782a shield A=f08a3a
+projectile_protection armor 8a9ab0 arrow
+true_protection armor e8ecf4 shield A=b0c0e0
+growth armor d83a5a heart A=5ae05a
+rejuvenate armor f07ab0 heart A=ffe0f0
+thorns armor 4a7a2a bramble
+respiration armor 2a9ac8 bubbles
+aqua_affinity armor 1a7ab8 drop A=8ae0ff
+depth_strider armor 1a4a9a boot A=5ab0f0
+frost_walker armor 8ad0f0 flake
+feather_falling armor c8d0e0 feather
+sugar_rush armor f0f0f8 cane
+counter_strike armor a84a3a fist A=f0f0f8
+reflection armor a0c8e0 gem A=f4faff
+big_brain armor e088a0 brain
+small_brain armor b8607a brain A=e0a0a8
+smarty_pants armor 5a6ac8 tome
+ferocious_mana armor 3a2ae0 wolf A=7aa0ff B=e0ecff
+hardened_mana armor 2a3a9a gem A=6a9aff
+strong_mana armor 3a5af0 fist A=a0c8ff
+mana_vampire armor 4a1a7a bat A=6a8af8 C=ffffff
+great_spook armor 6a2a8a pumpkin
+stealth armor 2a2a3a blind
+corruption armor 5a1a6a eye A=3a0a4a C=e04af0
+transylvanian armor 3a1a2a fangs
+quantum armor 2ac8b0 cube A=8afff0 B=2a8a9a C=5a3af0
+ice_cold armor b8e8f8 flake A=5ab0f0
+respite armor 8ab0a0 moon
+; tools
+efficiency tool 8a8a9a pick A=ffe06a
+fortune tool 3ab8d0 gem A=f0fcff
+silk_touch tool e8e0f0 spool
+compact tool 7a6a5a cube A=d0c0a8 B=8a7a68 C=a89880
+pristine tool f0a0e0 gem A=ffffff
+lapidary tool 5a3ad0 cluster
+paleontologist tool b89a6a dino
+forest_pledge tool 2a7a3a tree
+absorb tool 5a9a6a magnet
+magnet tool b02a2a magnet
+arcane tool 6a2ab0 star A=f0a0ff
+charm tool f05a8a heart A=ffc0e0
+expertise sea 2a6a7a crown
+prosperity tool d8a82a coin
+karma tool f0f0e0 hourglass
+; garden
+harvesting farm d8a83a wheat
+cultivating farm 8a6a2a hoe
+replenish farm 4a9a3a leaf
+delicate farm d0f0a0 egg
+dedication farm 3a7a4a sunflower
+green_thumb farm 2a8a2a fist A=7ad04a
+bug_blender farm 7a8a3a beetle
+pesterminator farm 8a4a2a mouse
+petalfall farm f0a8c8 lotus
+feast farm c8783a pumpkin A=ffb04a
+turbo_cactus farm 3a8a3a cactus
+turbo_cane farm 6ab83a cane
+turbo_carrot farm e87a1a carrot
+turbo_coco farm 7a4a24 cocoa
+turbo_melon farm 3a9a4a melon
+turbo_moonflower farm 3a3a8a sunflower A=b0c8ff B=f8f0a0
+turbo_mushrooms farm b0382a mushroom
+turbo_potato farm c8984a potato
+turbo_pumpkin farm d8781a pumpkin
+turbo_rose farm c82a4a rose
+turbo_sunflower farm e8c02a sunflower
+turbo_warts farm 8a1a2a wart
+turbo_wheat farm c8a02a wheat
+; rods
+angler sea 2a7ac0 fish
+lure sea 3aa8a0 hook A=f8e06a
+luck_of_the_sea sea 1a8a8a clover
+caster sea 5a8ad8 hook
+frail sea a8a090 bone
+blessing sea f0e8c0 wing
+quick_bite sea 2a5a7a shark
+piscary sea 4a9ad8 tropical
+scuba sea 2ab0d0 bubbles A=ffffff
+tidal sea 2a4ac0 wave
+magmarizer sea c8401a volcano
+rainbow weapon d8dcf0 rainbow
+; not really enchants
+enchanted_book book 8a5a2a star A=e07aff
+random_book book 5a4a8a gift
+spell_book_test book 3a2a7a portal
+butcher weapon 9a3a3a axe A=f0c0b8
+; ultimates
+ultimate_bank tome 2a7a3a coin
+ultimate_bobbin_time tome 2a5a9a spool
+ultimate_chimera tome c88a2a cat C=f04a3a
+ultimate_combo tome a82a2a fist
+ultimate_crop_fever tome 6a9a2a wheat
+ultimate_fatal_tempo tome 3a3a8a hourglass
+ultimate_first_impression tome e05a2a star A=ffffff
+ultimate_flash tome e8d84a bolt A=ffffff
+ultimate_flowstate tome 2ab0c8 wave
+ultimate_habanero_tactics tome d8481a pepper
+ultimate_inferno tome a01a0a flame
+ultimate_jerry tome 4a8a5a smile A=d8a888
+ultimate_last_stand tome 5a5a6a shield A=e04a4a
+ultimate_legion tome 4a4ab0 knight
+ultimate_missile tome 7a8090 rocket
+ultimate_no_pain_no_gain tome 8a2a4a heart A=ffd8a0
+ultimate_one_for_all tome f0c83a sword A=ffffff
+ultimate_refrigerate tome 5ac0f0 flake A=ffffff
+ultimate_reiterate tome 8a3ac0 arrow A=ffe08a
+ultimate_rend tome 6a1a1a fangs
+ultimate_soul_eater tome 2a1a3a soul
+ultimate_sunset tome f0803a sun
+ultimate_swarm tome c8a02a bee
+ultimate_the_one tome e8e8f0 eye C=f0b02a
+ultimate_wisdom tome 3a4ad8 owl
+ultimate_wise tome 2a6ae8 tower

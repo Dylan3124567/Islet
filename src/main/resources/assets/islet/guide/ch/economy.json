@@ -1,0 +1,398 @@
+{
+  "id": "economy",
+  "part": "systems",
+  "title": "Economy",
+  "summary": "Coins, the bank, the Bazaar and the Auction House: how to store, trade and make coins safely.",
+  "icon": "ENCHANTED_GOLD_BLOCK",
+  "pages": [
+    {
+      "id": "economy",
+      "title": "Economy overview",
+      "summary": "How coins move through SkyBlock: purse, bank, Bazaar, Auction House and where the money comes from.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Coins are the currency of SkyBlock and almost everything that is not a collection or a boss kill is bought with them. They sit in one of three places: your **purse** (what you carry, and what you can lose), the **bank** (safe, and earns interest) and open orders or auctions (coins that are tied up while you wait for another player). Learning to move coins between those three is most of what the economy is."
+        },
+        {
+          "t": "p",
+          "text": "There are two player markets. The **Bazaar** is an instant, exchange-style market for stackable materials, books and standard items. The **Auction House** is for single items with unique stats, such as weapons, armor, pets and accessories. An item can only be on one of them, so if it is tradeable on the Bazaar it cannot be sold on the Auction House."
+        },
+        {
+          "t": "h",
+          "text": "The pages"
+        },
+        {
+          "t": "list",
+          "items": [
+            "[[#economy_bank|The Bank and your purse]] covers interest, tiers and keeping coins safe.",
+            "[[#economy_bazaar|The Bazaar]] explains orders, taxes and how to flip without losing coins.",
+            "[[#economy_auction|The Auction House]] covers BINs, bidding, fees and claiming.",
+            "[[#economy_coins|Making coins at every stage]] says where the money comes from, honestly, without made-up numbers.",
+            "[[#economy_safety|Scams and safety]] covers the traps new players fall into."
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "The most boring advice is also the best: deposit coins in the bank at the end of every session, and never carry a full purse into a fight you could lose."
+        },
+        {
+          "t": "p",
+          "text": "Coins also buy upgrades from other chapters: [[#accessories]], [[#reforges]], [[#enchanting]], [[#minions]] and Bits via [[#cookies_bits]]."
+        }
+      ]
+    },
+    {
+      "id": "economy_bank",
+      "title": "The Bank and your purse",
+      "summary": "Account tiers, interest and how not to lose coins.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "You open the bank by talking to a Banker NPC; the repo lists bankers across the hub, mines and other islands, for example [[BANKER_BROADJAW_NPC]] in the Dwarven Mines. Coins in the bank are safe. According to the mirror, they are not lost when you die. The Booster Cookie and the [[PIGGY_BANK]] both exist to protect coins on death, which also tells you that your purse is at risk when you die, so bank your coins before risky content."
+        },
+        {
+          "t": "h",
+          "text": "Deposit and withdraw"
+        },
+        {
+          "t": "p",
+          "text": "You can deposit your whole purse, half of it or any amount, and withdraw everything, half, 20% or a custom amount. Typing K or M works (for example 2.5M). The bank also keeps a short transaction history for you and your co-op. Your first deposit even gives a few free coins for the Saving Up quest."
+        },
+        {
+          "t": "h",
+          "text": "Interest"
+        },
+        {
+          "t": "p",
+          "text": "Interest is paid at the end of each in-game season, which the mirror says is about 31 hours of real time. It is tiered by balance, and each higher tier of account adds more bands. The first 10 million earns at 2%, the next band at 1%, and the later bands at much smaller rates. A bigger account therefore earns more coins but each extra coin earns less."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Account",
+            "Upgrade cost (from the mirror)",
+            "Max balance"
+          ],
+          "rows": [
+            [
+              "Starter",
+              "Free",
+              "50 million"
+            ],
+            [
+              "Gold",
+              "1 Enchanted Gold Block and 5 million",
+              "100 million"
+            ],
+            [
+              "Deluxe",
+              "5 Enchanted Gold Blocks and 10 million",
+              "250 million"
+            ],
+            [
+              "Super Deluxe",
+              "20 Enchanted Gold Blocks and 25 million",
+              "500 million"
+            ],
+            [
+              "Premier",
+              "50 Enchanted Gold Blocks and 50 million",
+              "1 billion"
+            ],
+            [
+              "Luxurious",
+              "100 Enchanted Gold Blocks and 100 million",
+              "6 billion"
+            ],
+            [
+              "Palatial",
+              "200 Enchanted Gold Blocks and 200 million",
+              "60 billion"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Upgrades also need Gold collection and Museum milestones (see [[#museum]]) and award SkyBlock XP, but the upgrade menu only unlocks once you have held about 10M in coins, so you do not need to think about them early. The interest on the Starter account is capped, so it is a nice bonus but never your main income."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Co-op players have a separate Personal Bank which scales with the profile upgrades but at one fifth the size, and the bank can also be used from the SkyBlock Menu once you unlock the Personal Bank (the mirror ties it to Emerald level 6)."
+        },
+        {
+          "t": "npcs",
+          "rows": [
+            {
+              "id": "BANKER_BROADJAW_NPC",
+              "mark": "worth",
+              "why": "Opens your bank in the Dwarven Mines so you can store coins without going back to a hub.",
+              "wants": "Coins to deposit.",
+              "reward": "Safe storage and interest."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy_bazaar",
+      "title": "The Bazaar",
+      "summary": "Orders versus instant trades, taxes, limits and how to flip safely.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The Bazaar is a stock-exchange style market for materials and other stackable items. You need SkyBlock level 7 and either the Bazaar NPC or the /bazaar command (which needs a Booster Cookie). Every item has two prices: the best price someone will pay for it right now (a **buy order**) and the best price someone is selling it for (a **sell offer**). The gap between them is the **spread**, and flipping is making money from the spread."
+        },
+        {
+          "t": "h",
+          "text": "Instant versus order"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Action",
+            "What it does",
+            "Pro and con"
+          ],
+          "rows": [
+            [
+              "Instant Buy",
+              "Buys immediately from the cheapest sell offers",
+              "Fast, but you pay the high price; the quote includes a few percent extra"
+            ],
+            [
+              "Instant Sell",
+              "Sells immediately to the best buy orders",
+              "Fast, but you get the low price"
+            ],
+            [
+              "Buy Order",
+              "You post a bid and wait for a seller",
+              "Cheaper, but slow and not guaranteed to fill"
+            ],
+            [
+              "Sell Offer",
+              "You list items and wait for a buyer",
+              "Better price, but slow and you pay tax when you claim"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Tax and limits (from the mirror)"
+        },
+        {
+          "t": "list",
+          "items": [
+            "The standard sales tax is 1.25% and is taken when you claim the coins, not when the offer fills. A perk can reduce it slightly.",
+            "You can have 14 active orders at a time, and a perk adds more.",
+            "Orders expire after 7 days and you can reclaim what is left.",
+            "There is a daily order limit that resets at midnight GMT.",
+            "Overbidding protection stops you buying at over twice the 7-day average or selling at less than half of it without a confirmation popup."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Flipping safely"
+        },
+        {
+          "t": "steps",
+          "items": [
+            "Pick an item that has plenty of volume and a spread that is clearly bigger than the taxes.",
+            "Place a buy order slightly above the best one, then wait.",
+            "Once it fills, claim the items and put them on sell offer slightly below the best.",
+            "Claim the coins, and compare them with what you started with after tax.",
+            "Repeat with several items at once so you are never waiting on a single one."
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Price graphs lag about a day behind, so do not trust them to predict prices. Many items have hidden swings around events and mayors (see [[#mayors]] and [[#events]])."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "If an item has a thin market, buy orders can sit unfilled for days. Pick the items the Bazaar shows as busy, and cancel and re-post if your order is no longer the top bid."
+        },
+        {
+          "t": "p",
+          "text": "The Bazaar also feeds the rest of your progress. Books come from there for [[#enchanting]], the materials for [[#minions]] and the crops for [[#garden]]."
+        }
+      ]
+    },
+    {
+      "id": "economy_auction",
+      "title": "The Auction House",
+      "summary": "BINs and auctions, fees, bidding rules and claiming.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The Auction House handles items that are not on the Bazaar: weapons, armor, pets, accessories and anything with its own stats. A seller picks either an **auction**, where players bid and the highest bid wins when the timer ends, or a **BIN (Buy It Now)**, where the item is sold at a fixed price to the first buyer. Most trading now uses BINs because they are quick and the price is clear."
+        },
+        {
+          "t": "h",
+          "text": "Listing and fees"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Auctions have a fee of 5% of the starting price plus a fee that depends on how long they run.",
+            "BIN fees depend on the price: about 1% below 10 million, 2% between 10 and 100 million, and 2.5% above that.",
+            "Longer duration costs more; the maximum is 14 days.",
+            "When you collect coins above 1 million, up to 1% is taken as a collection tax. During a Derpy mayor term this tax is much higher.",
+            "A new BIN has a short grace period before anyone can buy it."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Bidding rules"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Your first bid must at least meet the starting price.",
+            "Later bids must beat the current top bid by at least 2.5%.",
+            "Outbid players are refunded straight away.",
+            "If someone bids in the last 2 minutes the timer resets to 2 minutes, so auctions are not decided in the last second."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Limits and claiming"
+        },
+        {
+          "t": "p",
+          "text": "You can have 14 active auctions, with more for co-op players. Ended but unclaimed auctions count toward that limit, so claim them. The Claim All button in the Manage Auctions menu collects everything, and chat tells you when a BIN sells or you are outbid."
+        },
+        {
+          "t": "h",
+          "text": "Buying smart"
+        },
+        {
+          "t": "steps",
+          "items": [
+            "Search with the name and filter by BIN only.",
+            "Sort by lowest price and compare at least three listings, including their stats, reforge and enchantments.",
+            "Check the rarity, any Recombobulator, any Hot Potato Books, and that the reforge is correct, because they change the value a lot.",
+            "Only buy what you can use or resell, and never buy something you have not read."
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "A price far below the others is nearly always a trap: wrong reforge, missing enchants, or a different item with the same name. If it looks too good, check it twice."
+        },
+        {
+          "t": "p",
+          "text": "See [[#reforges]] and [[#enchanting]] for what makes one listing worth more than another, and [[#pets]] for pet pricing."
+        }
+      ]
+    },
+    {
+      "id": "economy_coins",
+      "title": "Making coins at every stage",
+      "summary": "Where the money actually comes from, from the first hour to the endgame.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "There is no single best way to make coins. The right method changes as your gear changes, and the honest ranges depend on the market that week, so I do not give exact numbers here. Use the Bazaar and Auction House prices you see today as your guide."
+        },
+        {
+          "t": "h",
+          "text": "First hours"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Sell what you collect to NPC shops and the Bazaar, starting with the minions you place on your island ([[#minions]]).",
+            "Sell crops from [[#farming]] and ore from [[#goldmine]] rather than carrying them for hours.",
+            "Pick up cheap quest coins on the way (see [[#start]]).",
+            "Keep an eye on the Bazaar: some raw materials sell for more than the NPC pays."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Early to mid"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Slayer bosses ([[#slayers]]) give drops and coins and also unlock accessories.",
+            "Dwarven Mines and powder ([[#dwarven]], [[#hotm]]) produce materials that sell well on the Bazaar.",
+            "Dungeons ([[#dungeons]]) give rewards you can sell.",
+            "Fishing ([[#fishing]]) and Bestiary ([[#bestiary]]) give coins and drops while you do other things."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Mid to late"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Crimson Isle and Kuudra ([[#crimson]]) are some of the best active income.",
+            "The Garden ([[#garden]]) has large passive and active income with the right setup.",
+            "Flipping on the Bazaar and Auction House gives income that scales with how many coins you can invest, but it needs attention.",
+            "Rare drops from content you have mastered, such as pet drops and dungeon items, are the big payouts."
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Split income into active and passive. Passive (minions, a Booster Cookie, pets that earn XP while you do something else) pays whether or not you are looking at the screen, and active (bosses, farming) pays when you are."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Don't judge a method by a single lucky run. Watch the average over an hour or more before you commit coins to the gear it needs."
+        }
+      ]
+    },
+    {
+      "id": "economy_safety",
+      "title": "Scams and safety",
+      "summary": "The common traps and how to avoid them.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Most scams in SkyBlock work because a player wants to believe that a deal is real. Slow down and the scam usually falls apart."
+        },
+        {
+          "t": "list",
+          "items": [
+            "Never give anyone coins or items for a promise. Use the trade window and read what they put in, not what they say they put in.",
+            "Never click links or type commands that a stranger gives you, and never share your account details.",
+            "If an item is much cheaper than the market, check the details: it might be the wrong reforge or have been stripped of its enchants.",
+            "Be careful with auctions that look the same as another, because names can match while items differ.",
+            "Do not pay for a service in advance with a stranger you have never dealt with."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Protect your coins"
+        },
+        {
+          "t": "steps",
+          "items": [
+            "Bank your coins before leaving a safe area or starting a risky fight.",
+            "Keep a Booster Cookie running if you can, since it keeps your coins on death.",
+            "Never trade with someone who asks you to hurry.",
+            "Check that a trade window shows the same total before you accept it."
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "The wiki mirror notes that the Bazaar price graphs lag, and the Bazaar and the Auction House both have protections against extreme prices, but they do not stop you making a bad decision. Check the number twice before you click confirm."
+        },
+        {
+          "t": "p",
+          "text": "For the cookie, see [[#cookies_bits]]; for more on accounts and profiles, check the other economy pages in this chapter: [[#economy_bank]], [[#economy_bazaar]] and [[#economy_auction]]."
+        }
+      ]
+    }
+  ]
+}

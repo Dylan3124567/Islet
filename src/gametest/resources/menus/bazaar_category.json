@@ -1,0 +1,2351 @@
+{
+ "title": "Farming ➜ Wheat",
+ "size": 90,
+ "slots": [
+  {
+   "slot": 0,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 1,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 2,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 3,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 4,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 5,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 6,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 7,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 8,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 9,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 10,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 11,
+   "stack": {
+    "id": "minecraft:wheat",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Wheat",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Farming",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "6.4 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      [
+       {
+        "text": "Sell price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "5.7 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy volume: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "95,954",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to view product!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "WHEAT"
+     }
+    }
+   }
+  },
+  {
+   "slot": 12,
+   "stack": {
+    "id": "minecraft:carrot",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Carrot",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Farming",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "3.2 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      [
+       {
+        "text": "Sell price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "2.8 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy volume: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "881,168",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to view product!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "CARROT_ITEM"
+     }
+    }
+   }
+  },
+  {
+   "slot": 13,
+   "stack": {
+    "id": "minecraft:potato",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Potato",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Farming",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "3.1 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      [
+       {
+        "text": "Sell price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "2.6 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy volume: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "581,913",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to view product!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "POTATO_ITEM"
+     }
+    }
+   }
+  },
+  {
+   "slot": 14,
+   "stack": {
+    "id": "minecraft:pumpkin",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Pumpkin",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Farming",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "9.8 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      [
+       {
+        "text": "Sell price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "8.4 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy volume: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "118,702",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to view product!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "PUMPKIN"
+     }
+    }
+   }
+  },
+  {
+   "slot": 15,
+   "stack": {
+    "id": "minecraft:melon_slice",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Melon",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Farming",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "2.5 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      [
+       {
+        "text": "Sell price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "2.1 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy volume: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "403,452",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to view product!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "MELON"
+     }
+    }
+   }
+  },
+  {
+   "slot": 16,
+   "stack": {
+    "id": "minecraft:sugar_cane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Sugar Cane",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Farming",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "5.9 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      [
+       {
+        "text": "Sell price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "5.2 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy volume: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "631,097",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to view product!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "SUGAR_CANE"
+     }
+    }
+   }
+  },
+  {
+   "slot": 17,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 18,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 19,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 20,
+   "stack": {
+    "id": "minecraft:cocoa_beans",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Cocoa Beans",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Farming",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "4.8 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      [
+       {
+        "text": "Sell price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "4.1 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy volume: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "80,816",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to view product!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "INK_SACK:3"
+     }
+    }
+   }
+  },
+  {
+   "slot": 21,
+   "stack": {
+    "id": "minecraft:cactus",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Cactus",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Farming",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "3.9 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      [
+       {
+        "text": "Sell price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "3.1 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy volume: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "552,084",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to view product!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "CACTUS"
+     }
+    }
+   }
+  },
+  {
+   "slot": 22,
+   "stack": {
+    "id": "minecraft:red_mushroom",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Red Mushroom",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Farming",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "9.2 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      [
+       {
+        "text": "Sell price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "8.0 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy volume: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "245,127",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to view product!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "RED_MUSHROOM"
+     }
+    }
+   }
+  },
+  {
+   "slot": 23,
+   "stack": {
+    "id": "minecraft:brown_mushroom",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Brown Mushroom",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Farming",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "9.0 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      [
+       {
+        "text": "Sell price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "7.9 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy volume: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "59,317",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to view product!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "BROWN_MUSHROOM"
+     }
+    }
+   }
+  },
+  {
+   "slot": 24,
+   "stack": {
+    "id": "minecraft:nether_wart",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Nether Wart",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Farming",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "3.8 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      [
+       {
+        "text": "Sell price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "3.2 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy volume: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "110,122",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to view product!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "NETHER_STALK"
+     }
+    }
+   }
+  },
+  {
+   "slot": 25,
+   "stack": {
+    "id": "minecraft:bone_meal",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Enchanted Bone Meal",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Farming",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "1,450.2 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      [
+       {
+        "text": "Sell price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "1,288.9 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy volume: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "474,710",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to view product!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "ENCHANTED_BONE_MEAL"
+     }
+    }
+   }
+  },
+  {
+   "slot": 26,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 27,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 28,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 29,
+   "stack": {
+    "id": "minecraft:wheat",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Enchanted Hay Bale",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Farming",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "1,020.5 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      [
+       {
+        "text": "Sell price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "934.1 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy volume: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "458,485",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to view product!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "ENCHANTED_HAY_BLOCK"
+     }
+    }
+   }
+  },
+  {
+   "slot": 30,
+   "stack": {
+    "id": "minecraft:carrot",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Enchanted Carrot",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Farming",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "640.1 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      [
+       {
+        "text": "Sell price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "571.0 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy volume: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "93,248",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to view product!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "ENCHANTED_CARROT"
+     }
+    }
+   }
+  },
+  {
+   "slot": 31,
+   "stack": {
+    "id": "minecraft:potato",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Enchanted Potato",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Farming",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "620.4 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      [
+       {
+        "text": "Sell price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "552.3 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy volume: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "272,353",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to view product!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "ENCHANTED_POTATO"
+     }
+    }
+   }
+  },
+  {
+   "slot": 32,
+   "stack": {
+    "id": "minecraft:pumpkin",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Enchanted Pumpkin",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Farming",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "1,480.0 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      [
+       {
+        "text": "Sell price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "1,299.9 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy volume: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "115,119",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to view product!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "ENCHANTED_PUMPKIN"
+     }
+    }
+   }
+  },
+  {
+   "slot": 33,
+   "stack": {
+    "id": "minecraft:melon_slice",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Enchanted Melon",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Farming",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "540.7 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      [
+       {
+        "text": "Sell price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "488.8 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy volume: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "597,814",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to view product!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "ENCHANTED_MELON"
+     }
+    }
+   }
+  },
+  {
+   "slot": 34,
+   "stack": {
+    "id": "minecraft:sugar_cane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Enchanted Sugar",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Farming",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "905.0 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      [
+       {
+        "text": "Sell price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "802.4 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy volume: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "465,140",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to view product!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "ENCHANTED_SUGAR"
+     }
+    }
+   }
+  },
+  {
+   "slot": 35,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 36,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 37,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 38,
+   "stack": {
+    "id": "minecraft:cactus",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Enchanted Cactus Green",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Farming",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "612.3 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      [
+       {
+        "text": "Sell price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "553.0 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy volume: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "81,981",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to view product!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "ENCHANTED_CACTUS_GREEN"
+     }
+    }
+   }
+  },
+  {
+   "slot": 39,
+   "stack": {
+    "id": "minecraft:red_mushroom",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Enchanted Red Mushroom",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Farming",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "1,300.0 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      [
+       {
+        "text": "Sell price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "1,190.2 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy volume: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "887,017",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to view product!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "ENCHANTED_RED_MUSHROOM"
+     }
+    }
+   }
+  },
+  {
+   "slot": 40,
+   "stack": {
+    "id": "minecraft:brown_mushroom",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Enchanted Brown Mushroom",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Farming",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "1,275.5 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      [
+       {
+        "text": "Sell price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "1,160.0 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy volume: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "612,921",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to view product!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "ENCHANTED_BROWN_MUSHROOM"
+     }
+    }
+   }
+  },
+  {
+   "slot": 41,
+   "stack": {
+    "id": "minecraft:nether_wart",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Enchanted Nether Wart",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Farming",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "616.0 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      [
+       {
+        "text": "Sell price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "544.3 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy volume: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "149,815",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to view product!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "ENCHANTED_NETHER_STALK"
+     }
+    }
+   }
+  },
+  {
+   "slot": 42,
+   "stack": {
+    "id": "minecraft:wheat",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Tightly-Tied Hay Bale",
+      "italic": false,
+      "color": "blue"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Farming",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "150,000.0 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      [
+       {
+        "text": "Sell price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "131,500.0 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy volume: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "254,083",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to view product!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "TIGHTLY_TIED_HAY_BALE"
+     }
+    }
+   }
+  },
+  {
+   "slot": 43,
+   "stack": {
+    "id": "minecraft:carrot",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Enchanted Golden Carrot",
+      "italic": false,
+      "color": "blue"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Farming",
+       "italic": false,
+       "color": "dark_gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "108,000.0 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      [
+       {
+        "text": "Sell price: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "95,500.0 coins",
+        "italic": false,
+        "color": "gold"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      [
+       {
+        "text": "Buy volume: ",
+        "italic": false,
+        "color": "gray"
+       },
+       {
+        "text": "681,259",
+        "italic": false,
+        "color": "green"
+       }
+      ],
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to view product!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ],
+     "minecraft:custom_data": {
+      "id": "ENCHANTED_GOLDEN_CARROT"
+     }
+    }
+   }
+  },
+  {
+   "slot": 44,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 45,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 46,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 47,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 48,
+   "stack": {
+    "id": "minecraft:arrow",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Go Back",
+      "italic": false,
+      "color": "white"
+     },
+     "minecraft:lore": [
+      {
+       "text": "To Bazaar",
+       "italic": false,
+       "color": "gray"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 49,
+   "stack": {
+    "id": "minecraft:barrier",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Close",
+      "italic": false,
+      "color": "white"
+     }
+    }
+   }
+  },
+  {
+   "slot": 50,
+   "stack": {
+    "id": "minecraft:oak_sign",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "Search",
+      "italic": false,
+      "color": "green"
+     },
+     "minecraft:lore": [
+      {
+       "text": "Find a product by its name.",
+       "italic": false,
+       "color": "gray"
+      },
+      {
+       "text": "",
+       "italic": false
+      },
+      {
+       "text": "Click to search!",
+       "italic": false,
+       "color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "slot": 51,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 52,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  },
+  {
+   "slot": 53,
+   "stack": {
+    "id": "minecraft:black_stained_glass_pane",
+    "count": 1,
+    "components": {
+     "minecraft:custom_name": {
+      "text": "",
+      "italic": false
+     },
+     "minecraft:tooltip_display": {
+      "hide_tooltip": true
+     }
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,278 @@
+{
+  "id": "crimson",
+  "part": "journey",
+  "title": "Crimson Isle",
+  "summary": "A lava-covered island with two rival factions, a lava fishing economy, the Dojo, and Kuudra, the first boss with its own armour families.",
+  "icon": "KUUDRA_HOT_TIER_KEY",
+  "level": [30, 60],
+  "pages": [
+    {
+      "id": "crimson_overview",
+      "title": "Crimson Isle: the big picture",
+      "summary": "What the island offers, in what order to do it, and how the pages below fit together.",
+      "blocks": [
+        {"t": "p", "text": "Crimson Isle is the island you move to once the early islands feel finished. It has three parts that all feed each other: a **questline with two factions** (Barbarians and Mages) that raises your reputation, **lava fishing and trophy fish**, and **Kuudra**, a 4-player boss fought in Kuudra's Hollow with five difficulty tiers."},
+        {"t": "p", "text": "The island is a bridge between mid-game and late-game. Armour from Kuudra, belts from the Dojo, and the Blaze slayer that is fought in the Smoldering Tomb all matter for your build for a very long time."},
+        {"t": "hint", "kind": "info", "text": "The community wiki says you need Combat 22 for the island, and the repo shows the Kuudra armour pieces also need Combat 22. I could not confirm an exact entry requirement from the repo itself, so check the warp menu in game."},
+        {"t": "h", "text": "How you get there"},
+        {"t": "list", "items": [
+          "**/warp isle** (also **/warp nether**, **/warp crimson** and **/warp ci**) takes you to the Stronghold, the entrance area, once you have unlocked it.",
+          "A [[DANGER_2_PORTAL|Portal to the Crimson Isle]] can be crafted and placed on your island for a permanent shortcut.",
+          "A [[DANGER_2_TRAVEL_SCROLL|Travel Scroll to the Crimson Isle]] adds the island to your fast travel list.",
+          "The [[NETHER_FORTRESS_BOSS_TRAVEL_SCROLL|Dusty Travel Scroll]] and [[KUUDRA_SKULL_PORTAL|Forgotten Skull portal]] take you straight to the Kuudra entrance."
+        ]},
+        {"t": "h", "text": "The map in one paragraph each"},
+        {"t": "list", "items": [
+          "**Stronghold** is the entrance. Elle, who runs the main questline, stands here, and it is also home to the Bladesoul miniboss.",
+          "**Dragontail** is the Barbarian city. It has a bank, a bazaar, a blacksmith and an auction house.",
+          "**Scarleton** is the Mage city, with the same services plus the minion shop that sells Tier XII combat minions.",
+          "**Smoldering Tomb** is where the strongest blazes are, and where most players grind the Blaze slayer.",
+          "**Mystic Marsh**, **Blazing Volcano** and the **Burning Desert** hold fishing spots, fairy souls and mobs for the faction quests. A hole in the Blazing Volcano leads to the Magma Chamber, where the Magma Boss fights.",
+          "**Dojo** is Master Tao's training ground, and **Odger's Hut** is the trophy fish hub.",
+          "**Forgotten Skull** is the entrance to Kuudra's Hollow, with the Gatekeeper and Crag standing by."
+        ]},
+        {"t": "p", "text": "Before Crimson Isle you should have visited [[#end]] or [[#dungeons]] at least once and have a decent set of armour. After it comes the deeper islands covered in [[#glacite]] and [[#rift]]."},
+        {"t": "h", "text": "Pages in this chapter"},
+        {"t": "list", "items": [
+          "[[#crimson_start|First steps and the main quest]]",
+          "[[#crimson_factions|Factions, reputation and trade quests]]",
+          "[[#crimson_npcs|NPCs]]",
+          "[[#crimson_dojo|The Dojo]]",
+          "[[#crimson_fishing|Lava fishing and trophy fish]]",
+          "[[#crimson_kuudra|Kuudra's Hollow: the five tiers]]",
+          "[[#crimson_gear|Armour, attributes and crimson essence]]",
+          "[[#crimson_money|Money, mistakes and next step]]"
+        ]}
+      ]
+    },
+    {
+      "id": "crimson_start",
+      "title": "First steps and the main quest",
+      "summary": "What to do in your first hour on the island.",
+      "blocks": [
+        {"t": "steps", "items": [
+          "Arrive at the Stronghold and talk to [[ELLE_NPC|Elle]]. She starts the Crimson Isle main questline and she is also the person you go to when you want to **switch faction**.",
+          "Pick a faction. You can change it later, so this is not a permanent choice, but your reputation is tracked per faction.",
+          "Do the first quests that Elle and the faction leader hand out. They teach you the island and give a first batch of reputation.",
+          "Grab a lava rod from [[ODGER_NPC|Odger]] so that fishing, trophy fish and the Kuudra supply phase work for you.",
+          "Spend your first long session on faction quests and daily minibosses, and when you hit **Friendly**, try Kuudra's first tier."
+        ]},
+        {"t": "p", "text": "There is also an [[ELLES_LAVA_ROD|Elle's Lava Rod]] in the repo, and I could not confirm how you get it today. The [[STARTER_LAVA_ROD]] from Odger costs 10,000 coins and is the one most players buy first."},
+        {"t": "hint", "kind": "tip", "text": "Do not rush into combat. Lava fishing is a much safer way to earn your first few levels of reputation, and it also fills your trophy fish collection for [[#crimson_fishing|the Odger rewards]]."},
+        {"t": "h", "text": "Minibosses worth knowing"},
+        {"t": "table", "head": ["Boss", "Where", "Why you fight it"], "rows": [
+          ["[[BLADESOUL_MINIBOSS|Bladesoul]]", "Stronghold", "Daily faction reputation, and a regular spawn so you can farm it."],
+          ["[[MAGE_OUTLAW_MINIBOSS|Mage Outlaw]]", "Scarleton courtyard", "A faction miniboss that Mage players fight for daily reputation."],
+          ["[[BARBARIAN_DUKE_X_MINIBOSS|Barbarian Duke X]]", "Dragontail outskirts", "The mirror image of the Mage Outlaw, a daily reputation fight."],
+          ["[[ASHFANG_MINIBOSS|Ashfang]]", "Behind the Wastelands", "Drops Kuudra keys: Kuudra Key 6%, Hot Kuudra Key 4% in the repo. Also a very good xp source."],
+          ["[[VANQUISHER_MONSTER|Vanquisher]]", "Anywhere on the island", "Drops a guaranteed [[NETHER_STAR]], and it rises from any kill on the island."]
+        ]},
+        {"t": "p", "text": "Vanquishers can rise from the corpse of any monster or sea creature you kill on the island, and the community wiki puts them at about 5 million health. The Kuudra pet also has a perk that raises the chance of finding one."},
+        {"t": "p", "text": "The [[MANDRAA]] power stone is also tied to this island, see [[#accessories]] for how power stones work."}
+      ]
+    },
+    {
+      "id": "crimson_factions",
+      "title": "Factions, reputation and trade quests",
+      "summary": "How reputation works, the ranks, and the best sources.",
+      "blocks": [
+        {"t": "p", "text": "There are two factions on the island: the **Barbarians** (centred on Dragontail) and the **Mages** (centred on Scarleton). You gain reputation with each by completing quests, killing certain mobs and doing daily tasks. You can switch faction by talking to Elle."},
+        {"t": "p", "text": "Your reputation decides which Kuudra tiers you can enter, and you get SkyBlock xp for each new rank. Both factions' emissaries also sell the Kuudra keys, so the one you join decides which special material you need for them."},
+        {"t": "table", "head": ["Rank", "Reputation", "Kuudra tier it opens"], "rows": [
+          ["Neutral", "0", "Basic tier, Elle takes you there"],
+          ["Friendly", "1,000", "Hot"],
+          ["Trusted", "3,000", "Burning"],
+          ["Honored", "7,000", "Fiery"],
+          ["Hero", "12,000", "Infernal"]
+        ]},
+        {"t": "hint", "kind": "info", "text": "These thresholds come from the community wiki (reputation and Kuudra pages). The Kuudra page is flagged as partly outdated, and reputation can no longer go negative, so if a number looks off in game, believe the game."},
+        {"t": "h", "text": "Where reputation comes from"},
+        {"t": "list", "items": [
+          "The faction **questline** gives hundreds of points in one go, including a 200 point reward for a Kuudra step in each questline.",
+          "**Faction quests** from the notice boards give about 30 to 125 each.",
+          "**Daily minibosses** give about 20 each.",
+          "**Daily Kuudra kills** give 10 to 50 depending on the tier.",
+          "Many NPCs give a small amount for a small daily task: for example Pomtair takes an Enchanted Bone Meal each day for 50 Barbarian reputation, and Pablo takes flowers every 2 days for 25 Mage reputation."
+        ]},
+        {"t": "h", "text": "Trade quests"},
+        {"t": "p", "text": "Trade quests are short errands where you hand over items to one NPC for reputation and a coin payment. Items you commonly need are things you already have from farming or fishing, so keep a few spare."},
+        {"t": "list", "items": [
+          "Check the notice board in Dragontail or Scarleton each time you log in.",
+          "Keep a stack of [[ENCHANTED_RED_SAND]] (Barbarians) or [[ENCHANTED_MYCELIUM]] (Mages) around, since those are also needed for the Kuudra keys.",
+          "Use the [[ULYN_NPC|Ulyn]] and [[AN_NPC|An]] shops for the base materials. They sell mycelium and red sand for 20 coins each."
+        ]},
+        {"t": "hint", "kind": "warn", "text": "Killing a faction member costs reputation (the wiki says 5 per kill). Fight the guards only if you must."},
+        {"t": "p", "text": "Daily errands are the best long-term source, and boosts such as the [[#cookies_bits|booster cookie]] and [[#mayors|mayor perks]] change how much you earn per hour elsewhere, so check them before long sessions."}
+      ]
+    },
+    {
+      "id": "crimson_npcs",
+      "title": "NPCs of Crimson Isle",
+      "summary": "The people who matter, and the ones you can skip.",
+      "blocks": [
+        {"t": "p", "text": "Crimson Isle has dozens of named NPCs. Most give a few reputation points for a small errand, so this page lists the ones who unlock something. Coordinates appear on every card."},
+        {"t": "npcs", "rows": [
+          {"id": "ELLE_NPC", "mark": "required", "why": "Starts the main questline and takes you to the first Kuudra tier. You cannot join a faction without her.", "wants": "Quests and a faction choice", "reward": "The main questline, faction switching and her lava rod"},
+          {"id": "MASTER_TAO_NPC", "mark": "worth", "why": "Runs the Dojo challenges, which give combat xp and the belts you can wear.", "wants": "An empty inventory and no armour on", "reward": "Belts from White to Black and combat xp"},
+          {"id": "ODGER_NPC", "mark": "worth", "why": "Trophy fish hub. Sells the lava rod and rewards trophy fish progress.", "wants": "Coins and trophy fish", "reward": "Starter Lava Rod, hunter armour sets, trophy sacks"},
+          {"id": "BARBARIAN_EMISSARY_NPC", "mark": "worth", "why": "Sells every Kuudra key if you join the Barbarians.", "wants": "Coins, Enchanted Red Sand and Corrupted Nether Stars", "reward": "Kuudra keys for tiers Hot to Infernal"},
+          {"id": "MAGE_EMISSARY_NPC", "mark": "worth", "why": "The Mage version of the key shop, also sells experience bottles.", "wants": "Coins, Enchanted Mycelium and Corrupted Nether Stars", "reward": "Kuudra keys, Grand and Titanic Experience Bottles"},
+          {"id": "KUUDRA_GATEKEEPER_NPC", "mark": "required", "why": "Stands near the Forgotten Skull. The community wiki names Crag as the one who lets you in, so talk to both when you arrive.", "reward": "Entry to Kuudra's Hollow"},
+          {"id": "DRAKUU_NPC", "mark": "worth", "why": "Late buy: the Kuudra Follower Artifact is a big coin sink for a niche accessory.", "wants": "100,000,000 coins, Enchanted Mycelium and Red Sand, 64 Kuudra Teeth", "reward": "Kuudra Follower Artifact"},
+          {"id": "DESPERATE_ENGINEER_NPC", "mark": "worth", "why": "Sells the Moody Grappleshot, a late-game movement tool.", "wants": "3,700,000 coins", "reward": "Moody Grappleshot"},
+          {"id": "UDEL_NPC", "mark": "worth", "why": "Sells every Abiphone from the early phones to the Flip+ ones.", "wants": "500,000 to 100,000,000 coins depending on the phone", "reward": "Abiphone models, see [[#abiphone]]"},
+          {"id": "HILDA_NPC", "mark": "worth", "why": "Combat minion XII shop for the Mage side. Marthos sells the Barbarian version.", "wants": "A Tier XI minion, the right materials and 2,000,000 coins", "reward": "Tier XII Ghast, Quartz, Glowstone, Blaze, Magma Cube and Mycelium minions"},
+          {"id": "MARTHOS_NPC", "mark": "worth", "why": "The Barbarian minion XII shop.", "wants": "A Tier XI minion, the right materials and 2,000,000 coins", "reward": "Tier XII combat minions, including Red Sand"},
+          {"id": "LYS_NPC", "mark": "flavor", "why": "Sells decorative coloured lamps for 150,000 coins each."},
+          {"id": "EZEKIEL_NPC", "mark": "flavor", "why": "Sells coffee and soups. Fun for buffs, not needed."},
+          {"id": "GROG_NPC", "mark": "flavor", "why": "Barbarian side drinks, comparable to Ezekiel."},
+          {"id": "CHIEF_SCORN_NPC", "mark": "worth", "why": "Stands in Dragontail. The community wiki lists a 200 reputation reward after Kuudra.", "reward": "Reputation"},
+          {"id": "QUEEN_NYX_NPC", "mark": "flavor", "why": "Stands in Scarleton. The repo has no shop or reward for her, so I cannot confirm what she does."}
+        ]},
+        {"t": "p", "text": "The [[KUUDRA_BELIEVER_NPC|Kuudra Believer]] takes a donation of coins for the [[KUUDRA_FOLLOWER_HELMET|Kuudra Follower Helmet]], and the [[KUUDRA_LOREMASTER_NPC|Kuudra Loremaster]] and [[KUUDRA_ARCHEOLOGIST_NPC|Kuudra Archaeologist]] give lore about the boss. They are optional."},
+        {"t": "hint", "kind": "tip", "text": "A lot of the island's NPCs, such as Pomtair, Pablo and Avorius, give 5 to 50 reputation per day. Hand over spare items on each login and your faction ranks climb for almost no effort."}
+      ]
+    },
+    {
+      "id": "crimson_dojo",
+      "title": "The Dojo",
+      "summary": "Seven tests, belts, and combat xp.",
+      "blocks": [
+        {"t": "p", "text": "The Dojo is Master Tao's arena on the island. You do short scored challenges, and your total score over seven tests decides your **belt**. A belt is an accessory you wear in the belt slot, and it reduces the damage you take."},
+        {"t": "hint", "kind": "warn", "text": "You must enter with an empty inventory and no armour on, and pets are disabled. If you leave with the cancel item, it counts as a fail. Put your valuables in a chest first."},
+        {"t": "table", "head": ["Test", "What you do"], "rows": [
+          ["Force", "Knock zombies into lava. Better helmets are worth more points, bad mobs cost points."],
+          ["Stamina", "Pass through holes in moving walls while staying on the platform."],
+          ["Mastery", "Shoot coloured wool targets with a bow. The harder the colour, the more points."],
+          ["Discipline", "Hit each zombie with the sword that matches it. New swords unlock every 30 seconds."],
+          ["Swiftness", "Stay on safe wool while the floor changes under you."],
+          ["Control", "Keep your view on a moving skeleton. Accuracy gives points and time."],
+          ["Tenacity", "Survive ghast fireballs as more ghasts arrive."]
+        ]},
+        {"t": "p", "text": "Only the Test of Force is open at the beginning, and the rest unlock as you progress. A score of 1,000 or more on any test grants SkyBlock xp, and extra points past that still count toward your total."},
+        {"t": "table", "head": ["Belt", "Total points (wiki)", "Combat xp (wiki)"], "rows": [
+          ["[[DOJO_WHITE_BELT|White]]", "Start", "None"],
+          ["[[DOJO_YELLOW_BELT|Yellow]]", "1,000", "80,000"],
+          ["[[DOJO_GREEN_BELT|Green]]", "2,000", "100,000"],
+          ["[[DOJO_BLUE_BELT|Blue]]", "4,000", "120,000"],
+          ["[[DOJO_BROWN_BELT|Brown]]", "6,000", "140,000"],
+          ["[[DOJO_BLACK_BELT|Black]]", "7,000", "160,000"]
+        ]},
+        {"t": "p", "text": "The White Belt gives +10 health, +5 defense and 0.5% less damage in the repo, and the Black Belt gives +35 health, +25 defense and 6% less damage. They are soulbound, so you cannot trade them."},
+        {"t": "p", "text": "Each test has a top 10 leaderboard. Do the tests you are good at first, since points above 1,000 can make up for a weak test."},
+        {"t": "hint", "kind": "tip", "text": "Combat xp is the main prize. Players who want to level combat quickly should do the Dojo before grinding any slayer, because the xp is large for such a short activity. See [[#levels]] for how combat xp raises your SkyBlock level."}
+      ]
+    },
+    {
+      "id": "crimson_fishing",
+      "title": "Lava fishing and trophy fish",
+      "summary": "How fishing in lava works, what you catch, and the Odger rewards.",
+      "blocks": [
+        {"t": "p", "text": "Crimson Isle is also the home of **lava fishing**. You cast a lava capable rod (such as the [[STARTER_LAVA_ROD]]) into the lava, and you catch different sea creatures and **trophy fish**. The community wiki says the fishing speed cap here is 350 instead of the usual 300, and that the starter lava rod needs Fishing level 10."},
+        {"t": "h", "text": "What you can hook"},
+        {"t": "table", "head": ["Creature (wiki base chance)", "Notes"], "rows": [
+          ["Magma Slug, 34.42%", "The common one, your bread and butter"],
+          ["Moogma, 25.82%", "Second most common"],
+          ["Lava Leech, 12.91%", "Also feeds the Lava Leech shard"],
+          ["Pyroclastic Worm, 8.61%", "A medium difficulty fight"],
+          ["Lava Flame, 7.75%", "Fire based"],
+          ["Fire Eel, 6.02%", "Rare-ish"],
+          ["Taurus, 3.44%", "Tougher"],
+          ["Thunder, 0.86%", "A rare boss"],
+          ["Lord Jawbus, 0.17%", "The rarest, a very strong boss"]
+        ]},
+        {"t": "p", "text": "Vanquishers can also rise from any fished sea creature, and each one drops a [[NETHER_STAR]]."},
+        {"t": "h", "text": "Trophy fish and Odger"},
+        {"t": "p", "text": "Trophy fish are special catches with their own tiers. [[ODGER_NPC|Odger]] keeps track of them and lets you fillet them for rewards, and his shop sells armour and tooth items by tier: Bronze, Silver, Gold and Diamond. The table below is generated from the game data."},
+        {"t": "gen", "what": "trophyfish"},
+        {"t": "items", "title": "Odger rewards by tier", "ids": ["STARTER_LAVA_ROD", "BRONZE_HUNTER_HELMET", "SILVER_HUNTER_HELMET", "GOLD_HUNTER_HELMET", "DIAMOND_HUNTER_HELMET", "BRONZE_TROPHY_FISHING_SACK", "SILVER_TROPHY_FISHING_SACK"]},
+        {"t": "p", "text": "The hunter armours cost 100,000 coins at Bronze, 500,000 at Silver, 1,000,000 at Gold and 2,500,000 at Diamond for each piece. The trophy sacks are 1,000,000 and 5,000,000 coins."},
+        {"t": "hint", "kind": "tip", "text": "A trophy fish needs the right bait and hotspots. Read [[#fishing]] for the full rod and bait system, and [[#attributes]] for the shards that come out of lava creatures."}
+      ]
+    },
+    {
+      "id": "crimson_kuudra",
+      "title": "Kuudra's Hollow: the five tiers",
+      "summary": "Tiers, keys, phases, loot, and how to start.",
+      "blocks": [
+        {"t": "p", "text": "Kuudra is the island's boss. It is a 4-player fight in its own instance, **Kuudra's Hollow**. The fight is team-based, with set roles (supplies, building, fuel, then killing the boss), and you win by working together."},
+        {"t": "table", "head": ["Tier", "Reputation (wiki)", "Notes"], "rows": [
+          ["Basic", "Neutral, via Elle", "Learn the fight first"],
+          ["Hot", "1,000", "Faster supply waves"],
+          ["Burning", "3,000", "Adds the stomach phase and a stun"],
+          ["Fiery", "7,000", "Harder waves and more mobs"],
+          ["Infernal", "12,000", "Adds a final lair phase in the last part of the fight"]
+        ]},
+        {"t": "p", "text": "Each tier also needs you to have beaten the one before it, and the tier names are the same ones you see on armour: Hot, Burning, Fiery and Infernal."},
+        {"t": "h", "text": "Phases (wiki, as I read them)"},
+        {"t": "steps", "items": [
+          "**Supplies**: you fish supply crates out of the lava with a lava rod and carry them to the centre.",
+          "**Build**: you sneak and left-click supply piles to build the ballista, while mobs push your progress back.",
+          "**Fuel**: you fish 4 fuel cells for the ballista. At Burning and above, Kuudra has to be stunned before you fire.",
+          "**Stomach** (Burning and up): you break stomach orbs to stun Kuudra while bacteria attack.",
+          "**Lair** (Infernal only): in the last quarter you dodge tentacles and shoot the head. Deaths are final unless a Support player revives you."
+        ]},
+        {"t": "hint", "kind": "warn", "text": "Do not enter a tier because your friends are. Each tier has its own armour and key cost, and a bad party can burn a key for nothing."},
+        {"t": "h", "text": "Keys"},
+        {"t": "p", "text": "The free chest at the end gives crimson essence. To open the **paid chest**, which holds the real loot, you need the key of that tier. Keys are bought from your faction's emissary for coins, a faction material, and 2 [[CORRUPTED_NETHER_STAR|Corrupted Nether Stars]]. Keys of a lower tier can also be crafted upward: four of one tier make one of the next."},
+        {"t": "table", "head": ["Key", "Coins", "Faction material"], "rows": [
+          ["[[KUUDRA_HOT_TIER_KEY|Hot]]", "400,000", "4"],
+          ["[[KUUDRA_BURNING_TIER_KEY|Burning]]", "750,000", "16"],
+          ["[[KUUDRA_FIERY_TIER_KEY|Fiery]]", "1,500,000", "40"],
+          ["[[KUUDRA_INFERNAL_TIER_KEY|Infernal]]", "3,000,000", "80"]
+        ]},
+        {"t": "p", "text": "The material is [[ENCHANTED_RED_SAND]] for the Barbarian Emissary and [[ENCHANTED_MYCELIUM]] for the Mage Emissary. The basic [[KUUDRA_TIER_KEY|Kuudra Key]] is also a drop from Ashfang."},
+        {"t": "h", "text": "Loot"},
+        {"t": "p", "text": "The wiki page for Kuudra says that the Infernal paid chest holds 2,000 crimson essence, a few [[KUUDRA_TEETH]] and shards. The other slots hold armour pieces (about 3% each per chest at high tiers), books such as the [[WHEEL_OF_FATE]], and rare drops like the [[KUUDRA_MANDIBLE]] and the [[KUUDRA_TENTACLE]]."},
+        {"t": "items", "title": "Kuudra drops", "ids": ["KUUDRA_TEETH", "KUUDRA_TENTACLE", "KUUDRA_MANDIBLE", "WHEEL_OF_FATE", "MOLTEN_BELT", "MOLTEN_CLOAK", "MOLTEN_BRACELET", "MOLTEN_NECKLACE", "ESSENCE_CRIMSON", "KUUDRA;4"]},
+        {"t": "hint", "kind": "info", "text": "Chances and amounts come from a wiki page that calls itself outdated. Treat the numbers as an order of magnitude, not as exact."},
+        {"t": "p", "text": "Compare with [[#dungeons]] if you like boss fights, and with [[#slayers]] if you prefer solo grinds."}
+      ]
+    },
+    {
+      "id": "crimson_gear",
+      "title": "Armour, attributes and crimson essence",
+      "summary": "The five Kuudra armour families, how they upgrade, and what crimson essence does.",
+      "blocks": [
+        {"t": "p", "text": "Kuudra drops five armour families. Each one can be found as a plain set and in four upgraded tiers (Hot, Burning, Fiery and Infernal), and they are built around a tiered bonus that stacks as you fight."},
+        {"t": "table", "head": ["Family", "Idea", "Look at"], "rows": [
+          ["Crimson", "Melee: Dominus stacks add swing range, then a swipe", "[[CRIMSON_CHESTPLATE]]"],
+          ["Aurora", "Mage: Arcane Energy stacks fire homing missiles", "[[AURORA_CHESTPLATE]]"],
+          ["Terror", "Archer: Hydra Strike stacks add damage and extra arrows", "[[TERROR_CHESTPLATE]]"],
+          ["Hollow", "Support: Spirit stacks power the Hollow Wand and healing", "[[HOLLOW_CHESTPLATE]]"],
+          ["Fervor", "Tank: Fervor stacks fuel a ground pound, plus an aggro set bonus", "[[FERVOR_CHESTPLATE]]"]
+        ]},
+        {"t": "p", "text": "The base pieces need Combat 22 and a completed Basic tier, per the repo. The Infernal version of the Crimson Chestplate has more than double the health and defense of the base piece, and it needs Combat 42 and an Infernal completion."},
+        {"t": "items", "title": "The Crimson line", "ids": ["CRIMSON_HELMET", "HOT_CRIMSON_HELMET", "BURNING_CRIMSON_HELMET", "FIERY_CRIMSON_HELMET", "INFERNAL_CRIMSON_HELMET", "INFERNAL_CRIMSON_CHESTPLATE", "INFERNAL_CRIMSON_LEGGINGS", "INFERNAL_CRIMSON_BOOTS"]},
+        {"t": "items", "title": "Other families at the top tier", "ids": ["INFERNAL_AURORA_CHESTPLATE", "INFERNAL_TERROR_CHESTPLATE", "INFERNAL_HOLLOW_CHESTPLATE", "INFERNAL_FERVOR_CHESTPLATE"]},
+        {"t": "h", "text": "Crimson essence and stars"},
+        {"t": "p", "text": "You upgrade these armours with [[ESSENCE_CRIMSON|crimson essence]]. It comes from the free chest of every run and in bulk from the paid chest. Stars from 4 onwards also cost coins and Heavy Pearls according to the game data below."},
+        {"t": "gen", "what": "essence", "id": "CRIMSON_CHESTPLATE"},
+        {"t": "p", "text": "The repo shows that a Crimson piece needs 30 essence for the first star and 90 for the tenth. Check each piece in [[#essence]], since not every family costs the same."},
+        {"t": "h", "text": "Attributes"},
+        {"t": "p", "text": "Kuudra armour and gear can roll **attributes** (stat modifiers that you level by merging duplicates), and the paid chest also drops attribute shards. The shards that are connected to this island include the [[ATTRIBUTE_SHARD_KUUDRA_BOX;1|Hideondra]] and the [[ATTRIBUTE_SHARD_CRIMSON_ESSENCE;1|Lava Leech]] shard. The full system is in [[#attributes]]."},
+        {"t": "hint", "kind": "tip", "text": "The [[WHEEL_OF_FATE]] can be used inside a Kuudra chest to reroll a shard into a higher rarity one, so keep one around for Infernal runs."},
+        {"t": "hint", "kind": "warn", "text": "Do not star a piece you plan to replace. Crimson essence is slow to farm and star costs ramp up from the fourth star."}
+      ]
+    },
+    {
+      "id": "crimson_money",
+      "title": "Money, mistakes and next step",
+      "summary": "How to earn at each stage, what to avoid, and where to go afterwards.",
+      "blocks": [
+        {"t": "table", "head": ["Stage", "Activity", "Notes"], "rows": [
+          ["Start", "Lava fishing with a [[STARTER_LAVA_ROD]]", "Safe, fills trophy fish, finds Vanquishers"],
+          ["Early", "Faction quests, daily minibosses", "Reputation first, coins second"],
+          ["Mid", "Basic to Burning Kuudra runs", "Cheap keys, armour pieces, essence"],
+          ["Late", "Fiery and Infernal runs", "Needs a good party, best armour and the big essence payout"],
+          ["Side", "Blaze slayer in the Smoldering Tomb", "See [[#slayers_blaze]]"]
+        ]},
+        {"t": "p", "text": "Selling spare pieces and books on the Auction House is the usual way to turn chests into coins. Armour pieces of the Infernal tier have a high value, but low tiers are often not worth the key."},
+        {"t": "hint", "kind": "warn", "text": "A key is a real cost: at Infernal you pay 3,000,000 coins, 80 faction materials and 2 Corrupted Nether Stars. Run only with a party that can win."},
+        {"t": "hint", "kind": "warn", "text": "Do not forget that the Dojo needs an empty inventory. Many players lose gear when they leave their armour in a place they cannot find later."},
+        {"t": "h", "text": "Next step"},
+        {"t": "p", "text": "When you finish Infernal or just want a different challenge, head to [[#glacite]] for the next mining area and [[#rift]] for the Rift. The Blaze slayer on this island is a good bridge: see [[#slayers]]."}
+      ]
+    }
+  ]
+}

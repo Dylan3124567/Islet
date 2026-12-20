@@ -1,0 +1,1 @@
+{"title": "^Heart of the Mountain$", "inventory": "fit", "bar": true, "blocks": [{"type": "grid", "slots": "0-44", "skipBar": true, "labels": true, "title": "islet.menus.hotm.tree"}], "band": {"icon": "islet:icon/mining", "color": "cyan"}}

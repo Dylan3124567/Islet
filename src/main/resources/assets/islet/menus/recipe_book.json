@@ -1,0 +1,1 @@
+{"title": "^Recipe Book$", "inventory": "fit", "bar": true, "rest": {"type": "cards", "columns": 3, "bars": true, "fill": true, "center": true}, "width": 380, "blocks": [], "band": {"icon": "islet:icon/recipes", "color": "brown", "percent": true}}

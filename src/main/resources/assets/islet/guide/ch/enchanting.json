@@ -1,0 +1,343 @@
+{
+  "id": "enchanting",
+  "part": "systems",
+  "title": "Enchanting",
+  "summary": "Enchantment table, books, ultimates, the Enchanting skill and Experiments, Hot Potato Books and the item upgrades that raise a weapon or armor beyond its base.",
+  "icon": "EXPERIMENTATION_TABLE",
+  "pages": [
+    {
+      "id": "enchanting",
+      "title": "Enchanting overview",
+      "summary": "How enchantments, books and the Enchanting skill fit together, and where to start.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Enchantments are the biggest source of damage and utility on a weapon or tool, and the system has a few layers that new players mix up. There is the **Enchantment Table** that rolls enchants up to level V for experience levels, **Enchanted Books** that you buy or earn and combine in an anvil, **Ultimate Enchantments** (only one per item), and the **Enchanting skill** with its Experimentation Table that rewards you for playing the mini-games."
+        },
+        {
+          "t": "p",
+          "text": "The short version of the strategy: enchant everything you use with whatever the table offers while you are low level, buy the specific books for the item you keep, then slowly work toward the high tiers that only come from the Experimentation Table or the market. Then turn to upgrades that are not enchants at all: Hot Potato Books, stars, gemstones and the Recombobulator."
+        },
+        {
+          "t": "h",
+          "text": "The pages"
+        },
+        {
+          "t": "list",
+          "items": [
+            "[[#enchanting_basics|Table, anvil and books]] covers how to apply enchants and the rules (conflicts, ultimates, endcaps).",
+            "[[#enchanting_skill|The Enchanting skill and Experiments]] covers how to level the skill, and what the daily games give you.",
+            "[[#enchanting_priorities|Which enchants first]] has the full per-item lists from the game data and a priority guide for swords, bows, armor and tools.",
+            "[[#enchanting_upgrades|Other item upgrades]] covers Hot Potato Books, Fuming Potato Books and the Recombobulator."
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Combining books in an anvil costs nothing and uses no anvil upgrades, and upgrading a book enchant to the next level with another book is free too. Keep every spare book you get, they stack into higher tiers."
+        },
+        {
+          "t": "items",
+          "title": "Books and items you will meet first",
+          "ids": [
+            "SHARPNESS;5",
+            "CRITICAL;5",
+            "GIANT_KILLER;5",
+            "PROTECTION;5",
+            "GROWTH;5",
+            "POWER;5",
+            "EFFICIENCY;5",
+            "FORTUNE;3",
+            "ULTIMATE_WISE;5",
+            "HOT_POTATO_BOOK",
+            "RECOMBOBULATOR_3000",
+            "EXPERIMENTATION_TABLE"
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Enchanting gets better with the rest of your gear. Pair this with [[#reforges]], [[#accessories]] and [[#gemstones]] for a complete setup, and see [[#economy]] when you need to buy books."
+        }
+      ]
+    },
+    {
+      "id": "enchanting_basics",
+      "title": "Table, anvil and books",
+      "summary": "How to apply and combine enchants, and the rules that stop you.",
+      "blocks": [
+        {
+          "t": "h",
+          "text": "The Enchantment Table"
+        },
+        {
+          "t": "p",
+          "text": "The table applies enchants up to level V and charges you experience levels. According to the wiki mirror, most max-tier enchants cost between 30 and 50 levels, and a few rarer ones such as First Strike IV cost up to 75. You can re-enchant an item that already has enchants: if you pick one that conflicts with what is on it, the old one is replaced. Removing an enchant costs the same XP and also gives you Enchanting XP. A few enchants need a minimum Enchanting skill level before they appear."
+        },
+        {
+          "t": "p",
+          "text": "Books cannot go into the table, so every Enchanted Book is something you buy, win or earn. The most common source is the Bazaar, because most normal books are sold there, and I could not confirm the exact list because it changes."
+        },
+        {
+          "t": "h",
+          "text": "Anvil"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Combine two identical books to get the next tier up, or add a book to an item to apply it.",
+            "Combining books costs nothing and uses none of the item's anvil capacity.",
+            "Some enchants cannot be combined in an anvil at all, for example Champion, Compact and Hecatomb, which level up by being used.",
+            "Endcap upgrades raise an enchant to a higher tier but only if the previous tier is already on the item."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "High tiers"
+        },
+        {
+          "t": "p",
+          "text": "Level VI and above are rarely possible by combining two level V books. They come from the Experimentation Table rewards, the Dark Auction, or special merchants, so always read the book you are buying to be sure what tier it is."
+        },
+        {
+          "t": "h",
+          "text": "Ultimate enchants"
+        },
+        {
+          "t": "p",
+          "text": "An Ultimate Enchantment is a special top-tier book. You can only have one on an item, and applying a new one overwrites the old, so pick the one that matches the activity. In the repo there are about twenty-three ultimates for armor alone, including [[ULTIMATE_LEGION;5|Legion]], [[ULTIMATE_LAST_STAND;5|Last Stand]], [[ULTIMATE_WISE;5|Wise]] and [[ULTIMATE_ONE_FOR_ALL;1|One For All]], and different ones for swords, bows, pickaxes, fishing rods and axes. Open each book's page for its effect, because they change often."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "One For All has the highest Enchanting skill requirement of all, according to the wiki mirror, and it removes every other enchant on the sword. Do not apply it to a sword you still want to hit in the normal way."
+        },
+        {
+          "t": "h",
+          "text": "Conflicts"
+        },
+        {
+          "t": "p",
+          "text": "These pairs cannot exist on the same item: Execute and Prosecute, First Strike and Triple-Strike, Giant Killer and Titan Killer, Life Steal and Mana Steal, Thunderbolt and Thunderlord. Armor protections (Protection, Blast, Fire and Projectile) also exclude each other, and Silk Touch cannot be combined with Fortune."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Because a conflicting enchant replaces the old one, check the table's preview before you click. It is easy to lose an expensive book by accident."
+        }
+      ]
+    },
+    {
+      "id": "enchanting_skill",
+      "title": "The Enchanting skill and Experiments",
+      "summary": "How to level Enchanting and what the Experimentation Table gives.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The Enchanting skill goes up when you spend experience levels at an Enchantment Table or Anvil, when you fish up Experience Bottles, and most efficiently by playing the Experimentation Table. Its maximum level is 60 (from the mirror). Every level gives +2 Intelligence and +0.5 Ability Damage, which is a fair bonus even if you never touch a mage weapon, and each level gives +5% bonus experience through the Conjurer reward."
+        },
+        {
+          "t": "p",
+          "text": "The Enchantment Table and Anvil together stop awarding Enchanting XP at 500,000 per day, so you cannot just grind them forever. The Experimentation Table has its own daily cap."
+        },
+        {
+          "t": "h",
+          "text": "Experimentation Table"
+        },
+        {
+          "t": "p",
+          "text": "The [[EXPERIMENTATION_TABLE]] is a table you place on your private island. The mirror says its recipe unlocks at Enchanting 10 and one source in the repo says level 11, so treat it as the low-teens range. Craft it from simple materials (one Experience Bottle and 8 Oak Logs, plus a few extras) and right-click it to open the menu."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Game",
+            "What you do"
+          ],
+          "rows": [
+            [
+              "Superpairs",
+              "Match pairs of hidden items on a grid"
+            ],
+            [
+              "Chronomatron",
+              "Repeat a growing sequence of colours"
+            ],
+            [
+              "Ultrasequencer",
+              "Remember a numbered sequence and click it in order"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Each game has a harder Metaphysical variant, which I could not confirm in detail. Rewards are Enchanting XP, high-level Enchanted Books, Endcap enchantments and Experience Bottles, but the exact tables are not on the page I could read."
+        },
+        {
+          "t": "p",
+          "text": "The table resets 24 hours after you spend your last charge, and you can buy extra charges with Bits (up to three a day at a rising cost, see [[#cookies_bits]]). The mirror recommends buying them if your Bits are free."
+        },
+        {
+          "t": "h",
+          "text": "Skill rewards"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Level 1 unlocks the Scavenger enchant.",
+            "Level 3 unlocks Looting and Cubism.",
+            "Level 11 unlocks Ender Slayer.",
+            "Level 15 unlocks Flowstate.",
+            "Level 24 unlocks Bobbin' Time."
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Do the daily Experiments once per reset, even if you can only play one game. It is the cheapest Enchanting XP and the only way to get certain high-tier books without paying market prices."
+        },
+        {
+          "t": "p",
+          "text": "For the broader skill system and levels, see [[#levels]]. Collection requirements for Experience Bottles are in [[#fishing]]."
+        }
+      ]
+    },
+    {
+      "id": "enchanting_priorities",
+      "title": "Which enchants first",
+      "summary": "Per-item lists from the game data and a priority order.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The tables below are generated from the game data and list every enchant for the item type with its levels and costs, so you can see what is possible. Which ones matter depends on what you do, so use the priority notes after each one."
+        },
+        {
+          "t": "h",
+          "text": "Swords"
+        },
+        {
+          "t": "gen",
+          "what": "enchants",
+          "type": "SWORD"
+        },
+        {
+          "t": "p",
+          "text": "Start with [[SHARPNESS;5|Sharpness]], [[CRITICAL;5|Critical]] and [[GIANT_KILLER;5|Giant Killer]] (or Titan Killer, but not both), and add the slayer-type enchant for what you fight (Smite, Bane of Arthropods or Ender Slayer). Pick one of Execute or Prosecute and one of First Strike or Triple-Strike. [[CLEAVE;5|Cleave]] helps with groups and Life Steal or Vampirism keeps you alive. Then add one ultimate that matches your goal."
+        },
+        {
+          "t": "h",
+          "text": "Bows"
+        },
+        {
+          "t": "gen",
+          "what": "enchants",
+          "type": "BOW"
+        },
+        {
+          "t": "p",
+          "text": "Power ([[POWER;5|Power V]]), Snipe, Piercing and Infinite Quiver are the base set, and Flame is nice for burning. Overload is a later upgrade. Bows can take a different ultimate to swords, so check the list above."
+        },
+        {
+          "t": "h",
+          "text": "Armor"
+        },
+        {
+          "t": "gen",
+          "what": "enchants",
+          "type": "CHESTPLATE"
+        },
+        {
+          "t": "p",
+          "text": "Choose one protection enchant, such as [[PROTECTION;5|Protection V]], then add [[GROWTH;5|Growth]] and one of the Vitality enchants (Hardened, Strong, Vivacious or Vampiric are exclusive). Rejuvenate heals you over time. Ultimate armor enchants such as Last Stand, Legion or Wisdom depend on what you do."
+        },
+        {
+          "t": "h",
+          "text": "Pickaxes"
+        },
+        {
+          "t": "gen",
+          "what": "enchants",
+          "type": "PICKAXE"
+        },
+        {
+          "t": "p",
+          "text": "Efficiency ([[EFFICIENCY;5|Efficiency V]]) is first, then Fortune and Compact, with the gemstone-oriented ones later. Silk Touch and Fortune conflict, so be careful. Drills use almost the same list."
+        },
+        {
+          "t": "h",
+          "text": "Fishing rods"
+        },
+        {
+          "t": "gen",
+          "what": "enchants",
+          "type": "FISHING ROD"
+        },
+        {
+          "t": "p",
+          "text": "Fishing rods have their own set, from Angler to Caster and Expertise. Their value is explained in [[#fishing]]."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Do not buy the best of everything on day one. Buy the cheap, high-impact ones (Sharpness, Critical, Protection, Power, Efficiency) and replace them as you move up."
+        }
+      ]
+    },
+    {
+      "id": "enchanting_upgrades",
+      "title": "Other item upgrades",
+      "summary": "Hot Potato Books, Fuming Potato Books, the Recombobulator and what else raises an item.",
+      "blocks": [
+        {
+          "t": "h",
+          "text": "Hot Potato Books"
+        },
+        {
+          "t": "p",
+          "text": "The [[HOT_POTATO_BOOK]] gives +2 Defense and +4 Health when applied to armor, or +2 Strength and +2 Damage on weapons. The lore says it can be applied up to 10 times to a single item. They are one of the cheapest large stat boosts in the game, and they are also crafted, so you can check the recipe below."
+        },
+        {
+          "t": "recipe",
+          "id": "HOT_POTATO_BOOK"
+        },
+        {
+          "t": "h",
+          "text": "Fuming Potato Books"
+        },
+        {
+          "t": "p",
+          "text": "The [[FUMING_POTATO_BOOK]] gives the same stats and is a Dungeon item. Its lore says it bypasses the Hot Potato limit of 10, letting an item go to 15 applications. Apply the Hot Potato Books first, then the Fuming ones."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Apply Hot Potato Books to armor and weapons you are going to keep. When you upgrade the item, you lose the books on the old one unless the new item carries them over."
+        },
+        {
+          "t": "h",
+          "text": "The Recombobulator"
+        },
+        {
+          "t": "p",
+          "text": "The [[RECOMBOBULATOR_3000]] raises the rarity of any item by one step, once. On a weapon or armor that also scales the reforge up to the next rarity column (see [[#reforges_how]]). Use it on the final piece, not an intermediate."
+        },
+        {
+          "t": "h",
+          "text": "Other layers"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Dungeon stars use essence, see [[#essence]].",
+            "Gemstone slots on high-end gear, see [[#gemstones]].",
+            "Reforges, see [[#reforges]].",
+            "Pet items and Pet levels, see [[#pets]]."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Combine these with accessories ([[#accessories]]) and you have the complete upgrade stack for any item in the game."
+        }
+      ]
+    }
+  ]
+}

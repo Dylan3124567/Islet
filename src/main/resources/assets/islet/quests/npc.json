@@ -1,0 +1,381 @@
+[
+ {
+  "id": "reforger",
+  "name": "Reforger",
+  "category": "npc",
+  "island": "hub",
+  "npc": "Blacksmith",
+  "story": "The Blacksmith reforges an item for you if you bring coal. You get this during Time to Mine.",
+  "npcs": [
+   "Blacksmith"
+  ],
+  "place": "Mining District",
+  "requires": [
+   "Start Time to Mine"
+  ],
+  "steps": [
+   {
+    "text": "Give the Blacksmith 10 coal to reforge an item",
+    "npc": "Blacksmith"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "150 Mining XP"
+   }
+  ]
+ },
+ {
+  "id": "lost_and_found",
+  "name": "Lost and Found",
+  "category": "npc",
+  "island": "mining_1",
+  "npc": "Lazy Miner",
+  "story": "Two miners lost things, and you track them down.",
+  "npcs": [
+   "Lazy Miner",
+   "Rusty"
+  ],
+  "place": "",
+  "requires": [
+   "Visit the Gold Mine"
+  ],
+  "steps": [
+   {
+    "text": "Talk to the Lazy Miner",
+    "npc": "Lazy Miner"
+   },
+   {
+    "text": "Get his iron pickaxe with Efficiency I and Smelting Touch I from the spot at -18, 24, -305",
+    "npc": ""
+   },
+   {
+    "text": "Gather 1 iron ingot and 1 gold ingot",
+    "npc": ""
+   },
+   {
+    "text": "Talk to Rusty",
+    "npc": "Rusty"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "Iron Pickaxe",
+    "icon": "IRON_PICKAXE"
+   },
+   {
+    "text": "160 Mining XP"
+   },
+   {
+    "text": "5 SkyBlock XP"
+   }
+  ]
+ },
+ {
+  "id": "helpful_miner",
+  "name": "Helpful Miner",
+  "category": "npc",
+  "island": "mining_2",
+  "npc": "Lapis Miner",
+  "story": "The Lapis Miner wants a lapis pickaxe, and it is used up when you hand it over.",
+  "npcs": [
+   "Lapis Miner"
+  ],
+  "place": "Lapis Quarry",
+  "requires": [
+   "Visit the Lapis Quarry"
+  ],
+  "steps": [
+   {
+    "text": "Talk to the Lapis Miner",
+    "npc": "Lapis Miner"
+   },
+   {
+    "text": "Reach Lapis Lazuli collection level 3 to unlock the Lapis Pickaxe recipe",
+    "npc": ""
+   },
+   {
+    "text": "Give the Lapis Miner a Lapis Pickaxe",
+    "npc": "Lapis Miner"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "Compactor",
+    "icon": "COMPACTOR"
+   },
+   {
+    "text": "2,000 Coins",
+    "icon": "SKYBLOCK_COIN"
+   },
+   {
+    "text": "1,000 Mining XP"
+   },
+   {
+    "text": "5 SkyBlock XP"
+   }
+  ]
+ },
+ {
+  "id": "redstone_maniac",
+  "name": "The Redstone Maniac",
+  "category": "npc",
+  "island": "mining_2",
+  "npc": "Redstone Miner",
+  "story": "The Redstone Miner pays for redstone dust with more accessory bag slots.",
+  "npcs": [
+   "Redstone Miner"
+  ],
+  "place": "Pigmen's Den",
+  "requires": [
+   "Finish Helpful Miner",
+   "Visit the Lapis Quarry"
+  ],
+  "steps": [
+   {
+    "text": "Talk to the Redstone Miner in the Pigmen's Den",
+    "npc": "Redstone Miner"
+   },
+   {
+    "text": "Reach Redstone Dust collection level 2",
+    "npc": ""
+   },
+   {
+    "text": "Give him 128, then 256, then 512 redstone dust, each one gives an accessory bag slot",
+    "npc": "Redstone Miner"
+   },
+   {
+    "text": "Give him 1,024 redstone dust to finish",
+    "npc": "Redstone Miner"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "Accessory Bag slots"
+   },
+   {
+    "text": "5 SkyBlock XP"
+   }
+  ]
+ },
+ {
+  "id": "flint_bros",
+  "name": "The Flint Bros",
+  "category": "npc",
+  "island": "combat_1",
+  "npc": "Rick",
+  "story": "Rick wants iron in exchange for a shovel recipe.",
+  "npcs": [
+   "Rick"
+  ],
+  "place": "Spider's Den",
+  "requires": [
+   "Visit Spider's Den"
+  ],
+  "steps": [
+   {
+    "text": "Talk to Rick in Spider's Den",
+    "npc": "Rick"
+   },
+   {
+    "text": "Give him 2 iron ingots",
+    "npc": "Rick"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "Promising Shovel",
+    "icon": "PROMISING_SHOVEL"
+   }
+  ]
+ },
+ {
+  "id": "shaggys_quest",
+  "name": "Shaggy's Quest",
+  "category": "npc",
+  "island": "combat_1",
+  "npc": "Shaggy",
+  "story": "Shaggy wants you to bring Arachne out of hiding.",
+  "npcs": [
+   "Shaggy"
+  ],
+  "place": "Grandma's House, Arachne's Sanctuary",
+  "requires": [
+   "Visit Spider's Den"
+  ],
+  "steps": [
+   {
+    "text": "Talk to Shaggy in Grandma's House",
+    "npc": "Shaggy"
+   },
+   {
+    "text": "Summon Arachne with 4 Arachne's Callings or an Arachne Crystal",
+    "npc": ""
+   },
+   {
+    "text": "Talk to Shaggy again",
+    "npc": "Shaggy"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "Access to the Arachne Crystal shop"
+   }
+  ]
+ },
+ {
+  "id": "arachnes_web",
+  "name": "Arachne's Web",
+  "category": "npc",
+  "island": "combat_1",
+  "npc": "Spider Tamer",
+  "story": "The Spider Tamer pays you in spider essence for helping against Arachne.",
+  "npcs": [
+   "Spider Tamer"
+  ],
+  "place": "Arachne's Sanctuary",
+  "requires": [
+   "Visit Spider's Den"
+  ],
+  "steps": [
+   {
+    "text": "Talk to the Spider Tamer in Arachne's Sanctuary",
+    "npc": "Spider Tamer"
+   },
+   {
+    "text": "Help kill Arachne",
+    "npc": ""
+   },
+   {
+    "text": "Talk to the Spider Tamer again",
+    "npc": "Spider Tamer"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "10 Spider Essence"
+   },
+   {
+    "text": "Access to the Spider Essence shop"
+   }
+  ]
+ },
+ {
+  "id": "marco_artist",
+  "name": "Marco the Artist",
+  "category": "npc",
+  "island": "hub",
+  "npc": "Marco",
+  "story": "Marco in the Flower House needs red flowers for his paintings.",
+  "npcs": [
+   "Marco"
+  ],
+  "place": "Flower House",
+  "requires": [
+   "Visit the Hub Island"
+  ],
+  "steps": [
+   {
+    "text": "Talk to Marco in the Flower House",
+    "npc": "Marco"
+   },
+   {
+    "text": "Pick 5 rose red from the flowers outside",
+    "npc": ""
+   },
+   {
+    "text": "Give Marco the rose red",
+    "npc": "Marco"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "Spray Can item and recipe"
+   },
+   {
+    "text": "Canvas Room access"
+   }
+  ]
+ },
+ {
+  "id": "carpentry",
+  "name": "Carpentry",
+  "category": "npc",
+  "island": "hub",
+  "npc": "Carpenter",
+  "story": "The Carpenter wants wool and gives you carpentry in return.",
+  "npcs": [
+   "Carpenter"
+  ],
+  "place": "Foraging Camp",
+  "requires": [
+   "Visit the Hub Island"
+  ],
+  "steps": [
+   {
+    "text": "Talk to the Carpenter at the Foraging Camp",
+    "npc": "Carpenter"
+   },
+   {
+    "text": "Give him 64 white wool",
+    "npc": "Carpenter"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "Carpentry skill"
+   },
+   {
+    "text": "Carpentry Table recipe"
+   }
+  ]
+ },
+ {
+  "id": "safety_first",
+  "name": "Safety First",
+  "category": "npc",
+  "island": "hub",
+  "npc": "Susan",
+  "story": "A chain of errands in the Community Center security hall.",
+  "npcs": [
+   "Susan",
+   "Brigette",
+   "Security Clerk",
+   "Elizabeth"
+  ],
+  "place": "Community Center, Security Hall",
+  "requires": [
+   "SkyBlock Level 10"
+  ],
+  "steps": [
+   {
+    "text": "Reach SkyBlock Level 10",
+    "npc": ""
+   },
+   {
+    "text": "Talk to Susan to get into the Security Hall",
+    "npc": "Susan"
+   },
+   {
+    "text": "Finish Brigette's security quest",
+    "npc": "Brigette"
+   },
+   {
+    "text": "Claim the Safety Badge from the Security Clerk",
+    "npc": "Security Clerk"
+   },
+   {
+    "text": "Claim the Booster Cookie from Elizabeth",
+    "npc": "Elizabeth"
+   }
+  ],
+  "rewards": [
+   {
+    "text": "Safety Badge"
+   },
+   {
+    "text": "Booster Cookie"
+   }
+  ]
+ }
+]

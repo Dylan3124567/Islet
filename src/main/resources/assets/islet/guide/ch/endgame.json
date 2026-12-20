@@ -1,0 +1,136 @@
+{
+  "id": "endgame",
+  "part": "journey",
+  "title": "Endgame",
+  "summary": "What the top of SkyBlock looks like, what to chase after level 200, and how to stay interested for months without burning out.",
+  "icon": "HYPERION",
+  "level": [200, 500],
+  "pages": [
+    {
+      "id": "endgame_overview",
+      "title": "What endgame means",
+      "summary": "There is no finish line, only a long list of upgrades.",
+      "blocks": [
+        {"t": "p", "text": "SkyBlock has no credits screen. 'Endgame' means that you have the core gear for the hardest content, a healthy income and mostly polishing left: better rolls, higher star counts, maxed skills and filled collections. A typical endgame player is somewhere past SkyBlock level 200 and plays several activities, not just one."},
+        {"t": "p", "text": "The game keeps adding things, so the target moves. This chapter gives you a stable way to think about it instead of a list that will be out of date next month."},
+        {"t": "list", "items": [
+          "**Power:** a damage build for the hardest dungeons and Kuudra tier, see [[#endgame_power]].",
+          "**Breadth:** all skills at or near their caps, see [[#levels_skills]].",
+          "**Completion:** collections, the [[#museum_overview|Museum]], the [[#bestiary_overview|Bestiary]], [[#fairy_souls_overview|fairy souls]] and the [[#abiphone_overview|Abiphone]].",
+          "**Economy:** a steady way to make coins, which you turn into upgrades, see [[#endgame_money]]."
+        ]},
+        {"t": "hint", "kind": "info", "text": "I could not confirm exact numbers for level requirements or for the current top tiers of dungeons and Kuudra from a source I could read, so this chapter names the content and the items, and leaves the thresholds to the in game menus."},
+        {"t": "h", "text": "Pages in this chapter"},
+        {"t": "list", "items": [
+          "[[#endgame_goals]] covers levels, skills and collections.",
+          "[[#endgame_power]] covers dungeons, Kuudra and the gear that goes with them.",
+          "[[#endgame_gear]] lists top gear by role.",
+          "[[#endgame_money]] shows what to optimise and how to spend coins.",
+          "[[#endgame_longgame]] is about staying motivated."
+        ]},
+        {"t": "p", "text": "If you are not there yet, go back to the journey chapters, starting with [[#dungeons]], [[#crimson]] and [[#foraging]]."}
+      ]
+    },
+    {
+      "id": "endgame_goals",
+      "title": "Levels, skills and collections",
+      "summary": "A sensible order for the long grind.",
+      "blocks": [
+        {"t": "p", "text": "Past level 200 the SkyBlock level rises slowly, a little at a time. The name colour changes every 40 levels, from white at 40 to dark red at 480, see [[#levels_skyblock]], so you can always see what the next visible milestone is. Level 400 turns the prefix gold, and anything beyond that means you are doing most of the game's one time tasks."},
+        {"t": "steps", "items": [
+          "Open the Leveling menu and finish every task you can that costs only time: Museum, Bestiary, fairy souls, Abiphone contacts.",
+          "Level every skill to its cap, one at a time, using the best Wisdom gear for each, see [[#levels_skills]].",
+          "Push the Catacombs level and Slayer levels, because they feed both SkyBlock XP and your gear options, see [[#dungeons]] and [[#slayers]].",
+          "Fill the collections that unlock the last recipes and minion tiers, see [[#levels_collections]].",
+          "Fill the remaining Heart of the Mountain and Heart of the Forest perks, see [[#hotm]] and [[#foraging_trees]]."
+        ]},
+        {"t": "gen", "what": "skillxp"},
+        {"t": "hint", "kind": "tip", "text": "Do not max one skill at a time without regard to the rest. A single skill at its cap is worth less than 3 skills at 45, because each skill level gives SkyBlock XP and stats."},
+        {"t": "p", "text": "The skill table above is the XP cost for each level of a standard skill. Seeing the late values side by side is the quickest way to pick which skill to push first: go for the one whose perks you actually use."}
+      ]
+    },
+    {
+      "id": "endgame_power",
+      "title": "Dungeons and Kuudra",
+      "summary": "Where the best gear comes from.",
+      "blocks": [
+        {"t": "p", "text": "The hardest group content is in two places. The **Catacombs** hold the master mode floors, with the seventh floor (M7) as the top one, where the Wither King lives. **Kuudra's Hollow** on the Crimson Isle has its tiers of increasing difficulty, and the top one is called Infernal. Both are done in teams and both reward you with gear that you cannot buy."},
+        {"t": "h", "text": "Dungeons"},
+        {"t": "list", "items": [
+          "You need a high Catacombs level and class level before M7 is comfortable. Check the in game requirements.",
+          "The big prizes are the Wither armor sets, such as [[POWER_WITHER_CHESTPLATE]], [[WISE_WITHER_CHESTPLATE]], [[TANK_WITHER_CHESTPLATE]] and [[SPEED_WITHER_CHESTPLATE]], and the weapons made from [[NECRON_BLADE]].",
+          "[[HYPERION]] is the usual mage and bruiser weapon and [[TERMINATOR]] the usual bow, with [[JUJU_SHORTBOW]] as a cheaper option.",
+          "Dungeon gear is upgraded with stars paid for in essence, see [[#essence]] and the table below."
+        ]},
+        {"t": "gen", "what": "essence", "id": "HYPERION"},
+        {"t": "h", "text": "Kuudra"},
+        {"t": "p", "text": "Kuudra drops its armor in several families that you can upgrade over time: [[TERROR_CHESTPLATE]], [[AURORA_CHESTPLATE]], [[CRIMSON_CHESTPLATE]], [[FERVOR_CHESTPLATE]] and [[HOLLOW_CHESTPLATE]]. Their Infernal versions, such as [[INFERNAL_CRIMSON_CHESTPLATE]] and [[INFERNAL_AURORA_CHESTPLATE]], are the high end. The Infernal tier also needs a core item, see [[INFERNAL_KUUDRA_CORE]]. See [[#crimson]] for the island itself."},
+        {"t": "hint", "kind": "warn", "text": "Do not buy gear for a tier you cannot yet run. A [[HYPERION]] in your inventory does nothing if you cannot clear the floor that it was meant for. Spend the coins on survivability first."},
+        {"t": "p", "text": "Slayers are the third source: their bosses drop the high end armor and weapons for their kind. See [[#slayers]] for the tiers and the cost per boss."}
+      ]
+    },
+    {
+      "id": "endgame_gear",
+      "title": "Top gear by role",
+      "summary": "A shopping list, not a promise of the best item today.",
+      "blocks": [
+        {"t": "p", "text": "These lists are the families of items that the community has used at the top of the game. Prices and the exact best item change with every patch, so treat them as the names to look up first, and compare them in the Bazaar or the Auction House before you buy."},
+        {"t": "items", "title": "Dungeon weapons", "ids": ["HYPERION", "TERMINATOR", "JUJU_SHORTBOW", "NECRON_BLADE", "VALKYRIE", "SCYLLA", "ASTRAEA", "LIVID_DAGGER", "SOUL_WHIP", "FIRE_FREEZE_STAFF"]},
+        {"t": "items", "title": "Dungeon armor", "ids": ["POWER_WITHER_CHESTPLATE", "WISE_WITHER_CHESTPLATE", "TANK_WITHER_CHESTPLATE", "SPEED_WITHER_CHESTPLATE", "SHADOW_ASSASSIN_CHESTPLATE", "WARDEN_HELMET", "BAT_PERSON_HELMET"]},
+        {"t": "items", "title": "Kuudra armor", "ids": ["INFERNAL_CRIMSON_CHESTPLATE", "INFERNAL_AURORA_CHESTPLATE", "TERROR_CHESTPLATE", "FERVOR_CHESTPLATE", "HOLLOW_CHESTPLATE"]},
+        {"t": "items", "title": "Mining and farming", "ids": ["DIVAN_CHESTPLATE", "DIVAN_DRILL", "GEMSTONE_GAUNTLET", "PICKONIMBUS", "HEGEMONY_ARTIFACT"]},
+        {"t": "items", "title": "Dragon set", "ids": ["SUPERIOR_DRAGON_CHESTPLATE", "STRONG_DRAGON_CHESTPLATE", "WISE_DRAGON_CHESTPLATE", "YOUNG_DRAGON_CHESTPLATE", "UNSTABLE_DRAGON_CHESTPLATE", "PROTECTOR_DRAGON_CHESTPLATE"]},
+        {"t": "items", "title": "Accessories and consumables", "ids": ["ARTIFACT_OF_CONTROL", "TREASURE_ARTIFACT", "SEA_CREATURE_ARTIFACT", "GOD_POTION", "BOOSTER_COOKIE", "KUUDRA_FOLLOWER_ARTIFACT"]},
+        {"t": "p", "text": "Accessories can matter as much as armor. Review [[#accessories]] for how to pick the best ones, [[#reforges]] for the right reforge on each piece, [[#enchanting]] for the best enchants and [[#gemstones]] for gem slots."},
+        {"t": "h", "text": "Pets, potions and the rest"},
+        {"t": "list", "items": [
+          "A legendary pet that fits your activity, levelled to 100 and, if you can, upgraded, see [[#pets]].",
+          "A [[GOD_POTION]] or its ingredients, which gives you the buffs of many potions at once. A [[BOOSTER_COOKIE]] works alongside it.",
+          "Attributes from shards for the stats you still lack, see [[#attributes]].",
+          "Cookies and Bits to keep the helpful consumables running, see [[#cookies_bits]]."
+        ]}
+      ]
+    },
+    {
+      "id": "endgame_money",
+      "title": "Coins: what to optimise and how to spend",
+      "summary": "Income first, then upgrades in the right order.",
+      "blocks": [
+        {"t": "p", "text": "Endgame coins come from three kinds of work: items you sell from the content you run (dungeon and Kuudra loot, Slayer drops), items you produce while you are away (minions, Garden crops, pests), and trading on the Bazaar and the Auction House. Anyone can do all three, but you only have time for a couple at once."},
+        {"t": "steps", "items": [
+          "Find your real income per hour. Spend one session on a single activity and write down how much your purse and bank grew.",
+          "Put the best earner at the centre of your week, and keep the others as filler, such as farming while you wait for a party.",
+          "Turn passive income on: minions, a Garden with pests under control and Bazaar orders, see [[#minions]], [[#garden]] and [[#economy]].",
+          "Spend in this order: survival, then damage, then speed of the activity, then cosmetics."
+        ]},
+        {"t": "hint", "kind": "tip", "text": "The cheapest big upgrade is usually an enchant, a reforge or a gem slot on gear you already have. Upgrade it before you buy a whole new piece."},
+        {"t": "hint", "kind": "warn", "text": "Do not chase an item because a video told you it is the best. Check the price, your income and what you would otherwise buy, and wait until you can afford it without wiping out your purse."},
+        {"t": "p", "text": "Mayors and events change what pays best week by week, see [[#mayors_plan]] and [[#events_calendar]]. A player who lines up their activity with the mayor will make more with the same effort."}
+      ]
+    },
+    {
+      "id": "endgame_longgame",
+      "title": "The long game",
+      "summary": "How to keep playing for months without hating it.",
+      "blocks": [
+        {"t": "p", "text": "The biggest danger in the late game is not a boss. It is a slow loss of interest because you have been repeating one activity for weeks. A few habits keep the game fun."},
+        {"t": "list", "items": [
+          "**Rotate.** Change activity when it stops being fun, even if another one pays slightly less. A bored player makes less money in the end.",
+          "**Pick one goal at a time.** 'Finish Hunting level 50' is a better goal than 'become better'.",
+          "**Play the calendar.** Events come around every few days or weeks, see [[#events_calendar]]. They are a built in reason to log in.",
+          "**Play with other people.** Dungeons, Kuudra and Tree gifts are all better in a party.",
+          "**Take breaks.** The profile will wait."
+        ]},
+        {"t": "h", "text": "A rough yearly plan"},
+        {"t": "steps", "items": [
+          "Spring: run the egg hunt, see [[#events_hoppity]], and pay down chocolate upgrades.",
+          "Summer: collect the Zoo pet, and push whichever skill the mayor rewards.",
+          "Autumn: join the Harvest Feast and the Spooky Festival, see [[#events_festivals]].",
+          "Winter: defend the workshop, take your free cake, and review your gear before the next year."
+        ]},
+        {"t": "hint", "kind": "tip", "text": "Write down your next three goals. When you log in with nothing to do, you can pick one in a minute instead of wandering."},
+        {"t": "p", "text": "That is the end of the journey chapters. From here the best reading is the systems chapters you have not used yet: [[#attributes]], [[#hotm]], [[#garden]] and [[#fishing]]."}
+      ]
+    }
+  ]
+}

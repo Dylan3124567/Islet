@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "islet:bronze_hunter"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "islet:bronze_hunter"
+   }
+  ]
+ }
+}

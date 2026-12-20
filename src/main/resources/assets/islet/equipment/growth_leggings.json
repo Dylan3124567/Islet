@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "islet:growth"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "islet:growth"
+   }
+  ]
+ }
+}

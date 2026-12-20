@@ -1,0 +1,1146 @@
+; the runes, every one has the sign and the colors of its head
+; a worn slab of slate
+[slate]
+A=565a6e bone
+:look
+....AAAAAAAA....
+..AAAAAAAAAAAA..
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+.AAAAAAAAAAAAAA.
+.AAAAAAAAAAAAAA.
+..AAAAAAAAAAAA..
+....AAAAAAAA....
+@2,2
+111111111111
+111111111111
+111111111111
+111111111111
+111111111111
+111111111111
+111111111111
+111111111111
+111111111111
+111111111111
+111111111111
+111111111111
+; the ones that only come as level three sit in a frame
+[framed < slate]
+:look
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAA
+@2,2
+111111111111
+111111111111
+111111111111
+111111111111
+111111111111
+111111111111
+111111111111
+111111111111
+111111111111
+111111111111
+111111111111
+111111111111
+[BITE < slate]
+B=40e010 glow
+@3,3
+BB..BB..BB
+BB.BBBB.BB
+BB.BBBB.BB
+BB.BBBB.BB
+BB.BBBB.BB
+BB.BBBB.BB
+BB.BBBB.BB
+BB.BBBB.BB
+BB..BB..BB
+.B..BB..B.
+[SNAKE < slate]
+B=b1ff28 glow
+@3,4
+.BB....BB.
+BBBB..BBBB
+BB.BBBB.BB
+BB..BB..BB
+BB......BB
+.BB....BB.
+....BB....
+....BB....
+[ZAP < slate]
+B=ffe62c glow
+@3,3
+BB....BBB.
+BBB..BBBB.
+BBBBBBB.BB
+BB.BBB..BB
+.....BBBB.
+....BBBB..
+...BBBBBB.
+....BBB...
+...BBB....
+...BB.....
+[COUTURE < slate]
+B=ffc400 glow
+@3,3
+BB......BB
+BBB....BBB
+BBBB..BBBB
+BB.BBBB.BB
+BB..BB..BB
+.B.BBBB.B.
+...BBBB...
+...BBBB...
+....BB....
+....BB....
+[ENDERSNAKE < slate]
+B=d030ff glow
+C=ffb0ff glow
+@3,4
+BBB....BBB
+BBBB..BBBB
+BB.BBBB.BB
+BB..BB..BB
+B.CC..CC.B
+..CC..CC..
+....BB....
+....BB....
+[BLOOD_2 < slate]
+B=ff1440 glow
+@3,2
+....BB....
+...BBBB...
+...BBBB...
+..BB..BB..
+.BBB......
+.BB..BBBB.
+BBB..BBBBB
+BBB.....BB
+BBBB...BBB
+.BBBBBBBB.
+..BBBBBB..
+[SOULTWIST < slate]
+B=c838ff glow
+@3,2
+....BBB...
+...BBBB...
+..BBBB....
+.BBBB.....
+.BBB..BB..
+BBB..BBBB.
+BBB.....BB
+BBBB....BB
+.BBBBBBBB.
+..BBBBBB..
+....BB....
+[CLOUDS < slate]
+B=2cecdc glow
+@3,4
+...BBBBBB.
+..BBBBBBBB
+.BBB....BB
+.BB..BB.BB
+BBB.BB..BB
+BB..BBBBBB
+BB...BBBB.
+BBB.......
+[TIDAL < slate]
+B=2a94ff glow
+@3,4
+..BBBBBBB.
+.BBBBBBBBB
+BBB.....BB
+BB..BBB.BB
+BB.BBB..BB
+BB..BBBBB.
+BBB...BB..
+.BBBBB....
+[DRAGON < slate]
+B=c030ff glow
+@3,3
+BB..BBBBB.
+BBB.BBBBBB
+.BBB...BBB
+..BBB..BB.
+...BBBB...
+...BBBB...
+.BB..BBB..
+BBB...BBB.
+BBBBBB.BBB
+.BBBBB..BB
+[ENCHANT < slate]
+B=e8d8ff glow
+@3,3
+BBB.BBBBB.
+.BBB.BBBBB
+..BBB...BB
+...BBB.BBB
+BB..BBBBB.
+.BBBBB..BB
+BBB.BBB...
+BB...BBB..
+BBBBB.BBB.
+.BBBBB.BBB
+[FIERY_BURST < slate]
+B=ffa000 glow
+C=ffe84a glow
+@3,3
+BB.BB.BBB.
+.BBBB.BBBB
+..BBCC..BB
+BB.CCCC.B.
+BBBCCCCBBB
+.BBCCCCBBB
+.B.CCCC.BB
+BB..CCBB..
+BBBB.BBBB.
+.BBB.BB.BB
+[FIRE_SPIRAL < slate]
+B=e0203a glow
+C=ff8a3a glow
+@3,3
+..BBBBBB..
+.BBBBBBBB.
+BBB....BBB
+BB..CC..BB
+BB.CCCC.BB
+BB.CC.B.BB
+BB.CCB.BBB
+BBB.BBBBB.
+.BBB.BBB..
+..BBBB....
+[WHITE_SPIRAL < slate]
+B=ffee70 glow
+@3,3
+..BBBBBB..
+.BBBBBBBB.
+BBB....BBB
+BB..BBB.BB
+BB.BBBB.BB
+BB.BB...BB
+BB.BB..BBB
+BB..BBBBB.
+BBB..BBB..
+.BBB......
+[GEM < slate]
+B=2ee05a gem
+@3,3
+...BBBB...
+..BBBBBB..
+.BBBBBBBB.
+BBBBBBBBBB
+BBBBBBBBBB
+BBBBBBBBBB
+.BBBBBBBB.
+.BBBBBBBB.
+..BBBBBB..
+...BBBB...
+@5,5
+efffed
+e....c
+e....c
+e....b
+dccbbb
+[GOLDEN < slate]
+B=ffd42c metal
+@3,3
+....BB....
+BB..BB..BB
+BB..BB..BB
+BB.BBBB.BB
+BB.BBBB.BB
+BB.BBBB.BB
+BB.BBBB.BB
+BB..BB..BB
+BB..BB..BB
+....BB....
+[HEARTS < slate]
+B=ff3ae0 glow
+@3,3
+..BB..BB..
+.BBBBBBBB.
+BBB.BB.BBB
+BB......BB
+BBB....BBB
+.BBB..BBB.
+..BBBBBB..
+...BBBB...
+....BB....
+..BBBBBB..
+[HOT < slate]
+B=d8203a glow
+C=ff9a3a glow
+@3,3
+....BBBBB.
+..BBBBBBBB
+.BBBB..BBB
+BBB..C..BB
+BB..CC..BB
+BB.CCC.BBB
+BB.CCCCBB.
+BBB.CC.BB.
+.BB...BBB.
+..B..BBB..
+[ICE < slate]
+B=48f0ff glow
+C=d8ffff glow
+@3,3
+....CC....
+...BBBB...
+..BB..BB..
+..BB..BB..
+.BBB..BBB.
+.BB....BB.
+BBB....BBB
+BBBBBBBBBB
+BBBBBBBBBB
+.C..CC..C.
+[SNOW < slate]
+B=f0fbff glow
+C=48e0f0 glow
+@3,3
+....BB....
+B...BB...B
+.BB.BB.BB.
+..BBCCBB..
+BBBCCCCBBB
+BBBCCCCBBB
+..BBCCBB..
+.BB.BB.BB.
+B...BB...B
+....BB....
+[SPIRIT < slate]
+B=2ac4a8 glow
+@3,2
+...BBBB...
+..BBBBBB..
+.BBB..BBB.
+.BB....BB.
+.BB.BB.BB.
+BBB.BB.BBB
+BB......BB
+BBBBBBBBBB
+BBBBBBBBBB
+BB.BBBB.BB
+B...BB...B
+[LAVA < slate]
+B=ff2a3a glow
+C=ffc040 glow
+@3,3
+....BB....
+...BBBB...
+..BBBBBB..
+..BB..BB..
+.BB.CC.BB.
+.BB.CC.BB.
+BB.CCCC.BB
+BBBBBBBBBB
+BBBBBBBBBB
+.BBBBBBBB.
+[RAINBOW < slate]
+B=ff3a4a glow
+C=ffb82a glow
+D=4ae04a glow
+E=3a9aff glow
+@3,4
+...BBBB...
+.BBBBBBBB.
+BBBCCCCBBB
+BBCCCCCCBB
+BCCCDDCCCB
+BCCDDDDCCB
+BCDDEEDDCB
+BCDEEEEDCB
+[JERRY < slate]
+B=a0e832 glow
+@4,3
+.BBBBBBB
+BBBBBBBB
+.....BBB
+......BB
+......BB
+BB....BB
+BB....BB
+BBB..BBB
+.BBBBBB.
+..BBBB..
+[LAVATEARS < slate]
+B=f02040 glow
+C=ffa030 glow
+@3,3
+.BBBBBBBB.
+BBBBBBBBBB
+BBB....BBB
+BB......BB
+BB.CCCC.BB
+BB......BB
+BB.C..C.BB
+BB......BB
+BB......BB
+.B......B.
+[MUSIC < slate]
+B=2cecdc glow
+@3,3
+..BBBBBBBB
+..BBBBBBBB
+..BB....BB
+..BB....BB
+..BB....BB
+..BB....BB
+.BBB..BBBB
+BBBB.BBBBB
+BBBB.BBBB.
+.BB...BB..
+[LIGHTNING < slate]
+B=ffc82a glow
+@3,3
+BBBBBBBB..
+BBBBBBBBB.
+.....BBBB.
+...BBBB...
+..BBBB....
+..BBBBBBB.
+...BBBBBBB
+.BB...BBBB
+BBBBBBBB..
+.BBBBBB...
+[MAGIC < slate]
+B=ff40e0 glow
+C=ffc8ff glow
+@3,3
+.BBBBBBBB.
+BBBBBBBBBB
+.BB....BB.
+..BBB.....
+...BBBCC..
+..CCBBB...
+.....BBB..
+.BB....BB.
+BBBBBBBBBB
+.BBBBBBBB.
+[SLIMY < slate]
+B=8aee28 gem
+@3,3
+.BBBBBBBB.
+BBBBBBBBBB
+BBB....BBB
+BBBB......
+.BBBBBBB..
+...BBBBBB.
+BB....BBBB
+BBBBBBBBBB
+.BBBBBBBB.
+..B..BB.B.
+.....B....
+[ZOMBIE_SLAYER < slate]
+B=5aa028 cloth
+C=c02030 glow
+@3,3
+.BBBBBBBB.
+BBBBBBBBBB
+BBB.C..BBB
+BBBB......
+.BBB.BBB..
+..CBBBBBB.
+BB....BBBB
+BBBBBB.BBB
+BB.BBBBBB.
+.B.BB.BB..
+[REDSTONE < slate]
+B=ff2030 glow
+C=ffa0a0 glow
+@3,3
+BB........
+BB........
+BB..CCCC..
+BB.CCCCCC.
+BB.CC..CC.
+BB.CC..CC.
+BB.CCCCC..
+BB........
+BBBBBBBBBB
+BBBBBBBBBB
+[SMOKEY < slate]
+B=2a94ff glow
+C=c8d8f0 glow
+@3,3
+..BB..BB..
+.BBBB..BB.
+BB.BBB..BB
+..CCBBB.BB
+.CCCCBBBB.
+BBCCCCCBBB
+BBBCCCC.BB
+.BBB.CCBB.
+..BBB..BB.
+...BB.BB..
+[SPARKLING < slate]
+B=ffc020 glow
+C=fff8c0 glow
+@3,3
+....CC....
+....CC....
+...CCCC...
+.B.CCCC.B.
+CCCCCCCCCC
+CCCCCCCCCC
+.B.CCCC.B.
+...CCCC...
+....CC....
+....CC....
+@4,4
+B......B
+BB....BB
+........
+........
+........
+........
+BB....BB
+B......B
+[WAKE < slate]
+B=2a94ff glow
+C=a0e8ff glow
+@3,3
+....CC....
+...CCCC...
+BB.CCCC.BB
+BB..CC..BB
+BBB....BBB
+BBBB..BBBB
+.BBBBBBBB.
+..BBBBBB..
+CC..CC..CC
+.CCCC.CCCC
+[DARKNESS_WITHIN < slate]
+A=3a2e44 bone
+B=c01040 glow
+C=ff5a70 glow
+@3,3
+..BB..BB..
+.BBBB.BBB.
+BBB.BBB.BB
+B.BBCCBB..
+BBBCKKCBBB
+BBBCKKCBBB
+..BBCCBB.B
+BB.BBB.BBB
+.BBB.BBBB.
+..BB..BB..
+[AXE_FADING_BLUE < slate]
+; an axe that falls apart into dust
+B=2a7aff glow
+C=b88a5a leather
+@3,3
+...BBB....
+..BBBBBC..
+.BBBBBCCB.
+BBBBBCCBBB
+BBBBCCBBBB
+.BBCC.BBB.
+..CC...B.B
+.CC..B....
+CC.....B.B
+C...B.B...
+[AXE_FADING_GREEN < AXE_FADING_BLUE]
+B=3ad040 glow
+[AXE_FADING_WHITE < AXE_FADING_BLUE]
+B=f0f4ff glow
+[AXE_RAINBOW < framed]
+A=4a4e64 bone
+B=ff4a3a glow
+C=b88a5a leather
+D=ffd02a glow
+E=3ad0ff glow
+@3,3
+...BBB....
+..BBBBBC..
+.BBBDDCCD.
+BBBDDCCDDD
+BBDDCCDDDE
+.BDCC.DEE.
+..CC...E.E
+.CC..D....
+CC.....E.E
+C...B.D...
+[AXE_SHATTER < framed]
+; bark with an axe in it
+A=8a5a38 leather
+B=d0d8e8 metal
+C=b07a4a leather
+@3,3
+CC.CC.CC.C
+C.CC.CC.CC
+CC.CC.C.CC
+CC.C.CC.CC
+C.CC.CC.C.
+CC.C.CC.CC
+CC.CC.C.CC
+C.CC.CC.CC
+CC.C.CC.C.
+CC.CC.C.CC
+@3,3
+...BBB....
+..BBBBB...
+.BBBBBBB..
+.BBBBBBB..
+.BBBBBaaa.
+..BBB..aaa
+........aa
+[AXE_SOUL_SLICE < framed]
+A=3a4a6a bone
+B=40d8ff glow
+C=e0ffff glow
+@2,2
+..........BB
+........BBBB
+......BBBCC.
+.....BBCCC..
+....BBCCB...
+...BBCCBB...
+..BBCCBB....
+..BCCBB.....
+.BBCCB......
+BBCCB.......
+BBBB........
+BB..........
+[ANTLERS < framed]
+A=4a3a34 bone
+B=d09a62 bone
+@2,2
+B..B....B..B
+B.BB....BB.B
+BBB......BBB
+.BB.B..B.BB.
+.BBBB..BBBB.
+..BBB..BBB..
+...BB..BB...
+...BBBBBB...
+...BBBBBB...
+...BBBBBB...
+....BBBB....
+.....BB.....
+@6,10
+K..K
+@7,12
+KK
+[BARK_TUNES < framed]
+; a good dog with a song
+A=b0302a metal
+B=e8a848 fur
+C=fff0d0 fur
+@3,2
+BB......BB
+BBB....BBB
+BBBBBBBBBB
+BBBBBBBBBB
+BBBBBBBBBB
+BBBCCCCBBB
+.BCCCCCCB.
+.BCCCCCCB.
+..CCCCCC..
+...CCCC...
+@5,5
+K....K
+K....K
+..KK..
+......
+..KK..
+[MEOW_MUSIC < framed]
+A=e8b42a metal
+B=8a90a0 fur
+C=f0f0f8 fur
+@3,2
+B........B
+BB......BB
+BBB....BBB
+BBBBBBBBBB
+BBBBBBBBBB
+BBBBBBBBBB
+BBBCCCCBBB
+.BCCCCCCB.
+..CCCCCC..
+...CCCC...
+@5,6
+K....K
+K....K
+..pp..
+[BLAZING_SUN < framed]
+A=2a4a7a bone
+B=ff9a1a glow
+C=ffe45a glow
+@2,2
+.....BB.....
+.BB..BB..BB.
+.BBB....BBB.
+..BCCCCCCB..
+...CCCCCC...
+BB.CCCCCC.BB
+BB.CCCCCC.BB
+...CCCCCC...
+..BCCCCCCB..
+.BBB....BBB.
+.BB..BB..BB.
+.....BB.....
+[BLOOMING < framed]
+A=3a7a3a bone
+B=e0487a cloth
+C=ffd040 glow
+D=5ac83a cloth
+@2,2
+....BBBB....
+...BBBBBB...
+.BBBBBBBBBB.
+BBBBBBBBBBBB
+BBBBCCCCBBBB
+BBBBCCCCBBBB
+BBBBCCCCBBBB
+.BBBCCCCBBB.
+..BBBBBBBB..
+DDBBBBBBBBDD
+.DDDBBBBDDD.
+..DDDDDDDD..
+[CROWNED < framed]
+A=3a3a8a bone
+B=ffc42a metal
+C=f0304a gem
+D=3a9aff gem
+@2,3
+B....BB....B
+BB...BB...BB
+BB..BBBB..BB
+BBB.BBBB.BBB
+BBBBBBBBBBBB
+BBBBBBBBBBBB
+BBBBBBBBBBBB
+bbbbbbbbbbbb
+BBBBBBBBBBBB
+.BBBBBBBBBB.
+@3,8
+DD..CC..DD
+DD..CC..DD
+[EXPLOSIFALL < framed]
+A=5a4a4a bone
+B=ff6a2a glow
+C=ffe070 glow
+D=4ae0d0 gem
+@2,2
+DD.........D
+DDDB..BB..DD
+.DDBBBBBBB..
+..BBBCCCBBB.
+.BBCCCCCCBB.
+BBBCCCCCCBBB
+.BBCCCCCCBB.
+.BBBCCCCBBB.
+..BBBBBBBBD.
+DDBB.BBB.DDD
+DD...B....DD
+.D..........
+[FLOWER_CARPET < framed]
+A=4ab83a cloth
+B=e850d0 cloth
+C=ffffff cloth
+D=8a4af0 cloth
+E=ffd040 glow
+@1,1
+.CC......BB...
+CEEC....BEEB..
+CEEC....BEEB..
+.CC......BB...
+......DD......
+.....DDDD.....
+....DDEEDD....
+....DDEEDD....
+.....DDDD.....
+.BB...DD...CC.
+BEEB......CEEC
+BEEB......CEEC
+.BB........CC.
+[FLOWING_FALL < framed]
+A=5a3a2a bone
+B=ff8a1a cloth
+C=e8482a cloth
+D=ffc83a cloth
+@2,2
+...BB....C..
+..BBBB..CCC.
+.BBBBB.CCCCC
+BBBBB..CCCC.
+BBBB....CC..
+.B..........
+.....DD...BB
+....DDDD.BBB
+.C.DDDDDBBBB
+CCCDDDD.BBB.
+CCCCDD......
+.CC.........
+[GOLDEN_CARPET < framed]
+A=f0c030 metal
+B=ff7a1a glow
+C=3a3a7a cloth
+@2,2
+CCCCCCCCCCCC
+CCCCCBBCCCCC
+CCCCBBBBCCCC
+CCCBBBBBBCCC
+CCCBBBBBBCCC
+CCBBBBBBBBCC
+CCBBBBBBBBCC
+CCBBBBBBBBCC
+CCCBBBBBBCCC
+CCCCBBBBCCCC
+CCCCCCCCCCCC
+CCCCCCCCCCCC
+[GRAND_FREEZING < framed]
+A=a8d8f8 gem
+B=ffffff glow
+@2,2
+.....BB.....
+.B.B.BB.B.B.
+..BB.BB.BB..
+.BBBB..BBBB.
+...BBBBBB...
+BBB.BBBB.BBB
+BBB.BBBB.BBB
+...BBBBBB...
+.BBBB..BBBB.
+..BB.BB.BB..
+.B.B.BB.B.B.
+.....BB.....
+[GRAND_GARDENING < framed]
+A=2a5a2a bone
+B=a0e82a cloth
+C=58b82a cloth
+@2,2
+.....BBB....
+....BBBBB...
+....BBBBB...
+.BBB.BBB.CCC
+BBBBB.B.CCCC
+BBBBBB.CCCCC
+BBBBB.C.CCCC
+.BBB.CCC.CC.
+....CCCCC...
+....CCCCC...
+.....CCCa...
+........aa..
+[GRAND_LEAFING < framed]
+A=3a2a24 bone
+B=f04a2a cloth
+C=2ab8a0 cloth
+@2,2
+....BB...CC.
+...BBBB.CCCC
+.BBBBBB.CCCC
+BBBBBBBBCCC.
+.BBBBBB..CC.
+..BBBB...a..
+...aa...a...
+.CC.aa.aa.B.
+CCCC.aaa.BBB
+CCCCC.a.BBBB
+.CCC..a..BB.
+......a.....
+[GRAND_SEARING < framed]
+A=4a1a1a bone
+B=ff5a1a glow
+C=ffd84a glow
+@2,2
+.....B......
+....BB...B..
+.B..BBB..BB.
+.BB.BBBB.BB.
+BBB.BBBBBBB.
+BBBBBCCBBBBB
+BBBBCCCBBBBB
+BBBCCCCCBBBB
+BBBCCCCCCBBB
+BBCCCCCCCCBB
+.BBCCCCCCBB.
+..BBCCCCBB..
+[HARMONY < framed]
+A=3a4a8a bone
+B=58c8ff glow
+C=d070ff glow
+@2,2
+...BBBBBBB..
+...BBBBBBB..
+...BB...BB..
+...BB...BB..
+.BBBB.BBBB..
+BBBBBBBBBB..
+BBBB.BBBB.CC
+.BB...BB..CC
+......CCCCCC
+......CCCCC.
+...CCCC.CC..
+...CCC......
+[HEARTSPLOSION < framed]
+A=3a2a4a bone
+B=ff3a6a gem
+C=ffc040 glow
+@2,2
+C..........C
+.BBBB..BBBB.
+BBBBBBBBBBBB
+BBBBBBBBBBBB
+BBBBBBBBBBBB
+BBBBBBBBBBBB
+.BBBBBBBBBB.
+..BBBBBBBB..
+C..BBBBBB..C
+CC..BBBB..CC
+.CC..BB..CC.
+..C......C..
+[ICE_SKATES < framed]
+A=3a5a9a bone
+B=f4f8ff leather
+C=b8d0e8 metal
+D=4a9aff cloth
+@2,2
+..BBBB......
+..BBBB......
+..BDDB......
+..BBBB......
+..BDDBB.....
+..BBBBBBBB..
+..BBBBBBBBB.
+..BBBBBBBBB.
+...CC...CC..
+.CCCCCCCCCCC
+.CCCCCCCCCC.
+[ORNAMENTAL < framed]
+A=2a5a3a bone
+B=f0283a gem
+C=ffc83a metal
+@3,2
+....CC....
+...CCCC...
+...BBBB...
+.BBBBBBBB.
+BBBBBBBBBB
+BBBBBBBBBB
+CCCCCCCCCC
+BBBBBBBBBB
+BBBBBBBBBB
+.BBBBBBBB.
+..BBBBBB..
+[PEAFOWL < framed]
+; an eye out of its tail
+A=1a5a6a bone
+B=3ac8a0 cloth
+C=ffc83a glow
+D=2a5aff gem
+@2,2
+....BBBB....
+..BBBBBBBB..
+.BBBBBBBBBB.
+.BBCCCCCCBB.
+BBCCDDDDCCBB
+BBCCDDDDCCBB
+BBCCDDDDCCBB
+.BBCCDDCCBB.
+.BBBCCCCBBB.
+..BBBBBBBB..
+....BBBB....
+.....BB.....
+[PRANCING_PUMPKIN < framed]
+A=4a3a5a bone
+B=ff8a1a cloth
+C=6ab83a cloth
+@2,2
+.....CC.....
+.....CCC....
+..BBB.BBBB..
+.BBBB.BBBBB.
+BBBBB.BBBBBB
+BBBBB.BBBBBB
+BBBBB.BBBBBB
+BBBBB.BBBBBB
+BBBBB.BBBBBB
+.BBBB.BBBBB.
+..BBB.BBBB..
+@4,6
+KK..KK
+KK..KK
+......
+K.KK.K
+.K..K.
+[SUPER_PUMPKIN < framed]
+A=2a4a2a bone
+B=ff8a1a cloth
+C=ffee8a glow
+D=58b82a cloth
+@2,2
+.....DD.....
+....DD......
+.BBBBBBBBBB.
+BBBBBBBBBBBB
+BCCBBBBBBCCB
+BCCCBBBBCCCB
+BCCCBBBBCCCB
+BBBBBBBBBBBB
+BBCBCCCCBCBB
+BBCCCCCCCCBB
+.BBCCBBCCBB.
+..BBBBBBBB..
+[PRIMAL_FEAR < framed]
+A=2a2434 bone
+B=b040e0 glow
+C=ffe0ff glow
+@2,3
+BB........BB
+BBBB....BBBB
+BBCCB..BCCBB
+.BCKCBBCKCB.
+.BBCCBBCCBB.
+..BBB..BBB..
+............
+B..B.BB.B..B
+BBBBBBBBBBBB
+BBBBBBBBBBBB
+B.BB.BB.BB.B
+[RAINBOW_CARPET < framed]
+A=e8e8f4 cloth
+B=ff3a4a cloth
+C=ffb82a cloth
+D=4ad04a cloth
+E=3a8aff cloth
+@1,1
+BBBBCCCCDDDDEE
+BBBCCCCDDDDEEE
+BBCCCCDDDDEEEE
+BCCCCDDDDEEEEB
+CCCCDDDDEEEEBB
+CCCDDDDEEEEBBB
+CCDDDDEEEEBBBB
+CDDDDEEEEBBBBC
+DDDDEEEEBBBBCC
+DDDEEEEBBBBCCC
+DDEEEEBBBBCCCC
+DEEEEBBBBCCCCD
+EEEEBBBBCCCCDD
+EEEBBBBCCCCDDD
+[RAINY_DAY < framed]
+A=3a7ad0 bone
+B=f4f8ff cloth
+C=a0e0ff glow
+D=ffd83a glow
+@2,2
+.......DDDD.
+...BBBDDDDDD
+..BBBBBDDDDD
+.BBBBBBBDDD.
+BBBBBBBBBBB.
+BBBBBBBBBBBB
+BBBBBBBBBBBB
+.BBBBBBBBBB.
+.C...C...C..
+CC..CC..CC..
+C...C...C...
+[SMITTEN < framed]
+A=b01a3a metal
+B=ff5a7a gem
+C=ffc83a metal
+@2,2
+.BBBB..BBBB.
+BBBBBBBBBBBB
+BBBBBBBBBBBB
+BBBBBBBBBBBB
+CCCCCCCCCCCC
+CCCCCCCCCCCC
+.BBBBBBBBBB.
+..BBBBBBBB..
+...BBBBBB...
+....BBBB....
+.....BB.....
+[SPELLBOUND < framed]
+A=f4ecf8 bone
+B=a03ab8 cloth
+@2,2
+444444444444
+44BBBBBBBB44
+44......BB44
+44444444BB44
+44BBBBBBBB44
+44BB44444444
+44BB4BBBBB44
+44BB4444BB44
+44BBBBBBBB44
+444444444444
+44BB4BB4BB44
+444444444444
+@4,3
+BBBBBBBB
+BBBBBBBB
+......BB
+BBBBB.BB
+BBBBB.BB
+BB....BB
+BBBBBBBB
+BBBBBBBB
+........
+BB.BB.BB
+[SUNNY_SPIRAL < framed]
+A=3a3a6a bone
+B=ffc42a glow
+C=ff7a1a glow
+@2,2
+...BBBBBB...
+.BBBBBBBBBB.
+BBBB....BBBB
+BBB......BBB
+BB..CCCC..BB
+BB.CCCCCC.BB
+BB.CC..CC.BB
+BB.CC.CCC.BB
+BBBCC.CC..BB
+.BBCC....BBB
+..CCCC.BBBB.
+...CCCCCC...
+[TURKEY < framed]
+A=5a3a2a bone
+B=e8662a cloth
+C=8a4a2a fur
+D=ffc83a cloth
+E=f0283a cloth
+@2,2
+.BB.DDDD.BB.
+BBBDDDDDDBBB
+BBBDDDDDDBBB
+BBDDCCCCDDBB
+DDDCCCCCCDDD
+DDDCCCCCCDDD
+.DCCCCCCCCD.
+..CCCCCCCC..
+..CCCCCCCC..
+..CCCCCCCC..
+...CCCCCC...
+....CCCC....
+@6,6
+K..K
+....
+.nn.
+.EE.
+.EE.

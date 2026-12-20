@@ -1,0 +1,510 @@
+; everything you craft, brew and forge at
+[CRAFTING_PLUS]
+; a heavy table out of red wood, tools on top and a drawer
+A=a2552a leather planks
+B=6e3416 leather logs
+C=e8b060 leather
+D=c8d0dc metal
+E=3a2418 leather
+box B 1,0,1 3,11,3 four
+box A 2,2,2 12,1,12 light=-0.5
+box B 0.5,11,0.5 15,1,15
+box A 0,12,0 16,3,16
+up 3,3
+eeeeeeeeee
+ehhehhehhe
+ehkehkehke
+eeeeeeeeee
+ehhehhehhe
+ehkehkehke
+eeeeeeeeee
+ehhehhehhe
+ehkehkehke
+eeeeeeeeee
+box A 4,7,1.5 8,4,12
+north 1,1
+bbbbbb
+bkooib
+box D 12,15,4 2,1,3
+box B 12.5,15.05,6 1,0.9,6
+box D 1.5,15,11 6,0.6,3
+up 0,2
+p_p_p_
+[FURNACE_PLUS]
+; two fires and a chimney
+A=8a8a94 bone bricks
+B=5a5a66 bone stone
+C=ff8a1a glow
+D=ffe04a glow
+E=2a2a34 leather
+box B 0,0,0 16,2,16
+box A 1,2,1 14,9,14
+north 1,1
+.eeee..eeee.
+eeeeeeeeeeee
+eeeeeeeeeeee
+eejeejeejeje
+ejjejjejjjjj
+jppjjpjjppjj
+pqqppqppqqpp
+east 3,2
+.eeee.
+eeeeee
+ejeeje
+jpjjpj
+pqppqp
+box B 0.5,11,0.5 15,1,15
+box A 9,12,9 5,4,5
+up 1,1
+eee
+eje
+eee
+box E 2,12,3 5,0.6,5
+box C 3,12.1,4 3,0.6,3
+[BREWING_PLUS]
+; more bottles around a hotter rod
+A=4a4a58 bone stone
+B=ffc02a glow
+C=ff5a4a gem
+D=5ac8ff gem
+E=e8f0f8 gem
+box A 0,0,0 16,2,16
+box A 2,2,2 12,1,12 light=0.4
+box B 7,3,7 2,12,2
+box A 5.5,12,5.5 5,1,5
+box E 2,3,2 4,4,4
+north 0,1
+hhhh
+ikhh
+hhhg
+east 0,1
+hhhh
+ikhh
+hhhg
+box E 3,7,3 2,2,2
+box E 10,3,2 4,4,4
+north 0,1
+nnnn
+oqnn
+nnnm
+east 0,1
+nnnn
+oqnn
+nnnm
+box E 11,7,3 2,2,2
+box E 10,3,10 4,4,4
+north 0,1
+hhhh
+ikhh
+hhhg
+east 0,1
+hhhh
+ikhh
+hhhg
+box E 11,7,11 2,2,2
+[ENCHANTING_PLUS]
+; an open book over red velvet
+A=3a2450 bone stone
+B=c8283a cloth
+C=f2b434 metal
+D=f4ead8 bone
+E=a04af0 glow
+box A 0,0,0 16,3,16
+box A 2,3,2 12,6,12
+north 4,1
+..r..
+.vrv.
+rvwvr
+.vrv.
+..r..
+east 4,1
+..r..
+.vrv.
+rvwvr
+.vrv.
+..r..
+box B 0,9,0 16,2,16
+north 0,0
+................
+jjjjjjjjjjjjjjjj
+east 0,0
+................
+jjjjjjjjjjjjjjjj
+up 1,1
+jjjjjjjjjjjjjj
+j............j
+j............j
+j............j
+j............j
+j............j
+j............j
+j............j
+j............j
+j............j
+j............j
+j............j
+j............j
+jjjjjjjjjjjjjj
+box C 0,8,0 2,4,2 four
+box B 3,12.4,4.5 10,0.6,7 light=-1
+box D 3.5,13,5 4,1,6 both
+up 0,1
+.mmm
+....
+mmm.
+....
+[BLACKSMITH_PLUS]
+; an anvil on a slab of stone, the hammer is still on it
+A=5a5e6c metal
+B=7a7a86 bone bricks
+C=9a5a30 leather
+D=c8d0dc metal
+box B 0,0,0 16,3,16
+box A 3,3,4 10,2,8 light=-0.4
+box A 5,5,5.5 6,3,5 light=-0.7
+box A 1,8,3.5 14,5,9
+box A -1.5,9.5,5.5 3,3,5
+box D 8,13,5 5,2.4,2.6
+box C 4,13.6,5.8 5,1,1
+[REFORGE_ANVIL]
+A=3a5ab0 metal
+B=26304e metal
+C=6af0ff glow
+D=c8e8ff glow
+box B 2,0,2 12,3,12
+box B 4,3,4 8,2,8 light=0.4
+box A 5.5,5,5.5 5,4,5 light=-0.6
+box A 0,9,3 16,6,10
+north 1,2
+..h..hh...h...
+hhkhhkkhhhkhhh
+..h..hh...h...
+east 1,2
+.h.hh.h.
+hkhkkhkh
+.h.hh.h.
+up 3,3
+...h..h...
+.hhkhhkhh.
+...h..h...
+.hhkhhkhh.
+box C 5,2.5,1.6 6,1,12.8
+[HEPHAESTUS_ANVIL]
+; lava runs through the cracks
+A=2e3038 metal
+B=44464e bone stone
+C=ff7a1a glow
+D=ffd84a glow
+box B 1,0,1 14,3,14
+north 1,1
+.hih..hhi...
+ih..hih..hih
+box C 3,3,3 10,0.6,10
+box A 4.5,3,4.5 7,5,7
+north 1,1
+.h...
+ihih.
+..hih
+.h.i.
+box A 0,8,2.5 16,6,11
+north 1,1
+..h....hh.....
+hhihh.hi.hhh..
+.....hih....hh
+.h..hh...hih..
+east 1,1
+..h..hh..
+hhihhi.hh
+..h...hh.
+up 2,2
+..h....h....
+.hih..hih...
+..hhhhh.hhh.
+...h.h....h.
+..hi..h..hh.
+box C 2,14,3 4,0.5,9
+up 1,1
+pp
+pq
+pp
+pp
+pq
+pp
+pp
+box C 1,3,1 2,2.4,2 four
+[ZOG_ANVIL]
+; an ogre hits things on this
+A=6a6a42 bone stone
+B=5a3a22 leather logs
+C=e8dcb8 bone
+D=4a7a2a fur speck
+box B 1,0,1 14,5,14
+up 0,0
+111
+box D 0.6,4,0.6 14.8,1,14.8
+box A 4,5,4 8,4,8
+box A 0,9,2.5 16,5,11
+north 3,1
+hh......hh
+hh......hh
+.ihhhhhhi.
+box D 0,13.6,2.5 7,0.8,6
+box C -0.5,10,0.5 2,5,2 both
+box C 0,15,0.8 1,2,1 both
+[CARPENTRY_BENCH]
+; a saw, a plank and a vise
+A=8a5a30 leather planks
+B=5a3418 leather logs
+C=f0c880 leather planks
+D=d0d8e4 metal
+E=c83a2a metal
+box B 1,0,1 2,10,2 four
+box B 1,3,1.5 14,1.4,1 deep
+box B 1.5,3,1 1,1.4,14 both
+box A 0,10,0 16,3,16
+box A 3,6,0.5 10,4,1
+north 1,0
+.oo.oo..
+.oooo...
+..bb....
+..bb....
+box C 2,13,9 12,1.6,4 turn=y,8,8,13,8
+box D 3,13,3 8,0.6,3
+north 0,0
+p.p.p.p.
+box E 11,13,2.6 3,1.4,3.6
+box D -1,11,5 1.2,3,5
+box D -2.5,12,7 2,1,1
+[EXPERIMENTATION_TABLE]
+; something pink is cooking on it
+A=dcc890 leather planks
+B=8a6030 leather logs
+C=ff4ab8 gem
+D=6ae0ff gem
+E=f4f8ff gem
+box B 1,0,1 2,11,2 four
+box A 1.5,2,1.5 13,7,13
+north 1,1
+bbbbbbbbbbb
+bghibnobhib
+bghibnobhib
+bghibnobhib
+bbbbbbbbbbb
+east 1,1
+bbbbbbbbbbb
+bnobghibtub
+bnobghibtub
+bnobghibtub
+bbbbbbbbbbb
+box A 0,11,0 16,2,16
+north 0,0
+................
+bbbbbbbbbbbbbbbb
+up 1,6
+iiiiiiiiiiiiii
+jjjjjjjjjjjjjj
+iiiiiiiiiiiiii
+box E 2.5,13,2.5 5,4,5
+north 0,1
+hhhhh
+jihhh
+hhhhg
+east 0,1
+hhhhh
+jihhh
+hhhhg
+box E 4,17,4 2,2,2
+box E 10.5,13,3 3,3,3
+north 0,1
+nno
+nnm
+east 0,1
+nno
+nnm
+box E 11,16,3.5 2,1,2
+box D 9.5,13,10 2,2.6,2
+box C 12,13,11 2,1.8,2
+[PUMPKIN_CRAFTING_TABLE]
+A=f0861a cloth ribs
+B=8a4a1a leather planks
+C=3a1608 leather
+D=4a8a2a leather
+E=c8d0dc metal
+box A 1,0,1 14,11,14
+north 2,2
+.ii....ii.
+iiii..iiii
+..........
+i..i..i..i
+iiiiiiiiii
+.ii.ii.ii.
+east 2,2
+.ii....ii.
+iiii..iiii
+..........
+i..i..i..i
+iiiiiiiiii
+.ii.ii.ii.
+box B 0,11,0 16,3,16
+up 3,3
+aaaaaaaaaa
+a55a55a55a
+a44a44a44a
+aaaaaaaaaa
+a55a55a55a
+a44a44a44a
+aaaaaaaaaa
+a55a55a55a
+a44a44a44a
+aaaaaaaaaa
+box D 0.5,14,12 3,2,3
+box D -0.5,12,9 1,1,5
+[EGG_PAINTING_STATION]
+A=ffb0d0 cloth planks
+B=f06aa8 cloth
+C=fff6e0 bone
+D=5ac8ff cloth
+E=ffd84a cloth
+box B 1,0,1 2,8,2 four
+box A 0,8,0 16,3,16
+north 0,2
+aaaaaaaaaaaaaaaa
+east 0,2
+aaaaaaaaaaaaaaaa
+box B 4,11,7 6,1.5,6
+box C 4.5,12.5,7.5 5,5,5
+north 0,1
+pqpqp
+uuuuu
+cdcdc
+east 0,1
+pqpqp
+uuuuu
+cdcdc
+box C 5.5,17.5,8.5 3,1,3
+box D 1.5,11,2 3,2.4,3
+box E 5.5,11,1.5 3,2.4,3
+box B 9.5,11,2 3,2.4,3
+box C 13,11,4 1,6,1 turn=x,22.5
+[CAULDRON]
+; its green and it bubbles
+A=4a3a52 metal
+B=5ae01a glow
+C=8a5228 leather logs
+D=ff8a1a glow
+E=2a2030 metal
+box C 1,0,6 14,2,2
+box C 6,0,1 2,2,14
+box D 5,1,5 6,2.4,6
+box A 2,3,2 12,2,12
+box A 1,5,1 14,8,14
+north 1,1
+44.......b..
+44......bcb.
+.........c..
+......b.....
+.....bd.....
+......b.....
+up 2,2
+dddddddddd
+ddeddddddd
+deeeddddfd
+ddeddddddd
+dddddddddd
+dddddfdddd
+ddddddddde
+dfdddddddd
+dddddddddd
+dddeeddddd
+box A 0,12,0 16,2,2 deep
+box A 0,12,2 2,2,12 both
+box E 1,0,1 2,3,2 four
+box B 5,13,5 2,1.4,2
+box B 9,13,8 3,2,3
+[PORTABLE_WOOL_WEAVER]
+; a loom with a spool on every side
+A=c89058 leather planks
+B=8a5a30 leather logs
+C=b86af0 cloth knit
+D=ff9ae0 cloth
+E=f4e8ff cloth
+box B 0,0,2 3,2,12 both
+box A 1,2,5 2,13,4 both
+box B 0.5,14,4.5 15,2,5
+box A 3,2,5 10,2,4
+box C 3,4,6.5 10,10,1
+north 0,0
+ihihihihih
+hjhjhjhjhj
+pnnnnnnnnp
+hpnnnnnnph
+ihpnnnnphi
+hhhpnnphhh
+uuuuuuuuuu
+tutututut.
+box D 4,2,1 3,3,3
+box E 9,2,1 3,3,3
+box D 15,8,6 2,3,2
+[WEAPON_RACK]
+A=9a6034 leather planks
+B=5a3418 leather logs
+C=dce4f0 metal
+D=f2b434 metal
+E=6ad8f0 gem
+box B 0,0,9 2,15,3 both
+box A 1,3,9.5 14,2,2
+box A 1,10,9.5 14,2,2
+box C 3,5,8 2,10,1
+box D 2,4,7.8 4,1,1.6
+box B 3.5,1,8 1,3,1
+box E 7,5,8 2,10,1
+box D 6,4,7.8 4,1,1.6
+box B 7.5,1,8 1,3,1
+box C 11,10,7.6 4,4,1.4
+box B 12,1,8 1,13,1
+[BEST_WEAPON_RACK < WEAPON_RACK]
+A=4a3a78 leather planks
+B=2a2048 leather logs
+C=ff5a6a gem
+E=5af0ff gem
+box D 0,15,8.6 2,1.4,4 both
+box D 5,12.5,8.6 6,1.5,1
+[pluschest]
+; a frame of dark iron around the color
+A=b08a58 leather planks
+B=2e3038 metal
+C=e8ecf4 metal
+box A 1,0,1 14,9,14
+box A 1,10,1 14,5,14 light=0.3
+box B 0.6,9,0.6 14.8,1,14.8
+box B 0.4,0,0.4 2,15.4,2 four
+box B 0.4,0,0.5 15.2,1.4,15 light=0.2
+box B 2,14,0.6 12,1.5,1.4 deep
+box B 0.6,14,2 1.4,1.5,12 both
+box C 6.5,7,0 3,5,1.4
+north 1,2
+m
+m
+D=14141c leather
+[WOOD_CHEST < pluschest]
+[IRON_CHEST < pluschest]
+A=d8dce4 metal
+[GOLD_CHEST < pluschest]
+A=ffd23a metal
+[DIAMOND_CHEST < pluschest]
+A=4ae4f0 gem
+[EMERALD_CHEST < pluschest]
+A=4ae04a gem
+[REDSTONE_CHEST < pluschest]
+A=f03030 gem
+[LAPIS_CHEST < pluschest]
+A=3a5af0 gem
+[ENDSTONE_CHEST < pluschest]
+A=f0eaa8 bone stone
+[ENDER_PLUS < pluschest]
+A=1a5a4a gem
+C=7affb0 glow
+[SKULL_CHEST < pluschest]
+A=f0ead8 bone
+B=3a2048 metal
+C=c050ff glow

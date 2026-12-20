@@ -1,0 +1,11 @@
+; what a * in a name turns into, E is the rarity colour on things that come in every rarity
+[COMMON]
+E=c8ccd0 metal
+[UNCOMMON]
+E=4ad84a metal
+[RARE]
+E=4a6af8 metal
+[EPIC]
+E=b03af0 metal
+[LEGENDARY]
+E=ffb01c metal

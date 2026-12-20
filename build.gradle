@@ -1,0 +1,59 @@
+plugins {
+    id 'net.fabricmc.fabric-loom' version '1.20.2'
+}
+
+version = project.modVersion + '+' + project.minecraft
+group = 'dylan.islet'
+
+repositories {
+    exclusiveContent {
+        forRepository { maven { url = 'https://api.modrinth.com/maven' } }
+        filter { includeGroup 'maven.modrinth' }
+    }
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft}"
+    implementation "net.fabricmc:fabric-loader:${project.loader}"
+    implementation "net.fabricmc.fabric-api:fabric-api:${project.fabricApi}"
+    compileOnly "maven.modrinth:jei:${project.jei}-fabric"
+
+    localRuntime "maven.modrinth:jei:${project.jei}-fabric"
+    localRuntime "maven.modrinth:mezzconfig:${project.mezzconfig}"
+
+    testImplementation "net.fabricmc:fabric-loader-junit:${project.loader}"
+}
+
+fabricApi {
+    configureTests {
+        createSourceSet = true
+        modId = 'islet-test'
+        enableGameTests = false
+    }
+}
+
+//no sound from the tests
+tasks.named('runClientGameTest') {
+    environment 'ALSOFT_DRIVERS', 'null'
+    maxHeapSize = '2G'
+}
+
+loom {
+    accessWidenerPath = file('src/main/resources/islet.classtweaker')
+}
+
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('fabric.mod.json') { expand 'version': project.version }
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_25
+    targetCompatibility = JavaVersion.VERSION_25
+}
+
+compileJava.options.encoding = 'UTF-8'
+
+test {
+    useJUnitPlatform()
+}

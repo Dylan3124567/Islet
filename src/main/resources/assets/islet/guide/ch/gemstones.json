@@ -1,0 +1,101 @@
+{
+  "id": "gemstones",
+  "part": "systems",
+  "title": "Gemstones",
+  "summary": "Twelve gemstone types, five quality tiers and slots on your gear. How to get them, how to merge them, how to put them on, and what each one is worth.",
+  "icon": "PERFECT_RUBY_GEM",
+  "pages": [
+    {
+      "id": "gemstones_overview",
+      "title": "How gemstones work",
+      "summary": "The whole system in one page.",
+      "blocks": [
+        {"t": "p", "text": "A gemstone is a stat chip you place in a slot on your gear. Each of the 12 types gives one stat, each comes in five quality tiers, and the amount you get depends on both the tier and the rarity of the item that holds it. You mine them as rough gemstones in the [[#crystal_hollows]] and in Glacite Mineshafts, merge them upward, and then pay a fee to put them into slots. Slots on armour, tools, weapons and accessories are marked on the item tooltip with brackets such as [] [] []."},
+        {"t": "list", "items": [
+          "**Types** decide the stat. Ruby is Health, Amber is Mining Speed, Jade is Mining Fortune, Sapphire is Intelligence and so on (see [[#gemstones_types]]).",
+          "**Quality** runs Rough, Flawed, Fine, Flawless, Perfect, and a higher tier gives a bigger stat (see [[#gemstones_quality]]).",
+          "**Slots** are on the item, and each one accepts a given kind of gemstone (see [[#gemstones_slots]]).",
+          "**Item rarity** matters. The same Perfect Ruby gives more on a Legendary item than on a Rare one, and Divine items get the highest column for some gems."
+        ]},
+        {"t": "hint", "kind": "tip", "text": "Not every item can be unlocked at the start. Some slots are open already, and others cost coins and gemstones to open, so read the tooltip before you buy an item for its slots."},
+        {"t": "p", "text": "Where you mine them: [[#crystal_hollows]] for Ruby, Amethyst, Jade, Sapphire, Amber, Topaz and Jasper, and [[#glacite]] for Peridot, Citrine, Aquamarine and Onyx. The power behind it all is in [[#hotm]], where the Gem Lover, Professional, Front Loaded and Steady Hand perks help you mine them."}
+      ]
+    },
+    {
+      "id": "gemstones_types",
+      "title": "The twelve types",
+      "summary": "What each gemstone gives.",
+      "blocks": [
+        {"t": "table", "head": ["Gemstone", "Stat", "Where it shows up"], "rows": [
+          ["[[FINE_RUBY_GEM|Ruby]]", "Health", "Every Hollows zone; also Glacite Mineshafts as a crystal"],
+          ["[[FINE_AMBER_GEM|Amber]]", "Mining Speed", "Goblin Holdout"],
+          ["[[FINE_TOPAZ_GEM|Topaz]]", "Pristine", "Magma Fields"],
+          ["[[FINE_JADE_GEM|Jade]]", "Mining Fortune", "Mithril Deposits"],
+          ["[[FINE_SAPPHIRE_GEM|Sapphire]]", "Intelligence", "Precursor Remnants"],
+          ["[[FINE_AMETHYST_GEM|Amethyst]]", "Defense", "Jungle"],
+          ["[[FINE_JASPER_GEM|Jasper]]", "Strength", "Fairy Grottos and Glacite Mineshafts"],
+          ["[[FINE_OPAL_GEM|Opal]]", "True Defense", "Glacite Mineshafts"],
+          ["[[FINE_AQUAMARINE_GEM|Aquamarine]]", "Fishing Speed", "Glacite Tunnels and Mineshafts"],
+          ["[[FINE_CITRINE_GEM|Citrine]]", "Foraging Fortune", "Glacite Tunnels and Mineshafts"],
+          ["[[FINE_ONYX_GEM|Onyx]]", "Crit Damage", "Glacite Tunnels and Mineshafts"],
+          ["[[FINE_PERIDOT_GEM|Peridot]]", "Farming Fortune", "Glacite Tunnels and Mineshafts"]
+        ]},
+        {"t": "p", "text": "Pristine from Topaz is a special stat that raises the chance for a mined gemstone to drop in a better quality, and Amber, Jade and Topaz are the 'mining' stones that you put in drills and mining armour. For fighting, Jasper, Ruby, Sapphire and Amethyst are the main four. Opal, Aquamarine, Citrine, Onyx and Peridot are for specific jobs such as farming, fishing and foraging."},
+        {"t": "hint", "kind": "info", "text": "Where each gemstone is found for the Glacite types comes from an incomplete reading of the wiki. Use the item tooltip for drops."},
+        {"t": "gen", "what": "gemstones"}
+      ]
+    },
+    {
+      "id": "gemstones_quality",
+      "title": "Quality tiers and merging",
+      "summary": "Rough to Perfect.",
+      "blocks": [
+        {"t": "p", "text": "Mining gives mostly Rough gemstones. Higher tiers come from merging: 5 stacks of 16 of one tier, set in a plus shape in the crafting grid, give 1 of the next tier. That means 80 gemstones for each step up. You can also get Flawed or Fine gemstones directly, from mob drops, from Pristine, and from some treasure."},
+        {"t": "table", "head": ["Tier", "How you get it", "Typical use"], "rows": [
+          ["Rough", "Mining", "Sell, or merge"],
+          ["Flawed", "80 Rough in a crafting grid", "Cheap slots and merging"],
+          ["Fine", "80 Flawed in a crafting grid", "Opening many slots; the cost of a slot is often Fine gemstones"],
+          ["Flawless", "80 Fine in a crafting grid", "Combat and mining slots; used to open advanced slots"],
+          ["Perfect", "The Forge: a gemstone crystal plus 5 Flawless, takes 20 hours", "The best stat in each slot"]
+        ]},
+        {"t": "recipe", "id": "FINE_RUBY_GEM"},
+        {"t": "p", "text": "Because of the 80 to 1 rule, it is usually cheaper to buy a Fine or Flawless gemstone from the Bazaar than to merge your own, unless you mine them anyway. Perfect gemstones need a crystal: a Ruby, Jasper, Opal, Onyx, Aquamarine, Citrine or Peridot crystal from a Mineshaft, or a crystal from a Hollows zone (see [[#crystal_hollows_nucleus]]). A crystal you have placed into the Nucleus cannot be forged."},
+        {"t": "recipe", "id": "PERFECT_RUBY_GEM"},
+        {"t": "p", "text": "How much does each tier give? Take Ruby, which gives Health. On a Legendary item the tiers give 5, 8, 10, 18 and 24 Health, from Rough to Perfect. For Amber and Mining Speed on a Legendary item they give 20, 24, 36, 58 and 80, and on a Divine item up to 120 for a Perfect one. The numbers on the table above show every tier and rarity."}
+      ]
+    },
+    {
+      "id": "gemstones_slots",
+      "title": "Slots, applying and removing",
+      "summary": "How to put them on and take them off.",
+      "blocks": [
+        {"t": "p", "text": "You apply a gemstone through the gemstone menu of the item and click a slot, but I could not confirm the exact click path in the current version, so follow the on-screen prompt. A slot has a type: some accept a single gemstone, such as an Amber slot, while others accept several. The repo lists the kinds as single-gemstone slots, Combat slots (for Jasper, Sapphire, Ruby and Amethyst), Defensive slots, Mining slots (for Jade, Amber and Topaz) and Universal slots that take anything."},
+        {"t": "p", "text": "Some slots are unlocked from the start. Others cost coins and gemstones. Typical examples from the repo: a Yog armour piece Amber slot costs 5,000 coins and 1 Fine Amber gemstone, a Jade slot costs 20,000 coins and 4 Fine Jade gemstones, and a Combat slot on an Aurora piece costs 250,000 coins plus 1 Flawless gemstone of each combat type. On Divan armour the cost is a [[GEMSTONE_CHAMBER]] for each slot instead of coins, which you make at the Forge."},
+        {"t": "items", "title": "Items with gemstone slots", "ids": ["DIVAN_HELMET", "DIVAN_CHESTPLATE", "DIVAN_PENDANT", "DIVAN_DRILL", "TITANIUM_DRILL_4", "GLACITE_CHESTPLATE", "GEMSTONE_GAUNTLET", "ARMOR_OF_YOG_CHESTPLATE"]},
+        {"t": "p", "text": "To take a gemstone off, you pay a fee that rises with its tier. The repo lists these removal costs: 1 for Rough, 100 for Flawed, 10,000 for Fine, 100,000 for Flawless and 500,000 for Perfect. Removing a gemstone is safe, but you pay for each one, so do not rearrange a full set casually."},
+        {"t": "hint", "kind": "warn", "text": "Do not put a Perfect gemstone into an item you will replace soon. Put cheap Fine or Flawless stones into an item until you have its final form, then spend on Perfect."},
+        {"t": "hint", "kind": "tip", "text": "Gemstone Gauntlet and [[GEMSTONE_DRILL_4]] can use gemstones to give extra Powder or drops while mining, so their slots are worth more than the same slots on armour for a miner."}
+      ]
+    },
+    {
+      "id": "gemstones_faq",
+      "title": "Early, middle and late advice",
+      "summary": "What to buy and when, and common mistakes.",
+      "blocks": [
+        {"t": "h", "text": "Early"},
+        {"t": "p", "text": "Fill the open slots of your mining gear with Fine Jade and Fine Amber, because Mining Fortune and Mining Speed pay for themselves quickly. Do not spend on Combat slots yet."},
+        {"t": "h", "text": "Middle"},
+        {"t": "p", "text": "Aim for Flawless gemstones in every slot of the Divan set (see [[#crystal_hollows_gear]]), then open the extra slots on your drill. If you fight too, add Flawless Combat gemstones to your weapon and armour."},
+        {"t": "h", "text": "Late"},
+        {"t": "p", "text": "Replace slot contents with Perfect gemstones one by one, starting with the slot where the gain is biggest. Divine items have a higher column for Amber, Jade and Topaz, so keep those for your best pieces."},
+        {"t": "list", "items": [
+          "**Mistake:** buying a Perfect gem before the slot is unlocked. Check the slot first.",
+          "**Mistake:** merging your own Rough stones instead of selling them and buying the higher tier when the Bazaar is cheaper.",
+          "**Mistake:** putting a placed Nucleus crystal into a Perfect recipe, which is not allowed.",
+          "**Tip:** compare prices before you merge. The 80 to 1 rule means a Perfect gemstone costs a lot of rough stones."
+        ]},
+        {"t": "p", "text": "See also [[#reforges]] for another stat source, [[#economy]] for pricing, and [[#hotm]] for the perks that give more gems."}
+      ]
+    }
+  ]
+}

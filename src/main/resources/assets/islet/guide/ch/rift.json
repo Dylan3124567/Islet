@@ -1,0 +1,331 @@
+{
+  "id": "rift",
+  "part": "journey",
+  "title": "The Rift",
+  "summary": "A separate dimension with its own clock, currency and story. A zone by zone route through the Rift, the eight Timecharms, Enigma souls, Montezuma and the gear worth bringing home.",
+  "icon": "RIFT_PRISM",
+  "level": [12, 60],
+  "pages": [
+    {
+      "id": "rift_overview",
+      "title": "The Rift at a glance",
+      "summary": "What the Rift is, when to go, what it gives you and where the pages of this chapter lead.",
+      "blocks": [
+        {"t": "p", "text": "The Rift is a second dimension that runs under different rules from the rest of SkyBlock. You have a limited time bar called Rift Time that drains while you explore, you collect Motes instead of coins, and a lot of it is puzzles, small quests and strange NPCs rather than grinding."},
+        {"t": "p", "text": "It unlocks at SkyBlock Level 12, so it is open to you early, but a lot of its rewards are permanent: the Timecharms you place in the Rift Gallery, the Enigma Cloak, the Crux accessories and the Montezuma pet all follow you back to normal SkyBlock. That is why many players treat it as a long side project that runs next to everything else."},
+        {"t": "h", "text": "What you get from it"},
+        {"t": "list", "items": [
+          "The [[#rift_timecharms|Timecharms and the Rift Necklace]] give you permanent stats in both worlds.",
+          "The [[#rift_enigma|Enigma Cloak and its souls]] grow your Rift Time.",
+          "The [[#rift_montezuma|Montezuma pet]] is a free pet that grows stronger as you find its 9 soul pieces.",
+          "The [[#rift_gear|Crux accessories and the Wyld armor]] give you gear for the Rift itself and some stats outside.",
+          "A long list of fun quests, minigames and secrets with real SkyBlock XP rewards."
+        ]},
+        {"t": "h", "text": "The route"},
+        {"t": "steps", "items": [
+          "[[#rift_enter]] explains how to enter, what Rift Time is and what Motes are.",
+          "[[#rift_wyld]] covers the first zone, the Wyld Woods.",
+          "[[#rift_lagoon]] covers the Black Lagoon, which holds your first Timecharm.",
+          "[[#rift_west]] covers the West Village and the Dreadfarm.",
+          "[[#rift_late]] covers the five later zones.",
+          "[[#rift_mistakes]] lists the common mistakes and the next step."
+        ]},
+        {"t": "hint", "kind": "info", "text": "The Rift is easier with a friend for one or two puzzles, such as the two-plate Enigma soul. Most of it is solo friendly."},
+        {"t": "p", "text": "You can do the Rift at almost any time after Level 12, but it pairs best with the stage of the game where you get tired of grinding: when you reach [[#dungeons]] or [[#crimson]], the Rift is a change of pace that also feeds [[#accessories]] and your [[#levels|SkyBlock level]]."}
+      ]
+    },
+    {
+      "id": "rift_enter",
+      "title": "Getting in and the rules",
+      "summary": "How to enter, Rift Time, Motes, the Transfer Chest and what stays with you.",
+      "blocks": [
+        {"t": "h", "text": "How to enter"},
+        {"t": "p", "text": "You walk into the Wizard Portal in the hub, by the mountain. To use it you need a Dimensional Infusion. You get one free every 4 hours (they stack up to 3), or you can buy one from the Wizard for 32 Grand Experience Bottles or 200 Bits."},
+        {"t": "p", "text": "The [[RIFT_PRISM]] accessory lets you in for free, and it also gives 8 Accessory Power. If you plan to spend a lot of time in the Rift, buy or earn one early. The infusion is only used up when you leave the Wizard Tower, not when you arrive."},
+        {"t": "h", "text": "Rift Time"},
+        {"t": "p", "text": "You start with a base of 8 minutes of Rift Time, and it counts down by one second per second while you are out in the Rift. It does not run down inside the Wizard Tower (except its bottom floor), the Rift Gallery and the Mirrorverse. When it ends you are sent back, so a trip is a timed run, not an open ended visit."},
+        {"t": "p", "text": "You raise your maximum with items: the Enigma Cloak adds 20 Rift Time per soul, accessories such as the [[CRUX_TALISMAN_1]] add time, the Rift Necklace adds time, and the Montezuma pet adds time per soul piece. Orbs that appear in the world give 25 Motes and 2 Rift Time each."},
+        {"t": "h", "text": "Motes"},
+        {"t": "p", "text": "Motes are the Rift's money. You get them from orbs, from mob kills and by selling things to the Motes Grubber, and you spend them with Rift NPCs. They are a different currency from coins, so you cannot use them outside."},
+        {"t": "npcs", "rows": [
+          {"id": "MOTES_GRUBBER_RIFT_NPC", "mark": "worth", "why": "He buys Rift items for Motes, which is how most players turn loot into spending money.", "wants": "Rift loot", "reward": "Motes"},
+          {"id": "INVERTED_SIRIUS_RIFT_NPC", "mark": "worth", "why": "He gives you the Rift Transfer Chest, the only safe way to move items in and out.", "reward": "The Rift Transfer Chest"}
+        ]},
+        {"t": "h", "text": "What carries over"},
+        {"t": "p", "text": "Only a few stats come with you into the Rift: Rift Time, Rift Damage, Rift Speed, Rift Intelligence, Magic Find, Mana Regen and Hearts. There is no fall damage in the Rift, and trading swaps your positions."},
+        {"t": "p", "text": "The Rift Transfer Chest moves items marked Rift-Transferable between the dimensions, and items marked Rift-Exportable lose some Motes value when you export them. Do not try to carry normal gear in: it will not work."},
+        {"t": "hint", "kind": "tip", "text": "Go with a plan. Pick one zone, one or two goals and go straight to them, because wandering burns Rift Time."},
+        {"t": "hint", "kind": "warn", "text": "Using up all your Rift Time far from safety wastes the trip. Keep an eye on the timer, and leave when it reaches the warning at 10 seconds left."},
+        {"t": "p", "text": "Continue to [[#rift_wyld]]."}
+      ]
+    },
+    {
+      "id": "rift_wyld",
+      "title": "Wyld Woods",
+      "summary": "The starting zone: cats, bugs, the first Enigma souls and the basic Rift gear.",
+      "blocks": [
+        {"t": "p", "text": "You arrive at the Wizard Tower and step out into the Wyld Woods, a forest of treehouses and tall trees full of Argofay, a tribe of odd little NPCs. This is the zone where you do your first quests, buy your first Rift armor and find your first Enigma souls."},
+        {"t": "h", "text": "Quests in this zone"},
+        {"t": "list", "items": [
+          "Wear the Enigma Cloak: talk to Enigma at the base of the tower and put on the [[ENIGMA_CLOAK]].",
+          "Talk to Porhtal, who knows a trick for fast travel in the Rift, and find his eyes across the world.",
+          "Help Argofay Bughunter, who wants Odonata bugs. Bottled Odonata is also an ingredient for the first Timecharm.",
+          "Craft the [[CRUX_TALISMAN_1]] by defeating Shies and crafting their cruxes.",
+          "Talk to the three Argofay Threebrothers to unlock the [[WYLD_SWORD]].",
+          "Buy the [[WYLD_HELMET]] set from the four Argofay Traffickers.",
+          "Find the first and second Montezuma pieces, one in the Wyld Woods and one in the Rift Gallery.",
+          "Talk to Sad Jacquelle on her branch, who needs help finding her cat.",
+          "Help Inverted Sirius with the Transfer Chest.",
+          "Start Reed's Boat, which needs materials from the Wyld Woods."
+        ]},
+        {"t": "p", "text": "The Wyld Woods also contain nine Enigma souls, which is the largest early batch. A few are simple, a few are puzzles: one is high up in the sky, one is under pressurised water in the lake, one is behind a pair of plates that need two players, and one follows a ghost called the Fleespook."},
+        {"t": "npcs", "rows": [
+          {"id": "ELISE_RIFT_NPC", "mark": "required", "why": "She gives you the Rift Necklace once you have placed your first Timecharm, see [[#rift_timecharms]].", "reward": "The Rift Necklace"},
+          {"id": "PORHTAL_RIFT_NPC", "mark": "worth", "why": "He gives you fast travel in the Rift, which saves a lot of Rift Time, and he asks you to find his eyes in every zone."},
+          {"id": "ARGOFAY_BUGHUNTER_RIFT_NPC", "mark": "required", "why": "He starts the Odonata quest, whose bottles you need for the Supreme Timecharm.", "reward": "Silkwire Stick and Silkrider Safety Belt"},
+          {"id": "ARGOFAY_BUGSHOPPER_RIFT_NPC", "mark": "worth", "why": "He sells the Larva Hook, an empty Odonata bottle and a surgery toolkit that make bug hunting possible."},
+          {"id": "ARGOFAY_THREEBROTHER_1_RIFT_NPC", "mark": "worth", "why": "Talking to all three brothers unlocks the Wyld Sword.", "reward": "Wyld Sword"},
+          {"id": "ARGOFAY_TRAFFICKER_1_RIFT_NPC", "mark": "worth", "why": "The four Traffickers sell the Wyld armor.", "reward": "Wyld armor pieces"},
+          {"id": "SAD_JACQUELLE_RIFT_NPC", "mark": "worth", "why": "She starts a small quest about her missing cat that leads to a Montezuma piece."},
+          {"id": "REED_RIFT_NPC", "mark": "worth", "why": "His boat quest runs through several zones and you need the boat to reach the château later.", "reward": "The Rift Boat"},
+          {"id": "ARGOFAY_TENCOUNTER_RIFT_NPC", "mark": "flavor", "why": "He counts to ten. That is all."},
+          {"id": "ARGOFAY_SONFATHER_RIFT_NPC", "mark": "flavor", "why": "He talks about his son."}
+        ]},
+        {"t": "hint", "kind": "tip", "text": "Do the Cloak first. It is a quick quest, gives you the first extra Rift Time and tracks your souls from then on."},
+        {"t": "p", "text": "The next zone is the [[#rift_lagoon]]. To get there you must speak to Tel Kar, who lives near its entrance."}
+      ]
+    },
+    {
+      "id": "rift_lagoon",
+      "title": "Black Lagoon",
+      "summary": "A swamp with Deadgehogs, leeches and the first Timecharm.",
+      "blocks": [
+        {"t": "p", "text": "The Black Lagoon is the second zone and the one that gives you your first Timecharm, the [[RIFT_TROPHY_WYLDLY_SUPREME|Supreme Timecharm]]. Talk to Tel Kar before you go in, since he is the gate to the zone."},
+        {"t": "h", "text": "Quests in this zone"},
+        {"t": "list", "items": [
+          "Slay Deadgehogs and craft the helmet upgrade from their [[DEADGEHOG_SPINE|spines]].",
+          "Defeat the Leech Supreme, a boss that is the main piece for the Supreme Timecharm. It drops a [[LEECH_SUPREME_FRAGMENT]].",
+          "Talk to Reed in the Lagoon Hut, which is also where you buy the Rift Boat.",
+          "Find Montezuma's third piece behind a waterfall and Porhtal's eye in the Lagoon Hut.",
+          "Find five Enigma souls, including the Lagoon Cave parkour, a spinning runes puzzle, a soul sold by Roy and one hidden by the Mushroom Guy."
+        ]},
+        {"t": "p", "text": "The Supreme Timecharm is crafted from 4 [[BOTTLED_ODONATA]], Lil Pads, Deadgehog Spines and Leech Supreme Fragments. Place it in the Rift Gallery in the Wizard Tower to lock it in forever, which unlocks the next zone and the Rift Necklace."},
+        {"t": "recipe", "id": "RIFT_TROPHY_WYLDLY_SUPREME"},
+        {"t": "npcs", "rows": [
+          {"id": "TEL_KAR_RIFT_NPC", "mark": "required", "why": "He is the gate to the Black Lagoon and a source of one Enigma soul.", "reward": "Access to the Lagoon and an Enigma soul"},
+          {"id": "REED_RIFT_NPC", "mark": "worth", "why": "He is stranded in the Lagoon Hut and sells the Rift Boat you need later."},
+          {"id": "ROY_RIFT_NPC", "mark": "worth", "why": "He sells an Enigma soul for Motes in one of the upstairs rooms of the hut."},
+          {"id": "MUSHROOM_GUY_NPC", "mark": "worth", "why": "He hid a soul in a tree near him."}
+        ]},
+        {"t": "hint", "kind": "tip", "text": "The Leech Supreme is a boss. Bring your best Rift gear and do not fight it with only a few seconds of Rift Time left."},
+        {"t": "p", "text": "With the charm placed, go to [[#rift_west]] next. For everything the charms do, see [[#rift_timecharms]]."}
+      ]
+    },
+    {
+      "id": "rift_west",
+      "title": "West Village and Dreadfarm",
+      "summary": "The two zones after the first Timecharm: shadows, a mirror story and a haunted farm.",
+      "blocks": [
+        {"t": "p", "text": "The West Village needs the Supreme Timecharm, so you can only enter once you have placed it. It is a village of strange houses with shops, quests and a lot of secrets. The Dreadfarm sits beyond it and leads to your next charm."},
+        {"t": "h", "text": "West Village quests"},
+        {"t": "list", "items": [
+          "Craft the Crux Ring by defeating Shadows ([[CRUX_TALISMAN_2]]).",
+          "Complete the Mirrorverse, Dr. Emmett's chain of mirror puzzles, which gives you the mirrored Timecharm later.",
+          "Ward off the fireball with Sorcerer Okron by collecting glyphs.",
+          "Clean up the Infested House for Kat, which gives you the [[DISINFESTOR_GLOVES]] and uses the [[TURBOMAX_VACUUM]].",
+          "Complete Gunther's race to upgrade your boots.",
+          "Help the unhinged Kloon with his hacking and find Montezuma's fourth piece on a roof.",
+          "Collect seven Enigma souls, with two of them in the Cake House."
+        ]},
+        {"t": "h", "text": "Dreadfarm quests"},
+        {"t": "list", "items": [
+          "Craft the Crux Artifact by defeating Volts ([[CRUX_TALISMAN_3]]).",
+          "Harvest for Shania until you can wear the [[CHICKEN_LEGGS]].",
+          "Find Montezuma's fifth piece behind a breakable wall and Porhtal's eye in the farm.",
+          "Collect four Enigma souls, including one in the Great Beanstalk.",
+          "Continue Reed's Boat with the Dreadfarm materials."
+        ]},
+        {"t": "p", "text": "The Dreadfarm leads to the Chicken N Egg Timecharm, your second."},
+        {"t": "npcs", "rows": [
+          {"id": "KAT_RIFT_NPC", "mark": "worth", "why": "She runs the Infested House quest and sells the Disinfestor items for vermin you clean up.", "reward": "Disinfestor Gloves"},
+          {"id": "GUNTHER_RIFT_NPC", "mark": "worth", "why": "His race upgrades your boots, which is a quick fun reward."},
+          {"id": "SORCERER_OKRON_RIFT_NPC", "mark": "worth", "why": "His fireball quest is a short puzzle that rewards Rift gear."},
+          {"id": "SHANIA_RIFT_NPC", "mark": "worth", "why": "Her harvest quest in the Dreadfarm ends with the Chicken Leggs."},
+          {"id": "PLUMBER_JOE_RIFT_NPC", "mark": "flavor", "why": "A shopkeeper with a small shop and no required quest."},
+          {"id": "SEYMOUR_RIFT_NPC", "mark": "flavor", "why": "He sells the Exceedingly Comfy Sneakers at the tailor's, which are a boot worth buying but not required."}
+        ]},
+        {"t": "hint", "kind": "warn", "text": "Do not spend all your Motes in the first shop you see. Several quests ask you to buy Enigma souls and key items, so check the quest checklist first."},
+        {"t": "p", "text": "The route continues on [[#rift_late]]. If you want to see the crux items, check [[#rift_gear]]."}
+      ]
+    },
+    {
+      "id": "rift_late",
+      "title": "The later zones",
+      "summary": "Village Plaza, Living Cave, Colosseum, Stillgore Chateau and the Mountaintop, with what each one is for.",
+      "blocks": [
+        {"t": "p", "text": "The second half of the Rift is gated by the Timecharms. Each zone below needs the previous charm placed in the Gallery, so you do the zones in order."},
+        {"t": "table", "head": ["Zone", "What gets you in", "What it gives"], "rows": [
+          ["Village Plaza", "The Chicken N Egg Timecharm and the mirrored Timecharm", "Barry and the protesters, the Crux Relic, the SkyBlock Citizen charm"],
+          ["Living Cave", "The SkyBlock Citizen Timecharm", "Living Metal armor, the Crux Heirloom and the path to the Living Timecharm"],
+          ["Colosseum", "The Living Timecharm", "The Bacte boss and the Globulate Timecharm"],
+          ["Stillgore Chateau", "Reed's Rift Boat, ridden through Deer", "Vampires, the Crux Chronomicon and the Vampiric Timecharm"],
+          ["Mountaintop", "The Vampiric Timecharm", "Eleanor, Shen, Wizardman's trials, the Celestial charm and the final Crux"]
+        ]},
+        {"t": "h", "text": "Village Plaza"},
+        {"t": "p", "text": "The plaza is the Rift's town. Deal with Barry's seven protesters to earn the SkyBlock Citizen Timecharm, craft the Crux Relic from Scribes, feed Cowboy Nick's rabbits and help Detective Amog with a reverse murder. Damia runs auctions for Shen, where you bid Motes."},
+        {"t": "h", "text": "Living Cave and Living Stillness"},
+        {"t": "p", "text": "The Living Cave is where [[LIVING_METAL]] armor comes from: you defeat Autonulls, build a Null mob from Living Metal and juice up your armor pieces until you have the full suit bonus. Jump down to the Living Stillness and defeat Frozilles to craft the Living Timecharm."},
+        {"t": "h", "text": "Colosseum"},
+        {"t": "p", "text": "The Colosseum is a group fight. Bring friends for [[BACTE_BOSS|Bacte]], whose [[BACTE_FRAGMENT|fragments]] make the Globulate Timecharm. Your Rift Time drains slower here, which is a help during the fight."},
+        {"t": "h", "text": "Stillgore Chateau"},
+        {"t": "p", "text": "The chateau is a vampire mansion. You reach it with the Rift Boat from Reed, riding through Deer, and monsters here damage your hearts rather than your health, so a [[HEALING_MELON]] from a vampire kill is an important item. If you die, you wake up in the Oubliette and have to beat its guards to leave. Maddox the Slayer runs the Vampire Slayer quests here."},
+        {"t": "h", "text": "Mountaintop"},
+        {"t": "p", "text": "The Mountaintop needs the Vampiric Timecharm. It is the end of the story: Eleanor's quests, Ubik von Neumann's three puzzles, Shen's puzzle, the Wizardman Bureau trials and the closing of The Breach. Madame Eleanor X gives you [[SHENS_RINGALIA]] for the Cerebral Citadel, where the Celestial Timecharm is earned. Sun Gecko in the Time Chamber is the final boss of the Continuum."},
+        {"t": "npcs", "rows": [
+          {"id": "BARRY_RIFT_NPC", "mark": "required", "why": "His protester quest awards the SkyBlock Citizen Timecharm.", "reward": "SkyBlock Citizen Timecharm"},
+          {"id": "DETECTIVE_AMOG_RIFT_NPC", "mark": "worth", "why": "His reverse murder quests give SkyBlock XP and a wallet piece, and they come in three parts."},
+          {"id": "DAMIA_RIFT_NPC", "mark": "worth", "why": "She runs the Rift's auction house for Shen, where you can bid Motes on gear."},
+          {"id": "MADDOX_THE_SLAYER_RIFT_NPC", "mark": "worth", "why": "He runs the Vampire Slayer quests that give the Vampiric Timecharm ingredients."},
+          {"id": "UBIK_VON_NEUMANN_RIFT_NPC", "mark": "worth", "why": "His three puzzles are part of the Mountaintop story."},
+          {"id": "MADAME_ELEANOR_Q_GOLDSWORTH_X_RIFT_NPC", "mark": "required", "why": "She gives Shen's Ringalia, the key to the Cerebral Citadel.", "reward": "Shen's Ringalia"},
+          {"id": "COWBOY_NICK_RIFT_NPC", "mark": "flavor", "why": "He wants carrots for his rabbits, which is a short quest."},
+          {"id": "SUN_GECKO_BOSS", "mark": "flavor", "why": "An optional final fight, for the Continuum completionist."}
+        ]},
+        {"t": "p", "text": "The charms from these zones are listed on [[#rift_timecharms]]."}
+      ]
+    },
+    {
+      "id": "rift_timecharms",
+      "title": "Timecharms and the Rift Necklace",
+      "summary": "The eight charms, what they unlock and how the necklace grows.",
+      "blocks": [
+        {"t": "p", "text": "Timecharms are permanent trophies: once you craft one and place it in the Rift Gallery in the Wizard Tower, it is yours forever. Each one both opens a new zone and grows the Rift Necklace, so they are the backbone of the whole Rift."},
+        {"t": "table", "head": ["Timecharm", "Where you earn it", "Unlocks"], "rows": [
+          ["[[RIFT_TROPHY_WYLDLY_SUPREME|Supreme]]", "Black Lagoon", "West Village and the Rift Necklace"],
+          ["[[RIFT_TROPHY_CHICKEN_N_EGG|Chicken N Egg]]", "Dreadfarm", "Village Plaza (with the mirrored charm)"],
+          ["[[RIFT_TROPHY_MIRRORED|mrahcemiT esrevrorriM]]", "The Mirrorverse", "Village Plaza (with Chicken N Egg)"],
+          ["[[RIFT_TROPHY_CITIZEN|SkyBlock Citizen]]", "Village Plaza", "Living Cave"],
+          ["[[RIFT_TROPHY_LAZY_LIVING|Living]]", "Living Stillness", "Colosseum"],
+          ["[[RIFT_TROPHY_SLIME|Globulate]]", "Colosseum", "Barrier Street"],
+          ["[[RIFT_TROPHY_VAMPIRIC|Vampiric]]", "Stillgore Chateau", "Mountaintop"],
+          ["[[RIFT_TROPHY_MOUNTAIN|Celestial]]", "Cerebral Citadel", "The last upgrade of the necklace"]
+        ]},
+        {"t": "h", "text": "The Rift Necklace"},
+        {"t": "p", "text": "After placing your first charm, ask Elise in the Wizard Tower for the Rift Necklace. It comes in two forms: an Inside version that adds Rift Time and Mana Regen while you are in the Rift, and an Outside version that gives normal stats back in regular SkyBlock. Both get stronger with every charm and reach Mythic with all eight."},
+        {"t": "table", "head": ["Timecharms placed", "Total Rift Time on the Inside necklace"], "rows": [
+          ["1", "60 seconds"],
+          ["2", "110 seconds"],
+          ["3", "155 seconds"],
+          ["4", "200 seconds"],
+          ["5", "245 seconds"],
+          ["6", "270 seconds"],
+          ["7", "335 seconds"],
+          ["8", "380 seconds"]
+        ]},
+        {"t": "p", "text": "The Outside necklace is a full necklace: at 8 charms it gives up to 150 Health, 30 Defense, 25 Strength and 85 Intelligence, plus a small amount of True Defense and Wisdom, and it counts as a high end accessory until you find a better one. Both versions are soulbound, so you cannot sell them."},
+        {"t": "hint", "kind": "tip", "text": "The necklace is a good reason to finish the Rift story: the outside version is one of the best early necklaces in the game."},
+        {"t": "hint", "kind": "info", "text": "If your tooltip numbers differ from the table, trust the tooltip. The Rift has been rebalanced several times, and the values here come from the community wiki."},
+        {"t": "items", "title": "The eight charms", "ids": ["RIFT_TROPHY_WYLDLY_SUPREME", "RIFT_TROPHY_CHICKEN_N_EGG", "RIFT_TROPHY_MIRRORED", "RIFT_TROPHY_CITIZEN", "RIFT_TROPHY_LAZY_LIVING", "RIFT_TROPHY_SLIME", "RIFT_TROPHY_VAMPIRIC", "RIFT_TROPHY_MOUNTAIN"]},
+        {"t": "p", "text": "To keep the necklace growing you need time and souls, so go on to [[#rift_enigma]]."}
+      ]
+    },
+    {
+      "id": "rift_enigma",
+      "title": "Enigma souls and the cloak",
+      "summary": "The Enigma Cloak, how souls work and where the groups of souls are.",
+      "blocks": [
+        {"t": "p", "text": "Enigma souls are hidden collectibles across the Rift. You put on the [[ENIGMA_CLOAK]] with Enigma at the base of the Wizard Tower, and then every soul you find adds 20 Rift Time to the cloak. Every 4 souls you can go back to Enigma for another cloak upgrade."},
+        {"t": "p", "text": "The repo's quest list counts 57 Enigma tasks across the nine zones, while the cloak tooltip in the repo copy shows 42 souls. The game has changed over time, so treat the number on your own cloak as the truth and use this page only as a map."},
+        {"t": "table", "head": ["Zone", "Enigma tasks in the checklist"], "rows": [
+          ["Wyld Woods", "9"],
+          ["Black Lagoon", "5"],
+          ["West Village", "7"],
+          ["Dreadfarm", "4"],
+          ["Village Plaza", "8"],
+          ["Living Cave", "2"],
+          ["Colosseum", "1"],
+          ["Stillgore Chateau", "6"],
+          ["Mountaintop", "15"]
+        ]},
+        {"t": "h", "text": "Types of souls"},
+        {"t": "list", "items": [
+          "**Simple finds** are in plain sight but easy to overlook, such as the one near Porhtal and the one in Enigma's own crib.",
+          "**Parkour and puzzles** include the Lagoon Cave parkour, the spinning runes, the flower pot trail and the jump pad in the sky.",
+          "**NPC souls** come from talking to someone (Tel Kar) or buying one (Roy).",
+          "**Cooperative souls** need a second player, such as the two plates in the Wyld Woods.",
+          "**Late game souls** hide in the Fairylosophy Tower and the Mountaintop."
+        ]},
+        {"t": "hint", "kind": "tip", "text": "Look up a map for the hard ones. The puzzle souls are fun to find once, but the pressurised water and sky ones are easy to waste a whole trip on."},
+        {"t": "p", "text": "You can use Porhtal's fast travel to reach the far zones quickly. See [[#rift_wyld]] for where to find him, and [[#rift_montezuma]] for the other collectible of the Rift."}
+      ]
+    },
+    {
+      "id": "rift_montezuma",
+      "title": "Montezuma",
+      "summary": "The nine soul pieces of the Rift's free pet and where each is found.",
+      "blocks": [
+        {"t": "p", "text": "Montezuma is a Fractured Soul Pet. The Rift hides 9 of its soul pieces, and your pet gains Rift Time and Mana Regen for each piece you find. In the repo the pet is listed as [[FRACTURED_MONTEZUMA_SOUL;3|Montezuma]]."},
+        {"t": "p", "text": "Its two perks scale with the pieces: Nine Lives gives +15 Rift Time per piece, and Trickery gives +2 Mana Regen per piece. With all 9 pieces it is a useful pet for the Rift and for Mana Regen."},
+        {"t": "table", "head": ["Piece", "Zone", "Where"], "rows": [
+          ["1", "Wyld Woods", "Somewhere in the woods"],
+          ["2", "Rift Gallery", "Inside the Gallery in the Wizard Tower"],
+          ["3", "Black Lagoon", "Behind a waterfall"],
+          ["4", "West Village", "Stashed on a roof"],
+          ["5", "Dreadfarm", "Behind a breakable wall"],
+          ["6", "Village Plaza", "Inside a book"],
+          ["7", "Village Plaza", "On an islet of the deja vu alley"],
+          ["8", "Living Stillness", "Under the snow"],
+          ["9", "Stillgore Chateau", "On the way to the chateau"]
+        ]},
+        {"t": "hint", "kind": "info", "text": "The quests for each piece are in the Rift guide checklist as Montezuma's First through Ninth. Use that list to track which you still need."},
+        {"t": "p", "text": "Pets in general are covered in [[#pets]], and the [[#pets_overview]] page explains where Montezuma fits in the pet system."}
+      ]
+    },
+    {
+      "id": "rift_gear",
+      "title": "Rift gear and crux accessories",
+      "summary": "Which Rift items are worth the effort, including the Rift Boat and the Crux line.",
+      "blocks": [
+        {"t": "p", "text": "Most Rift gear is for the Rift itself, but a few pieces are good everywhere and a few are cheap enough to be worth it. The Crux accessories are the best example: you craft them from drops of Rift monsters, and each one adds Rift Time."},
+        {"t": "table", "head": ["Crux accessory", "Monster you kill", "Zone"], "rows": [
+          ["[[CRUX_TALISMAN_1]]", "Shies", "Wyld Woods"],
+          ["[[CRUX_TALISMAN_2]]", "Shadows", "West Village"],
+          ["[[CRUX_TALISMAN_3]]", "Volts", "Dreadfarm"],
+          ["[[CRUX_TALISMAN_4]]", "Scribes", "Village Plaza"],
+          ["[[CRUX_TALISMAN_5]]", "Frozilles", "Living Stillness"],
+          ["[[CRUX_TALISMAN_6]]", "Splatters", "Stillgore Chateau"],
+          ["[[CRUX_TALISMAN_7]]", "Puffs", "Mountaintop"]
+        ]},
+        {"t": "p", "text": "The Crux accessories work from your Accessory Bag, so you do not need to hold them. Craft the first one early and add the next as you pass each zone."},
+        {"t": "h", "text": "Other gear"},
+        {"t": "list", "items": [
+          "The [[WYLD_HELMET|Wyld armor]] and [[WYLD_SWORD]] are the best starter gear for the Wyld Woods.",
+          "[[LIVING_METAL]] pieces grow stronger as you juice them up in the Living Cave.",
+          "[[CHICKEN_LEGGS]] and the [[DISINFESTOR_GLOVES]] are fun quest rewards.",
+          "[[EXCEEDINGLY_COMFY_SNEAKERS]] come from the tailor and are a decent boot.",
+          "[[SHENS_RINGALIA]] is an expensive late reward, and [[WIZARD_FACE]] is the head from the Wizardman Bureau."
+        ]},
+        {"t": "h", "text": "The Rift Boat"},
+        {"t": "p", "text": "Reed builds the [[REED_BOAT|Rift Boat]], a small boat you use to cross to the Stillgore Chateau. It needs a different material from each of several zones (the Wyld Woods, the Dreadfarm, the Village Plaza, the Living Cave and the Colosseum), so you assemble it across the whole trip. It is the only mount in the Rift that I could confirm."},
+        {"t": "items", "title": "Rift gear to aim for", "ids": ["RIFT_PRISM", "ENIGMA_CLOAK", "CRUX_TALISMAN_3", "WYLD_SWORD", "REED_BOAT", "LIVING_METAL", "DISINFESTOR_GLOVES", "SHENS_RINGALIA"]},
+        {"t": "hint", "kind": "warn", "text": "Do not spend all your Motes on the first gear you see. Rift items are rarely sellable, and some of the most useful are quest rewards that cost nothing."},
+        {"t": "p", "text": "For normal-game accessories that support your fortune and Magic Find, see [[#accessories]]."}
+      ]
+    },
+    {
+      "id": "rift_mistakes",
+      "title": "Mistakes and the next step",
+      "summary": "What wastes the most Rift Time, and where to go from here.",
+      "blocks": [
+        {"t": "hint", "kind": "warn", "text": "Wandering without a goal. Rift Time ticks away while you walk, so decide what you want from each trip."},
+        {"t": "hint", "kind": "warn", "text": "Skipping the Cloak. It is the first thing to do and the main source of extra Rift Time."},
+        {"t": "hint", "kind": "warn", "text": "Forgetting to place the Timecharm in the Gallery. Crafting it is not enough, and the next zone stays closed until you place it."},
+        {"t": "hint", "kind": "warn", "text": "Burning Dimensional Infusions on short trips. Use them on a planned run of one or two zones, or buy the Rift Prism."},
+        {"t": "hint", "kind": "tip", "text": "Do the Rift in short sessions between other activities. It is slower than grinding, but the rewards stay yours."},
+        {"t": "hint", "kind": "tip", "text": "Keep the Rift Transfer Chest in mind before you carry anything in or out."},
+        {"t": "p", "text": "Once the Mountaintop is done, the Rift has given you what it can. The better use of your time is back in the main game: head to [[#crimson]] for the Crimson Isle, [[#dungeons]] for the Catacombs, or read [[#endgame]] for the long term goals."},
+        {"t": "p", "text": "To start the pages again, go to [[#rift_overview]]."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"title": "^Bestiary", "inventory": "fit", "bar": true, "width": 320, "blocks": [{"type": "cards", "slots": "0-44", "dense": true, "skipBar": true, "columns": 2, "fill": true, "bars": true, "visible": 4, "title": "islet.menus.bestiary.areas"}], "band": {"icon": "islet:icon/bestiary", "color": "brown"}}

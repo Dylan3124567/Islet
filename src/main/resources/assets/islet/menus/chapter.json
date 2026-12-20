@@ -1,0 +1,1 @@
+{"title": "Chapter [IVX]+$", "inventory": "fit", "bar": true, "width": 300, "blocks": [{"type": "cards", "slots": "0-53", "dense": true, "skipBar": true, "columns": 1, "fill": true}], "band": {"icon": "islet:icon/quests", "color": "orange"}}

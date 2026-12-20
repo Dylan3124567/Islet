@@ -1,0 +1,611 @@
+; the five kuudra sets. every heat level grows out of the one before it
+[CRIMSON]
+; molten war plate with a fanged mask on the chest
+A=e8590c metal
+B=ffb52e metal
+C=3a1418 leather
+D=ffe06a glow
+:chest plate
+@0,1
+.1dd......dc0.
+@3,4
+4ihhhhhhg2
+3hqhiihqg2
+3hhihhihg1
+2ghdhhcgg1
+11gdggcg11
+:back
+@1,2
+d....d
+.d..d.
+..dd..
+.d..d.
+d....d
+:legs tassets
+A=d9530a metal
+C=3a1418 leather chain
+:boots sabatons
+A=d94a0a metal
+@2,6
+hig
+@11,6
+hhg
+[AURORA]
+; a mage robe with the northern lights running over it
+A=2740ea cloth
+B=9fd0ff metal
+C=4fe0c0 glow
+D=c65cff glow
+:chest robe
+@0,4
+..i
+.ij
+ijk
+jk
+@13,4
+i..
+ji.
+kji
+.kj
+@3,4
+k........i
+.kj....ij.
+..jk..kj..
+...jkkj...
+@4,9
+i..ji..h
+jijkjijh
+.j.np.jn
+p.pn.pn.
+:back
+@0,2
+i......h
+ji.ii.hi
+.jijjij.
+p.jpnj.p
+nppnnppn
+.n....n.
+:arm
+@0,3
+.i..i...i..i
+ijiijjiijjii
+p.jp.jp.jp.j
+:legs skirt
+A=3a4ff2 cloth
+@2,6
+i...ji...hi.
+jii.jji.ijji
+.jjijp.jijp.
+p.npp.npp.n.
+:boots slippers
+A=5a7cf8 cloth
+C=c65cff glow
+B=4fe0c0 glow
+[TERROR]
+; archer leathers with thorny shoulders and a glaring eye
+A=3d0fa0 leather
+B=9a6cf0 metal
+C=1c0a3c leather
+D=ff4fd8 glow
+E=1a0a30 leather
+:chest jerkin
+@0,0
+.d..........c.
+.dc1......0cb.
+@5,4
+.dd.
+dqKpc
+.dpb.
+:back
+@1,2
+d.cc.d
+.dccd.
+cc11cc
+.dccd.
+d.cc.d
+:arm
+@1,0
+de
+cd
+:legs mail
+A=5520c8 leather
+C=1c0a3c leather
+:boots high
+A=7640e0 leather
+B=1c0a3c leather
+@3,6
+p
+@12,6
+o
+[FERVOR]
+; a heavy shell in war paint, red on top and jade below
+A=e8401f metal
+B=ffd257 metal
+C=12a078 metal
+D=c8ff6a glow
+:chest carapace
+@5,4
+cddddb
+dqppoc
+cpKKoc
+cqppob
+.dpoc.
+@3,8
+0CCCCCCCC0
+0CCCCCCCC0
+0CCCCCCCC0
+0CCCCCCCC0
+.0CCCCCC0.
+.0CCCCCC0.
+:back
+@0,4
+CCCCCCCC
+CCCCCCCC
+CCCCCCCC
+CCCCCCCC
+CCCCCCCC
+CCCCCCCC
+CCCCCCCC
+CCCCCCCC
+:legs puffy
+A=14b082 cloth
+B=ffd257 metal
+@3,4
+q
+@12,4
+p
+:boots sabatons
+A=0a9a6c metal
+B=e8401f metal
+[HOLLOW]
+; golden ribs around an empty chest, something pale burns in there
+A=f5bf12 metal
+B=fff3b0 metal
+C=8a5a10 leather
+D=b8fff2 glow
+:chest ribs
+@6,4
+.qq.
+.qp.
+qWqp
+qWWp
+pWqo
+.qp.
+.po.
+:back
+@3,1
+..
+pq
+qW
+qp
+po
+:arm
+@1,4
+p
+.
+o
+:legs tassets
+A=f2e48a metal
+C=8a5a10 leather
+D=b8fff2 glow
+:boots high
+A=8a5a10 leather
+B=f5bf12 metal
+D=b8fff2 glow
+:boot
+@5,2
+p
+q
+
+[HOT_CRIMSON < CRIMSON]
+D=ff9a1e glow
+:chest
+@4,11
+...q..q.
+.qqpqppq
+qppoppop
+oooooooo
+:back
+@0,9
+..q..q..
+qqpqqpqq
+ppopppop
+:legs
+@2,10
+.q.
+qpo
+poo
+@11,10
+.q.
+qpo
+poo
+:boots
+@0,10
+.q
+qp
+[BURNING_CRIMSON < HOT_CRIMSON]
+:chest
+@0,0
+.q.q........q.q.
+qpqpq......qpqpo
+.popo......popo.
+:arm
+@0,0
+q.q.q.q.q.q.
+pqpqpqpqpqpq
+opopopopopop
+:legs
+@2,4
+pq
+.p
+@11,4
+qp
+p.
+:boots
+@2,3
+q.q
+pqp
+@11,3
+q.q
+pqp
+[FIERY_CRIMSON < BURNING_CRIMSON]
+B=ffc02e glow
+:chest
+@3,8
+q........q
+pq..qq..qp
+opqqppqqpo
+oppppppppo
+opopoopopo
+oooooooooo
+:back
+@1,1
+q....q
+pq..qp
+.pqqp.
+:legs
+@2,7
+q..
+pq.
+ppq
+@11,7
+..q
+.qp
+qpp
+:boots
+@2,6
+p.q
+.p.
+@11,6
+q.p
+.p.
+[INFERNAL_CRIMSON < FIERY_CRIMSON]
+A=4a1610 metal
+C=ff8a1c glow
+:chest
+@0,0
+W.............W
+qW...........Wq
+@1,3
+.p
+p.
+@13,3
+p.
+.p
+:legs
+A=5a1a10 metal
+@3,3
+p..
+.p.
+p.p
+@10,3
+.p.
+p..
+:boots
+A=4a1610 metal
+@3,5
+p
+.p
+@11,6
+p
+p.
+[HOT_AURORA < AURORA]
+:chest
+@1,1
+.W
+@12,2
+.W
+@6,10
+W
+@9,12
+W
+:legs
+@4,4
+W
+@10,11
+W
+:boots
+@1,8
+W
+[BURNING_AURORA < HOT_AURORA]
+:chest
+@0,0
+..q.
+.qWq
+..q.
+@12,0
+.q..
+qWq.
+.q..
+:back
+@3,3
+qq
+WW
+qq
+:legs
+@6,8
+.q.
+qWq
+.q.
+:boots
+@3,9
+qWq
+@11,9
+qWq
+[FIERY_AURORA < BURNING_AURORA]
+B=4fe0c0 glow
+:chest
+@4,8
+kjkkjkjk
+pkpjkpjp
+npnppnpn
+.n.nn.n.
+:legs
+@2,11
+jkpkjpkjpkjp
+kppjpnkpnpjn
+:boots
+@2,8
+j.k
+@11,8
+k.j
+[INFERNAL_AURORA < FIERY_AURORA]
+A=160f52 cloth
+:chest
+@6,3
+W..
+.W.
+@5,5
+..W
+:legs
+A=1b1266 cloth
+@8,5
+W
+:boots
+A=1b1266 cloth
+[HOT_TERROR < TERROR]
+:chest
+@0,3
+p
+.
+@15,4
+o
+@4,11
+p......o
+.p....o.
+:legs
+@3,4
+p
+@12,5
+o
+:boots
+@1,9
+p
+@14,9
+o
+[BURNING_TERROR < HOT_TERROR]
+:chest
+@0,0
+d..d........c..c
+ed1dc......cc0cb
+:legs
+@1,6
+de
+@13,6
+cb
+:boots
+@0,6
+de
+@14,6
+cb
+[FIERY_TERROR < BURNING_TERROR]
+B=ff4fd8 glow
+:chest
+@4,8
+q......p
+pq.qp.qp
+:legs
+@2,9
+.q.
+qpq
+@11,9
+.q.
+qpq
+:boots
+@1,10
+qpqp
+@11,10
+pqpo
+[INFERNAL_TERROR < FIERY_TERROR]
+A=170526 leather
+:chest
+@3,5
+..p.
+@2,3
+p..p......p..o
+:legs
+A=1e0833 leather
+@4,11
+p
+@10,4
+p
+:boots
+A=1e0833 leather
+@3,7
+p.
+.p
+@11,6
+p.
+.p
+[HOT_FERVOR < FERVOR]
+:chest
+@1,3
+p
+.p
+@13,3
+p
+p.
+:legs
+@2,5
+.p
+@12,8
+.p
+:boots
+@1,9
+p
+[BURNING_FERVOR < HOT_FERVOR]
+:chest
+@4,2
+p......o
+qp.qp.po
+:back
+@2,0
+.qp.
+qWWp
+qWWp
+.po.
+:legs
+@3,7
+pqp
+@10,7
+pqp
+:boots
+@2,3
+qpqpo
+@9,3
+qpqpo
+[FIERY_FERVOR < BURNING_FERVOR]
+:chest
+@0,0
+q.q.q......q.q.q
+.qpq........qpq.
+@4,12
+q.qp.qp.
+pqppqppo
+:legs
+@1,9
+q
+pq
+ppq
+@12,9
+..q
+.qp
+qpp
+:boots
+@0,9
+.q.q
+qpqp
+@12,9
+q.q.
+pqpq
+[INFERNAL_FERVOR < FIERY_FERVOR]
+A=5c1208 metal
+C=0c4a38 metal
+:chest
+@4,10
+...qp...
+.q.pp.p.
+qppqppop
+:legs
+A=0c4a38 cloth
+@4,5
+p.
+.p
+:boots
+A=0a3c2c metal
+[HOT_HOLLOW < HOLLOW]
+:chest
+@3,2
+..........
+.q......p.
+:legs
+@3,2
+q
+@12,2
+p
+:boots
+@3,5
+q
+@12,5
+q
+[BURNING_HOLLOW < HOT_HOLLOW]
+:chest
+@2,4
+.....qWWq
+@3,5
+.qq....pq.
+@3,7
+.qp....pq.
+@3,9
+.po....op.
+:back
+@1,4
+qp..pq
+......
+qp..pq
+:legs
+@5,9
+q
+p
+o
+@10,9
+q
+p
+o
+:boots
+@3,6
+WqW
+@10,6
+WqW
+[FIERY_HOLLOW < BURNING_HOLLOW]
+:chest
+@1,0
+.q.........q.
+qWq.......qWq
+.q.........q.
+:legs
+@2,5
+qWq
+pqp
+@11,5
+qWq
+pqp
+:boots
+@1,9
+qWqp
+@11,9
+qWqp
+[INFERNAL_HOLLOW < FIERY_HOLLOW]
+A=8a4a08 metal
+:chest
+@6,13
+qWWq
+.qq.
+:legs
+A=96601a metal
+@4,8
+W
+@11,8
+W
+:boots
+A=7a4a10 metal

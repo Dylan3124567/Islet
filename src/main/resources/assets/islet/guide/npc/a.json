@@ -1,0 +1,1368 @@
+{
+  "AGNES_NPC": {
+    "mark": "worth",
+    "why": "Year of the Witch shop that sells the [[WITCH_TALISMAN]] to [[WITCH_ARTIFACT]] line, the four witch cauldrons and the [[WITCH_SACK]].",
+    "wants": "Event currency from the Year of the Witch",
+    "reward": "Witch accessories, cauldrons and mixins",
+    "tip": "She is only there during that event, so do not plan around her."
+  },
+  "ALCHEMIST_NPC": {
+    "mark": "worth",
+    "why": "Village alchemist whose shop carries the basic brewing parts: [[NETHER_STALK]], [[GLASS_BOTTLE]], [[BLAZE_POWDER]], [[GHAST_TEAR]] and [[MAGMA_CREAM]].",
+    "wants": "Coins",
+    "reward": "Brewing ingredients",
+    "tip": "Buy [[NETHER_STALK]] here instead of farming it when you only need a few potions."
+  },
+  "ALCINA_NPC": {
+    "mark": "flavor",
+    "why": "Year of the Witch shop NPC who trades mob ingredients for witch stews, and her shop list in the repo is empty.",
+    "tip": "Only appears during that event."
+  },
+  "ALDA_NPC": {
+    "mark": "worth",
+    "why": "Abiphones & Co. clerk who sells the [[ABIPHONE_BASIC]], the phone that holds your NPC contacts.",
+    "reward": "[[ABIPHONE_BASIC]]",
+    "tip": "Several NPCs only unlock a service once you have their contact, so buy the phone early."
+  },
+  "ALIXER_NPC": {
+    "mark": "flavor",
+    "why": "Village NPC that only exists on Bingo profiles and grants potion effects scaled by your Bingo rank.",
+    "reward": "Bingo-rank potion effects",
+    "tip": "Ignore on a normal profile."
+  },
+  "AMELIA_NPC": {
+    "mark": "flavor",
+    "why": "Sells private island decoration and minigame blocks such as [[PARKOUR_CONTROLLER]], [[TIC_TAC_TOE]], [[EGG_HUNT]] and [[SHOWCASE_BLOCK]], none of which help your stats.",
+    "reward": "Island minigames and decoration",
+    "tip": "Skip until you care about island looks."
+  },
+  "ANGLER_ANGUS_NPC": {
+    "mark": "flavor",
+    "why": "Stands near the Hub fishing outpost, but no shop or quest was found for him in the repo or on the wiki NPC list."
+  },
+  "ANGLER_MARVIN_NPC": {
+    "mark": "worth",
+    "why": "Fishing outpost seller of the [[DOLPHIN;0]] pet and the dolphin charm line from [[SMALL_DOLPHIN_CHARM]] to [[MASSIVE_DOLPHIN_CHARM]].",
+    "reward": "Dolphin pet and charms",
+    "tip": "Only worth it if fishing is your main skill."
+  },
+  "ANITA_NPC": {
+    "mark": "worth",
+    "why": "Farmhouse trader who swaps Jacob medals and tickets for [[INFINIDIRT_WAND]], [[PRISMAPUMP]], the [[ANITA_TALISMAN]] line and the three tilling hoes.",
+    "wants": "Jacob tickets and medals from contests",
+    "reward": "Hoes, Anita accessories and garden chips",
+    "tip": "Compete in contests until you can buy [[ANITA_TALISMAN]], because it boosts farming fortune."
+  },
+  "APPRENTICE_NPC": {
+    "mark": "flavor",
+    "why": "Wanders the forest and only talks about the furniture shop, the Carpenter upstairs and the Mushroom Desert for wool."
+  },
+  "ARCHAEOLOGIST_NPC": {
+    "mark": "flavor",
+    "why": "Introduces relics."
+  },
+  "ARTHUR_NPC": {
+    "mark": "flavor",
+    "why": "Minion-themed farm NPC who owns a wheat minion and chats about minions, upgrades and fuel.",
+    "tip": "Read the minions chapter instead, it covers the same ground in more depth."
+  },
+  "ASSISTANT_PICK_NPC": {
+    "mark": "flavor",
+    "why": "Talks about the other NPCs in the caverns, so use him as a guide."
+  },
+  "ASSISTANT_SMITH_NPC": {
+    "mark": "flavor",
+    "why": "Golemforge helper who only talks about coins, no shop or quest."
+  },
+  "BAHA_NPC": {
+    "mark": "worth",
+    "why": "Captain at the fishing outpost who unlocks the ship and its navigator through the Finding the Engine quest.",
+    "wants": "A rusty ship engine and a high enough fishing level",
+    "reward": "Ship access",
+    "tip": "Check the fishing chapter for the exact requirement before you go looking."
+  },
+  "BAKER_NPC": {
+    "mark": "flavor",
+    "why": "Hands out the cosmetic [[NEW_YEAR_CAKE_BAG]] each year during the New Year celebration.",
+    "reward": "[[NEW_YEAR_CAKE_BAG]]"
+  },
+  "BANKER_BARRY_NPC": {
+    "mark": "worth",
+    "why": "Jerry's Workshop bank teller, the same bank service as in the hub, so winter trips do not need a return."
+  },
+  "BANKER_BROADJAW_NPC": {
+    "mark": "worth",
+    "why": "Dwarven Mines bank teller, handy when a commission run pays out coins."
+  },
+  "BANKER_JOHN_NPC": {
+    "mark": "worth",
+    "why": "Golemforge bank teller, so you can bank coins between golem fights without leaving the island.",
+    "tip": "Bank balance is safe when you die."
+  },
+  "BANKER_POCKETS_NPC": {
+    "mark": "worth",
+    "why": "Caverns bank teller who keeps coins safe while you grind the piglin and slime areas."
+  },
+  "BARTENDER_NPC": {
+    "mark": "worth",
+    "why": "Tavern bartender who sells coffees from [[CHEAP_COFFEE]] to [[DECENT_COFFEE]], mixins like [[WOLF_FUR_MIXIN]] and minion generator stones such as [[GENERATOR_UPGRADE_STONE_SVEN_12]].",
+    "wants": "Coins",
+    "reward": "Brews, mixins and generator stones",
+    "tip": "He sits in the same tavern as the slayer host, so shop on the way to a boss."
+  },
+  "BEA_NPC": {
+    "mark": "worth",
+    "why": "Pet care beekeeper who sells the [[BEE;0]] pet and the honey dipper line from [[SMALL_HONEY_DIPPER]] to [[GIANT_HONEY_DIPPER]].",
+    "reward": "Bee pet and honey dippers"
+  },
+  "BEDNOM_NPC": {
+    "mark": "flavor",
+    "why": "Talks about strange dreams that point to a loot chest near Cliffside Veins, a small treasure hunt."
+  },
+  "BETH_NPC": {
+    "mark": "flavor",
+    "why": "Suspects Jake, quest flavor."
+  },
+  "BIBLIO_NPC": {
+    "mark": "flavor",
+    "why": "Community Center clerk who opens a list of SkyBlock guides and points to the guide command."
+  },
+  "BILLY_JOE_NPC": {
+    "mark": "flavor",
+    "why": "Village NPC who just repeats random accessory tips, and the wiki says he was removed from the game in an older update."
+  },
+  "BINGO_NPC": {
+    "mark": "worth",
+    "why": "Bingo event shop that sells the [[BINGO_TALISMAN]] to [[BINGO_RELIC]] accessory line, plus [[BOOK_OF_STATS]] and displays.",
+    "wants": "Bingo points",
+    "reward": "Bingo accessories",
+    "tip": "Only appears in the first days of each month on Bingo profiles."
+  },
+  "BLACKSMITH_ANDREW_NPC": {
+    "mark": "worth",
+    "why": "Reforge anvil in the Deep Caverns."
+  },
+  "BLACKSMITH_NPC": {
+    "mark": "worth",
+    "why": "Hub forge that reforges weapons, armor and tools for coins, the standard reforge service that copies of him in other islands also offer.",
+    "wants": "Coins",
+    "reward": "A new reforge on one gear piece",
+    "tip": "Open the reforges chapter first so you know which reforge you want."
+  },
+  "BLACKSMITH_WILLIAM_NPC": {
+    "mark": "worth",
+    "why": "Golemforge anvil that reforges gear for coins."
+  },
+  "BOMIN_NPC": {
+    "mark": "flavor",
+    "why": "Dwarven tavern regular that only burps, part of the tankard gag."
+  },
+  "BORED_PIGLIN_NPC": {
+    "mark": "flavor",
+    "why": "Piglin who runs into a wall for a joke."
+  },
+  "BRAMASS_BEASTSLAYER_NPC": {
+    "mark": "flavor",
+    "why": "Introduces the bestiary."
+  },
+  "BRARNAS_NPC": {
+    "mark": "flavor",
+    "why": "Member of the Cult of the Fallen Star, only there during their meetings."
+  },
+  "BRIGETTE_NPC": {
+    "mark": "worth",
+    "why": "Security Hall NPC who starts Safety First quest."
+  },
+  "BRYNMOR_NPC": {
+    "mark": "worth",
+    "why": "Sells mining consumables such as [[FIESTA_FLASK]], [[FILET_O_FORTUNE]] and [[MINING_PUMPKIN]], plus [[ATTRIBUTE_SHARD_FIESTA_FORTUNE;1]].",
+    "wants": "Coins",
+    "reward": "Mining consumables and a shard",
+    "tip": "Compare the fortune items before buying."
+  },
+  "BUBU_NPC": {
+    "mark": "worth",
+    "why": "Sells the early pickaxes from [[FRACTURED_MITHRIL_PICKAXE]] and [[MITHRIL_PICKAXE]] to [[TITANIUM_PICKAXE]], plus [[BIOFUEL]].",
+    "wants": "Coins",
+    "reward": "Early mining pickaxes",
+    "tip": "Only buy what you are about to need."
+  },
+  "BUILDER_NPC": {
+    "mark": "flavor",
+    "why": "Builder house shop with decorative blocks like [[STONE_BRIDGE]] for private islands."
+  },
+  "BULVAR_NPC": {
+    "mark": "worth",
+    "why": "Sells level 12 mining minion generators like [[DIAMOND_GENERATOR_12]] and [[MITHRIL_GENERATOR_12]].",
+    "wants": "Coins",
+    "reward": "Tier 12 mining minions"
+  },
+  "BUTCHER_LEO_NPC": {
+    "mark": "flavor",
+    "why": "Talks about being married to Shepherd Stella."
+  },
+  "BYEGONE_ELDER_NPC": {
+    "mark": "flavor",
+    "why": "Dialogue about enchantment limits on swords."
+  },
+  "BYLMA_NPC": {
+    "mark": "flavor",
+    "why": "Dwarven NPC who talks about Divan's Gateway."
+  },
+  "CALVIN_NPC": {
+    "mark": "flavor",
+    "why": "Private island NPC who only rewards players who were away for over 90 days, so you will not use him on an active profile."
+  },
+  "CARNIVAL_COWBOY_NPC": {
+    "mark": "flavor",
+    "why": "Carnival game host that only shows up while Foxy is mayor, and the wiki does not say which game he runs."
+  },
+  "CARNIVAL_FISHERMAN_NPC": {
+    "mark": "flavor",
+    "why": "Carnival game host that only shows up while Foxy is mayor, and his exact game is not confirmed."
+  },
+  "CARNIVAL_LEADER_NPC": {
+    "mark": "worth",
+    "why": "Explains the Carnival and hands out a set of tickets each real day, then points you to the token exchange.",
+    "reward": "Daily carnival tickets",
+    "tip": "Talk to him once per day during the event."
+  },
+  "CARNIVAL_PIRATEMAN_NPC": {
+    "mark": "flavor",
+    "why": "Carnival game host that only shows up while Foxy is mayor, and his exact game is not confirmed."
+  },
+  "CARPENTER_NPC": {
+    "mark": "worth",
+    "why": "Furniture shop owner whose stock includes [[SCARECROW]], [[WEAPON_RACK]], [[CRAFTING_PLUS]] and [[ENCHANTING_PLUS]].",
+    "wants": "Coins",
+    "reward": "Island furniture and upgraded stations",
+    "tip": "The two plus stations are the useful items, the rest is decoration."
+  },
+  "CARTOGRAPHER_JAMIE_NPC": {
+    "mark": "flavor",
+    "why": "Talks about nearby villagers."
+  },
+  "CHANTELLE_NPC": {
+    "mark": "worth",
+    "why": "Carnival NPC who sets goals that reward tickets and tokens and tracks your game stats.",
+    "reward": "Carnival tickets and tokens",
+    "tip": "Check her goals before you play games."
+  },
+  "CHRISTOPHER_NPC": {
+    "mark": "flavor",
+    "why": "Offers the island browser to visit other private islands, but the wiki says the menu is switched off for now."
+  },
+  "CHUNK_NPC": {
+    "mark": "worth",
+    "why": "Sells [[SUPERBOOM_TNT]]."
+  },
+  "CLERIC_VEX_NPC": {
+    "mark": "flavor",
+    "why": "Dialogue about nearby water and emerald slimes."
+  },
+  "CLERK_SERAPHINE_NPC": {
+    "mark": "flavor",
+    "why": "Community Center clerk who explains mayor elections and can ring you when voting opens through an Abiphone contact."
+  },
+  "COLD_ENJOYER_NPC": {
+    "mark": "flavor",
+    "why": "Explains cold and cold resistance in the Glacite Tunnels."
+  },
+  "COMBAT_MERCHANT_NPC": {
+    "mark": "worth",
+    "why": "Basic combat shop for [[ROTTEN_FLESH]], [[BONE]], [[STRING]] plus [[ZOMBIE_TALISMAN]], [[SKELETON_TALISMAN]] and the [[BEGINNER_COMBAT_SACK]].",
+    "wants": "Coins",
+    "reward": "Starter combat talismans and sack",
+    "tip": "Buy the talismans early, they cost little."
+  },
+  "CONTEMPLATIVE_PIGLIN_NPC": {
+    "mark": "flavor",
+    "why": "Piglin with flavor lines only."
+  },
+  "COPPER_FORGER_NPC": {
+    "mark": "flavor",
+    "why": "Dialogue about the Golemheart ripper and the Copper Golem pet."
+  },
+  "CRAFTER_CARRIE_NPC": {
+    "mark": "flavor",
+    "why": "Points out where the recipe book is, which is helpful to new players but is just a hint."
+  },
+  "CROESUS_NPC": {
+    "mark": "required",
+    "why": "Lets you buy and open reward chests from past runs.",
+    "wants": "Dungeon chest keys",
+    "reward": "Run loot"
+  },
+  "CULTIST_CALLUM_NPC": {
+    "mark": "worth",
+    "why": "Small enchanting shop with [[EXP_BOTTLE]] and an [[ENCHANTMENT_TABLE]].",
+    "wants": "Coins",
+    "reward": "Enchanting parts"
+  },
+  "CULTIST_SOWKD_NPC": {
+    "mark": "flavor",
+    "why": "Cultist who comments on the water pool."
+  },
+  "CULTIST_STEEYUL_NPC": {
+    "mark": "flavor",
+    "why": "Cultist who talks about the cult."
+  },
+  "CURATOR_NPC": {
+    "mark": "worth",
+    "why": "Runs the Museum where you donate gear for rewards and SkyBlock XP.",
+    "reward": "Museum rewards",
+    "tip": "Donate items you no longer need on your profile."
+  },
+  "DALBREK_NPC": {
+    "mark": "flavor",
+    "why": "Cult of the Fallen Star NPC who talks about the cult."
+  },
+  "DALIR_NPC": {
+    "mark": "flavor",
+    "why": "Cult of the Fallen Star member, only at their meetings."
+  },
+  "DAMIA_NPC": {
+    "mark": "flavor",
+    "why": "Greets you at Shen's Auction and only explains the yearly special edition items.",
+    "tip": "Bidding there needs high Museum milestones."
+  },
+  "DIAMOND_MINER_NPC": {
+    "mark": "flavor",
+    "why": "Dialogue about the diamond reserve."
+  },
+  "DIRT_GUY_NPC": {
+    "mark": "flavor",
+    "why": "Joke NPC fixated on dirt who gives small rewards for dirt items."
+  },
+  "DOUG_NPC": {
+    "mark": "flavor",
+    "why": "Carnival cosmetic seller of [[ZOMBIE_MASK]], [[FROG_MASK]] and the [[CARNIVAL_MASK_BAG]], masks only.",
+    "reward": "Carnival masks"
+  },
+  "DR_STONE_NPC": {
+    "mark": "worth",
+    "why": "Introduces chisels and fossils and rewards new fossils you bring in.",
+    "wants": "New fossils",
+    "reward": "Fossil rewards",
+    "tip": "Pair him with the fossil research center."
+  },
+  "DULIN_NPC": {
+    "mark": "required",
+    "why": "Grants access to Dwarven Base Camp and the Glacite Tunnels, tied to the Beyond the Wall quest.",
+    "wants": "The Beyond the Wall quest",
+    "reward": "Glacite access",
+    "tip": "Do it before going to Glacite."
+  },
+  "DUSK_NPC": {
+    "mark": "worth",
+    "why": "Blacksmith NPC who introduces runecrafting and the runic pedestal, and offers an Abiphone contact after a rune-related kill.",
+    "reward": "Rune introduction and phone contact",
+    "tip": "Come back once you can craft runes."
+  },
+  "EINARY_NPC": {
+    "mark": "worth",
+    "why": "Sells items for north stars."
+  },
+  "ELDER_PAIGE_NPC": {
+    "mark": "flavor",
+    "why": "Introduces enchanting."
+  },
+  "ELISE_NPC": {
+    "mark": "worth",
+    "why": "Wizard tower NPC who gives the Rift necklace when you donate a timecharm found in the Rift.",
+    "wants": "A timecharm from the Rift",
+    "reward": "Rift necklace",
+    "tip": "Late content, skip it before you have beaten the Rift story."
+  },
+  "ELIZABETH_NPC": {
+    "mark": "worth",
+    "why": "Community Center shop host whose list includes [[KISMET_FEATHER]], [[HEAT_CORE]], [[MINION_STORAGE_EXPANDER]] and many upgrades.",
+    "wants": "Community shop currency",
+    "reward": "Community upgrades and items",
+    "tip": "Check what she sells before spending your first coins on anything else."
+  },
+  "EMERALD_MINER_NPC": {
+    "mark": "flavor",
+    "why": "Dialogue about parts of Slimehill."
+  },
+  "EMISSARY_BRAUM_NPC": {
+    "mark": "worth",
+    "why": "Dwarven Mines emissary where you accept and claim commissions, a steady source of mining XP and powder.",
+    "wants": "Finished commissions",
+    "reward": "Commission rewards"
+  },
+  "EMISSARY_CARLTON_NPC": {
+    "mark": "worth",
+    "why": "Emissary on another side of the Mines for commissions, so you can claim without walking back.",
+    "wants": "Finished commissions",
+    "reward": "Commission rewards"
+  },
+  "EMISSARY_CEANNA_NPC": {
+    "mark": "worth",
+    "why": "Emissary for commissions, one of eight scattered through the Mines.",
+    "wants": "Finished commissions",
+    "reward": "Commission rewards"
+  },
+  "EMISSARY_ELIZA_NPC": {
+    "mark": "worth",
+    "why": "Emissary for commissions, one of eight scattered through the Mines.",
+    "wants": "Finished commissions",
+    "reward": "Commission rewards"
+  },
+  "EMISSARY_FRAISER_NPC": {
+    "mark": "worth",
+    "why": "Emissary for commissions, one of eight scattered through the Mines.",
+    "wants": "Finished commissions",
+    "reward": "Commission rewards"
+  },
+  "EMISSARY_LILITH_NPC": {
+    "mark": "worth",
+    "why": "Emissary for commissions, one of eight scattered through the Mines.",
+    "wants": "Finished commissions",
+    "reward": "Commission rewards"
+  },
+  "EMISSARY_WILSON_NPC": {
+    "mark": "worth",
+    "why": "Emissary for commissions, one of eight scattered through the Mines.",
+    "wants": "Finished commissions",
+    "reward": "Commission rewards"
+  },
+  "EMISSARY_LISSANDRA_NPC": {
+    "mark": "worth",
+    "why": "Emissary for commissions, one of eight scattered through the Mines.",
+    "wants": "Finished commissions",
+    "reward": "Commission rewards"
+  },
+  "EMISSARY_SISKO_NPC": {
+    "mark": "worth",
+    "why": "Crystal Hollows emissary who opens commissions, so you do not have to return to the Mines.",
+    "wants": "Finished commissions",
+    "reward": "Commission rewards"
+  },
+  "ENCHANTMENT_NERD_NPC": {
+    "mark": "flavor",
+    "why": "Library NPC that chats about enchanting, and no shop or quest is listed for him."
+  },
+  "ERIHANN_NPC": {
+    "mark": "flavor",
+    "why": "Wizard tower NPC, his old prism imbuing job was removed per the wiki and he now shows as a Garden visitor."
+  },
+  "FANN_NPC": {
+    "mark": "worth",
+    "why": "Pet care trainer who trains your pets for coins, and the repo also lists the [[OWL;4]] pet in her stock.",
+    "wants": "Coins",
+    "tip": "Pet training is covered on the pets chapter."
+  },
+  "FARMER_JACK_NPC": {
+    "mark": "flavor",
+    "why": "Dialogue about Slimehill."
+  },
+  "FARMER_JON_NPC": {
+    "mark": "flavor",
+    "why": "Remembers past sugar cane contests."
+  },
+  "FARMER_RIGBY_NPC": {
+    "mark": "worth",
+    "why": "Farm NPC who gives the First Harvest quest, feed his cow 10 wheat for farming XP and a [[ROOKIE_HOE]].",
+    "wants": "10 wheat",
+    "reward": "Farming XP, SkyBlock XP and a hoe",
+    "tip": "Do this right after the start quest."
+  },
+  "FARMHAND_NPC": {
+    "mark": "worth",
+    "why": "Barn quest giver who asks you to craft a wheat minion.",
+    "wants": "A wheat minion",
+    "reward": "Quest progress"
+  },
+  "FARM_MERCHANT_NPC": {
+    "mark": "worth",
+    "why": "Sells starter crops like [[WHEAT]], [[SUGAR_CANE]], [[PUMPKIN]] and [[ENCHANTED_BONE_MEAL]].",
+    "wants": "Coins",
+    "reward": "Crops and bone meal",
+    "tip": "Buy crops here to skip a farming trip."
+  },
+  "FEAR_MONGERER_NPC": {
+    "mark": "worth",
+    "why": "Spooky event shop with [[TRICK_OR_TREAT_BAG]], [[CANDY_TALISMAN]], [[BAT_RING]] and spooky armor.",
+    "wants": "Candy",
+    "reward": "Candy accessories",
+    "tip": "Event only."
+  },
+  "FEAST_BAKER_SCOTT_NPC": {
+    "mark": "worth",
+    "why": "Harvest Feast event shop selling [[FRESHLY_BAKED_TALISMAN]] to [[FRESHLY_BAKED_HEIRLOOM]].",
+    "wants": "Event items",
+    "reward": "Freshly baked accessories",
+    "tip": "Event only."
+  },
+  "FEAST_CHEF_TED_NPC": {
+    "mark": "flavor",
+    "why": "Harvest Feast NPC who states which crops are in season, no shop of his own."
+  },
+  "FETCHUR_NPC": {
+    "mark": "worth",
+    "why": "Asks for one item per day and pays Mithril Powder and coins for it.",
+    "wants": "The daily item",
+    "reward": "2,500 Mithril Powder and 20,000 coins",
+    "tip": "Check his item every day."
+  },
+  "FISHERMAN_FELIX_NPC": {
+    "mark": "flavor",
+    "why": "Dialogue about food, the Smithmonger and golems."
+  },
+  "FISHERMAN_GERALD_NPC": {
+    "mark": "flavor",
+    "why": "Stands at the fishing outpost, the repo lists no shop and the wiki gives him no role."
+  },
+  "FISHERWOMAN_ENID_NPC": {
+    "mark": "flavor",
+    "why": "Village fisherwoman, the repo lists no shop and the wiki gives her no role."
+  },
+  "FISHING_MERCHANT_NPC": {
+    "mark": "worth",
+    "why": "Starter fishing shop with the [[FISHING_ROD]], [[MINNOW_BAIT]], the [[ANGLER_HELMET]] set and the [[ANGLER_NECKLACE]] line.",
+    "wants": "Coins",
+    "reward": "Early fishing gear",
+    "tip": "Buy the rod here before the first pond."
+  },
+  "FLETCHER_RYU_NPC": {
+    "mark": "flavor",
+    "why": "Talks about the sun and moon and moving to Slimehold."
+  },
+  "FORGE_FOREMAN_NPC": {
+    "mark": "worth",
+    "why": "Forge guide whose Abiphone contact opens the forge menu, costing foul flesh.",
+    "wants": "64 foul flesh",
+    "reward": "Forge menu contact",
+    "tip": "The wiki says it currently does not call when forging ends."
+  },
+  "FOSSIL_EXCAVATOR_NPC": {
+    "mark": "flavor",
+    "why": "Names the fossil research center, a place rather than an NPC with a function."
+  },
+  "FOSSIL_MUNCHER_NPC": {
+    "mark": "worth",
+    "why": "Asks for a daily fossil and gives glacite powder and fossil essence.",
+    "wants": "A fossil",
+    "reward": "Powder and essence"
+  },
+  "FRAGILIS_NPC": {
+    "mark": "flavor",
+    "why": "Shows the handy block guide."
+  },
+  "FRED_NPC": {
+    "mark": "worth",
+    "why": "Grants access to the Forge, but only if you have an Abiphone contact.",
+    "wants": "An Abiphone contact",
+    "reward": "Forge access"
+  },
+  "FRIENDLY_HIKER_NPC": {
+    "mark": "flavor",
+    "why": "Talks about the Hungry Hiker."
+  },
+  "FROSTY_NPC": {
+    "mark": "worth",
+    "why": "Sells and refills the snow cannon."
+  },
+  "FROZEN_ALEX_NPC": {
+    "mark": "worth",
+    "why": "Ice essence shop."
+  },
+  "GARY_NPC": {
+    "mark": "flavor",
+    "why": "Loves snow."
+  },
+  "GAVIN_NPC": {
+    "mark": "worth",
+    "why": "Fishing outpost guide who opens the sea creature guide.",
+    "reward": "Sea creature info",
+    "tip": "Read it before you fish for the first time."
+  },
+  "GEMMA_NPC": {
+    "mark": "worth",
+    "why": "Diamond essence shop; also sells [[PERFECTLY_CUT_DIAMOND]] and [[MINING_OFF_CAMERA]]."
+  },
+  "GENEROW_NPC": {
+    "mark": "worth",
+    "why": "Opens gifting milestones during December."
+  },
+  "GEONATHAN_GREATFORGE_NPC": {
+    "mark": "worth",
+    "why": "Upgrades drills in the Crystal Hollows."
+  },
+  "GEORGE_NPC": {
+    "mark": "flavor",
+    "why": "Pet care NPC, but the repo lists no shop and no wiki role was found."
+  },
+  "GEO_NPC": {
+    "mark": "worth",
+    "why": "Applies gemstones to items."
+  },
+  "GHOST_OF_ARMORSMITH_NPC": {
+    "mark": "flavor",
+    "why": "Spooky Festival ghost that only spawns if you wear Ghostly Boots, and he gives lore only."
+  },
+  "GHOST_OF_BAKING_SPECIALIST_NPC": {
+    "mark": "flavor",
+    "why": "Spooky Festival ghost of a baker that only spawns if you wear Ghostly Boots, lore only."
+  },
+  "GHOST_OF_GAME_AGENT_NPC": {
+    "mark": "flavor",
+    "why": "Spooky Festival ghost of a game agent that only spawns if you wear Ghostly Boots, lore only."
+  },
+  "GHOST_OF_GOON_NPC": {
+    "mark": "flavor",
+    "why": "Spooky Festival ghost of a goon that only spawns if you wear Ghostly Boots, lore only."
+  },
+  "GHOST_OF_WARREN_NPC": {
+    "mark": "flavor",
+    "why": "Bazaar Alley ghost that only spawns if you wear Ghostly Boots during the Spooky Festival, and she can also show up as a Garden visitor."
+  },
+  "GIMLEY_NPC": {
+    "mark": "flavor",
+    "why": "Dwarven tavern regular that only burps."
+  },
+  "GLADIATOR_NPC": {
+    "mark": "flavor",
+    "why": "Used to run the colosseum duel queue, now he says the arena is closed."
+  },
+  "GOLD_FORGER_NPC": {
+    "mark": "flavor",
+    "why": "Talks about the Gold Golem pet."
+  },
+  "GOLEMSMITH_GABRIEL_NPC": {
+    "mark": "worth",
+    "why": "Opens the Golemforge chapters, the quest-style progress menu of this island.",
+    "reward": "Chapter progress",
+    "tip": "Check the chapter menu before wandering."
+  },
+  "GOLEMSMITH_GERTRUDE_NPC": {
+    "mark": "worth",
+    "why": "Sells [[GOLEMHEART]], the [[COPPER_GOLEM;0]] pet and the engines from [[SMALL_COPPER_ENGINE]] to [[GIANT_IRON_ENGINE]].",
+    "wants": "Coins",
+    "reward": "Golem items and engines"
+  },
+  "GRANDMA_WOLF_NPC": {
+    "mark": "worth",
+    "why": "Gives the Grandma Wolf pet.",
+    "reward": "Grandma Wolf pet"
+  },
+  "GRANDPA_WOLF_NPC": {
+    "mark": "flavor",
+    "why": "Introduces frozen corpse milestones."
+  },
+  "GREGORY_NPC": {
+    "mark": "worth",
+    "why": "End shop that sells [[ARROW]] and a [[DECENT_BOW]] while the dragon is alive."
+  },
+  "GRUMBLEFOOT_NPC": {
+    "mark": "worth",
+    "why": "Wizard tower NPC who sells the [[HUB_WIZARD_TOWER_TRAVEL_SCROLL]] fast travel scroll.",
+    "reward": "Travel scroll",
+    "tip": "Handy once you get tired of walking."
+  },
+  "GUARD_GORNUM_NPC": {
+    "mark": "flavor",
+    "why": "Introduces mithril grubbers."
+  },
+  "GUBER_NPC": {
+    "mark": "flavor",
+    "why": "Runs the End race with small rewards."
+  },
+  "GUILDFORD_NPC": {
+    "mark": "flavor",
+    "why": "Runs races in the dungeon hub."
+  },
+  "GULLIVER_NPC": {
+    "mark": "flavor",
+    "why": "Lets you join the chicken race."
+  },
+  "GUY_NPC": {
+    "mark": "worth",
+    "why": "Caverns NPC who upgrades your personal bank, so he is worth visiting once your bank account fills up.",
+    "wants": "Coins",
+    "reward": "A larger personal bank"
+  },
+  "GWENDOLYN_NPC": {
+    "mark": "required",
+    "why": "Sells the Crystal Hollows pass, so you must talk to her to go.",
+    "wants": "Coins",
+    "reward": "Crystal Hollows access"
+  },
+  "GWYNNIE_NPC": {
+    "mark": "flavor",
+    "why": "Fishing outpost NPC who explains the four fishing stats, no shop."
+  },
+  "HAYMITCH_NPC": {
+    "mark": "flavor",
+    "why": "Gives tips for exploring the den."
+  },
+  "HENDRIK_NPC": {
+    "mark": "flavor",
+    "why": "Talks about fishing in the area."
+  },
+  "HOOTIE_NPC": {
+    "mark": "flavor",
+    "why": "Name matches Fann's owl, and no shop or quest was found for this entry."
+  },
+  "HOPPITY_NPC": {
+    "mark": "worth",
+    "why": "Egg hunt NPC who exchanges chocolate eggs for rewards.",
+    "wants": "Chocolate eggs from the hunt",
+    "reward": "Hunt rewards",
+    "tip": "Only during the hunt."
+  },
+  "HORNUM_NPC": {
+    "mark": "flavor",
+    "why": "Tavern regular who gives a Dwarven Tankard after you type burp in chat."
+  },
+  "HUB_GAME_UPDATE_NPC": {
+    "mark": "flavor",
+    "why": "Penelope tells you about the reworked Golemforge and Deep Caverns islands, nothing more."
+  },
+  "HUB_SELECTOR_NPC": {
+    "mark": "worth",
+    "why": "Village portal NPC who moves you between hub servers, even to a random one.",
+    "reward": "Server switch",
+    "tip": "Use it if the hub is crowded."
+  },
+  "HUNGRY_HIKER_NPC": {
+    "mark": "flavor",
+    "why": "Asks for food."
+  },
+  "HUNGRY_PIGLIN_NPC": {
+    "mark": "flavor",
+    "why": "Reacts when you jump beneath a piglin."
+  },
+  "HUNTER_AVA_NPC": {
+    "mark": "flavor",
+    "why": "Talks about her hunt and Trevor."
+  },
+  "HUSBANDRY_MERCHANT_NPC": {
+    "mark": "worth",
+    "why": "Sells animal drops like [[RAW_BEEF]], [[LEATHER]] and [[WOOL]]."
+  },
+  "HYPIXEL_DISCORD_NPC": {
+    "mark": "flavor",
+    "why": "Village NPC that points to the Hypixel Discord, where linking gives a small cosmetic reward."
+  },
+  "IAN_NPC": {
+    "mark": "flavor",
+    "why": "Ironman guild NPC that explains Ironman mode and offers the profile."
+  },
+  "IKE_NPC": {
+    "mark": "worth",
+    "why": "Rewards you for killing different mob types.",
+    "wants": "Kills of different mobs",
+    "reward": "Rewards"
+  },
+  "IRON_FORGER_NPC": {
+    "mark": "flavor",
+    "why": "Dialogue about the Iron Golem pet."
+  },
+  "IVAN_NPC": {
+    "mark": "flavor",
+    "why": "Ironman guild NPC about converting an Ironman profile back."
+  },
+  "IVY_NPC": {
+    "mark": "flavor",
+    "why": "Ironman guild NPC about Ironman mining."
+  },
+  "JACOBUS_NPC": {
+    "mark": "worth",
+    "why": "Thaumaturgist who sells accessory bag size upgrades, 2 slots each, for coins.",
+    "wants": "Coins",
+    "reward": "Extra accessory slots",
+    "tip": "Prices rise with each upgrade, so buy in order."
+  },
+  "JACOB_NPC": {
+    "mark": "worth",
+    "why": "Farmhouse contest host where you harvest chosen crops for medals.",
+    "reward": "Medals for Anita",
+    "tip": "Do contests every few days."
+  },
+  "JAKE_NPC": {
+    "mark": "worth",
+    "why": "Sells animal axes like [[COW_AXE]] and [[PIG_AXE]] after you bring him animals."
+  },
+  "JAX_NPC": {
+    "mark": "worth",
+    "why": "Archery range seller of [[ARROW]] up to [[NANSORB_ARROW]] and the [[ARROW_SWAPPER]].",
+    "wants": "Coins",
+    "reward": "Arrow variants",
+    "tip": "Buy the better arrows only after Target Practice."
+  },
+  "JIMMY_NPC": {
+    "mark": "flavor",
+    "why": "Security Hall recruit tied to the Safety First quest, no shop."
+  },
+  "JOTRAELINE_GREATFORGE_NPC": {
+    "mark": "worth",
+    "why": "Upgrades drills."
+  },
+  "KARIS_NPC": {
+    "mark": "flavor",
+    "why": "Abiphones & Co. clerk who talks about Udel and where to find better phones."
+  },
+  "KARL_NPC": {
+    "mark": "flavor",
+    "why": "Complains about not being allowed to start enchanting."
+  },
+  "KAT_NPC": {
+    "mark": "worth",
+    "why": "Pet care NPC who upgrades pet rarity over a waiting time.",
+    "wants": "A pet, coins and upgrade items",
+    "reward": "A higher rarity pet",
+    "tip": "Plan your pet upgrades."
+  },
+  "LAPIS_MINER_NPC": {
+    "mark": "flavor",
+    "why": "Gives enchanting tips."
+  },
+  "LAZY_MINER_NPC": {
+    "mark": "worth",
+    "why": "Mining district NPC who gives the Cobblestone Quota quest and a stone pickaxe, so he is where mining starts.",
+    "wants": "16 cobblestone",
+    "reward": "Mining XP, SkyBlock XP and a silverfish pet",
+    "tip": "Do it as one of your first quests."
+  },
+  "LEATHERWORKER_LIAM_NPC": {
+    "mark": "flavor",
+    "why": "Talks about lift operators."
+  },
+  "LIBRARIAN_LYNN_NPC": {
+    "mark": "flavor",
+    "why": "Sells [[EMERALD]] for coins, a trade you rarely need."
+  },
+  "LIBRARIAN_NPC": {
+    "mark": "worth",
+    "why": "Master Librarian sells [[BOOK]], [[EXP_BOTTLE]] and level 1 enchant books like [[SHARPNESS;1]], [[PROTECTION;1]] and [[EFFICIENCY;1]].",
+    "wants": "Coins",
+    "reward": "Starter enchant books",
+    "tip": "Fine for the first few levels of gear, then you enchant on your own."
+  },
+  "LIFT_OPERATOR_NPC": {
+    "mark": "worth",
+    "why": "Opens chapters and a teleport menu between cavern areas."
+  },
+  "LIZ_NPC": {
+    "mark": "worth",
+    "why": "Trade Center shop that sells coin-themed items like [[GOLDEN_BOUNTY]], [[AVARICIOUS_CHALICE]] and [[FRESHLY_MINTED_COINS]] for Stock of Stonks.",
+    "wants": "Stock of Stonks, only while the mayor has the Stock Exchange perk",
+    "reward": "Parts for coin gear",
+    "tip": "Otherwise she tells you to come back later, so check the mayor first."
+  },
+  "LONELY_PHILOSOPHER_NPC": {
+    "mark": "worth",
+    "why": "Sells the [[HUB_CASTLE_TRAVEL_SCROLL]] fast travel to the castle.",
+    "reward": "Travel scroll",
+    "tip": "Pair with the wizard scroll."
+  },
+  "LONE_ADVENTURER_NPC": {
+    "mark": "worth",
+    "why": "Sells a void sword and asks you to kill 5 endermen.",
+    "wants": "5 endermen",
+    "reward": "Void sword"
+  },
+  "LUCIUS_NPC": {
+    "mark": "worth",
+    "why": "Wilderness seller of the [[SHADY_RING]] and its upgrades [[CROOKED_ARTIFACT]] and [[SEAL_OF_THE_FAMILY]], each unlocked by buying a set number of Dark Auction items.",
+    "reward": "The crooked accessory line",
+    "tip": "Do not rush him, it is a late coin-sink accessory path."
+  },
+  "LUDLETH_NPC": {
+    "mark": "worth",
+    "why": "Farm NPC whose only repo stock is the [[ROSE_DRAGON;4]] pet, a cosmetic-leaning pet pickup.",
+    "reward": "Rose dragon pet",
+    "tip": "His price and requirements were not confirmed, so read the item page before saving up."
+  },
+  "LUKAS_THE_AQUARIST_NPC": {
+    "mark": "worth",
+    "why": "Year of the Seal shop with [[SEAL_TALISMAN]], [[SEAL_RING]] and the [[SEAL;0]] pet.",
+    "wants": "Event items",
+    "reward": "Seal items",
+    "tip": "Event only."
+  },
+  "LUMBER_JACK_NPC": {
+    "mark": "worth",
+    "why": "Foraging camp NPC who starts the foraging tutorial quest and rewards a [[PROMISING_AXE]].",
+    "wants": "20 oak logs",
+    "reward": "Axe and XP",
+    "tip": "Do it early."
+  },
+  "LUMBER_MERCHANT_NPC": {
+    "mark": "worth",
+    "why": "Sells logs, [[STICK]] and axes from [[ROOKIE_AXE]] to [[EFFICIENT_AXE]].",
+    "wants": "Coins",
+    "reward": "Logs and axes"
+  },
+  "LUMINA_NPC": {
+    "mark": "worth",
+    "why": "Sells [[TORCH]] and [[INFINI_TORCH]] for lighting caves."
+  },
+  "MAAIKE_NPC": {
+    "mark": "flavor",
+    "why": "Talks about the island and its NPCs."
+  },
+  "MADAME_ELEANOR_Q_GOLDSWORTH_III_NPC": {
+    "mark": "worth",
+    "why": "Museum NPC who stores donated items for SkyBlock XP together with the Curator."
+  },
+  "MADDOX_THE_SLAYER_NPC": {
+    "mark": "required",
+    "why": "Tavern host who starts every slayer quest, so you must talk to him before any boss.",
+    "wants": "Coins for the boss tier",
+    "reward": "Slayer XP and boss drops",
+    "tip": "Read the slayers chapter for tier costs."
+  },
+  "MAD_REDSTONE_ENGINEER_NPC": {
+    "mark": "worth",
+    "why": "Sells redstone parts like [[REDSTONE]], [[DAYLIGHT_DETECTOR]], [[LEVER]] and [[TNT]]."
+  },
+  "MALIK_NPC": {
+    "mark": "worth",
+    "why": "Upgrades and salvages items, and opens the wither and undead essence shops; also sells [[INFINITE_SPIRIT_LEAP]] and [[SECRET_TRACKER]]."
+  },
+  "MARCO_NPC": {
+    "mark": "worth",
+    "why": "Flower house NPC who starts Marco the Artist, craft rose red dye from 5 poppies for a spray can and canvas room access.",
+    "wants": "5 poppies",
+    "reward": "Spray can and canvas portal"
+  },
+  "MARIGOLD_NPC": {
+    "mark": "worth",
+    "why": "Gold essence shop for perks."
+  },
+  "MASON_NPC": {
+    "mark": "flavor",
+    "why": "Talks about the Treasure Hunter."
+  },
+  "MATHS_ENJOYER_NPC": {
+    "mark": "flavor",
+    "why": "Explains the accessory power formula, no shop or quest."
+  },
+  "MAXWELL_NPC": {
+    "mark": "worth",
+    "why": "Thaumaturgist who handles your power stone and magical power, so anyone collecting accessories visits him.",
+    "wants": "A power stone and accessories",
+    "reward": "Power stone selection",
+    "tip": "Revisit after buying new accessories."
+  },
+  "MICHAEL_NPC": {
+    "mark": "flavor",
+    "why": "Introduces mob types."
+  },
+  "MINING_MERCHANT_NPC": {
+    "mark": "worth",
+    "why": "Mining district shop with [[STONE_PICKAXE]], [[BEGINNER_MINING_SACK]], [[COAL]] and [[COBBLESTONE]].",
+    "wants": "Coins",
+    "reward": "Starter pickaxe and mining sack",
+    "tip": "Buy the sack early, it saves inventory space."
+  },
+  "MINTRESS_NPC": {
+    "mark": "flavor",
+    "why": "Golemforge NPC who only talks about coins."
+  },
+  "MOBY_NPC": {
+    "mark": "worth",
+    "why": "Introduces chum and sells [[EMPTY_CHUM_BUCKET]], [[CHUM_SINKER]] and [[MOBYS_SHEARS]]."
+  },
+  "MORT_NPC": {
+    "mark": "required",
+    "why": "Lets you enter the catacombs and queue through party finder."
+  },
+  "NICOLE_NPC": {
+    "mark": "flavor",
+    "why": "Wizard tower NPC who talks about the Calamity and the Breach."
+  },
+  "NOVICE_NORMANDY_NPC": {
+    "mark": "flavor",
+    "why": "Explains how to obtain golemhearts, so useful as a hint but not needed."
+  },
+  "OLD_MAN_DUKE_NPC": {
+    "mark": "worth",
+    "why": "Sells the andesite chunks from [[SMALL_ANDESITE_CHUNK]] to [[GIANT_ANDESITE_CHUNK]] that upgrade the Rock pet."
+  },
+  "OLD_MAN_GARRY_NPC": {
+    "mark": "flavor",
+    "why": "Introduces mines events."
+  },
+  "OLD_MAN_LIMESTONE_NPC": {
+    "mark": "worth",
+    "why": "Golemforge seller of the common [[ROCK;0]] pet.",
+    "reward": "Rock pet"
+  },
+  "OPHELIA_NPC": {
+    "mark": "worth",
+    "why": "Dungeon shop for dungeon potions, [[CLEAVER]] and [[UNDEAD_BOW]]."
+  },
+  "ORINGO_NPC": {
+    "mark": "worth",
+    "why": "Pet shop with [[GIRAFFE;0]], [[BLUE_WHALE;0]], [[TIGER;0]] and more rarities of each.",
+    "reward": "Pets",
+    "tip": "Open the pets chapter to judge which ones are worth the coins."
+  },
+  "OZANNE_NPC": {
+    "mark": "flavor",
+    "why": "Thaumaturgist who only pays for accessory reforges done before April 2022, so there is nothing left for you to gain."
+  },
+  "PAT_NPC": {
+    "mark": "worth",
+    "why": "Graveyard merchant selling [[GRAVEL]] and [[FLINT]] for the Flint Bros quest.",
+    "reward": "Flint and gravel"
+  },
+  "PEARL_DEALER_NPC": {
+    "mark": "worth",
+    "why": "End shop for [[ENDER_STONE]], [[OBSIDIAN]], [[SILENT_PEARL]] and [[STONK_PICKAXE]]."
+  },
+  "PESTHUNTER_PHILLIP_NPC": {
+    "mark": "worth",
+    "why": "Garden shop trading pests for [[BIOHAZARD_HELMET]], [[PEST_TRAP]] and more."
+  },
+  "PIGLIN_CHIEF_NPC": {
+    "mark": "flavor",
+    "why": "Piglin chief with no dialogue."
+  },
+  "PIG_SHOP_NPC": {
+    "mark": "worth",
+    "why": "Year of the Pig event shop selling [[PIG;0]], [[SHINY_ORB]] and [[DANTE_RING]]."
+  },
+  "PLUMBER_JOE_NPC": {
+    "mark": "worth",
+    "why": "Fishing outpost seller of [[PLUMBER_SPONGE]] and [[SUPER_SCRUBBER]]."
+  },
+  "PROFESSOR_WYND_NPC": {
+    "mark": "flavor",
+    "why": "Weather station professor who explains weather."
+  },
+  "PUZZLER_NPC": {
+    "mark": "worth",
+    "why": "Gives a puzzle for a one-time powder reward.",
+    "wants": "Solve the puzzle",
+    "reward": "2,500 Mithril Powder"
+  },
+  "QUEEN_MISMYLA_NPC": {
+    "mark": "flavor",
+    "why": "Talks about the current king."
+  },
+  "REDSTONE_MINER_NPC": {
+    "mark": "worth",
+    "why": "Rewards an accessory bag slot upgrade for redstone.",
+    "wants": "Redstone",
+    "reward": "Accessory bag slots"
+  },
+  "RESEARCHER_BERYL_NPC": {
+    "mark": "worth",
+    "why": "Fossil essence shop, also sells [[SUSPICIOUS_SCRAP]] and [[CHISEL]]."
+  },
+  "RESEARCHER_JADE_NPC": {
+    "mark": "flavor",
+    "why": "Talks about the Lotus Atoll."
+  },
+  "RHYS_NPC": {
+    "mark": "required",
+    "why": "Unlocks the Dwarven Mines and Heart of the Mountain after the caverns chapters.",
+    "wants": "The Deep Caverns chapters",
+    "reward": "Dwarven Mines access"
+  },
+  "RICHARD_NPC": {
+    "mark": "flavor",
+    "why": "Trade Center NPC who runs Stonks auctions only with a mayor perk."
+  },
+  "RICK_NPC": {
+    "mark": "worth",
+    "why": "Gives a promising shovel for 2 iron ingots, part of the Flint Bros quest.",
+    "wants": "2 iron ingots",
+    "reward": "Promising Shovel"
+  },
+  "ROSETTA_NPC": {
+    "mark": "worth",
+    "why": "Armor seller with [[IRON_HELMET]], [[ROSETTA_HELMET]] and [[SQUIRE_HELMET]]."
+  },
+  "ROYAL_RESIDENT_NEIGHBOR_NPC": {
+    "mark": "flavor",
+    "why": "Complains about a neighbor."
+  },
+  "ROYAL_RESIDENT_NPC": {
+    "mark": "flavor",
+    "why": "Talks at length."
+  },
+  "ROYAL_RESIDENT_SNOOTY_NPC": {
+    "mark": "flavor",
+    "why": "Refuses to talk."
+  },
+  "RUSTY_NPC": {
+    "mark": "worth",
+    "why": "Gives [[RUSTYS_MINECART]] and sells lost one-time items.",
+    "reward": "Rusty's minecart"
+  },
+  "SALESMAN_NPC": {
+    "mark": "flavor",
+    "why": "Village NPC with no shop and no role on the wiki."
+  },
+  "SARGWYN_NPC": {
+    "mark": "flavor",
+    "why": "Tavern regular who only burps."
+  },
+  "SCOOP_NPC": {
+    "mark": "flavor",
+    "why": "Mountain NPC whose only stock is a [[SNOW_SHOVEL]], mostly a winter-themed tool."
+  },
+  "SCORPIUS_LAWYER_NPC": {
+    "mark": "flavor",
+    "why": "Joke NPC next to the jailed Scorpius."
+  },
+  "SCORPIUS_SPECIAL_MAYOR_MONSTER": {
+    "mark": "flavor",
+    "why": "Disgraced special mayor now imprisoned, dialogue only."
+  },
+  "SCOUT_PLINIUS_NPC": {
+    "mark": "flavor",
+    "why": "Talks about Glacite Tunnels and cold."
+  },
+  "SCOUT_SCARDIUS_NPC": {
+    "mark": "flavor",
+    "why": "Explains how to hurt glacite maniacs."
+  },
+  "SCRAPIN_SALLY_NPC": {
+    "mark": "flavor",
+    "why": "Scrapes copper blocks and swaps places with Waxin' Wally."
+  },
+  "SECURITY_CLERK_NPC": {
+    "mark": "worth",
+    "why": "Gives the safety badge after Brigette's quiz in Safety First."
+  },
+  "SECURITY_SLOTH_NPC": {
+    "mark": "flavor",
+    "why": "Security Hall NPC that warns about suspicious mods and risks."
+  },
+  "SEYMOUR_NPC": {
+    "mark": "flavor",
+    "why": "Fashion shop with tuxedo sets like [[CHEAP_TUXEDO_CHESTPLATE]]."
+  },
+  "SHAGGY_NPC": {
+    "mark": "worth",
+    "why": "Introduces Arachne and sells [[ARACHNE_CRYSTAL]]."
+  },
+  "SHANIA_NPC": {
+    "mark": "flavor",
+    "why": "Farm cow used in First Harvest quest."
+  },
+  "SHENS_AGENT_NPC": {
+    "mark": "flavor",
+    "why": "Regalia room NPC that introduces the room and points to Damia."
+  },
+  "SHEPHERD_NPC": {
+    "mark": "flavor",
+    "why": "Asks you to shear all his sheep at once."
+  },
+  "SHEPHERD_STELLA_NPC": {
+    "mark": "flavor",
+    "why": "Talks about leads and slimeballs."
+  },
+  "SHERRY_NPC": {
+    "mark": "worth",
+    "why": "Sells [[FESTIVE_SINKER]], [[ICE_BAIT]] and [[LARGE_WINTER_SACK]]."
+  },
+  "SHIFTY_NPC": {
+    "mark": "worth",
+    "why": "Wilderness tavern seller of [[TUTTI_FRUTTI_POISON]], [[DR_PAPER]] and [[SLAYER_ENERGY_DRINK]]."
+  },
+  "SILNAR_NPC": {
+    "mark": "flavor",
+    "why": "Gives a fallen star lozenge to players wearing a fallen star helmet."
+  },
+  "SIRIUS_NPC": {
+    "mark": "worth",
+    "why": "Wilderness NPC who hosts the Dark Auction and admits players with enough coins."
+  },
+  "SKYMART_NPC": {
+    "mark": "worth",
+    "why": "Garden shop with [[BIOFUEL]], [[SAM_SCYTHE]] and [[GARDEN_SCYTHE]]."
+  },
+  "SMELTER_SIENNA_NPC": {
+    "mark": "worth",
+    "why": "Coal Mine NPC who runs the Smeltin' Time quest for a smelting talisman."
+  },
+  "SMITHMONGER_NPC": {
+    "mark": "worth",
+    "why": "Sells reforge stones like [[REFINED_AMBER]], [[TOIL_LOG]], [[GORDIAN_KNOT]] and [[BLADE_OIL]]."
+  },
+  "SNOTS_NPC": {
+    "mark": "flavor",
+    "why": "Only sniffles."
+  },
+  "SORHEN_NPC": {
+    "mark": "flavor",
+    "why": "Introduces suspicious scrap."
+  },
+  "SPACEMAN_NPC": {
+    "mark": "worth",
+    "why": "Tracks your garden visitor progress."
+  },
+  "SPIDER_TAMER_NPC": {
+    "mark": "worth",
+    "why": "Sells [[ARACHNE_SANCTUARY_TRAVEL_SCROLL]] and spider essence perks after Arachne has been killed."
+  },
+  "SPOT_NPC": {
+    "mark": "worth",
+    "why": "Cat NPC tied to the Gold Golem pet that appears at ten spots, and clicking all of them gives a Feline Blueprint Scrap.",
+    "wants": "Click each spot",
+    "reward": "Feline blueprint scrap",
+    "tip": "Clicking repeatedly moves it to the next spot."
+  },
+  "ST_JERRY_NPC": {
+    "mark": "worth",
+    "why": "Gives a green gift after you find all the white gifts."
+  },
+  "SUNNY_NPC": {
+    "mark": "flavor",
+    "why": "Professor Wynd's cat, only makes sounds."
+  },
+  "SUSAN_NPC": {
+    "mark": "worth",
+    "why": "Community Center NPC who recruits for Safety Squad and gives Security Hall access."
+  },
+  "TALBOT_NPC": {
+    "mark": "worth",
+    "why": "Sells items for pelts, like [[PELT_BELT]] and [[PEST_VEST]]."
+  },
+  "TAL_KER_NPC": {
+    "mark": "flavor",
+    "why": "Grand Library resident who rambles."
+  },
+  "TAMMY_NPC": {
+    "mark": "flavor",
+    "why": "Explains the animals Trevor wants."
+  },
+  "TARWEN_NPC": {
+    "mark": "flavor",
+    "why": "Tavern regular who burps."
+  },
+  "TAYLOR_NPC": {
+    "mark": "flavor",
+    "why": "Cosmetics shop for gems."
+  },
+  "TERRY_NPC": {
+    "mark": "worth",
+    "why": "Sells reforge stones such as [[SALT_CUBE]] and [[RUSTY_ANCHOR]]."
+  },
+  "THE_HANDLER_NPC": {
+    "mark": "worth",
+    "why": "Hexatorum NPC who gives access to the Hex."
+  },
+  "THOMAS_PICKSON_JR_NPC": {
+    "mark": "worth",
+    "why": "Golemforge pickaxe seller with [[COPPER_PICKAXE]], [[IRON_PICKAXE]], [[ONYX]] and ingots.",
+    "wants": "Coins",
+    "reward": "Pickaxes and ingots"
+  },
+  "THONDIN_NPC": {
+    "mark": "flavor",
+    "why": "Cult of the Fallen Star member at their meetings."
+  },
+  "TIA_THE_FAIRY_NPC": {
+    "mark": "worth",
+    "why": "Wilderness NPC for fairy souls, turning in gives XP and backpack slots."
+  },
+  "TONY_SHOP_NPC": {
+    "mark": "worth",
+    "why": "Sells tier 12 farming minions like [[WHEAT_GENERATOR_12]]."
+  },
+  "TOOLSMITH_TOM_NPC": {
+    "mark": "flavor",
+    "why": "Dialogue about his pickaxe business."
+  },
+  "TORNORA_NPC": {
+    "mark": "flavor",
+    "why": "Palace NPC who talks about the current king."
+  },
+  "TREASURE_HUNTER_NPC": {
+    "mark": "flavor",
+    "why": "Sells hints to treasure chests for coins."
+  },
+  "TREVOR_NPC": {
+    "mark": "worth",
+    "why": "Trapper who sends you to hunt animals for pelts.",
+    "wants": "Hunt the marked animal",
+    "reward": "Pelts"
+  },
+  "TYASHOI_ALCHEMIST_NPC": {
+    "mark": "worth",
+    "why": "Great Spook shop with [[GREAT_SPOOK_HELMET]] to [[GREAT_SPOOK_SWORD]]."
+  },
+  "TYZZO_NPC": {
+    "mark": "worth",
+    "why": "Dragon essence shop and the Draconic Altar."
+  },
+  "UDIUM_NPC": {
+    "mark": "flavor",
+    "why": "Wizard tower NPC that returns items moved into the Rift by bugs."
+  },
+  "VARGUL_NPC": {
+    "mark": "worth",
+    "why": "Great Spook shop with [[SCARE_FRAGMENT]] and [[SLEEPY_HOLLOW]]."
+  },
+  "VINCENT_NPC": {
+    "mark": "flavor",
+    "why": "Dye artist NPC."
+  },
+  "VOIDFISHER_VICTOR_NPC": {
+    "mark": "flavor",
+    "why": "Golemforge fisher who talks about failed fishing attempts."
+  },
+  "WALTER_NPC": {
+    "mark": "worth",
+    "why": "Sells [[SUPERBOOM_TNT]] for coins."
+  },
+  "WEAPONSMITH_NPC": {
+    "mark": "worth",
+    "why": "Sells [[UNDEAD_SWORD]], [[BOW]] and [[WITHER_BOW]]."
+  },
+  "WINDMILL_OPERATOR_NPC": {
+    "mark": "flavor",
+    "why": "Sells the same crops as the Farm Merchant."
+  },
+  "WIZARDS_ASSISTANT_NPC": {
+    "mark": "worth",
+    "why": "Sells dimensional infusions after the Breach."
+  },
+  "WIZARD_NPC": {
+    "mark": "worth",
+    "why": "Applies dimensional infusions for the Rift portal."
+  },
+  "WOOL_WEAVER_NPC": {
+    "mark": "flavor",
+    "why": "Builder cosmetic shop with [[STAINED_CLAY]] colours."
+  },
+  "ZARINA_NPC": {
+    "mark": "worth",
+    "why": "Upgrades the Midas sword and Midas staff.",
+    "wants": "The Midas items",
+    "reward": "An upgraded Midas weapon"
+  },
+  "ZOG_NPC": {
+    "mark": "worth",
+    "why": "Pet care seller of pet items like [[PET_ITEM_COMBAT_SKILL_BOOST_COMMON]]."
+  },
+  "ADVENTURER_SAUL_NPC": {
+    "mark": "worth",
+    "why": "Lets you enter the catacombs solo."
+  },
+  "GLACITE_BOWMAN_MONSTER": {
+    "mark": "flavor",
+    "why": "Glacite Bowman is a hostile mob of the glacite mineshafts that the repo lists with the NPC items, so there is nothing to talk to."
+  },
+  "GLACITE_CAVER_MONSTER": {
+    "mark": "flavor",
+    "why": "Glacite Caver is a hostile mob of the glacite mineshafts that the repo lists with the NPC items, so there is nothing to talk to."
+  },
+  "GLACITE_MAGE_MONSTER": {
+    "mark": "flavor",
+    "why": "Glacite Mage is a hostile mob of the glacite mineshafts that the repo lists with the NPC items, so there is nothing to talk to."
+  },
+  "GLACITE_MUTT_MONSTER": {
+    "mark": "flavor",
+    "why": "Glacite Mutt is a hostile mob of the glacite mineshafts that the repo lists with the NPC items, so there is nothing to talk to."
+  }
+}

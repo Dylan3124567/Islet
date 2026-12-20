@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "islet:tank_miner"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "islet:tank_miner"
+   }
+  ]
+ }
+}

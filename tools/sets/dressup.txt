@@ -1,0 +1,1315 @@
+[CHEAP_TUXEDO]
+; rented. crooked bow tie, coat a size too wide
+A=3c3a42 cloth
+B=3c3a42 cloth
+C=e8e4da cloth
+D=b8283a cloth
+:chest coat
+@6,2
+iiii
+hiih
+.hh.
+@6,3
+p.oo
+.no.
+@7,6
+iK
+hh
+iK
+hh
+hh
+:back
+@3,6
+.b
+.b
+.b
+.b
+:legs pants
+@4,5
+.0
+:boots shoes
+A=2c2a30 leather
+B=2c2a30 leather
+:icon boots
+................
+................
+................
+..gggg....gggg..
+..gkig....gkig..
+..gjhg....gjhg..
+.000000..000000.
+.055430..054430.
+.05W430..054W30.
+0554430..0544430
+055W4300054W4430
+0WW5443005444WW0
+0554443005444430
+0000000000000000
+0111111001111110
+................
+[FANCY_TUXEDO]
+; white jacket, black lapels, a rose in the buttonhole
+A=f0eef2 cloth
+B=26242c cloth
+C=ffffff cloth
+D=d8203a cloth
+E=f2c84a metal
+:chest coat
+@4,3
+bbiijjcc
+.bbijcb.
+.bbbbbb.
+..bbbb..
+..abba..
+@6,3
+aKKa
+@4,5
+p
+n
+@7,8
+w
+@7,11
+v
+:front
+@0,0
+bbiijjbb
+.bKKKKb.
+p.bijb..
+n.bbbb..
+...bb...
+...w....
+........
+...v....
+:back
+@3,6
+.1
+.1
+.1
+:legs pants
+A=26242c cloth
+B=26242c cloth
+@2,3
+.c
+.c
+.c
+.c
+.c
+.c
+@13,3
+c
+c
+c
+c
+c
+c
+:boots shoes
+A=26242c leather
+B=f0eef2 leather
+[ELEGANT_TUXEDO]
+; midnight velvet, silk lapels, gold chain and cufflinks
+A=1c1a3a cloth
+B=3a3a78 metal
+C=fbf6ea cloth
+D=f2c43a metal
+E=8a1c3a cloth
+:chest coat
+@4,3
+cdiijjcb
+.cdijcb.
+.ddttcb.
+..dttb..
+...tt...
+@7,3
+vt
+@5,9
+p.....
+.ppoo.
+....on
+@1,11
+q
+@14,11
+p
+:front
+@0,0
+ddiijjcc
+.ddijcc.
+.ddttcc.
+..dttc..
+...tt...
+........
+.p......
+..ppo...
+....opo.
+:back
+@3,6
+.1
+.1
+.1
+:arm
+@0,9
+q..q..q..q..
+:legs pants
+B=3a3a78 metal
+@2,3
+.d
+.d
+.d
+.d
+.d
+.d
+@13,3
+d
+c
+c
+c
+c
+b
+@3,3
+D
+D
+D
+D
+D
+D
+D
+D
+D
+@12,3
+D
+D
+D
+D
+D
+D
+D
+D
+D
+:boots shoes
+B=f2c43a metal
+[OXFORD_SHOES]
+; polished brown brogues with punched holes
+A=7a4222 leather
+B=3a1e10 leather
+C=e8d8b8 cloth
+:boots shoes
+@3,9
+h
+h
+@2,11
+K.K
+@11,11
+K.K
+[DASHING]
+; loafers with a tassel and a lot of shine
+A=8c1c2c leather
+B=2a1014 leather
+D=f2c43a metal
+:boots shoes
+@2,10
+qp
+@10,10
+qp
+@3,11
+o
+@11,11
+o
+[CASHMERE_JACKET]
+; camel coloured, shawl collar, so soft
+A=d2a878 fur
+B=a87a4c fur
+C=f4ead8 cloth
+D=5a3820 leather
+:chest coat
+@6,3
+iiii
+hijh
+.ih.
+@6,8
+p
+@6,11
+p
+:back
+@0,1
+bbbbbbbb
+.bbbbbb.
+[SATIN_TROUSERS]
+; they shine from here to the museum
+A=e8dce8 metal
+B=b08ac0 cloth
+:legs bells
+@4,4
+5
+5
+5
+@11,5
+5
+5
+@5,9
+5
+4
+@2,2
+BBBBBBBBBBBB
+@3,12
+BBBB
+@9,12
+BBBB
+[VELVET_TOP_HAT]
+; plum velvet, silk band
+A=5c1e58 fur
+B=e0b44a metal
+:hat tophat
+@5,2
+4
+4
+3
+[PARTY_HAT]
+; carnival green with confetti and a card in the band
+A=1f9a42 cloth
+B=f2c43a metal
+C=f4f4f4 cloth
+D=e83a5a cloth
+E=3a7af0 cloth
+:hat tophat
+@4,2
+p...w.
+..5..p
+w..p..
+@10,6
+jj
+jp
+jj
+:side
+@0,0
+p..w..p.
+.w...5..
+:nape
+@0,0
+..w..p..
+p....w..
+[ELEANOR_CAP ELEANOR_TUNIC ELEANOR_TROUSERS ELEANOR_SLIPPERS]
+; sunny silk with ivory lace, an emerald clasp and a feather on the cap
+A=f2c43e cloth
+B=fff4dc cloth
+C=8a5630 leather
+D=2fbf8a gem
+:hat cap
+:chest tunic
+:legs pants
+:boots slippers
+:icon hat
+................
+...........fe...
+..........fed...
+....00000fed0...
+..005555444d300.
+.0555555444e3320
+.055444444443320
+.044443333333220
+..0333333322220.
+..aeeddrqddccba.
+..aeeddqpddccba.
+...aaaaaaaaaaa..
+................
+................
+................
+................
+:icon chest
+................
+..000......000..
+.0554ae..eb3320.
+055544feed333220
+0554404qp3033320
+0544304po3033220
+aeed0544330dccba
+.aaa.0544330aaa.
+....gjjihhhg....
+...0545443320...
+..054544434320..
+..055444433320..
+.05554444333320.
+.aeeeeddddcccba.
+..aaaaaaaaaaaa..
+................
+:icon legs
+................
+..gggggggggggg..
+..gjjihqphhggg..
+..055444433320..
+..055444333320..
+..055440033320..
+..05540..03320..
+..05540..03320..
+..05440..03320..
+..05430..03220..
+..aeeda..adcba..
+..aedca..accba..
+..05430..03220..
+..04430..03210..
+..00000..00000..
+................
+:icon boots
+................
+................
+................
+................
+................
+................
+................
+................
+...0550..0430...
+..0aeda..adca0..
+.055440..043320.
+0555440..0443320
+0443330..0433220
+0ggggg0..0ggggg0
+................
+................
+[EMPEROR_ROBES EMPEROR EMPEROR_SHOES]
+; imperial red with a gold dragon running down the front
+A=b01818 cloth
+B=f2c23a metal
+C=4a0a1c cloth
+D=ffe68a metal
+:chest robe
+C=f2c23a metal
+@5,3
+.qpp..
+qK.op.
+pp..o.
+..opo.
+.po...
+.oppo.
+....op
+p..opo
+.ppoo.
+:front
+@1,0
+.qpp..
+qK.op.
+pp..o.
+..opo.
+.po...
+.oppo.
+....op
+p..opo
+.ppoo.
+:back
+@1,0
+.cddc.
+cd..dc
+d.cc.d
+d.cc.d
+cd..dc
+.cddc.
+:legs skirt
+@3,8
+.c....c..b
+cdc..cdcbb
+.c....c..b
+:boots slippers
+A=2a1014 cloth
+B=f2c23a metal
+[SHIMMERING_LIGHT_TUNIC SHIMMERING_LIGHT_TROUSERS SHIMMERING_LIGHT_SLIPPERS]
+; the dark side of the silk, with the northern lights in it
+A=14164a cloth
+B=6af0d0 glow
+C=c06af8 glow
+D=ffffff glow
+:chest tunic
+@4,4
+...b....
+bb.cb..b
+cdbdcbbc
+jkcjkijb
+ij.ij.hh
+.h..h...
+:front
+@0,1
+...b....
+bb.cb..b
+cdbdcbbc
+jkcjkijb
+ij.ij.hh
+.h..h...
+:back
+@0,1
+.b...b..
+bcb.bcbb
+cdcbcdcc
+ijkijkij
+.ij.ij.h
+..h..h..
+q.....p.
+...p....
+:arm
+@0,2
+b..b..b..b..
+cbbcbbcbbcbb
+ijhijhijhijh
+:legs puffy
+@3,5
+bcb
+ijh
+@10,5
+cbb
+jih
+@4,9
+q
+:boots slippers
+C=c06af8 cloth
+[FAIRY]
+; petals for a skirt, little wings on the back
+A=ff9ad8 cloth
+B=e0f8ff gem
+C=c86af0 cloth
+D=fffac0 glow
+:hat wreath
+A=ff7ac8 cloth
+B=7fd85a cloth
+@3,5
+q
+@8,4
+q
+@12,5
+q
+:chest wraps
+A=ff9ad8 cloth
+B=c86af0 cloth
+@7,5
+qp
+po
+:back
+@0,0
+.d....d.
+dcd..dcd
+dcbddbcd
+.dbccbd.
+..dccd..
+.dcbbcd.
+.dc..cd.
+..d..d..
+:legs skirt
+A=ffb4e4 cloth
+B=c86af0 cloth
+@1,12
+_00__00__00__0
+:boots slippers
+A=ffb4e4 cloth
+B=e0f8ff gem
+C=c86af0 cloth
+:icon hat
+................
+................
+....aaaaaaaa....
+..00aedcedca00..
+.0540aaaaaa0430.
+055430....054330
+05qp40000005qp30
+04on30554403on20
+a03305qp4403200a
+aed004on43300dca
+.aedca03330aecba
+..aaa.a000ab.aa.
+.......aeca.....
+........aa......
+................
+................
+[FALLEN_STAR]
+; iron grey rags, a cracked star that still glows a little
+A=626a66 cloth
+B=3c4248 cloth
+C=8f9a96 metal
+D=9ff8e0 glow
+:chest tunic
+@5,4
+..qp..
+.qqpo.
+qqK.pp
+.qpKo.
+.p..o.
+@4,12
+0_0__0_0
+:back
+@1,2
+..qp..
+qqK.pp
+.qpKo.
+.p..o.
+:legs shorts
+@3,5
+p
+@11,7
+o
+@2,9
+_0_0_
+@9,9
+0__0_
+:boots bandaged
+@3,6
+p
+@11,9
+o
+[ARMOR_OF_THE_RESISTANCE]
+; the fist of the resistance painted over a yellow coat
+A=e8c020 cloth
+B=3a3428 leather
+C=c8281e cloth
+D=f4ead0 cloth
+E=3a3428 leather
+:chest jerkin
+@4,3
+.hhhhhh.
+hqnqnqnh
+hqnqnqnh
+hqoqoqoh
+hpqqqqnh
+hmmmmpnh
+hhpppohh
+.hhpohh.
+..hpoh..
+:front
+@0,1
+.hhhhhh.
+hqnqnqnh
+hqnqnqnh
+hqoqoqoh
+hpqqqqnh
+hmmmmpnh
+hhpppohh
+.hhpohh.
+..hpoh..
+:back
+@2,1
+.hh.
+hiih
+hiih
+.hh.
+:legs pants
+A=9f8609 cloth
+B=3a3428 leather
+@2,2
+CCCCCCCCCCCC
+@7,2
+DD
+@3,6
+CCC
+CCC
+@10,6
+CCC
+CCC
+@3,8
+bbb
+ccb
+@10,8
+bba
+cbb
+@3,11
+BBB
+@10,11
+BBB
+:boots boots
+A=3a3428 leather
+B=e8c020 cloth
+@2,4
+BBBB
+@9,4
+BBBB
+@3,7
+BBB
+@10,7
+BBB
+@1,11
+BBB
+@12,11
+BBB
+:icon boots
+................
+.aaaaaa..aaaaaa.
+.afeeca..afeeca.
+.gggggg..gggggg.
+.aedgca..agedca.
+.afgeca..afegca.
+.aedgca..agedca.
+.gggggg..gggggg.
+.aeedca..aeedca.
+afeedca..afeedca
+0000dca..afd0000
+05540ca..ae05540
+04430ba..ad04430
+0000000..0000000
+0323230..0323230
+................
+[GENERALS_ARMOR_OF_THE_RESISTANCE < ARMOR_OF_THE_RESISTANCE]
+A=b8921a cloth
+:chest
+@0,2
+xwwv
+v.v.
+@12,2
+vvut
+u.t.
+E=ffe27a metal
+@4,10
+.xw.vu..
+:arm
+@0,0
+xwvxwvxwvxwv
+v.v.v.v.v.v.
+:legs
+@3,4
+v
+v
+v
+v
+@12,4
+t
+t
+t
+t
+E=ffe27a metal
+:boots
+E=ffe27a metal
+@3,9
+w
+@11,9
+v
+[S_LOGO]
+; a gold W in a red shield, hold the cape
+A=2a52d8 cloth
+B=d8242c cloth
+D=ffd21c metal
+:chest shirt
+@4,4
+BBBBBBBB
+Bq.qp.pB
+Bq.qp.oB
+BqqppooB
+.BqBBoB.
+..BBBB..
+...BB...
+:back
+@0,0
+BBBBBBBB
+BBBBBBBB
+BBBBBBBB
+BBBBBBBB
+BBBBBBBB
+BBBBBBBB
+BBBBBBBB
+BBBBBBBB
+BBBBBBBB
+BBBBBBBB
+bBbBBbBb
+[KELLY_TSHIRT]
+; white tee, a heart, a guitar strap nobody took off
+A=f4f4f8 cloth
+B=e83a78 cloth
+C=3a2a2c leather
+:chest shirt
+@5,5
+de..cc
+ddddcb
+cdddcb
+.cdcb.
+..cb..
+:back
+@1,2
+j.....
+hi....
+.hi...
+..hh..
+...hg.
+[ORANGE]
+; a shirt made of one orange
+A=ff7a14 leather speck
+B=ffe2b0 cloth
+C=4fa838 cloth
+D=ffb04a gem
+:chest shirt
+@6,1
+ihh
+.hhg
+@5,5
+.eddc.
+eqqppc
+dqeepc
+dqdcoc
+doppoc
+.cccb.
+:front
+@1,2
+.eddc.
+eqqppc
+dqeepc
+dqdcoc
+doppoc
+.cccb.
+:back
+@1,2
+.eddc.
+eqqppc
+dqeepc
+dqdcoc
+doppoc
+.cccb.
+[ETALPTSEHC_NORI]
+; iron chestplate, but somebody read it backwards
+A=c9ccd2 metal
+B=7f858f metal
+C=5c626c leather
+D=e0564a glow
+:chest plate
+@4,1
+01111110
+15444432
+14410332
+14410332
+hijdcihg
+14410332
+14410322
+hijdcihg
+13310221
+02210220
+@0,3
+144
+@13,3
+332
+:front
+@0,0
+43444433
+44410433
+44410332
+hijedihg
+34410332
+34410332
+33410322
+hijedihg
+33410322
+23310321
+:back
+@0,0
+44____43
+454__443
+45444433
+45433443
+34432432
+23321321
+34443332
+33443322
+23333221
+22222211
+[LIVELY_SEPULTURE]
+; a coffin lid with a pulse
+A=4a3428 leather bark
+B=9a9ca4 metal
+C=1c1216 leather
+D=e0203a glow
+:chest tabard
+C=4a3428 leather
+@6,3
+.dc.
+.dc.
+dddc
+ccbb
+.cb.
+.cb.
+@5,7
+qp.pp.
+qqpppo
+.qppo.
+..po..
+:front
+@1,1
+..dc..
+.dddc.
+.ccbb.
+..cb..
+qp.pp.
+qqpppo
+.qppo.
+..po..
+:back
+@1,1
+bccccb
+b.p..b
+bp.p.b
+b...pb
+b....b
+bccccb
+[WYLD]
+; shaman kit: chain vest, leaf green trousers, fur boots
+A=9aa0a4 metal chain
+B=4a3a2a leather
+C=35b73b cloth
+D=e8dcc0 bone
+E=4a3a2a leather
+:chest jerkin
+@4,4
+q.p..p.o
+.p.pp.o.
+...qp...
+@1,2
+ii
+hii
+hh
+@13,2
+hh
+hhg
+gg
+:front
+@0,1
+q.p..p.o
+.p.pp.o.
+...qp...
+:back
+@0,0
+ijjiijji
+hihiihih
+.h.hh.h.
+:legs pants
+A=35b73b cloth
+B=4a3a2a leather
+@3,9
+hgh
+@3,8
+p
+@12,10
+o
+:boots fluffy
+A=154918 leather
+B=8c7a5c fur
+[ANTI_BITE_SCARF]
+; helmets cover the top, this covers the important part
+A=a82a3c cloth knit
+B=f0e6d8 cloth
+:hat scarf
+................
+................
+....000000......
+..0011221100....
+.011223322110...
+.012334433210...
+.01233333321b...
+.0b2222222b1bb..
+..bbb1111bbb1bb.
+...0bbbbbb0011bb
+....000000.0120.
+...........0123.
+...........01210
+...........0cbcb
+............b.b.
+................
+:face
+@0,6
+cdddcccb
+:side
+@0,6
+bcccddcc
+:nape
+@0,6
+cd....cb
+@2,7
+c..c
+[ANTI_BITE_SCARF_2 < ANTI_BITE_SCARF]
+A=5a2a8c cloth knit
+B=f2c43a cloth
+D=ffffff bone
+:hat
+@4,7
+KWKKWK
+.W..W.
+[DCTR_SPACE_HELM]
+; moon glass bubble, one of one
+A=cfe4f8 gem
+B=f2f4f8 metal
+C=2a3a6a gem
+D=ffd24a glow
+:hat dive
+A=f2f4f8 metal
+B=f2b62c metal
+D=4a7af0 gem
+:icon hat
+....00000000....
+..005555544400..
+.05554444444330.
+.0555aaaaaaaa30.
+0555affeeedddca0
+055afmmmmmmmmca0
+055aemrrqqpomca0
+0b4aemrWqppomca0
+0c4aemqqppoomca0
+044aempppoonmba0
+044admmmmmmmmba0
+0344addccccbbba0
+.0334aaaaaaaa20.
+..003333222200..
+.0eeddddccccbb0.
+..000000000000..
+[DUECES_BUILDER_CLAY]
+; a clay pot worn upside down, with wet paint on it
+A=c8623c bone
+B=fff0e0 bone
+C=3a9af0 gem
+D=ffc83a gem
+:hat box
+................
+................
+....00000000....
+...0feed443320..
+...0fed4433320..
+...04e44433320..
+..014e444333210.
+..0144443333210.
+..0134433332210.
+.00000000000000.
+.15555444433320.
+.14444433333220.
+.13333222222210.
+.00000000000000.
+................
+................
+@5,2
+kjjih.qp
+kk.jh.qo
+.j..h..o
+.i......
+@2,10
+q....kj....q
+po....i....p
+:face
+@0,0
+kjjjqpp3
+kj4jhqp2
+4j43h4o2
+3i333221
+55ee4443
+44dc4332
+________
+________
+:side
+@0,0
+344qpkjj
+3444p4j3
+23444433
+22333333
+34444555
+33344444
+________
+________
+:nape
+@0,0
+34444433
+34443333
+33443332
+22333221
+44544433
+33444332
+________
+________
+:top
+@0,0
+12222222
+24444ccd
+24444ddc
+24410dee
+24400ddf
+244443ee
+23443333
+12222222
+:icon hat
+................
+....00000000....
+..005555544400..
+..055gggg44430..
+..05gkkjjg4330..
+..0gkjjgjig330..
+..05gjg4gig330..
+.055gig4gg43330.
+.0554g444mm4330.
+.054444mmqpm320.
+0000000mpom00000
+05555544mm433330
+05444444m4333220
+04444433m3332210
+0000000000000000
+................
+[LEGGINGS_OF_THE_COVEN]
+; witches patchwork, moons in the hem
+A=5a2a7a cloth
+B=1c1424 cloth
+C=8ae04a cloth
+D=f6e6a0 glow
+:legs bells
+@3,4
+ii
+hh
+@11,6
+hh
+gg
+@4,9
+qp
+q
+qp
+@11,9
+p
+[WIZARDMAN]
+; blue wizard trousers with the stars still falling off
+A=2a4ad8 cloth
+B=f2c43a metal
+D=fff2a0 glow
+:legs puffy
+@4,4
+.q.
+qqp
+.p.
+@11,8
+q
+@10,5
+p
+@5,9
+p
+[CHARLIE_TROUSERS]
+; banana yellow with a zig zag
+A=f2d83a cloth
+B=2a2226 cloth
+:legs pants
+@2,6
+.BB.BB
+BBBBBB
+@9,6
+B.BB.
+BBBBB
+:leg
+@0,2
+B..BB..BB..BB..B
+BBBBBBBBBBBBBBBB
+.BB..BB..BB..BB.
+:icon legs
+................
+..000000000000..
+.0eddddcccccbb0.
+.05555544443330.
+05aa554aa443aa30
+0aeda5aeda4adca0
+0da5aaca5aba3ab0
+0a55440005443a30
+0555443005544330
+0554443005444330
+0554443005444320
+0544433004443320
+0444330..0443320
+0eddca0..0eddcb0
+.000000..000000.
+................
+[BURNED_PANTS]
+; he did ask him to keep dancing near the fire
+A=2a2e9a cloth
+B=1c1418 cloth
+D=ff8a2a glow
+:legs shorts
+@2,8
+bpbbo
+0_0__
+@9,7
+bbobb
+_0__0
+@4,5
+K
+@11,4
+bb
+[CHICKEN_LEGGS]
+; white feathers on top, scaly yellow below
+A=fbfbf6 fur fur
+B=f2a41c leather
+C=f2a41c leather
+:legs tassets
+C=f2a41c leather scale
+@2,5
+45.5.
+@9,5
+5.4.4
+[FEMURGROWTH]
+; slime took over the thigh bones, one is showing
+A=5ae02a gem
+B=2a6a1c leather
+C=f0ead4 bone
+D=d8ffb0 glow
+:legs puffy
+@4,5
+jj
+ji
+.i
+.i
+hi
+hh
+@10,5
+q
+.p
+@11,9
+q
+[MUSIC_PANTS]
+; equalizer bars up the leg
+A=1c2440 cloth
+B=1fe0e8 glow
+C=ff4ad0 glow
+D=ffe04a glow
+:legs pants
+@3,8
+k.
+jkj
+ddd
+ccc
+@10,7
+.k.
+kjj
+jdd
+ddc
+ccc
+:leg
+@0,5
+k..k..k..k..k..k
+jk.jjk.jjk.jjk.j
+ddddddddddddddd
+cccccccccccccccc
+[SPRING]
+; bedspring soles, size: small
+A=e0563a leather
+B=d0d6de metal
+C=ffffff cloth
+:boots boots
+................
+................
+................
+................
+................
+.00000....00000.
+0133320..0233310
+0233210..0123320
+0222100..0012220
+0000000..0000000
+.dcbba....dcbba.
+.abcd.....abcd..
+.dcbba....dcbba.
+aedcbaa..aedcbaa
+................
+................
+[BIG_SPRING]
+; medium
+A=3a8ae8 leather
+B=d0d6de metal
+C=ffffff cloth
+:boots boots
+................
+................
+................
+.00000....00000.
+0133320..0233310
+0233210..0123320
+0222100..0012220
+0000000..0000000
+.dcbba....dcbba.
+.abcd.....abcd..
+.dcbba....dcbba.
+..abcd.....abcd.
+.dcbba....dcbba.
+aedcbaa..aedcbaa
+................
+................
+[BIGGER_SPRING]
+; large, mind the ceiling
+A=8a3ae0 leather
+B=f2c84a metal
+C=ffffff cloth
+:boots boots
+................
+.00000....00000.
+0133320..0233310
+0233210..0123320
+0222100..0012220
+0000000..0000000
+.dcbba....dcbba.
+.abcd.....abcd..
+.dcbba....dcbba.
+..abcd.....abcd.
+.dcbba....dcbba.
+.abcd.....abcd..
+.dcbba....dcbba.
+..abcd.....abcd.
+aedcbaa..aedcbaa
+................
+[MELODY_SHOES]
+; pink dance shoes, one note per step
+A=b84ac0 leather
+B=2a1c34 leather
+C=ffffff cloth
+:boots sneakers
+@3,10
+.KK
+K.K
+@10,10
+KK.
+K.K
+[GUNTHER_SNEAKERS]
+; purple court shoes, the stripe goes fast
+A=5a30a0 leather
+B=ffffff cloth
+C=f2c43a cloth
+:boots sneakers
+@2,11
+jk
+@10,11
+jk
+[EXCEEDINGLY_COMFY_SNEAKERS]
+; knitted all the way down to the sole
+A=7a1c5a cloth knit
+B=f4c8d8 fur
+C=f4ead8 cloth
+:boots sneakers
+@1,6
+dede
+@11,6
+ddcd
+[UGLY]
+; one is blue. the other one is a decision
+A=3a3af0 leather
+B=e8e02a leather
+C=e83aa0 leather
+D=4ae04a leather
+:boots boots
+@9,3
+BBBBBBB
+BBBBBBB
+BBBBBBB
+BBBBBBB
+BBBBBBB
+BBBBBBB
+BBBBBBB
+BBBBBBB
+BBBBBBB
+BBBBBBB
+@3,5
+kj
+jh
+@10,9
+q.p
+.p.
+:boot
+@8,0
+CCCCCCCC
+[SNAKE_IN_A_BOOT]
+; howdy. it bites
+A=6a3a1e leather
+B=3a1e5a leather
+C=4fb83a leather
+D=f03a4a cloth
+:boots high
+@3,1
+.ii
+iKi
+hih
+.h.p
+.hp
+@10,6
+hi
+ih
+hi

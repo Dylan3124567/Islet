@@ -1,0 +1,94 @@
+{
+  "id": "museum",
+  "part": "systems",
+  "title": "The Museum",
+  "summary": "A free trophy room that pays permanent SkyBlock XP for old and weak items you would normally throw away, and a reason to keep gear instead of selling it.",
+  "icon": "MADAME_ELEANOR_Q_GOLDSWORTH_III_NPC",
+  "pages": [
+    {
+      "id": "museum_overview",
+      "title": "What the Museum is",
+      "summary": "Donate an item once, get XP forever.",
+      "blocks": [
+        {"t": "p", "text": "The Museum is a building in the Hub village where you donate items for permanent SkyBlock XP. It is run by [[MADAME_ELEANOR_Q_GOLDSWORTH_III_NPC]]. The first time you give an accepted item, you get XP, and the item goes on display in your own museum. More valuable items give more XP, and the donation is a one off. There is nothing to pay except the item itself."},
+        {"t": "p", "text": "It sounds like a side activity, but it is one of the biggest steady sources of [[#levels_skyblock|SkyBlock levels]] in the early and middle game, and it quietly influences how you play: instead of selling your first Rookie Pickaxe or Aspect of the End, you keep one for the museum."},
+        {"t": "npcs", "rows": [
+          {"id": "MADAME_ELEANOR_Q_GOLDSWORTH_III_NPC", "mark": "required", "why": "She is the only person who accepts museum donations, and the Museum menu is how you open your collection of exhibits.", "wants": "Items from the Museum list, one at a time, or whole armor sets.", "reward": "SkyBlock XP for each first donation."}
+        ]},
+        {"t": "hint", "kind": "warn", "text": "A donated item becomes co-op soulbound. You can still use it in your co-op, but you cannot sell it, trade it, or put it on the Auction House. Donate your spare copy, not the one you rely on, and do not donate an item you plan to sell."},
+        {"t": "hint", "kind": "info", "text": "Stranded and Bingo profiles cannot use the Museum, and the special items category gives no XP at all."},
+        {"t": "h", "text": "Pages in this chapter"},
+        {"t": "list", "items": [
+          "[[#museum_how]] explains the rules of donating, sets and upgrades.",
+          "[[#museum_categories]] lists the categories with their item counts from the game data.",
+          "[[#museum_strategy]] gives a plan by game stage and what to keep."
+        ]}
+      ]
+    },
+    {
+      "id": "museum_how",
+      "title": "How donating works",
+      "summary": "The rules for items, sets and upgrades.",
+      "blocks": [
+        {"t": "steps", "items": [
+          "Go to the Museum in the Hub village and talk to the owner.",
+          "Open the Museum menu and pick a category.",
+          "Click an item you have not donated yet. The ones you are missing are greyed out, and the menu tells you what each is worth.",
+          "Hand the item in. You get SkyBlock XP and the item shows up in a display case."
+        ]},
+        {"t": "h", "text": "Rules to remember"},
+        {"t": "list", "items": [
+          "**Sets are all or nothing.** Armor and equipment must be donated as a full set of every piece. A single piece is not accepted.",
+          "**Upgrades count backwards.** If an item is an upgrade of an earlier item, donating the upgrade also counts as the earlier one. A Yellow Belt covers the White Belt before it, so you do not need to hold every tier.",
+          "**Each item shows its history.** The display case shows when the item was made and donated, and if it was among the first 1,000 of its kind, the number it was.",
+          "**You can donate whenever.** There is no deadline. The only cost is not having the item any more."
+        ]},
+        {"t": "p", "text": "The Museum keeps a separate **special items** category for cosmetic and rare things. Donating from it does not give XP and it does not soulbind the item. It is limited to 48 items."},
+        {"t": "hint", "kind": "tip", "text": "The best moment to donate is when you are upgrading anyway. When you replace your Aspect of the End with something better, put the old one in the Museum instead of selling it for a few coins, and do the same for your first armor set."},
+        {"t": "p", "text": "Because XP is only for the first donation, it makes sense to go through the list with the Recipe Book at the start of each stage. See [[#levels_menu]] for where that book sits."}
+      ]
+    },
+    {
+      "id": "museum_categories",
+      "title": "The categories",
+      "summary": "Where each item belongs and what to look for.",
+      "blocks": [
+        {"t": "p", "text": "Items are grouped by the skill they belong to. The game data lists the following number of items per category."},
+        {"t": "table", "head": ["Category", "Items in the game data"], "rows": [
+          ["Combat", "249"],
+          ["Farming", "102"],
+          ["Dungeoneering", "98"],
+          ["Mining", "76"],
+          ["Fishing", "70"],
+          ["Foraging", "27"],
+          ["Hunting", "25"],
+          ["Special items", "340 listed, but only 48 can be donated"]
+        ]},
+        {"t": "h", "text": "A taste of each category"},
+        {"t": "items", "title": "Combat", "ids": ["ASPECT_OF_THE_END", "SPIDER_SWORD", "WITHER_BOW", "ZOMBIE_HEART"]},
+        {"t": "items", "title": "Farming", "ids": ["ROOKIE_HOE", "BASIC_GARDENING_HOE", "BASIC_GARDENING_AXE", "CHICKEN_HEAD"]},
+        {"t": "items", "title": "Mining", "ids": ["ROOKIE_PICKAXE", "MITHRIL_PICKAXE", "PROMISING_PICKAXE", "ZOMBIE_PICKAXE"]},
+        {"t": "items", "title": "Fishing", "ids": ["COMMON_HOOK", "CHALLENGE_ROD", "FROGGLES", "HOTSPOT_RADAR"]},
+        {"t": "items", "title": "Foraging", "ids": ["ROOKIE_AXE", "PROMISING_AXE", "JUNGLE_AXE", "FIG_AXE"]},
+        {"t": "items", "title": "Dungeoneering", "ids": ["CLEAVER", "SUPER_CLEAVER", "UNDEAD_BOW", "MENDER_HELMET"]},
+        {"t": "items", "title": "Hunting", "ids": ["ABYSMAL_LASSO", "VINERIP_LASSO", "BASIC_FISHING_NET", "VENATOR_GENESIS"]},
+        {"t": "p", "text": "Open the item pages from the galleries to see how each is obtained, and use the Museum menu in game for the exact XP of every item."}
+      ]
+    },
+    {
+      "id": "museum_strategy",
+      "title": "A plan for every stage",
+      "summary": "What to donate early, mid game and late.",
+      "blocks": [
+        {"t": "h", "text": "Early game"},
+        {"t": "p", "text": "Do not throw out your starter tools. The Rookie versions of the farming, mining and foraging tools are in the Museum list, and so are many of the cheap swords and hats from the first villages. Check the Museum list when you finish the quests in [[#start]] and [[#hub]]."},
+        {"t": "h", "text": "Mid game"},
+        {"t": "p", "text": "When you move up to [[#dwarven]] or [[#dungeons]], donate the tools and armor you leave behind. Dungeon items and mithril tools are on the list, and the menu shows what each is worth. Keep the list open when you craft, so you know what to hold on to."},
+        {"t": "h", "text": "Late game"},
+        {"t": "p", "text": "Late in the game the Museum is a long list of rarely used items. You will fill it slowly over months. Never buy an expensive item just for its Museum XP, because the coins are almost always better spent on gear. See [[#endgame]]."},
+        {"t": "hint", "kind": "warn", "text": "Do not donate an item that you still need in a recipe. A donated item is locked to you, and cannot be turned into the next tier of that item."},
+        {"t": "p", "text": "Related systems: [[#levels_skyblock]] for what the XP is worth, and [[#fairy_souls_overview]] and [[#bestiary_overview]] for the other one time XP sources."}
+      ]
+    }
+  ]
+}

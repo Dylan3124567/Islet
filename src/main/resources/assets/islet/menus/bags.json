@@ -1,0 +1,1 @@
+{"title": "^(Accessory Bag|Quiver|Potion Bag|Fishing Bag)", "inventory": "true", "bar": true, "blocks": [{"type": "grid", "slots": "0-44", "skipBar": true, "real": true, "title": "islet.menus.bag.contents"}], "band": {"icon": "islet:icon/sacks", "color": "purple"}}

@@ -1,0 +1,1591 @@
+; dungeon sets, heroes out of old stories and everything else that comes with a body
+[ADAPTIVE STARRED_ADAPTIVE < FULL]
+; sewn together out of whatever was left, not even the eyes match
+A=e6e0d2 cloth
+B=d8483a cloth
+C=3f74d0 cloth
+D=8aff5a glow
+E=f0b83a cloth
+:look
+@2,2
+..BBBBB.....
+.BBBBBB.....
+BBBBBBB.....
+BBBBBB......
+@9,2
+CCC..
+CCCC.
+CCCCC
+.CCCC
+@2,8
+EE...
+EEE..
+EEE..
+EEEE.
+.EEE.
+@8,2
+0
+1
+0
+1
+@3,6
+XXXX..XXXX
+XqpX..XdcX
+XXX....XXX
+@6,10
+0000
+.W0W
+@4,12
+1.1.1.1.
+@7,0
+.q
+qp
+10
+:face
+dddd1jjj
+ddd1jjjj
+33313333
+1qp33dc1
+1pp33cb1
+vv333333
+vv1W1W13
+vv311113
+:side
+ddddd333
+dddddd33
+3dddd333
+313131vv
+33333vvv
+33333vvv
+3333333v
+22222222
+:nape
+jjjjdddd
+jjjjjddd
+33j33333
+33313333
+33313333
+vv313333
+vvv33333
+22222222
+:top
+jjjjdddd
+jjjjdddd
+jjjjdddd
+jjj3dddd
+3333ddd3
+33333333
+33333333
+33333333
+:part
+box A -4.5,-9.8,-4.5 9,2,9
+up 0,0 jjjjddddd/jjjjddddd/jjjjddddd/jjj1ddddd/111131111/vvv1jjjjj/vvvv1jjjj/vvvv1jjjj/vvvv1jjjj
+box A -0.5,-12.4,-0.5 1,3,1
+box D -1.5,-14.6,-1.5 3,3,3
+box E -5.4,-8.4,-5.6 11,1,2
+box B 4.6,-5,-2 1,4,4 both
+
+[ARACHNE < FULL]
+; the queen of the spiders, eight eyes and a crown out of legs
+A=5a1420 fur
+B=e8e4e6 bone
+C=2a0a12 leather
+D=ff3a3a glow
+E=b8283a metal
+:look
+@0,1
+B..............B
+BB............BB
+.BB..BB..BB..BB.
+..BB.BB..BB.BB..
+...BB.BBBB.BB...
+@3,5
+pq..EE..qp
+op..EE..po
+@3,8
+Xqp.qq.pqX
+XppXppXppX
+.XX.XX.XX.
+@4,11
+BB....BB
+.BB..BB.
+.BB..BB.
+..B..B..
+@0,8
+B............B
+BB..........BB
+.B..........B.
+:face
+33EwwE33
+qp3EE3pq
+pp3333pp
+1qpqqpq1
+1pp11pp1
+33333333
+3bb33bb3
+3cb33bc3
+:side
+33333333
+3E33E3E3
+33EE3EE3
+33333333
+3E3E33qp
+33E333pp
+33333333
+22222222
+:nape
+33dddd33
+3dddddd3
+33dddd33
+333dd333
+3d3dd3d3
+33d33d33
+33333333
+22222222
+:part
+horn B 1.5,-8.4,-3 thick=1.4,0.8 long=4 n=3 turn=10,0,20 bend=10,0,14 tip=E both
+horn B 3.4,-8.4,-1 thick=1.4,0.8 long=4 n=3 turn=0,0,36 bend=0,0,24 tip=E both
+horn B 4.6,-7,1 thick=1.4,0.8 long=4 n=4 turn=-10,0,52 bend=0,0,28 tip=E both
+horn B 4.6,-5,3 thick=1.4,0.8 long=4 n=4 turn=-20,0,64 bend=0,0,30 tip=E both
+horn B 1.6,-1.6,-4.8 thick=1.8,0.8 long=2 n=3 turn=140,0,10 bend=16,0,-8 both
+box E -1.5,-9.8,-4.4 3,2,8
+
+[ARMOR_OF_THE_RESISTANCE GENERALS_ARMOR_OF_THE_RESISTANCE]
+; the sun comes up over the forehead
+A=e8c03a metal
+B=b01e3a cloth
+C=f6ead0 cloth
+D=ffb43a glow
+E=8a6414 metal
+:look
+@0,0
+...n...oo...n...
+n..oo.oppo.oo..n
+oo.oppoppoppo.oo
+.oopqpqrrqpqpoo.
+..opqrrrrrrqpo..
+@1,4
+.....AAAA.....
+...AAAAAAAA...
+.AAAAAAAAAAAA.
+AAAAAAAAAAAAAA
+@6,2
+.BB.
+BBBB
+BBBB
+@0,8
+EEE..........EEE
+EEE..........EEE
+BBB..........BBB
+EEE..........EEE
+EEE..........EEE
+.BB..........BB.
+@3,8
+XXXXXXXXXX
+XqpXXXXpqX
+XXXXXXXXXX
+.XXXXXXXX.
+..XXXXXX..
+@4,11
+BB....BB
+.BBBBBB.
+..BBBB..
+:face
+33dddd33
+33dddd33
+33333333
+11111111
+1qp11pq1
+dddddddd
+dd1111dd
+cddddddc
+:side
+33333333
+3d33d33d
+33333333
+wwwwwwww
+dddddd33
+wwwwwww.
+ddddddd.
+wwwwwww.
+:nape
+33333333
+d33dd33d
+33333333
+wwwwwwww
+dddddddd
+wwwwwwww
+dddddddd
+wwwwwwww
+:part
+box B -3,-13,-5.6 6,5,1 light=0.3
+north 0,0 _.dd._/..dd../.dqqd./.qrrq./.qrrq.
+horn D 0,-12,-5.2 thick=1.6,0.8 long=2 n=2 turn=8,0,0
+horn D 2,-11.6,-5.2 thick=1.6,0.8 long=2 n=3 turn=8,0,34 both
+horn D 3,-9.8,-5.2 thick=1.6,0.8 long=2 n=3 turn=8,0,66 both
+box A -5.6,-8.6,-6.6 11,1,4
+box A 5,-4.6,-5 1,2,10 turn=0,0,-16 both
+box E 5.4,-2.6,-5 1,3,10 turn=0,0,-22 both
+box A -5,-4.6,5 10,2,1 turn=16,0,0
+box E -5,-2.6,5.4 10,3,1 turn=22,0,0
+box B -0.5,-9.6,-4 1,1,9
+
+[BAT_PERSON]
+; a cowl with ears, the eyes are only white slits
+A=33343e leather
+B=f0c03a metal
+C=1a1a22 leather
+D=f4f8ff glow
+E=c49478 leather
+:look
+@2,0
+A..........A
+AA........AA
+AAA......AAA
+AAA......AAA
+@2,3
+.AAAAAAAAAA.
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+.AAAAAAAAAA.
+@3,1
+h........h
+hh......hh
+@6,4
+B..B
+BBBB
+.BB.
+@3,6
+00......00
+0rqq..qqr0
+.0qq00qq0.
+..00..00..
+@5,10
+EEEEEE
+E0000E
+.EEEE.
+@0,11
+AA...EE...AA
+@1,12
+AAAA......AAAA
+AAAAA....AAAAA
+.AAAAA..AAAAA.
+:face
+33344333
+33333333
+00333300
+0rq33qr0
+33333333
+3______3
+________
+________
+:side
+33333333
+33333333
+33333333
+33333333
+33333333
+333333__
+33333___
+2222____
+:part
+horn A 3.4,-8,-1.5 thick=3,0.8 long=3 n=3 turn=-4,0,8 bend=0,0,-4 both
+box C 2.6,-10.6,-3.2 1,3,1 both
+box B -2,-8.4,-5.6 4,2,1
+north 0,0 d__d/_dd_
+box A -0.5,-5,-5.8 1,2,1
+
+[BERSERKER]
+; big horns, bigger beard
+A=8a5a34 leather
+B=f0e0bc bone
+C=d8782a fur
+D=ff6a2a glow
+E=b8a888 metal
+:look
+@0,0
+BB............BB
+BB............BB
+BBB..........BBB
+.BBB........BBB.
+..BBB......BBB..
+@3,1
+...AAAA...
+.AAAAAAAA.
+AAAAAAAAAA
+AAAAAAAAAA
+AAAAAAAAAA
+AAAAAAAAAA
+@3,5
+EEEEEEEEEE
+EEEEEEEEEE
+@7,1
+EE
+EE
+EE
+EE
+@3,7
+XXXXEEXXXX
+XqpXEEXpqX
+XXX.EE.XXX
+@3,9
+CC......CC
+CCCCCCCCCC
+CCCCCCCCCC
+CCCCCCCCCC
+.CCCCCCCC.
+.CCC..CCC.
+..CC..CC..
+@6,11
+X00X
+@4,13
+E......E
+:face
+333ww333
+vvvwwvvv
+vvvwwvvv
+1qpwwpq1
+111ww111
+jjjjjjjj
+jj1111jj
+jjjjjjjj
+:side
+33333333
+vvvvvvvv
+vvvvvvvv
+33333333
+33333jjj
+jjj3jjjj
+jjjjjjjj
+jjjjjjjj
+:nape
+333vv333
+vvvvvvvv
+vvvvvvvv
+33333333
+jjjjjjjj
+jjjjjjjj
+jjjjjjjj
+jjjjjjjj
+:part
+horn B 4.6,-6.6,0 thick=4,1 long=3 n=6 turn=0,0,76 bend=-4,0,-18 both
+box E -1,-9.8,-5.4 2,2,11
+box E -0.5,-7,-6 1,4,1
+box C -4,-2.6,-6 8,4,2
+box C -3,1.4,-6 2,3,2
+box E -3,3.4,-6 2,1,2 grow=0.15
+box C 1,1.4,-6 2,3,2
+box E 1,3.4,-6 2,1,2 grow=0.15
+box C -5.6,-6.6,-5.4 11,2,11
+
+[BIOHAZARD < HOOD]
+; a yellow suit with a gas mask in it
+A=f2be1e leather
+B=2a2c34 leather
+C=5a5e6a metal
+D=8aff3a glow
+E=d89a10 leather
+:look
+@3,5
+.BBBBBBBB.
+BBBBBBBBBB
+BBBBBBBBBB
+BBBBBBBBBB
+BBBBBBBBBB
+BBBBBBBBBB
+.BBBBBBBB.
+..BBBBBB..
+@3,6
+.qqp..pqq.
+.qpo..opq.
+..po..op..
+@6,10
+CCCC
+CCCC
+CCCC
+CCCC
+@7,11
+gi
+ig
+@1,10
+CCCC......CCCC
+CCCC......CCCC
+CCCC......CCCC
+.CC........CC.
+@0,14
+eeeeeeeeeeeeeeee
+:face
+33333333
+3bbbbbb3
+bbbbbbbb
+bqpbbpqb
+bppbbppb
+bbbjjbbb
+3bbjjbb3
+33bbbb33
+:side
+33333333
+33333333
+333bb333
+33b33b33
+3b3bb3b3
+33b33b33
+333bb333
+22222222
+:nape
+33333333
+3bbbbbb3
+3b3bb3b3
+3b33333b
+3bb33bb3
+33bbbb33
+33333333
+22222222
+:part
+box B -2.5,-3.6,-7 5,3,3
+box C -1.5,-3,-9 3,3,2
+north 0,0 hih/iKi/hih
+box C 2.6,-3,-8 3,3,3 turn=0,-36,0 both
+north 0,0 hih/iKi/hih
+box A -5.5,-9.6,-5.4 11,2,11
+box E -5.6,-1,-5.6 11,2,11 light=0.2
+
+[CHALLENGER]
+; a gladiator with a green crest, the visor is full of holes
+A=e6c878 metal
+B=1c8a5c fur
+C=b88a2a metal
+D=6affb4 glow
+E=0f4a38 leather
+:look
+@4,0
+B.B.B.B.
+BBBBBBBB
+BBBBBBBB
+@2,2
+...AAAAAA...
+.AAAAAAAAAA.
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+.AAAAAAAAAA.
+..AAAAAAAA..
+@6,2
+BBBB
+.BB.
+@0,6
+CCCCCCCCCCCCCCCC
+.CCCCCCCCCCCCCC.
+@3,8
+0.0qq0qq.0
+.0.0.0.0..
+0.0.0.0.0.
+.0.0.0.0..
+..0.0.0...
+:face
+333dd333
+333dd333
+jjjjjjjj
+1q1q1q1q
+p1p1p1p1
+13131313
+31313131
+33333333
+:side
+33333333
+33333333
+jjjjjjjj
+33333333
+33jj3333
+33jj3333
+33333333
+22222222
+:part
+box C -7,-6.8,-7 14,1,14
+box B -1,-13,-5 2,4,11
+north 0,0 d_
+box B -1,-14,-3 2,1,8 light=0.4
+box B -1,-11,6 2,8,2 light=-0.2
+box C -1.5,-9.6,-5.5 3,1,11
+box C 4.7,-5,-1.5 1,3,3 both
+
+[DIVAN < HELM]
+; pure gold with every gem there is
+A=ecb432 metal
+B=d8283a gem
+C=3a5af0 gem
+D=ffc04a glow
+E=2ac878 gem
+:look
+@0,2
+A....A....A....A
+AA..AAA..AAA..AA
+AAA.AAAAAAAA.AAA
+.AAAAAAAAAAAAAA.
+@7,0
+ed
+dc
+@7,2
+.dc
+ddcb
+.cb
+@1,1
+k
+@14,1
+k
+@5,1
+x
+@10,1
+x
+@2,6
+5454554545
+@3,6
+.kj.wv.kj.
+.ji.vu.ji.
+@3,8
+.qp....pq.
+@2,11
+w..........k
+:face
+33kdd3w3
+33jdc3v3
+44444444
+1qp11pq1
+11111111
+33111133
+3w1111k3
+33311333
+:side
+3k3d3w3k
+3j3c3v3j
+44444444
+33333333
+33dd3311
+33cc3333
+33333333
+22222222
+:nape
+3k3dd3w3
+3j3cc3v3
+44444444
+33333333
+333kk333
+333jj333
+33333333
+22222222
+:part
+box A -5.5,-9.4,-5.5 11,2,11
+up 1,1 _________/_________/_________/_________/_________/_________/_________/_________/_________
+box A -1.5,-13,-5.6 3,4,1
+north 0,1 .d./dcd
+box B -1,-15,-5.8 2,2,1
+box A -5.5,-12,-5.5 1,3,1 both
+box C -5.5,-13,-5.5 1,1,1 grow=0.15 both
+box A -5.5,-12,4.5 1,3,1 both
+box E -5.5,-13,4.5 1,1,1 grow=0.15 both
+box A -5.5,-11.4,-0.5 1,2,1 both
+box B -5.5,-12.4,-0.5 1,1,1 grow=0.15 both
+box A -0.5,-12,4.5 1,3,1
+box B -0.5,-13,4.5 1,1,1 grow=0.15
+
+[END < FULL]
+; an enderman under a cap of end stone
+A=1a161e leather
+B=ece4a4 bone
+C=2aa08a gem
+D=d85aff glow
+E=8a3ac8 cloth
+:look
+@1,1
+...BBBBBBBB...
+.BBBBBBBBBBBB.
+BBBBBBBBBBBBBB
+BBBBBBBBBBBBBB
+B.BB.BBBB.BB.B
+@4,2
+b..b..b.
+@6,2
+.CC.
+ClkC
+CkKC
+.CC.
+@3,8
+rqp....pqr
+oonn..nnoo
+@0,4
+v..............v
+wv............vw
+.v............v.
+:face
+BBBBBBBB
+BBBjjBBB
+B3B33B3B
+33333333
+33333333
+qrq33qrq
+33333333
+33333333
+:side
+BBBBBBBB
+BBBBBBBB
+3BB3B3BB
+33B33333
+33333333
+33333333
+33333333
+33333333
+:nape
+BBBBBBBB
+BBBBBBBB
+B3BB3BB3
+33B33B33
+33333333
+33333333
+33333333
+33333333
+:part
+box B -5.5,-9.6,-5.5 11,3,11
+up 2,2 c...c../..c..../.....c./c....../...c..c
+box C -1.5,-9.8,-6.2 3,3,2
+north 0,0 .l./lKj/.j.
+box A -4.2,-1.2,-4.8 8,3,8 light=0.4
+horn E 4.8,-6,0 thick=1.6,1 long=2 n=4 turn=0,0,50 bend=0,0,-24 tip=D both
+
+[FINAL_DESTINATION STARRED_FINAL_DESTINATION < FULL]
+; what an enderman looks like when its really angry
+A=1c1622 leather
+B=ff5ad8 gem
+C=3a2c4a metal
+D=ff6af0 glow
+E=8a4af0 gem
+:look
+@0,0
+B..............B
+BB............BB
+CCB..........BCC
+.CCC........CCC.
+..CC........CC..
+@6,1
+.BB.
+CBBC
+CCCC
+.CC.
+@3,6
+00......00
+rqp0..0pqr
+0qqp..pqq0
+@3,10
+XXXXXXXXXX
+X.X.XX.X.X
+@3,12
+B.X.XX.X.B
+BB......BB
+:face
+33jddj33
+33jjjj33
+00333300
+rqp33pqr
+3qq33qq3
+33333333
+11111111
+13133131
+:side
+33333333
+33jjjj33
+3j3dd3j3
+33333333
+333333dd
+33333dd3
+3333dd33
+22222222
+:nape
+33jjjj33
+333dd333
+3j3dd3j3
+33jddj33
+333dd333
+333dd333
+33333333
+22222222
+:part
+horn C 4,-7.4,-1 thick=3,1 long=3 n=4 turn=-6,0,52 bend=0,0,-18 tip=B both
+horn C 0,-8.6,-4 thick=3,1 long=2 n=3 turn=16,0,0 bend=-12,0,0 tip=B
+horn C 0,-8.6,1 thick=2,1 long=2 n=3 turn=-30,0,0 bend=-10,0,0 tip=B
+box A -4.4,-0.8,-5 9,3,9 light=0.5
+north 0,0 _X_X_X_X_
+horn B 4.2,1,-4 thick=1.6,0.8 long=2 n=2 turn=170,0,0 both
+
+[GOBLIN]
+; ears out to the side, a leather cap and very bad teeth
+A=6ab84a leather
+B=7a4a28 leather
+C=f2d8a0 bone
+D=ff4a3a glow
+E=b8283a cloth
+:look
+@0,5
+AA............AA
+AAAA........AAAA
+.AAA........AAA.
+..AA........AA..
+@1,6
+dd
+@3,3
+.AAAAAAAA.
+AAAAAAAAAA
+AAAAAAAAAA
+AAAAAAAAAA
+AAAAAAAAAA
+AAAAAAAAAA
+AAAAAAAAAA
+.AAAAAAAA.
+..AAAAAA..
+@0,6
+.e
+@3,1
+..BBBBBB..
+.BBBBBBBB.
+BBBBBBBBBB
+BBBBBBBBBB
+EEEEEEEEEE
+@10,0
+.op
+op.
+@4,6
+000..000
+0qp..pq0
+@7,7
+AA
+AA
+AA
+@4,10
+000000
+WKW00W0W
+.W....W.
+:face
+bbbbbbbb
+dddddddd
+vvvvvvvv
+11133111
+1qp33pq1
+33333333
+30W00W03
+33000033
+:side
+dddddddd
+dddddddd
+vvvvvvvv
+33333333
+33333333
+33333333
+33333333
+22222222
+:nape
+dddddddd
+dddddddd
+vvvvvvvv
+33333333
+33333333
+33333333
+33333333
+22222222
+:part
+horn A 4.6,-4,0 thick=4,1 long=3 n=4 turn=-10,0,74 bend=0,0,-4 both
+box A -1.5,-4.6,-8 3,3,4
+box B -5,-9.8,-5 10,2,10
+box B -5.5,-8,-7.4 11,1,3
+box E 3,-13,-2 1,5,2 turn=-24,0,16
+box C -3.4,-1.4,-5.8 1,2,1 both
+
+[HELIX_ARMOR]
+; a shell that winds around the head, striped like a tiger
+A=f28a2a leather
+B=2a1a1a leather
+C=fff0d8 fur
+D=ffe04a glow
+E=c8501a leather
+:look
+@0,2
+.AAAA......AAAA.
+AAAAAA....AAAAAA
+AA..AAA..AAA..AA
+AA.A.AA..AA.A.AA
+AA.AAAA..AAAA.AA
+AAA..AA..AA..AAA
+.AAAAAA..AAAAAA.
+..AAAA....AAAA..
+@0,2
+..b......b......
+b..b....b..b...b
+......b......b..
+b.............b.
+....b......b....
+.b...........b..
+...b......b.....
+@5,2
+.AAAA.
+AAAAAA
+AAAAAA
+AAAAAA
+AAAAAA
+@5,3
+b....b
+.bccb.
+..cc..
+@4,7
+AAAAAAAA
+AAAAAAAA
+AAAAAAAA
+AAAAAAAA
+.AAAAAA.
+@4,8
+0qp..pq0
+.00..00.
+@5,10
+CCKKCC
+CCCCCC
+CWCCWC
+:face
+3bb33bb3
+33bbbb33
+b333333b
+1qp33pq1
+33333333
+bkkKKkkb
+3kkkkkk3
+bkWkkWkb
+:side
+3bb3bb3b
+33b33b33
+3b33b33b
+33333333
+bb3bb33b
+33b33b3b
+33333333
+22222222
+:nape
+bbb33bbb
+33bbbb33
+3bb33bb3
+333bb333
+b33bb33b
+3bb33bb3
+33333333
+22222222
+:part
+horn A 4.6,-8,1 thick=4,2 long=3 n=9 turn=-66,0,18 bend=-42,0,0 tip=E both
+box C -2,-3.4,-6.4 4,3,2
+north 1,0 KK
+box A -5,-9.6,-4.5 10,1,9
+up 0,1 bb.....bbb/..........bbb..../.bbb..bbb./........../bb......bb/.bbb..bbb.
+box C 4.8,-1.6,-5 1,3,3 both
+
+[MINOS_HUNTER < FULL]
+; a bull with a ring in its nose
+A=8a5230 fur
+B=f0e4c8 bone
+C=f2c03a metal
+D=ff5a2a glow
+E=d8b08a fur
+:look
+@0,0
+B..............B
+BB............BB
+BB............BB
+BBB..........BBB
+.BBB........BBB.
+..BB........BB..
+@3,1
+.AA.AA.AA.
+AAAAAAAAAA
+@3,6
+000....000
+0qp0..0pq0
+.00....00.
+@4,8
+.EEEEEE.
+EEEEEEEE
+EEEEEEEE
+EEEEEEEE
+.EEEEEE.
+@5,10
+K....K
+@6,11
+C..C
+C..C
+.CC.
+:face
+33baab33
+333bb333
+11333311
+1qp33pq1
+33333333
+33vvvv33
+3vKvvKv3
+3vvvvvv3
+:side
+33233233
+32333233
+33333333
+33333333
+33233333
+33332333
+33333333
+22222222
+:part
+horn B 4.6,-6.6,-1 thick=3,1 long=3 n=5 turn=0,0,80 bend=-8,0,-22 both
+box E -3,-4,-7.6 6,4,3
+north 0,1 .K..K.
+box C -1.5,-1,-8.4 1,2,1
+box C 0.5,-1,-8.4 1,2,1
+box C -1.5,0.8,-8.4 3,1,1
+box A -2,-10,-4.4 4,2,4
+box A -1.5,-9.2,-5.4 3,3,1
+box A 4.8,-4.6,-1 3,2,2 turn=0,10,10 both
+
+[MYTHOS]
+; a helmet like on old vases, with a golden wreath
+A=c89240 metal
+B=f4efe2 fur
+C=8a5a1c metal
+D=fff0b4 glow
+E=5aa84a cloth
+:look
+@3,0
+..BBBBBB..
+.BBBBBBBB.
+BBBBBBBBBB
+@2,3
+.AAAAAAAAAA.
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAA..AAAAA
+AAAA....AAAA
+.AAA....AAA.
+..A......A..
+@3,7
+.XXX..XXX.
+XXqpX.pqXX
+.XXX..XXX.
+@7,7
+55
+54
+44
+43
+3
+@6,11
+XXXX
+XXXX
+.XX.
+@1,4
+EE..........EE
+.EE.EE..EE.EE.
+EE.EE....EE.EE
+@7,4
+wx
+vw
+:face
+33333333
+vwv33vwv
+33333333
+1qp33pq1
+11133111
+33333333
+333__333
+33____33
+:side
+33333333
+wvwvwvwv
+33333333
+33333333
+33333333
+33333333
+33333333
+33333333
+:nape
+33333333
+wvwvwvwv
+33333333
+33333333
+33333333
+33333333
+33333333
+33333333
+:part
+box B -1.5,-13,-5 3,4,11
+box B -1.5,-12,6 3,10,2 light=-0.2
+box C -1,-9.8,-5 2,2,11
+box E 4.6,-8.6,-5 1,2,3 turn=0,0,14 both
+box E 4.6,-8.6,-1.4 1,2,3 turn=0,0,14 light=0.4 both
+box E 4.6,-8.6,2.2 1,2,3 turn=0,0,14 both
+box E 1.4,-8.6,-5.8 3,2,1 both
+box A -0.5,-6.4,-6 1,4,1
+
+[NECROMANCER_LORD < HOOD]
+; a skull under a hood, green souls rise from it
+A=4a2462 cloth
+B=e4dcc8 bone
+C=241030 cloth
+D=7aff6a glow
+E=c8a04a metal
+:look
+@4,4
+.BBBBBB.
+BBBBBBBB
+BBBBBBBB
+BBBBBBBB
+BBBBBBBB
+BBBBBBBB
+.BBBBBB.
+.BBBBBB.
+@4,6
+XXX..XXX
+XqpXXpqX
+.XX..XX.
+@7,9
+XX
+@5,11
+WXWWXW
+@3,3
+..EEEEEE..
+.E......E.
+E........E
+@2,0
+.p
+qp
+qo
+@12,1
+p.
+pq
+.o
+@0,14
+CCCCCCCCCCCCCCCC
+:face
+33EEEE33
+3dddddd3
+dddddddd
+Xqp33pqX
+XppddppX
+dddXXddd
+3cWccWc3
+33dddd33
+:side
+33333333
+33333333
+33333333
+33333333
+33333333
+33333333
+hhhhhhhh
+gggggggg
+:nape
+33333333
+333pp333
+33p33p33
+33pqqp33
+333pp333
+33333333
+hhhhhhhh
+gggggggg
+:part
+box A -5.6,-9.6,-6 11,2,11
+box A -5.6,-7.6,-6 2,8,11
+box A 3.6,-7.6,-6 2,8,11
+horn A 0,-8.4,4 thick=5,1 long=2 n=4 turn=-50,0,0 bend=-12,0,0
+box E -5.6,-8,-6.4 11,1,1
+box D 6,-11,-3 1,3,1 turn=0,0,10
+box D -7,-12.6,0 1,3,1 turn=0,0,-10
+box D 5.6,-14,2 1,2,1 turn=0,0,-16
+box B -2,-1,-5.6 4,2,1
+north 0,0 WXWX
+
+[NUTCRACKER]
+; a soldier with a tall hat, it can crack anything
+A=f0c8a0 leather
+B=d82a34 cloth
+C=f6f2ea fur
+D=f2c03a metal
+E=1c1a24 fur
+:look
+@3,0
+.EEEEEEEE.
+EEEEEEEEEE
+EEEEEEEEEE
+EEEEEEEEEE
+EEEEEEEEEE
+EEEEEEEEEE
+@6,1
+.oo.
+oqpo
+.po.
+@3,5
+DDDDDDDDDD
+@3,6
+CAAAAAAAAC
+CAAAAAAAAC
+CAAAAAAAAC
+CAAAAAAAAC
+CCAAAAAACC
+CCCCCCCCCC
+.CCCCCCCC.
+..CCCCCC..
+@4,7
+KKK..KKK
+.KW..WK.
+@7,8
+bb
+aa
+@4,10
+EE....EE
+.EEEEEE.
+@5,11
+WKWKWK
+WKWKWK
+:face
+wwwwwwww
+pppppppp
+33333333
+KK3333KK
+KW3dd3WK
+ssssssss
+jWKWKWKj
+jjjjjjjj
+:side
+wwwwwwww
+pppppppp
+jj333333
+jj333333
+jj333333
+jjj33333
+jjjjjjjj
+jjjjjjjj
+:nape
+wwwwwwww
+pppppppp
+jjjjjjjj
+jjjjjjjj
+jjjjjjjj
+jjjjjjjj
+jjjjjjjj
+jjjjjjjj
+:part
+box E -5,-17,-5 10,9,10
+north 2,3 .o..o./oqppqo/.oqpo./..oo..
+box D -5.3,-9.4,-5.3 11,1,11
+box E -5.5,-8.4,-8 11,1,4
+box D -5,-18,-5 10,1,10 grow=0.2
+box A -1,-5,-6.6 2,2,2
+box E -4,-3,-6 8,1,1
+box C -3.5,-0.4,-6 7,4,2
+box B 4.6,-18.8,-1 1,9,2
+
+[PRIMORDIAL STARRED_PRIMORDIAL < FULL]
+; older than every other spider
+A=2a3a74 metal
+B=ff4a6a gem
+C=141c44 leather
+D=5af4ff glow
+E=8aa4e0 metal
+:look
+@0,0
+.E............E.
+EE............EE
+E...E......E...E
+EE.EE......EE.EE
+.EEE........EEE.
+@6,1
+EEEE
+.EE.
+.EE.
+@3,4
+.qp....pq.
+@3,6
+XXXX..XXXX
+XrqpXXpqrX
+XXqpXXpqXX
+.XXXXXXXX.
+@4,10
+qp.XX.pq
+@3,11
+EE.XXXX.EE
+.EE.XX.EE.
+..EE..EE..
+...B..B...
+@1,6
+d............d
+.............d
+d.............
+:face
+3qpwwpq3
+333ww333
+13333331
+1rq11qr1
+1qq11qq1
+33gggg33
+qp3gg3pq
+3w3gg3w3
+:side
+33333333
+wwwwwwww
+33d33d33
+33333333
+w33w33ww
+3ww3ww33
+33333333
+gggggggg
+:nape
+333ww333
+w33ww33w
+3w3dd3w3
+33wddw33
+33wddw33
+3w3dd3w3
+w333333w
+gggggggg
+:part
+horn E 3,-8.4,-2 thick=2,0.9 long=3 n=4 turn=-10,0,30 bend=-14,0,-14 tip=B both
+horn E 4.6,-6,0 thick=2,0.9 long=3 n=4 turn=-30,0,60 bend=-10,0,-20 tip=B both
+horn E 0,-8.6,-3 thick=2,0.9 long=3 n=3 turn=-20,0,0 bend=-16,0,0 tip=B
+box C -3,-2.8,-6.4 6,3,2
+horn E 2,-1.4,-5.6 thick=1.8,0.8 long=2 n=3 turn=140,0,8 bend=18,0,-10 tip=B both
+
+[SHADOW_ASSASSIN STARRED_SHADOW_ASSASSIN < HOOD]
+; only the eyes are not part of the shadow
+A=2e2640 cloth
+B=6a3ac8 cloth
+C=14101e leather
+D=ff4a6a glow
+E=9a9aac metal
+:look
+@4,4
+..CCCC..
+.CCCCCC.
+CCCCCCCC
+CCCCCCCC
+CCCCCCCC
+BBBBBBBB
+BBBBBBBB
+.BBBBBB.
+.BBBBBB.
+@4,7
+gqpggpqg
+ggpqqpgg
+@4,9
+.cc..cc.
+@3,3
+..xwwwwv..
+.w......v.
+w........u
+@0,13
+BBBBB..BBBBBB
+@13,10
+.BB
+BBB
+BB.
+B..
+:face
+33333333
+3gggggg3
+gggggggg
+qpg33gpq
+gpqggqpg
+dddddddd
+dddddddd
+dddddddd
+:side
+33333333
+33333333
+33333333
+33333333
+33333333
+dddddddd
+dddddddd
+bbbbbbbb
+:nape
+33333333
+33333333
+33333333
+33333333
+33333333
+dddddddd
+dddddddd
+bbbbbbbb
+:part
+box A -5.5,-9.4,-6.6 11,2,4
+box A -5.5,-7.4,-6.4 2,5,3
+box A 3.5,-7.4,-6.4 2,5,3
+box E -5.5,-7.8,-7 11,1,1 grow=-0.2
+horn A 0,-8.4,3 thick=5,1 long=3 n=4 turn=-58,0,0 bend=-16,0,0 tip=B
+horn B 1.6,-1.4,5 thick=2,1 long=3 n=5 turn=-126,14,0 bend=-12,0,0 tip=A
+horn B -1.6,-1.4,5 thick=2,1 long=3 n=4 turn=-140,-14,0 bend=-12,0,0 tip=A
+box E -0.5,-9.4,-7.2 1,2,1
+
+[SKELETOR]
+; a skull, something purple is still alive in there
+A=e8e2d4 bone
+B=8a1e2a cloth
+C=6a6458 bone
+D=c46aff glow
+E=b8b0a0 bone
+:look
+@2,1
+...AAAAAA...
+.AAAAAAAAAA.
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+.AAAAAAAAAA.
+..AAAAAAAA..
+@3,6
+XXXX..XXXX
+XqpX..XpqX
+XppX..XppX
+.XX....XX.
+@7,9
+XX
+XX
+@4,11
+EEEEEEEE
+WXWXWXWX
+EEEEEEEE
+.EEEEEE.
+@9,1
+.1
+1.
+.1
+1.
+.1
+@8,3
+d
+c
+:face
+33313333
+33133333
+33313133
+1qp33pq1
+1pp33pp1
+333XX333
+WXWXWXWX
+3XWXWXW3
+:side
+33313333
+33133333
+33313333
+33333133
+33331333
+33333333
+33XX3333
+333XX333
+:nape
+33133313
+33313133
+33133313
+33333133
+33333333
+33333333
+33333333
+22222222
+:part
+box E -3.5,-1,-5.8 7,2,4
+north 0,0 WXWXWXW
+box A -3,-9.6,-3.5 6,1,7
+up 1,1 ..1./.1../..1.
+horn E 4.6,-6,-1 thick=2,1 long=2 n=3 turn=0,0,70 bend=0,0,-20 tip=D both
+box A -4.6,-6.8,-5.5 9,1,1
+box D -1,-9.8,-1 1,1,1
+box D 1,-9.8,1 1,1,1
+
+[SNOW_SUIT < FULL]
+; a snowman with a top hat and a carrot
+A=f4f8fc fur
+B=c8283a cloth
+C=1c1e2a cloth
+D=f28a2a leather
+E=8ab8f0 gem
+:look
+@3,0
+..CCCCCC..
+..CCCCCC..
+..CCCCCC..
+..CCCCCC..
+@5,3
+BBBBBB
+@2,4
+CCCCCCCCCCCC
+@4,7
+KK....KK
+KW....KW
+@7,9
+DDDD.
+.DDDDD
+@4,11
+K......K
+.K.KK.K.
+@2,13
+BBBBBBBBBBBB
+.BBBBBBBBBB.
+@10,14
+BB
+BB
+:face
+33333333
+33333333
+KK3333KK
+KW3333WK
+33333333
+K333333K
+3K3KK3K3
+33333333
+:part
+box C -7,-9.4,-7 14,1,14
+box C -4.5,-15.4,-4.5 9,6,9
+box B -4.5,-11.4,-4.5 9,2,9 grow=0.15
+box D -1,-4.4,-7.6 2,2,3
+box D -0.5,-3.9,-10.4 1,1,3
+box B -5.5,-0.6,-5.5 11,2,11
+box B 2.4,1,-6 2,5,1
+box E 1.6,-12,-5.2 2,2,1
+
+[SPOOKY < FULL]
+; carved with a lot of love and a big knife
+A=e8741a leather ribs
+B=3a2a44 cloth
+C=6ad83a gem
+D=ffd83a glow
+E=5a3a1c leather
+:look
+@5,0
+.BBB...
+.BBBBB.
+@3,2
+.BBBBBBBB.
+@1,3
+BBBBBBBBBBBBBB
+@4,2
+jkjjkjjk
+@3,5
+XX......XX
+XqXX..XXqX
+XqpX..XpqX
+@7,8
+XX
+@3,9
+X.X.XX.X.X
+XoXoXXoXoX
+XqpqppqpqX
+.XoXooXoX.
+..X.XX.X..
+@3,13
+.k
+:face
+33333333
+X333333X
+XX3333XX
+XqX33XqX
+333XX333
+XoXooXoX
+XqpqqpqX
+3XoXXoX3
+:part
+box B -7.5,-9.4,-7.5 15,1,15
+box B -4.5,-12.4,-4.5 9,3,9
+box C -4.5,-10.6,-4.5 9,1,9 grow=0.15
+horn B 0,-12,0 thick=6,1 long=2 n=5 turn=-8,0,10 bend=-6,0,14
+box A -5.4,-7.4,-5.4 11,7,11 light=0.2
+north 1,1 X.......X/Xq.....qX/XXq...qXX/....X..../X.X.X.X.X/XoXoXoXoX/.XqXqXqX.
+
+[WYLD]
+; a helmet on a helmet, thats really its name
+A=b8b4b0 metal
+B=4aa83a leather
+C=7a5430 leather
+D=ffe04a glow
+E=2c6a2a cloth
+:look
+@4,0
+..BBBB..
+.BBBBBB.
+BBBBBBBB
+BBBBBBBB
+BBBBBBBB
+BB....BB
+@6,4
+XXXX
+XqqX
+@2,5
+...AAAAAA...
+.AAAAAAAAAA.
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+.AAA....AAA.
+@2,8
+CCCCCCCCCCCC
+@3,9
+XXXXXXXXXX
+XqpXXXXpqX
+XXXX..XXXX
+.XXX..XXX.
+@7,9
+43
+43
+32
+@1,7
+E
+EE
+.E
+E.
+E
+@13,7
+.E
+EE
+E.
+.E
+:face
+33333333
+jjjjjjjj
+11133111
+1qp33pq1
+11133111
+33122133
+33111133
+33111133
+:side
+33333333
+jjjjjjjj
+3E333333
+33E33E33
+3E3333E3
+33E33333
+33333333
+22222222
+:part
+box B -3.5,-14.4,-3.5 7,5,7
+north 1,2 XXXXX/XqXqX
+box C -3.7,-12.8,-3.7 7,1,7 grow=0.3
+box B -1,-15.4,-3.5 2,1,7
+box B -3.6,-9.6,-3.6 2,1,7
+box B 1.6,-9.6,-3.6 2,1,7
+box A -0.5,-6,-5.9 1,4,1
+box C -5.4,-7,-5.4 11,1,11
+horn E 5.2,-8,-2 thick=1.4,1 long=3 n=3 turn=180,0,0 bend=-6,0,0 tip=B
+horn E -5.2,-8,2 thick=1.4,1 long=3 n=3 turn=180,0,0 bend=6,0,0 tip=B

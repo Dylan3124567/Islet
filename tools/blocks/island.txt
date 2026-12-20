@@ -1,0 +1,799 @@
+; what you put on your island
+[TELEPORT_PAD]
+; a portal in a ring of dark stone
+A=3a4468 metal
+B=20c8f0 glow
+C=b060ff glow
+D=c8d4ec metal
+box A 0,0,0 16,3,16
+up 0,0
+2222222222222222
+2oooooooooooooo2
+2o333333333333o2
+2o333333333333o2
+north 0,0
+................
+..hh..hhhh..hh..
+east 0,0
+................
+..hh..hhhh..hh..
+box C 3,3,3 10,0.7,10
+up 0,0
+iijjjjjjii
+ijjbbbbjji
+jjbeeeebjj
+jbeepoeebj
+jbepqpoebj
+jbeopqpebj
+jbeeopeebj
+jjbeeeebjj
+ijjbbbbjji
+iijjjjjjii
+box A 1,3,1 3,4,3 four
+box B 1.5,7,1.5 2,2.4,2 four
+box B 7.5,6.5,7.5 1.6,1.6,1.6
+box C 5.5,5,9.5 1,1,1
+box C 9.5,9,5.5 1,1,1
+[LAUNCH_PAD]
+; the arrows push you off
+A=2a3870 metal
+B=ffb020 glow
+C=ffe87a glow
+D=c8d4ec metal
+box A 0,0,0 16,3,16
+up 0,0
+2222222222222222
+2111111111111112
+21111111111111d2
+2111111111111112
+north 0,0
+................
+.d.d.d.dd.d.d.d.
+east 0,0
+................
+.d.d.d.dd.d.d.d.
+box D 0,3,0 1.5,1,16 both
+box B 2,3.6,1 12,1,14 only=up
+up 0,0
+_____ll_____
+____lkkk____
+___lkkkkk___
+__lkkkkkkj__
+_lkkkkkkkkj_
+kkkkkkkkkkjj
+___ekkkkd___
+___eeeeed___
+___eeeedd___
+___eeeddd___
+___eedddc___
+___ddddcc___
+___dddccc___
+___cccccb___
+[board]
+; a screen in a golden frame
+A=f2b434 metal
+B=1a2444 leather
+C=5a3418 leather planks
+D=5ad0ff glow
+E=ff5a8a glow
+box C 2,0,5 12,2,6
+box C 6,2,7 4,3,2
+box A 0,4,6.5 16,12,3
+box B 1.5,5.5,6 13,9,1
+[SOCIAL_DISPLAY < board]
+; two friends and a heart
+north 1,1
+.oo.....uu.
+oooo...uuuu
+.oo.....uu.
+...........
+oooo...uuuu
+oooo...uuuu
+oooo...uuuu
+box E 3.5,12,2 9,8,1 only=north,south
+north 0,0
+_ww___vv_
+wxxw_wvvv
+wxwwwwvvv
+wwwwvvvvu
+_vvvvvvu_
+__vvvuu__
+___vuu___
+____u____
+south 0,0
+_ww___vv_
+wxxw_wvvv
+wxwwwwvvv
+wwwwvvvvu
+_vvvvvvu_
+__vvvuu__
+___vuu___
+____u____
+[COLLECTION_DISPLAY < board]
+A=4ae0f0 metal
+E=ffd23a glow
+north 0,1
+.............
+.ooo.ttttttt.
+.............
+.ooo.tttt....
+.............
+.ooo.tttttt..
+box A 6,15.6,6 4,1.4,3
+[BINGO_DISPLAY < board]
+A=f04050 metal
+E=ffffff glow
+north 1,1
+tt.oo.tt.oo
+tt.oo.tt.oo
+...........
+oo.tt.oo.tt
+oo.tt.oo.tt
+...........
+tt.oo.tt.oo
+box E 6.5,15,6 3,3,3
+[SOLAR_PANEL]
+; tilted into the sun
+A=2a5ad8 gem
+B=d0d8e4 metal
+C=5a6478 metal
+D=ffd84a glow
+box C 4,0,4 8,2,8
+box C 7,2,7 2,7,2
+box B -1,9,1 18,1.4,14 turn=x,-22.5,8,9.7,8
+box A 0,10.2,2 16,0.8,12 turn=x,-22.5,8,9.7,8
+up 0,0
+g4444g4444g44443
+g3543g3543g35432
+g3333g3333g33332
+g3332g3332g33322
+gggggggggggggggg
+g4444g4444g44443
+g3543g3543g35432
+g3333g3333g33322
+gggggggggggggggg
+g4444g4444g44443
+g3543g3543g35432
+g3333g3333g33322
+[sensor]
+; a dish on a wooden box like the daylight sensor
+A=8a5a30 leather planks
+B=e8dcc0 bone
+C=ffd23a glow
+box A 0,0,0 16,5,16
+box B 1,5,1 14,1,14
+box A 0,5,0 16,1.6,1.4 deep
+box A 0,5,1.4 1.4,1.6,13.2 both
+[DAY_SAVER < sensor]
+; the sun stays up
+box C 5.5,7.5,5.5 5,5,5
+box C 2,4,8 12,12,0.1 only=north,south light=-0.7
+north 0,0
+_____jj_____
+_j___jj___j_
+__j______j__
+____________
+____________
+jj________jj
+jj________jj
+____________
+____________
+__j______j__
+_j___jj___j_
+_____jj_____
+south 0,0
+_____jj_____
+_j___jj___j_
+__j______j__
+____________
+____________
+jj________jj
+jj________jj
+____________
+____________
+__j______j__
+_j___jj___j_
+_____jj_____
+[NIGHT_SAVER < sensor]
+A=3a3468 leather planks
+B=6a6aa8 bone
+C=e8ecff glow
+D=ffe87a glow
+box C 3,6.4,7.5 10,10,1 only=north,south
+north 0,0
+___kkkk___
+_kkkj_____
+_kkj____q_
+kkj____qrq
+kkj_____q_
+kkk_______
+kkkk____k_
+_kkkkkkkj_
+_jkkkkkj__
+___jjjj___
+south 0,0
+___kkkk___
+_____jkkk_
+_q____jkk_
+qrq____jkk
+_q_____jkk
+_______kkk
+_k____kkkk
+_jkkkkkkk_
+__jkkkkkj_
+___jjjj___
+[beacon]
+A=c8f0ff gem
+B=2a2040 bone stone
+C=8af0ff glow
+D=f4fcff glow
+box B 1,0,1 14,3,14
+box C 4,3,4 8,8,8
+north 0,0
+44444444
+4rqqqqp4
+4q5555q4
+4q5555p4
+box D 6,11,6 4,2,4
+box A 0,0,0 1,16,1 four
+box A 0,15,1 1,1,14 both
+box A 1,15,0 14,1,1 deep
+box A 1,3,0 14,1,1 deep
+box A 0,3,1 1,1,14 both
+[BEACON_1 < beacon]
+C=f4f8ff glow
+box D 7.5,0.8,0.4 1,1,1
+[BEACON_2 < beacon]
+C=5af07a glow
+box D 5.5,0.8,0.4 1,1,1 both
+[BEACON_3 < beacon]
+C=4a9aff glow
+box D 4,0.8,0.4 1,1,1 both
+box D 7.5,0.8,0.4 1,1,1
+[BEACON_4 < beacon]
+C=c05aff glow
+box D 5.5,0.8,0.4 1,1,1 both
+box D 2.5,0.8,0.4 1,1,1 both
+[BEACON_5 < beacon]
+C=ffc83a glow
+box D 7.5,0.8,0.4 1,1,1
+box D 4.5,0.8,0.4 1,1,1 both
+box D 1.6,0.8,0.4 1,1,1 both
+[plate]
+A=d4d8e4 metal
+B=3a4054 metal
+C=3ad06a cloth
+D=f4f4ff cloth
+box B 0,0,0 16,1,16
+box A 1,1,1 14,1.4,14
+box B 2,2,11 1.4,14,1.4
+box A 1.6,15.6,10.6 2.2,1,2.2
+[PARKOUR_POINT < plate]
+; a checkpoint flag
+box C 3.4,9,11.2 9,6,1
+north 1,1
+jjjjjjj
+jwwwwwj
+jjwwwjj
+jjjwjjj
+[PARKOUR_CONTROLLER < plate]
+A=ffd23a metal
+D=1a1a24 cloth
+box C 3.4,9,11.2 10,6,1
+north 0,0
+WWKKWWKKWW
+WWKKWWKKWW
+KKWWKKWWKK
+KKWWKKWWKK
+WWKKWWKKWW
+WWKKWWKKWW
+[PARKOUR_TIMES]
+; a stopwatch for everybody
+A=e8ecf4 bone
+B=f04a3a metal
+C=2a3048 leather
+D=f2b434 metal
+box C 3,0,5 10,2,6
+box C 7,2,7 2,2,2
+box B 2,4,5.5 12,11,5
+box A 3.5,5.5,5 9,8,1
+north 0,0
+...h.h...
+....h....
+....h..h.
+h...h...h
+....bb...
+h.......h
+.........
+...h.h...
+box D 6.5,15,7 3,1.6,2
+box D 12,14,7 2,2,2
+[PERFECT_HOPPER]
+A=f2b434 metal
+B=4ae0f0 gem
+C=2a2a34 leather
+box A 0,10,0 16,6,16
+up 2,2
+gggggggggggg
+gggggggggggg
+gggggggggggg
+ggghhhhhhggg
+ggghhhhhhggg
+ggghhhhhhggg
+ggghhhhhhggg
+ggghhhhhhggg
+ggghhhhhhggg
+gggggggggggg
+gggggggggggg
+gggggggggggg
+north 5,1
+.cdd..
+cdeedd
+cddddc
+.bccb.
+east 5,1
+.cdd..
+cdeedd
+cddddc
+.bccb.
+box A 4,4,4 8,6,8 light=-0.3
+box B 5,3,5 6,1.2,6
+box A 6,0,6 4,3,4
+[HASTE_BLOCK]
+; a pickaxe that never gets tired
+A=f0d88a bone stone
+B=ffb42a metal
+C=ffe85a glow
+box A 0.5,0.5,0.5 15,15,15
+box B 0,0,0 3,3,3 four
+box B 0,13,0 3,3,3 four
+box C 2,2,0 12,12,16
+north 0,0
+____________
+____ii______
+___iiii_____
+__iiiii_____
+_iiiii______
+_iiiiiiii___
+____iiiiii__
+_____iiiii__
+____iiiii___
+___iiii_____
+___ii_______
+____________
+south 0,0
+____________
+____ii______
+___iiii_____
+__iiiii_____
+_iiiii______
+_iiiiiiii___
+____iiiiii__
+_____iiiii__
+____iiiii___
+___iiii_____
+___ii_______
+____________
+up 0,0
+____________
+____________
+____________
+____________
+____________
+____________
+____________
+____________
+____________
+____________
+____________
+____________
+box C 0,2,2 16,12,12
+east 0,0
+____________
+____ii______
+___iiii_____
+__iiiii_____
+_iiiii______
+_iiiiiiii___
+____iiiiii__
+_____iiiii__
+____iiiii___
+___iiii_____
+___ii_______
+____________
+up 0,0
+________________
+________________
+________________
+________________
+________________
+________________
+________________
+________________
+________________
+________________
+________________
+________________
+[ANCIENT_ELEVATOR]
+; stone rings that carry you up
+A=f0ece4 bone
+B=b8a888 bone stone
+C=5ae0f0 glow
+D=f2b434 metal
+box B 0,0,0 16,4,16
+box A 1,4,1 14,1.4,14
+up 2,2
+...bbbb...
+..bhhhhb..
+.bhhiihhb.
+bhhiiiihhb
+bhiiiiiihb
+bhhhiihhhb
+bhhhiihhhb
+.bhhiihhb.
+..bhhhhb..
+...bbbb...
+box A 0.5,4,0.5 2.4,10,2.4 four
+box D 0.2,13.5,0.2 3,2,3 four
+box C 1.2,7,0.2 1,4,3 four
+[SHOWCASE_BLOCK]
+; whats inside is always worth looking at
+A=5a3a7a leather planks
+B=f2b434 metal
+C=d8f4ff gem
+D=ff5ad0 gem
+box A 0,0,0 16,4,16
+box B 0,4,0 16,1,16
+box B 0,5,0 1,10,1 four
+box B 0,15,0 16,1,1 deep
+box B 0,15,1 1,1,14 both
+box A 5,5,5 6,2,6 light=0.5
+box D 6.5,8,6.5 3,5,3
+box D 5.5,9,5.5 5,3,5
+[WEATHER_NODE]
+; a cloud you can tell what to do
+A=3a5ac8 metal
+B=f2b434 metal
+C=f0f4ff cloth
+D=ffe04a glow
+E=6ac8ff gem
+box A 1,0,1 14,5,14
+north 3,1
+..qq..hh
+.qqqq.hh
+..qq..hh
+box B 0.5,5,0.5 15,1,15
+box B 7,6,7 2,2,2
+box C 2,10,5 12,4,7
+box C 4,13,6 6,3,5
+box C 9,12,4 5,3,5
+box D 5,8,7 1.4,2.6,1.4
+box E 10,7.6,6 1,2,1
+box E 12,8,9 1,2,1
+box E 3.4,7.4,10 1,2,1
+[INFINI_TORCH]
+A=8a5a30 leather logs
+B=ffb42a glow
+C=fff4b0 glow
+D=f2b434 metal
+E=6ad0ff glow
+box D 5,0,5 6,1.4,6
+box A 7,1,7 2,9,2
+box D 6.4,9,6.4 3.2,1.4,3.2
+box B 6,10.4,6 4,3,4
+box C 7,12,7 2,3,2
+box E 2,11,7.5 1,3,1 both
+box E 3,10,7.5 2,1,1 both
+box E 3,14,7.5 2,1,1 both
+[PORTABLE_CAMPFIRE]
+A=8a5a30 leather logs
+B=8a8a94 bone stone
+C=ff7a1a glow
+D=ffe04a glow
+E=3a2418 leather
+box B 0,0,3 3,3,3 both
+box B 0,0,10 3,3,3 both
+box B 4,0,0 3,3,3 both
+box B 4,0,13 3,3,3 both
+box B 2,0,2 2,2,2 four
+box E 3,0,3 10,1,10
+box A 2,1,5 12,3,3
+box A 5,3,2 3,3,12
+box A 9,2,2 3,3,12
+box C 5,5,5 6,4,6
+box C 6,8,6 4,4,3
+box D 6.5,6,4.6 3,4,3
+box C 9,8,8 2,5,2
+box D 7,11,7 1.4,3,1.4
+[LANTERN_OF_THE_DEAD]
+; a skull keeps the light
+A=3a3048 metal
+B=f0ead8 bone
+C=5affb0 glow
+D=f2b434 metal
+box A 2,0,2 12,2,12
+box C 4,2,4 8,8,8
+box B 3,2,3 10,9,10
+north 0,0
+..........
+..........
+.___..___.
+.___..___.
+.___..___.
+..........
+....__....
+..........
+._._.__._.
+east 0,0
+..........
+..........
+..____....
+..____....
+..____....
+..........
+..........
+..........
+._.__._.__
+box A 2,11,2 12,2,12
+box A 4,13,4 8,1.4,8
+box D 7,14,7 2,2,2
+[DIANAS_BOOKSHELF]
+; a huntress reads too
+A=8a5a34 leather planks
+B=3a8a4a leather
+C=f0c83a metal
+D=c83a4a leather
+E=f4ead8 bone
+box A 0,0,0 16,16,16
+north 1,1
+44444444444444
+bckcnoebckcuob
+bckcnoebckcuob
+bckcnoebckcuob
+bckcnoebckcuob
+bbkbnnbbbkbtnb
+00000000000000
+44444444444444
+nobcjbcunobckc
+nobcjbcunobckc
+nobcjbcunobckc
+nobcjbcunobckc
+nnbbibbtnnbbkb
+00000000000000
+east 1,1
+44444444444444
+obckcuobckcnob
+obckcuobckcnob
+obckcuobckcnob
+obckcuobckcnob
+nbbkbtnbbkbnnb
+00000000000000
+44444444444444
+bcunobckcjbcno
+bcunobckcjbcno
+bcunobckcjbcno
+bcunobckcjbcno
+bbtnnbbkbibbnn
+00000000000000
+box C 3,16,7.4 1,1.6,1 both
+box C 4,17,7.4 8,1,1
+box C 7.5,16,3 1,1,9
+[NECRONS_LADDER]
+; made out of what was left of him
+A=3a3448 metal
+B=f0ead8 bone
+C=ff4a3a glow
+box A 2,0,7 2,16,2 both
+box B 4,2,7.4 8,1.4,1.4
+box B 4,6,7.4 8,1.4,1.4
+box B 4,10,7.4 8,1.4,1.4
+box B 4,14,7.4 8,1.4,1.4
+box C 2.4,7.4,6.4 1.2,1.6,1 both
+box B 1.6,15.4,6.6 2.8,1.6,2.8 both
+[ICE_CUBE]
+A=a8e4ff gem
+B=f0fcff gem
+box A 1,0,1 14,14,14
+north 1,1
+55..........
+5.55......4.
+..5......4..
+........4...
+.......4....
+............
+.4..........
+4.......44..
+.......4....
+......4.....
+east 1,1
+5..........
+.5.....5...
+.......55..
+...........
+.4.........
+..4........
+...4.......
+........4..
+.......4...
+up 1,1
+555......
+5....4...
+....4....
+...4.....
+..........5
+.........55
+box B 2,13.5,2 5,1,3
+box B 10,0,0.5 5,2,1
+[PLUMBER_SPONGE]
+A=f0d848 cloth speck
+B=b8782a cloth
+C=4aa8f0 gem
+D=c83a3a cloth
+box A 1,0,1 14,14,14
+north 1,1
+1..22.....1.
+...22...1...
+........11..
+.11.....11..
+.11.........
+......22....
+..1...22..1.
+.........11.
+.2..........
+....11...2..
+east 1,1
+..22....1...
+..22........
+......11....
+.1....11..2.
+.11.........
+....22......
+....22...11.
+.1.......11.
+......1.....
+up 1,1
+.22.....1...
+.22...11....
+......11....
+..1......22.
+.........22.
+...11.......
+...11...1...
+box D 4,14,4 8,2,8
+box D 3,14,2 10,0.8,3
+box C 2,0,0.4 2,4,1
+box C 11,3,0.4 2,3,1
+[PUMPKIN_LAUNCHER]
+; a cannon that throws pumpkins
+A=4a5064 metal
+B=8a5a30 leather planks
+C=f0861a cloth
+D=4a8a2a leather
+box B 1,0,2 2,6,12 both
+box A 0,1,3 1,5,5 both
+box A 0,1,9 1,5,5 both
+box A 4,4,4 8,8,11 turn=x,22.5,8,8,10
+box A 3,5,1 10,9,3 turn=x,22.5,8,8,10
+north 2,1
+gggggg
+gggggg
+gggggg
+gggggg
+gggggg
+gggggg
+gggggg
+box C 5,7,-2 6,6,5 turn=x,22.5,8,8,10
+box D 7.4,9.4,-3 1.2,1.2,1.4 turn=x,22.5,8,8,10
+[FAKE_EMERALD_ALTAR]
+A=3a9a5a gem bricks
+B=5af08a gem
+C=e8f4ec bone
+D=f2b434 metal
+box C 1,0,1 14,3,14
+box A 3,3,3 10,6,10
+box C 1,9,1 14,2,14
+box D 0.6,8,0.6 14.8,1,14.8
+box B 6,11,6 4,5,4
+box B 5,12,5 6,3,6
+box D 1.5,11,1.5 1.4,2.4,1.4 four
+[SILENCE_BLOCK]
+; nobody hears anything
+A=3a4a6a cloth knit
+B=5a3418 leather planks
+C=f04a4a cloth
+D=f4f4ff cloth
+box B 0,0,0 16,16,1.4 deep
+box B 0,0,1.4 1.4,16,13.2 both
+box A 0.6,1.4,0.6 14.8,15,14.8
+box D 4,4,-0.4 8,8,1
+north 0,0
+...hii..
+..hiii..
+hhii.i..
+hiii..h.
+hiii..h.
+hhii.i..
+..hiii..
+...hii..
+[VAMPIRIC_MELON]
+; it has teeth
+A=8a1a2a leather ribs
+B=2a0a14 leather
+C=f8f0e8 bone
+D=ff4a4a glow
+E=3a6a2a leather
+box A 1,0,1 14,14,14
+north 1,2
+.nn......nn.
+.nqn....nqn.
+..nn....nn..
+............
+.bbbbbbbbbb.
+.bkbbbbbbkb.
+.bkbbbbbbkb.
+..bbbbbbbb..
+east 1,1
+1.1.1.1.1.1.
+1.1.1.1.1.1.
+box E 6.5,14,6.5 3,2,3
+box E 3,14,9 4,1,3
+[BUZZYBEES_FANTABULOUS_DISCO_DESTINATION]
+; a disco ball over a dance floor
+A=ff4ab8 glow
+B=4ad0ff glow
+C=ffe04a glow
+D=d8e4f4 metal check
+E=2a2448 metal
+box E 0,0,0 16,2,16
+box A 1,2,1 4,0.6,4
+box B 6,2,1 4,0.6,4
+box C 11,2,1 4,0.6,4
+box C 1,2,6 4,0.6,4
+box A 6,2,6 4,0.6,4
+box B 11,2,6 4,0.6,4
+box B 1,2,11 4,0.6,4
+box C 6,2,11 4,0.6,4
+box A 11,2,11 4,0.6,4
+box E 1,2,14 1,14,1 both
+box E 1,15,14 14,1,1
+box E 7.5,14,8 1,1.4,7
+box D 5,7,5 6,6,6
+box D 4,8,6 8,4,4
+box D 6,8,4 4,4,8
+[HEMOVIBE]
+; it beats
+A=5a1a24 bone stone
+B=ff3a4a glow
+box A 0,0,0 16,16,16
+north 2,2
+....hh......
+...hiih..h..
+...hih..hih.
+.h..h....h..
+hih.........
+.h....hh....
+.....hiih...
+..h..hiih.h.
+.hih..hh.hih
+..h.......h.
+east 2,2
+..h.....hh..
+.hih...hiih.
+..h....hih..
+....h...h...
+...hih......
+....h....h..
+.hh.....hih.
+hiih.....h..
+hiih..h.....
+.hh..hih....
+up 2,2
+.hh......h..
+hiih....hih.
+hiih.....h..
+.hh...h.....
+.....hih....
+..h...h..hh.
+.hih....hiih
+..h.....hiih
+.........hh.

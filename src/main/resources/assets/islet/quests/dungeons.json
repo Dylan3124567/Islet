@@ -1,0 +1,45 @@
+[
+ {
+  "id": "dungeon_hub_racing",
+  "name": "Dungeon Hub Racing",
+  "category": "dungeons",
+  "island": "dungeon_hub",
+  "npc": "Guildford",
+  "story": "Three races, each with four variations and four times, for talismans.",
+  "npcs": [
+   "Guildford"
+  ],
+  "place": "Dungeon Hub",
+  "requires": [
+   "Visit the Dungeon Hub"
+  ],
+  "steps": [
+   {
+    "text": "Talk to Guildford in the Dungeon Hub",
+    "npc": "Guildford"
+   },
+   {
+    "text": "Race the Crystal Core, the Giant Mushrooms and the Precursor Ruins",
+    "npc": ""
+   },
+   {
+    "text": "Beat all four times of a race for the Cat Talisman",
+    "npc": ""
+   }
+  ],
+  "rewards": [
+   {
+    "text": "Cat Talisman for beating all four times of one race"
+   },
+   {
+    "text": "Lynx Talisman for two races"
+   },
+   {
+    "text": "Cheetah Talisman for three races"
+   },
+   {
+    "text": "Wither Essence for each race"
+   }
+  ]
+ }
+]

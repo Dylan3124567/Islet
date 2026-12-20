@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "islet:reaper"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "islet:reaper"
+   }
+  ]
+ }
+}

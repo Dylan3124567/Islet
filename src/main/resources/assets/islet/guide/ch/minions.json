@@ -1,0 +1,443 @@
+{
+  "id": "minions",
+  "part": "systems",
+  "title": "Minions",
+  "summary": "How minions work, tiers and slots, fuel and upgrades, hoppers, crafting and collection gates, and which minions to build first.",
+  "icon": "COBBLESTONE_GENERATOR_1",
+  "pages": [
+    {
+      "id": "minions",
+      "title": "Minions overview",
+      "summary": "What minions are, why every player runs them and how the pages are organised.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "A minion is a small block-shaped helper you place on your private island. Once placed it works on the 5x5 area around it, mining, chopping, farming, fishing or fighting, and it keeps working while you are offline. What it produces goes into its own storage, and you walk past and collect it. Minions are the slowest income in SkyBlock, but they never need your attention, which is why they are the base of every early economy."
+        },
+        {
+          "t": "p",
+          "text": "The game data has dozens of minion families, from [[COBBLESTONE_GENERATOR_1|Cobblestone]] and [[WHEAT_GENERATOR_1|Wheat]] to [[DIAMOND_GENERATOR_1|Diamond]], [[OAK_GENERATOR_1|Oak]], [[FISHING_GENERATOR_1|Fishing]] and combat minions like [[REVENANT_GENERATOR_1|Revenant]]. Almost all of them go from Tier I to Tier XII (a few stop at XI). Higher tiers act faster and hold more items in storage. You craft a new tier by upgrading the one you already have, and each tier you craft for the first time also gives SkyBlock XP and, at milestones, extra island slots to place more minions."
+        },
+        {
+          "t": "h",
+          "text": "The pages"
+        },
+        {
+          "t": "list",
+          "items": [
+            "[[#minions_how|How minions work]] covers placement, slots, storage, offline work and the minion menu.",
+            "[[#minions_upgrades|Fuel, upgrades and hoppers]] covers every way to make a minion faster or smarter.",
+            "[[#minions_craft|Crafting and collection gates]] covers tier recipes, what unlocks them and tier XII.",
+            "[[#minions_start|Which minions first]] gives a practical order and a layout."
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Start with a Cobblestone minion and a Wheat minion. They need no special unlocks and every material is on your island, so you will have a couple of working minions in the first hour."
+        },
+        {
+          "t": "items",
+          "title": "Minions to start with",
+          "ids": [
+            "COBBLESTONE_GENERATOR_1",
+            "WHEAT_GENERATOR_1",
+            "OAK_GENERATOR_1",
+            "CLAY_GENERATOR_1",
+            "DIAMOND_GENERATOR_1"
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Minions are tied to [[#start]] progress, collections in [[#farming]], [[#goldmine]] and [[#foraging]], and the coins they earn are described in [[#economy_coins]]."
+        }
+      ]
+    },
+    {
+      "id": "minions_how",
+      "title": "How minions work",
+      "summary": "Placement, slots, storage, tiers and the minion menu.",
+      "blocks": [
+        {
+          "t": "h",
+          "text": "Placing"
+        },
+        {
+          "t": "p",
+          "text": "You can place 5 minions at the start. More slots come from crafting unique minion tiers (each new tier you craft counts), from the free profile upgrades run by [[ELIZABETH_NPC]] and from other sources. The wiki mirror says the cap is 33 total, and that a first extra slot comes at 5 unique tiers crafted, 3 at 30, 6 at 100 and 22 at 700. The slots are shared across a co-op."
+        },
+        {
+          "t": "p",
+          "text": "A minion needs open space and the right surroundings: a Cobblestone minion needs blocks it can place cobblestone on, a Wheat minion needs farmland and so on. The minion menu has a redstone-torch button that shows the best layout. The island starts you with a Tier I Cobblestone minion that holds 20 cobblestone."
+        },
+        {
+          "t": "h",
+          "text": "The menu"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Minion Head: shows time between actions, max storage and how much it has made.",
+            "Gold Ingot: previews the next tier and its recipe.",
+            "Chest: collects everything.",
+            "Diamond: upgrades the tier if you have the materials in your inventory.",
+            "Bedrock: picks the minion up, keeping its upgrades and items.",
+            "Slots on the left: 1 skin, 1 fuel, 1 shipping slot for a hopper, 2 upgrade slots and storage slots (up to 15)."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Tiers, speed and storage"
+        },
+        {
+          "t": "p",
+          "text": "Each tier is faster and has more storage. The speed figure in the item lore is the time between actions. For a Cobblestone minion it goes from 14 seconds at Tier I down to 6 seconds at Tier XII, and storage grows from 64 to 960 items. Wheat, Oak, Clay, Diamond and Revenant minions have different speeds, so the repo shows how fast each one is."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Minion",
+            "Tier I",
+            "Tier XI",
+            "Tier XII",
+            "Max storage"
+          ],
+          "rows": [
+            [
+              "[[COBBLESTONE_GENERATOR_1|Cobblestone]]",
+              "14s",
+              "7s",
+              "6s",
+              "960"
+            ],
+            [
+              "[[WHEAT_GENERATOR_1|Wheat]]",
+              "15s",
+              "8s",
+              "7s",
+              "960"
+            ],
+            [
+              "[[CLAY_GENERATOR_1|Clay]]",
+              "32s",
+              "16s",
+              "14s",
+              "960"
+            ],
+            [
+              "[[OAK_GENERATOR_1|Oak]]",
+              "48s",
+              "27s",
+              "23s",
+              "960"
+            ],
+            [
+              "[[DIAMOND_GENERATOR_1|Diamond]]",
+              "29s",
+              "15s",
+              "12s",
+              "960"
+            ],
+            [
+              "[[FISHING_GENERATOR_1|Fishing]]",
+              "75s",
+              "35s",
+              "15s",
+              "960"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Minions work as long as the island has had time to load. When you come back, the game catches up the missed time. Skill XP from minions is granted when you collect, and offline XP is granted the next time you visit your island. A minion with full storage stops, so check the storage size against how often you collect."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "A full minion does nothing. If you will be away for a day, either use a larger storage chest or a hopper that sells the overflow."
+        },
+        {
+          "t": "npcs",
+          "rows": [
+            {
+              "id": "ELIZABETH_NPC",
+              "mark": "worth",
+              "why": "Her free profile upgrades include more minion slots, without spending coins.",
+              "wants": "Waiting time on the free upgrades.",
+              "reward": "Extra minion slots on your profile."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "minions_upgrades",
+      "title": "Fuel, upgrades and hoppers",
+      "summary": "Everything that changes how fast a minion works or what it makes.",
+      "blocks": [
+        {
+          "t": "h",
+          "text": "Fuel"
+        },
+        {
+          "t": "p",
+          "text": "A minion has one fuel slot. Fuel either makes it faster for a limited time or multiplies what it makes. Fuel keeps working while you are offline, with one exception: the Solar Panel only works while a player is on the island during the day, according to the mirror. For speed boosts the new time is the base time divided by 1 plus the boost, and bonuses add up with upgrades and expanders."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Fuel",
+            "Duration",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "Coal ([[COAL]])",
+              "30 minutes",
+              "Speed +5%"
+            ],
+            [
+              "[[ENCHANTED_COAL]]",
+              "24 hours",
+              "Speed +10%"
+            ],
+            [
+              "[[ENCHANTED_CHARCOAL]]",
+              "1.5 days",
+              "Speed +20% (mirror)"
+            ],
+            [
+              "[[FOUL_FLESH]]",
+              "5 hours",
+              "Speed +90%"
+            ],
+            [
+              "[[CATALYST]]",
+              "3 hours",
+              "3x output"
+            ],
+            [
+              "[[HYPER_CATALYST]]",
+              "6 hours",
+              "4x output"
+            ],
+            [
+              "[[ENCHANTED_LAVA_BUCKET]]",
+              "No limit",
+              "Speed +25%"
+            ],
+            [
+              "[[MAGMA_BUCKET]]",
+              "No limit",
+              "Speed +30% (mirror)"
+            ],
+            [
+              "[[PLASMA_BUCKET]]",
+              "No limit",
+              "Speed +35% (mirror)"
+            ],
+            [
+              "[[EVERBURNING_FLAME]]",
+              "No limit",
+              "Speed +40% (mirror)"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Infinite fuels are permanent and can be removed and reused, so they are worth the investment once you have many minions. Inferno Minion Fuel works only in the Inferno minion and multiplies its output, but replaces most of it with a specialty item (see [[INFERNO_FUEL_BLAZE_ROD]])."
+        },
+        {
+          "t": "h",
+          "text": "Upgrades"
+        },
+        {
+          "t": "p",
+          "text": "Each minion has two upgrade slots, and upgrades can be removed at any time."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Item",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "[[AUTO_SMELTER]]",
+              "Smelts what the minion makes, for example ore into ingots"
+            ],
+            [
+              "[[COMPACTOR]]",
+              "Turns drops into their block form"
+            ],
+            [
+              "[[SUPER_COMPACTOR_3000]]",
+              "Turns drops into their enchanted form when there are enough"
+            ],
+            [
+              "[[DIAMOND_SPREADING]]",
+              "Gives a small chance to also produce Diamonds"
+            ],
+            [
+              "[[FLINT_SHOVEL]]",
+              "Makes Gravel minions always give Flint"
+            ],
+            [
+              "[[MINION_EXPANDER]]",
+              "+1 block of range and +5% speed"
+            ],
+            [
+              "[[MITHRIL_INFUSION]]",
+              "Permanent +10% speed, applied in an anvil"
+            ]
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Hoppers and storage"
+        },
+        {
+          "t": "p",
+          "text": "A hopper in the shipping slot sells the minion's output automatically when its storage is full. The [[BUDGET_HOPPER|Golden Hopper]] sells at 50% of the normal sell price and the [[ENCHANTED_HOPPER]] at 70%. They are good for items you do not need and are great while you are away for a long time."
+        },
+        {
+          "t": "p",
+          "text": "Storage chests sit in the minion menu and give it more space. Small gives 3 slots, Medium 9, Large 15, and the mirror lists X-Large 21 and XX-Large 27. The [[MINION_STORAGE_EXPANDER]] (from the Community Shop, see [[#cookies_bits_shop]]) upgrades a Large chest to the bigger sizes."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Put a Super Compactor in the first upgrade slot of anything that drops a lot of one item, and Diamond Spreading in a high-value minion. It saves inventory space and coins."
+        }
+      ]
+    },
+    {
+      "id": "minions_craft",
+      "title": "Crafting and collection gates",
+      "summary": "How tiers are crafted and what you need to unlock them.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The first copy of every minion is crafted from a ring of the material it works with plus a basic tool in the middle. The Cobblestone minion needs 80 cobblestone and a wooden pickaxe. Each next tier needs more of the same material, with the previous minion in the middle: Tier II needs 160 cobblestone, Tier III 320, Tier IV 512, and from Tier V on enchanted versions. Recipes are shown below."
+        },
+        {
+          "t": "recipe",
+          "id": "COBBLESTONE_GENERATOR_1"
+        },
+        {
+          "t": "recipe",
+          "id": "COBBLESTONE_GENERATOR_2"
+        },
+        {
+          "t": "p",
+          "text": "Almost every minion needs a collection tier of its material before you can craft the first copy, and some need Slayer levels instead. Examples from the game data:"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Minion",
+            "Gate"
+          ],
+          "rows": [
+            [
+              "[[COBBLESTONE_GENERATOR_1|Cobblestone]]",
+              "Cobblestone collection tier I"
+            ],
+            [
+              "[[WHEAT_GENERATOR_1|Wheat]]",
+              "Wheat collection tier I"
+            ],
+            [
+              "[[OAK_GENERATOR_1|Oak]]",
+              "Oak Log collection tier I"
+            ],
+            [
+              "[[CLAY_GENERATOR_1|Clay]]",
+              "Clay Ball collection tier I"
+            ],
+            [
+              "[[DIAMOND_GENERATOR_1|Diamond]]",
+              "Diamond collection tier I"
+            ],
+            [
+              "[[FISHING_GENERATOR_1|Fishing]]",
+              "Raw Cod collection tier II"
+            ],
+            [
+              "[[REVENANT_GENERATOR_1|Revenant]]",
+              "Zombie Slayer 5, and the item needs Zombie Slayer 9 for Tier XII"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "So collecting the material is how you unlock the minion that makes it, and the minion then speeds up that collection. See [[#farming]], [[#goldmine]] and [[#foraging]] for how to grow the collections you need."
+        },
+        {
+          "t": "h",
+          "text": "Tier XII"
+        },
+        {
+          "t": "p",
+          "text": "Tier XII is the last step for most minions. The upgrade is not a normal crafting recipe: the Cobblestone minion uses a merchant and 2,000,000 coins plus 1,024 Enchanted Cobblestone, according to the mirror. For several foraging minions the repo shows an Upgrade Stone bought from Ant in Torrhus Springs, such as [[GENERATOR_UPGRADE_STONE_OAK_12]]. I could not confirm the rule for every minion, so check the minion's own recipe screen."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Do not craft all twelve tiers for a minion you do not need. Tiers I to X are cheap enough, but tier XI and XII cost a lot of enchanted items."
+        }
+      ]
+    },
+    {
+      "id": "minions_start",
+      "title": "Which minions first",
+      "summary": "A practical order for a new island and the mistakes to avoid.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Which minion is best depends on the market this week, so I do not give exact coin rates. The rule that stays true is: choose a minion whose output sells well, or whose material you need yourself, and make sure it is fast enough that its storage does not fill up while you are away."
+        },
+        {
+          "t": "h",
+          "text": "Order"
+        },
+        {
+          "t": "steps",
+          "items": [
+            "Place the starter Cobblestone minion and upgrade it as the cobblestone piles up.",
+            "Craft Wheat, Clay and Oak minions. They need only low collection tiers and the materials are easy to get.",
+            "Add Diamond, Gold, Iron and Coal minions once the Gold Mine and Mines unlocks arrive ([[#goldmine]], [[#dwarven]]).",
+            "Add a combat minion (such as Revenant) once you have the Slayer level.",
+            "Fill your slots with the highest-priced outputs and swap out the weakest minions as you earn more slots."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Layout"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Place minions in a block so you can walk past and collect everything in a short loop.",
+            "Give every minion a storage chest and a hopper, even a cheap one.",
+            "Leave at least one free minion slot for a quick test of a new type before you commit to it."
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "If you buy one thing for minions, buy a storage chest upgrade and a fuel that lasts. A fully fuelled minion with a big chest earns more than twice as long as a bare one before you have to come back."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Do not place minions where mobs can wander in or where you cannot reach them. A minion you cannot reach is a minion that does nothing."
+        },
+        {
+          "t": "p",
+          "text": "For where the coins go afterwards, see [[#economy_bazaar]]; for what to do with materials, see [[#accessories_start]] and [[#reforges]]."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "islet:necromancer_lord"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "islet:necromancer_lord"
+   }
+  ]
+ }
+}

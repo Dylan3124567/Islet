@@ -1,0 +1,1 @@
+{"title": "^Order options$", "inventory": "fit", "bar": true, "width": 250, "blocks": [], "rest": {"type": "cards", "columns": 2, "fill": true, "title": "islet.menus.bz.options"}, "band": {"icon": "islet:icon/order", "color": "gold", "purse": true}}

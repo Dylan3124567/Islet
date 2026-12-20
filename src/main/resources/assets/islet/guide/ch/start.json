@@ -1,0 +1,561 @@
+{
+  "id": "start",
+  "part": "journey",
+  "title": "Private Island and First Steps",
+  "summary": "Your first hour: the island you spawn on, the SkyBlock Menu, your first tools, minions, pet and coins, and the road from level 1 to about level 10.",
+  "icon": "SKYBLOCK_MENU",
+  "level": [
+    1,
+    10
+  ],
+  "pages": [
+    {
+      "id": "start_overview",
+      "title": "Start here",
+      "summary": "What the first hour is for, and the order that wastes the least time.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "SkyBlock begins on a small floating island of your own. It is yours alone (plus any co-op partners), nothing on it can be taken from you, and it is where your minions will live for the whole game. This chapter covers everything from the moment you spawn to roughly SkyBlock level 10, which most players reach in their first couple of hours."
+        },
+        {
+          "t": "p",
+          "text": "The goal of the first hour is not to be strong. It is to start three engines running: skills (every action levels one), collections (every item you gather unlocks recipes and rewards), and minions (small workers that collect for you while you are away). Do those three things early and everything after this chapter gets faster."
+        },
+        {
+          "t": "h",
+          "text": "The order that works"
+        },
+        {
+          "t": "steps",
+          "items": [
+            "Finish the starter tasks on your first island and take the portal to the Hub, see [[#start_first_minutes]].",
+            "Open the SkyBlock Menu once and read every button, see [[#start_menu]].",
+            "Craft or buy basic tools and start gathering so skills and collections begin to fill, see [[#start_tools_skills]].",
+            "Put your first minions down on the island, see [[#start_minions]].",
+            "Earn your first coins and pick up a first pet, see [[#start_coins_pets]].",
+            "Walk to the Hub and meet its NPCs, see [[#hub]]."
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Do not rush off to a far island at level 3. Each area has a skill level gate for a reason, and the gates also tell you what the game expects you to be able to survive."
+        },
+        {
+          "t": "h",
+          "text": "Pages in this chapter"
+        },
+        {
+          "t": "list",
+          "items": [
+            "[[#start_first_minutes]]: the spawn, the tutorial tasks and the portal.",
+            "[[#start_menu]]: every button of the [[SKYBLOCK_MENU]] and when you need it.",
+            "[[#start_tools_skills]]: tools, your first skills and collections, and how SkyBlock level works.",
+            "[[#start_minions]]: the first minions and where they go.",
+            "[[#start_island]]: running your island, guests, commands and limits.",
+            "[[#start_coins_pets]]: your first coins and your first pet.",
+            "[[#start_mistakes]]: mistakes that cost new players hours, and the next step."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "If you want the systems behind these pages explained in full, read [[#levels]] for the level system, [[#minions]] for the whole minion line and [[#pets]] for pets. This chapter only teaches what you need now."
+        }
+      ]
+    },
+    {
+      "id": "start_first_minutes",
+      "title": "The first minutes",
+      "summary": "Spawning, the starter tasks and leaving for the Hub.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "A new profile spawns you on a floating island with grass, dirt, stone and an oak tree. Text on screen tells you what to do first, and the first tasks are deliberately simple: break a few blocks, craft a basic tool and so on. Do them in order, because finishing them is what opens the portal."
+        },
+        {
+          "t": "p",
+          "text": "A second small island holds the portal to the Hub, a [[COBBLESTONE_GENERATOR_1]] and a small cave with a chest. The chest holds a lava bucket, a water bucket, a little bone meal and some building blocks, which is exactly what you need to build a cobblestone generator, and a generator is the cheapest way to get an endless supply of [[COBBLESTONE]] to level Mining on."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "A cobblestone generator is just lava and water placed so they touch and make stone. Dig down next to the generator so you can mine without it filling the hole, and mine it while you read the tutorial text."
+        },
+        {
+          "t": "h",
+          "text": "What to do before you step into the portal"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Break the oak tree and craft a [[WOOD_AXE]], a [[WOOD_PICKAXE]] and a [[WOOD_SWORD]]. Gathering logs gives your first Foraging experience and your first collection.",
+            "Build the cobblestone generator and mine it for a few minutes. Cobblestone is a Mining collection and it is also what you craft the very first minion upgrades from.",
+            "Place or collect the starter [[COBBLESTONE_GENERATOR_1]] so it starts working while you are doing something else.",
+            "Check your first quest text in the SkyBlock Menu so you know what is left."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "When the tasks are done, step into the portal. You arrive in the Hub, which is the big shared town every player passes through, described in [[#hub]]. You can come home at any time from the SkyBlock Menu, so there is no need to stay on the island until it is perfect."
+        },
+        {
+          "t": "hint",
+          "kind": "info",
+          "text": "In Stranded mode you stay on your private island and its garden instead of using the Hub portal. This guide describes the normal mode, which is the one most players use."
+        },
+        {
+          "t": "p",
+          "text": "The first time you see the Hub it will be loud and crowded. The most important thing to know is that you can ignore almost all of it for now. Your next stops are the shops and the farm, see [[#hub_overview]], and then back to the island to set minions down."
+        },
+        {
+          "t": "npcs",
+          "rows": [
+            {
+              "id": "ELIZABETH_NPC",
+              "mark": "worth",
+              "why": "Elizabeth runs the Community Center, a place you will return to for long-term projects, but nothing here is needed in the first hour.",
+              "wants": "Nothing early; she is a later stop.",
+              "reward": "Access to the Community Center and its shop later in the game."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "start_menu",
+      "title": "The SkyBlock Menu",
+      "summary": "The one item that opens everything. Know every button.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Your inventory has a nether star in the last hotbar slot called the [[SKYBLOCK_MENU]]. Right click it, or use the command shortcut, and the menu opens. Almost everything in SkyBlock that is not a place in the world is reached from this menu, so 10 minutes of reading here saves hours later."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Button",
+            "What it does",
+            "When you need it"
+          ],
+          "rows": [
+            [
+              "Your SkyBlock Profile",
+              "Shows your stats and lets you open equipment, armour, wardrobe, pets and the collection of sacks and bags",
+              "From the first minutes: stats tell you whether you survive a fight"
+            ],
+            [
+              "Your Skills",
+              "Lists every skill, its level and the rewards of the next level",
+              "Every time you wonder what a skill gives"
+            ],
+            [
+              "Collections",
+              "Lists every item you have gathered, its tiers and the recipes and rewards each tier unlocks",
+              "Very often: collections are the unlock tree of the game"
+            ],
+            [
+              "Trades",
+              "Shows the shop every NPC sells and the trades you can make",
+              "When a recipe says you must buy something"
+            ],
+            [
+              "Recipe Book",
+              "Shows recipes you have unlocked and what is missing",
+              "When you cannot craft something"
+            ],
+            [
+              "Quest Log",
+              "Lists the quests you have started and what is left",
+              "When you forgot what to do next"
+            ],
+            [
+              "Pets",
+              "Lets you pick and level pets",
+              "After you get your first pet"
+            ],
+            [
+              "Storage",
+              "Opens your chests and backpacks",
+              "When your inventory is full"
+            ],
+            [
+              "Fast Travel",
+              "Teleports you to places you have unlocked",
+              "Every day"
+            ],
+            [
+              "Settings",
+              "Island management, toggles and options",
+              "Once, early"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "The exact layout and the names of the buttons change between updates, but the pattern does not: profile and stats on one side, skills and collections, travel and storage. If a button says it is locked, the lock message tells you what to do to open it."
+        },
+        {
+          "t": "h",
+          "text": "Profile and skills in practice"
+        },
+        {
+          "t": "p",
+          "text": "Open your skills and look at what each one gives. Combat gives a chance for extra damage, Mining adds defence and Farming and Foraging add health or strength. These small bonuses add up, and they are the reason a player who leveled every skill to 10 is noticeably stronger than a new player in the same gear. Details are in [[#levels]]."
+        },
+        {
+          "t": "p",
+          "text": "Open collections and read the first tier of Cobblestone, Coal, Wheat and Oak Log. Each tier says what it unlocks, and the rewards are often recipes such as the one for the first minion upgrades. The [[#start_tools_skills]] page explains how to make progress there quickly."
+        },
+        {
+          "t": "p",
+          "text": "Finally open Settings once and look at Island Management, where you can name your island and set guest permissions, see [[#start_island]]."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Use the menu's Quest Log whenever you are not sure what to do. It is more reliable than guessing, and it is the closest thing the game has to a tutorial."
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Never give anyone your menu items or click an item in the menu that looks like a free gift from a player. Real rewards come from NPCs and quests in the menu, never from a stranger."
+        }
+      ]
+    },
+    {
+      "id": "start_tools_skills",
+      "title": "Tools, skills and collections",
+      "summary": "Your first tools, which skill to level first and how level 1 to 10 works.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Every activity in SkyBlock grants experience in a skill, and the SkyBlock level you see in the menu is built from those skill levels and from collections, quests and other milestones. Early on you will gain levels quickly, then slower later. For the first 10 levels you only need to do the simple things every day."
+        },
+        {
+          "t": "h",
+          "text": "Your first tools"
+        },
+        {
+          "t": "list",
+          "items": [
+            "[[WOOD_PICKAXE]], [[WOOD_AXE]], [[WOOD_SWORD]] and [[WOOD_HOE]] are the starting tools. You can buy them from the Lumber Merchant in the Hub, see [[#hub_shops]], or craft them.",
+            "[[STONE_PICKAXE]] is sold by the Mining Merchant and by Thomas Pickson Jr. in Golemforge for a very small price, and breaks stone faster than wood.",
+            "The [[ROOKIE_HOE]] and [[ROOKIE_FARMING_AXE]] come from the Farm Merchant and are made for farming and animal drops, see [[#farming]].",
+            "The [[ROOKIE_AXE]] from the Lumber Merchant is the first proper foraging axe."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Do not spend more than a few coins on tools in the first hour. You will replace every one of them within the first day."
+        },
+        {
+          "t": "h",
+          "text": "Which skill first"
+        },
+        {
+          "t": "p",
+          "text": "Pick the skill your tool matches and do it for about 10 minutes at a time, rotating, because the first levels of every skill are cheap. The table below is generated from the game's own numbers and shows how little experience the first levels need compared with later ones."
+        },
+        {
+          "t": "gen",
+          "what": "skillxp"
+        },
+        {
+          "t": "p",
+          "text": "Mining is the easiest to level because the cobblestone generator is infinite, Foraging is easy with a few trees in the [[#hub_overview]] forest, and Farming just needs wheat. Combat comes from killing the zombies and skeletons around the Hub, but only after you have armour, see [[#hub_combat]]."
+        },
+        {
+          "t": "h",
+          "text": "Collections"
+        },
+        {
+          "t": "p",
+          "text": "A collection tracks how much of an item you have gathered, not how much you own. Gather [[COBBLESTONE]], [[COAL]], [[LOG]] and [[WHEAT]] and each will pass its first tiers within minutes. Tiers unlock recipes and some give small rewards. Check them in the menu every few minutes while you play, because they teach you what to craft next."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "Minions count towards collections too, so every minion you place makes your collections climb while you are away. This is the strongest early reason to get minions out quickly, see [[#start_minions]]."
+        },
+        {
+          "t": "h",
+          "text": "SkyBlock level 1 to 10"
+        },
+        {
+          "t": "p",
+          "text": "Your SkyBlock level rises as you gain skill levels, finish collection tiers, complete quests and tasks, and do many other things such as donating to the museum or finding fairy souls. For levels 1 to 10 the normal route is: reach skill level 5 in two or three skills, finish the first quests in the Quest Log, and take the first Collection tiers of cobblestone, coal, wheat and logs. See [[#levels]] for the full list of sources."
+        },
+        {
+          "t": "p",
+          "text": "A reasonable target for this chapter is Farming 5, Mining 5, Foraging 5 and Combat 5 plus the starter quests. When you are there, move on to [[#goldmine]] or [[#farming]] in the order that your gear points to."
+        }
+      ]
+    },
+    {
+      "id": "start_minions",
+      "title": "Your first minions",
+      "summary": "Minions are the passive income of the early game. Place them early, collect often.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "A minion is a small worker you place on your island. It stands on a patch of the world and repeats one job, such as mining cobblestone or cutting oak. It does not need you to be online, it stores what it makes in its own chest and every item it produces counts towards your collection, which is why minions are the first thing to learn about."
+        },
+        {
+          "t": "items",
+          "title": "Good first minions",
+          "ids": [
+            "COBBLESTONE_GENERATOR_1",
+            "WHEAT_GENERATOR_1",
+            "OAK_GENERATOR_1",
+            "COAL_GENERATOR_1",
+            "COW_GENERATOR_1",
+            "CARROT_GENERATOR_1"
+          ]
+        },
+        {
+          "t": "h",
+          "text": "How they work"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Every minion has a tier from I upward and a speed that gets faster each tier.",
+            "It needs free space around it for its job and a place to keep what it makes, so a minion that is full simply stops.",
+            "You collect from it by clicking it and taking items out of its inventory.",
+            "Upgrading a minion usually means crafting a higher tier from the lower one and more of its own resource, see [[#minions]]."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "The [[COBBLESTONE_GENERATOR_1]] you start with is already a good example. Cobblestone is cheap and plentiful, and each tier of cobblestone you collect unlocks the recipe for the next. The same applies to [[WHEAT_GENERATOR_1]], [[OAK_GENERATOR_1]] and [[COAL_GENERATOR_1]]."
+        },
+        {
+          "t": "h",
+          "text": "What to build first"
+        },
+        {
+          "t": "steps",
+          "items": [
+            "Craft one cobblestone minion and place it on flat land with space around it.",
+            "Craft a wheat or carrot minion on a flat plot of farmland, a few steps away from the cobblestone one.",
+            "Add an oak minion next to a tree patch, so you also level Foraging.",
+            "Return every few minutes and empty their chests, then take the items to the shops or to storage."
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "Do not place minions too close together without enough room for each one. A minion that has no space to work simply does nothing, and new players often lose hours of production this way."
+        },
+        {
+          "t": "p",
+          "text": "When you have more coins, upgrade a minion tier instead of placing a new one in a bad spot. See [[#minions]] for the numbers, and [[#economy]] for how to turn the items they make into coins."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "If your inventory is full, do not drop minion output on the ground. Open the SkyBlock Menu and use Storage, see [[#start_menu]], so nothing is lost."
+        }
+      ]
+    },
+    {
+      "id": "start_island",
+      "title": "Running your private island",
+      "summary": "Commands, guests, limits and the settings worth knowing.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Your private island is where your minions live, where you can build anything and where you can invite friends. The island has a size that grows with upgrades, a limit on the number of blocks of each kind you can place and a few handy commands. The rules below come from the game itself and are what you need to know early."
+        },
+        {
+          "t": "h",
+          "text": "Commands you will use"
+        },
+        {
+          "t": "list",
+          "items": [
+            "**/visit <player>** takes you to another player's island, which also gives a small amount of social experience.",
+            "**/sethome** or sleeping in a bed sets where you spawn when you arrive on your island.",
+            "**/guestlocation** sets where visitors appear when they come to your island.",
+            "**/sbkick <player>** removes one guest, **/sbkickall** removes all of them."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "There are also settings under the SkyBlock Menu that control who may visit, whether friends or guild members may come and what the island is called. Set that once now and forget it."
+        },
+        {
+          "t": "h",
+          "text": "Limits to know"
+        },
+        {
+          "t": "p",
+          "text": "The default island is about 161 by 161 blocks, and going above the height limit sends you back to spawn. Chests, hoppers and other placeable blocks have a cap of 1,000 each, furniture is limited and redstone is allowed but metered, so very big machines will be slowed down. Mobs spawn on the island after the first night in dark places, which is useful for combat training and a nuisance if you do not want them there."
+        },
+        {
+          "t": "hint",
+          "kind": "tip",
+          "text": "If mobs keep spawning in your base, place torches so the area is bright. This is the cheapest way to stop them and it never runs out."
+        },
+        {
+          "t": "h",
+          "text": "Co-op and guests"
+        },
+        {
+          "t": "p",
+          "text": "A co-op profile shares one island between several players. That is the best way to play with a friend because both of you place minions and share storage. Guests, by contrast, can only look around and cannot take anything. The number of guests you can have depends on your rank and can be increased with an island upgrade."
+        },
+        {
+          "t": "npcs",
+          "rows": [
+            {
+              "id": "CHRISTOPHER_NPC",
+              "mark": "flavor",
+              "why": "Christopher is an NPC in the Hub who offers visits to other players' islands, which is just a convenience.",
+              "wants": "Nothing; talk to him to be sent to another island.",
+              "reward": "A quick way to visit a random island and earn a little social experience."
+            },
+            {
+              "id": "AMELIA_NPC",
+              "mark": "worth",
+              "why": "Amelia in the Hub sells island decoration and mini games for your island, which become interesting once you have spare coins.",
+              "wants": "Coins for island items.",
+              "reward": "Parkour, display and mini game blocks for your island."
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "text": "When you are done building here, take your next steps in the Hub: [[#hub]]. Further island upgrades and what to place are covered in [[#economy]] and [[#minions]]."
+        }
+      ]
+    },
+    {
+      "id": "start_coins_pets",
+      "title": "First coins and first pet",
+      "summary": "Where your first coins come from and what the first pet should be.",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Coins are the game's money. You carry some in your purse, you keep the rest in a bank, and you earn them by selling items to NPCs, to other players through the auction house and the bazaar, and from quests and rewards. Details of each are in [[#economy]]. For the first hour, selling to NPCs and collecting small rewards is enough."
+        },
+        {
+          "t": "h",
+          "text": "First coins"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Sell cobblestone, coal, wheat and logs to NPC shops. It is slow but it is safe, and you cannot lose coins this way.",
+            "Finish early quest rewards. Many tasks give a few coins and often an item or a useful item.",
+            "Fill a minion chest and sell what it made, see [[#start_minions]].",
+            "Take the Golemforge chapters later, which also reward items and Mining Experience, see [[#goldmine]]."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "A better second source is the Bazaar in the Hub, a market where raw items are bought and sold instantly, see [[#hub_services]] and [[#economy]]. As a general rule the first thing to sell is whatever your minions make in bulk, and the first thing to keep is anything you need for a recipe in the Recipe Book."
+        },
+        {
+          "t": "h",
+          "text": "First pet"
+        },
+        {
+          "t": "p",
+          "text": "A pet is a companion that gives a small bonus to a stat and earns experience on its own as you play. Every pet needs experience and it needs a skill to feed from. You do not need a perfect one now; any pet that matches the skill you are using gives you a little extra."
+        },
+        {
+          "t": "list",
+          "items": [
+            "The [[BEE;0|Bee]] pet is sold by Bea in the Hub for a very small price and is a good first companion.",
+            "Old Man Limestone in Golemforge sells a [[ROCK;0|Rock]] pet for a small number of coins, useful for mining.",
+            "Gertrude in Golemforge forges a [[COPPER_GOLEM;0|Copper Golem]] pet for early mining, see [[#goldmine]].",
+            "Zog in the Hub sells a growth boost that speeds up the experience of a pet in one skill, see [[#pets]]."
+          ]
+        },
+        {
+          "t": "npcs",
+          "rows": [
+            {
+              "id": "BEA_NPC",
+              "mark": "worth",
+              "why": "Bea sells the Bee pet for a few coins and some honey-related tools that help your first pet and your garden.",
+              "wants": "A small number of coins.",
+              "reward": "The Bee pet and honey dippers."
+            },
+            {
+              "id": "ZOG_NPC",
+              "mark": "worth",
+              "why": "Zog sells growth boosts and basic pet items for a few coins. They are the cheapest way to speed up a young pet.",
+              "wants": "Coins.",
+              "reward": "Pet growth boosts and the first pet items."
+            }
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "info",
+          "text": "A pet only works when it is active. Open the Pets menu from the SkyBlock Menu and click the pet you want out. Only one pet can be active at a time."
+        },
+        {
+          "t": "p",
+          "text": "Once you have some coins in your purse, buy the pet. Then move on to [[#hub]], where the shops that sell the next tool upgrades are."
+        }
+      ]
+    },
+    {
+      "id": "start_mistakes",
+      "title": "Mistakes and the next step",
+      "summary": "Common first-hour mistakes and where to go after level 10.",
+      "blocks": [
+        {
+          "t": "h",
+          "text": "Mistakes that cost the most time"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Leaving the island without a minion running, which means no collection progress while you explore.",
+            "Selling every item to an NPC. Sellable items are used in recipes, and some collections need them. Check the Recipe Book first.",
+            "Fighting with no armour. Buy a set of iron armour in the Hub before you start to fight, see [[#hub_combat]].",
+            "Spending the first coins on cosmetics or a bigger island before you have a minion line.",
+            "Skipping the Quest Log. It is the clearest guide and it pays out in items and coins.",
+            "Trusting strangers who offer free items or coins."
+          ]
+        },
+        {
+          "t": "hint",
+          "kind": "warn",
+          "text": "If a player on the Hub offers you a free item and asks you to trade, say no. Real gifts exist but scams that use trades are the most common way new players lose items."
+        },
+        {
+          "t": "h",
+          "text": "Level 10 checklist"
+        },
+        {
+          "t": "list",
+          "items": [
+            "A working minion on your island and an empty chest to collect from.",
+            "The first tiers of cobblestone, coal, wheat and oak log in Collections.",
+            "Skill levels around 5 in Mining, Farming and Foraging.",
+            "A pet out, even a small one.",
+            "A set of iron or better armour and a stone sword or better."
+          ]
+        },
+        {
+          "t": "h",
+          "text": "Next step"
+        },
+        {
+          "t": "p",
+          "text": "When you have the checklist, walk into the Hub and see what it offers. Its shops, bank and bazaar make your income grow, its farm and forest are your best early skill areas and its combat district gives you the first mobs to hunt. Read [[#hub]] next, then pick a direction: [[#goldmine]] for mining, [[#farming]] for the Barn and Mushroom Desert, [[#park]] for foraging, or [[#spiders_den]] for combat."
+        },
+        {
+          "t": "p",
+          "text": "A common path is: Hub, then Golemforge to unlock the Deep Caverns, then the Barn when your Farming level allows it, and then the Park and Spider's Den. None of these is mandatory in this order, but this one lets each area help the next with gear and coins."
+        }
+      ]
+    }
+  ]
+}

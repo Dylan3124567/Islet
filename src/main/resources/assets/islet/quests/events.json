@@ -1,0 +1,124 @@
+[
+ {
+  "id": "woods_racing",
+  "name": "Woods Racing",
+  "category": "events",
+  "island": "foraging_1",
+  "npc": "Gustave",
+  "story": "Race from Gustave up to the top of the Jungle Island. A faster time earns a better prize.",
+  "npcs": [
+   "Gustave"
+  ],
+  "place": "Spruce Woods, Jungle Island",
+  "requires": [
+   "Finish The Rebuild",
+   "Unlock the Jungle Island"
+  ],
+  "steps": [
+   {
+    "text": "Talk to Gustave in Spruce Woods",
+    "npc": "Gustave"
+   },
+   {
+    "text": "Race from beside him to the top of the Jungle Island",
+    "npc": ""
+   }
+  ],
+  "rewards": [
+   {
+    "text": "Polished Pebble (under 2 minutes)"
+   },
+   {
+    "text": "Hunter Knife (under 1 minute)"
+   },
+   {
+    "text": "Wolf Paw (under 32 seconds)"
+   },
+   {
+    "text": "Silky Lichen and 5 SkyBlock XP (under 18 seconds)"
+   }
+  ]
+ },
+ {
+  "id": "the_end_race",
+  "name": "The End Race",
+  "category": "events",
+  "island": "combat_3",
+  "npc": "Guber",
+  "story": "Race Guber across the island and back. Your time decides the prize.",
+  "npcs": [
+   "Guber"
+  ],
+  "place": "The End",
+  "requires": [
+   "Visit The End"
+  ],
+  "steps": [
+   {
+    "text": "Talk to Guber in The End",
+    "npc": "Guber"
+   },
+   {
+    "text": "Step on the pressure plate next to him to start",
+    "npc": ""
+   },
+   {
+    "text": "Reach the plate on the far side of the island and come back",
+    "npc": ""
+   }
+  ],
+  "rewards": [
+   {
+    "text": "8 Silent Pearls (under 3 minutes)"
+   },
+   {
+    "text": "Enderman Mask (under 2 minutes)"
+   },
+   {
+    "text": "Nope the Fish (under 80 seconds)"
+   },
+   {
+    "text": "Pig's Foot and 5 SkyBlock XP (under 48 seconds)"
+   }
+  ]
+ },
+ {
+  "id": "chicken_racing",
+  "name": "Chicken Racing",
+  "category": "events",
+  "island": "winter",
+  "npc": "Gulliver",
+  "story": "Race through four checkpoints in Jerry's Workshop. Faster times earn better prizes.",
+  "npcs": [
+   "Gulliver"
+  ],
+  "place": "Jerry's Workshop",
+  "requires": [
+   "Visit Jerry's Workshop"
+  ],
+  "steps": [
+   {
+    "text": "Talk to Gulliver at Jerry's Workshop",
+    "npc": "Gulliver"
+   },
+   {
+    "text": "Reach the checkpoints before the time limits run out",
+    "npc": ""
+   }
+  ],
+  "rewards": [
+   {
+    "text": "Red Gift (first checkpoint under 33 seconds)"
+   },
+   {
+    "text": "Gift Compass (first checkpoint under 52 seconds)"
+   },
+   {
+    "text": "Frozen Chicken (third checkpoint under 68 seconds)"
+   },
+   {
+    "text": "Jingle Bells and 5 SkyBlock XP (all four under 104 seconds)"
+   }
+  ]
+ }
+]

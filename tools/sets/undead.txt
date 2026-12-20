@@ -1,0 +1,925 @@
+[SKELETON]
+; a skull cap with bones circling it
+A=e4dfcb bone
+B=a89f88 bone
+D=5a5668 glow
+:hat skull
+@0,4
+dd.
+.cd
+@13,9
+cb.
+.cc
+@12,1
+c.
+dc
+@1,11
+.dc
+dc.
+:side
+@1,5
+.cdc.
+:nape
+@2,5
+cddc
+:icon hat
+....00000000....
+..005555544400..
+.05555554444430.
+0555555444444330
+0555554444444330
+0554444444443330
+054KKKK44KKKK320
+04KKqKK44KKqKK20
+044KKK4004KKK320
+0444444KK4443320
+.04444444433320.
+..054K4K4K3K20..
+..054K4K4K3K20..
+..033333333220..
+...0000000000...
+................
+[SKELETON_GRUNT]
+; somebody threw a yellow shirt over bare bones
+A=d8d235 cloth
+B=e9e4d0 bone
+C=e9e4d0 bone
+D=1c1a20 glow
+E=6b4a2c leather
+:hat skull
+A=e9e4d0 bone
+@4,2
+EEEEEEEE
+@2,3
+EEEEEEEEEEE.
+@1,4
+EEEEEEEEEEEEEE
+:face
+@0,0
+EEEEEEEE
+EEEEEEEE
+tssssssu
+:side
+@0,0
+EEEEEEEE
+EEEEEEEE
+uttttttt
+:nape
+@0,0
+EEEEEEEE
+EEEEEEEE
+tttttttt
+:top
+@0,0
+EEEEEEEE
+EEEEEEEE
+EEEEEEEE
+EEEEEEEE
+EEEEEEEE
+EEEEEEEE
+EEEEEEEE
+EEEEEEEE
+:chest ribs
+A=e9e4d0 bone
+B=d8d235 cloth
+@1,1
+.bbbb
+bdeedb
+bdddccba
+baccbb..
+@10,1
+.bba.
+bddccb
+@8,3
+accccbba
+..bbccab
+@3,4
+E......
+.E.....
+..E....
+...E...
+....E..
+.....E.
+:legs bones
+A=e9e4d0 bone
+B=d8d235 cloth
+@3,1
+BBBBBBBBBB
+BBBBBBBBBB
+:boots sandals
+A=6b4a2c leather
+B=d8d235 cloth
+:icon hat
+....ssssssss....
+...sxxwwwwvvs...
+..sxwwwwwvvvus..
+..swwwwvvvvuus..
+ssssssssssssssss
+sxwwwwvvvvvuuuts
+.ssssssssssssss.
+.05KKK5444KKK30.
+.04KKK4044KKK30.
+.0444440K443320.
+..044444443320..
+..05K4K4K3K320..
+..04K4K4K3K220..
+...0333332220...
+....00000000....
+................
+[SKELETON_SOLDIER]
+; orange gambeson, bone shoulders and a full quiver
+A=e39a12 cloth quilt
+B=efe9d6 bone
+C=5d3b22 leather
+D=d8d4c4 bone
+E=5d3b22 leather
+:hat helm
+A=8d8f98 metal
+@5,7
+pqqqqo
+pKqqKo
+pqKKqo
+.pqqo.
+:chest jerkin
+@0,1
+.cddc......dccb.
+cedddb....cddcba
+bccccb....bccbba
+@11,0
+p.o.p
+:back
+@5,0
+p.p
+uuu
+utt
+uts
+utt
+uts
+:legs mail
+A=b87a12 cloth
+B=efe9d6 bone
+:boots boots
+A=5d3b22 leather
+B=efe9d6 bone
+[SKELETON_MASTER]
+; crossed arrows on fire orange
+A=ee6b14 cloth
+B=f3ecd8 bone
+C=4a4650 metal chain
+D=f3ecd8 bone
+E=2e2228 leather
+:hat plume
+A=f3ecd8 bone
+B=ee6b14 metal
+D=ee6b14 cloth
+@3,6
+KKK4
+@9,6
+KKK
+:chest tabard
+@5,3
+q....q
+.p..p.
+..oo..
+.o..o.
+p....p
+:back
+@1,2
+q....q
+.p..p.
+..oo..
+.o..o.
+p....p
+:legs mail
+C=4a4650 metal
+:boots tall
+A=4a4650 metal
+B=ee6b14 cloth
+[SKELETON_LORD]
+; king of the bone pile: green coat, gold crown, gold buttons
+A=2d7d16 cloth
+B=e8b83a metal
+C=efe9d6 bone
+D=7dff5a glow
+:hat crown
+A=e8b83a metal
+B=efe9d6 bone
+D=3fd04a gem
+@2,9
+.KKeeKK.ee..
+@2,10
+...d.d.d.c..
+:chest coat
+@6,1
+hiih
+@5,3
+d.jj.c
+dcijcb
+.dhic.
+@1,2
+edde
+cccb
+@11,2
+dccc
+bbba
+:back
+@3,2
+jj
+hh
+jj
+hh
+jj
+:legs pants
+A=245f12 cloth
+@6,1
+eddc
+:boots tall
+A=4a2c1c leather
+:icon hat
+.00....00....00.
+0qp0..0qp0..0qp0
+.00.00.00.00.00.
+.050ab0540ab030.
+.0540b0550b0430.
+.05540555404330.
+.05555544443330.
+.05444444443320.
+.00000000000000.
+.0eKKfeedKKdcb0.
+.0dKqeeddKqccb0.
+.0eeddK0Kddccb0.
+..0d0d0c0c0b0...
+..00000000000...
+................
+................
+[SKELETOR]
+; chainmail hung over a purple eyed skeleton
+A=c9c2b4 bone
+B=8b847c metal
+C=5a5560 metal chain
+D=b04cff glow
+:chest ribs
+@3,5
+.hh.43.hg.
+@3,7
+.hhh43hgg.
+@3,9
+.hhh43hgg.
+@3,11
+.hhh43hgg.
+@6,4
+pp
+@9,4
+pp
+:front
+@1,0
+.q..q.
+@1,2
+hh..gg
+@0,4
+.hh..gg.
+@0,6
+.hh..gg.
+@0,8
+.hh..gg.
+:legs bones
+@4,4
+p
+@11,4
+p
+:boots sabatons
+A=8b847c metal chain
+B=c9c2b4 bone
+[ZOMBIE_SOLDIER]
+; rusty plates tied onto green skin
+A=c27a1c metal
+B=6d8f46 cloth
+C=57763a cloth
+D=3c2416 leather
+E=5a3a22 leather
+:hat great
+@1,8
+BB
+@3,2
+1
+.1
+:chest plate
+@4,6
+.1.CCC2.
+1.CChC1.
+...hCC..
+@3,11
+1bb
+@9,12
+cc1
+:front
+@0,0
+44....43
+444..443
+454433hh
+44433hii
+34433ghi
+334332gh
+:back
+@2,3
+.hh.
+hiih
+.hhh
+..h.
+:legs greaves
+B=6d8f46 cloth
+@9,10
+hih
+ihh
+:boots boots
+A=8a5a1c metal
+B=57763a cloth
+[ZOMBIE_COMMANDER]
+; officers red with a medal bar and gold shoulder fringe
+A=c01430 cloth
+B=f0c344 metal
+C=5f8040 cloth
+D=f0c344 metal
+E=2a1a1c leather
+:hat cap
+B=2a1a1c leather
+@7,5
+qp
+po
+:chest coat
+@0,2
+dccd..
+cbcba.
+@11,2
+dccc
+.babab
+@9,5
+qpo
+WnW
+:back
+@1,0
+cccccc
+.dbdb.
+:arm
+@0,0
+dcdddcddcddd
+b.b.b.b.b.b.
+:legs pants
+A=e8dcc0 cloth
+B=2a1a1c leather
+@2,3
+.b
+.b
+.b
+.b
+.b
+.b
+.b
+.b
+@13,3
+b
+b
+b
+b
+b
+b
+b
+b
+:boots tall
+A=2a1a1c leather
+:icon hat
+................
+....00000000....
+..005555544400..
+.05555544444330.
+0555555444443330
+0554444mm4443320
+.03444mrqm43320.
+..0mmmmqpmmmm0..
+..mrqqpmmppoom..
+..mmmmmmmmmmmm..
+..0eddddccccb0..
+.aaaaaaaaaaaaaa.
+afeeeeddddcccbba
+aeeddddccccbbbba
+.aaabbbbbbbbaaa.
+....aaaaaaaa....
+[ZOMBIE_KNIGHT]
+; tarnished gold, one hand still sticking out of it
+A=c99a24 metal
+B=7c5c16 metal
+C=628544 cloth
+D=8fd05a glow
+:hat great
+@4,6
+pX
+@10,6
+Xp
+:chest plate
+@5,4
+..bb..
+bccccb
+bcXXcb
+b1cc1b
+.bccb.
+..bb..
+@0,6
+.hh.
+.ihh
+.hhg
+.ihg
+:back
+@1,3
+.bccb.
+bcXXcb
+.bccb.
+.bccb.
+:legs tassets
+C=628544 cloth
+D=f0d060 metal
+:boots sabatons
+@0,12
+hihih
+[ZOMBIE_LORD]
+; purple velvet over rot, gold chain of office
+A=8a12b4 cloth
+B=e9b93c metal
+C=5f8040 cloth
+D=ff4fd8 gem
+:hat crown
+A=e9b93c metal
+B=8a12b4 cloth
+@2,11
+.hiihhiihhg.
+@2,12
+.hKKhhKKhg..
+:chest robe
+@4,3
+d......c
+.d....c.
+..dccb..
+..nqpm..
+...nm...
+@0,10
+hhhh
+@13,10
+hhg
+:front
+@0,1
+d......d
+.d....d.
+..dccd..
+..oqpo..
+...no...
+:legs skirt
+A=6f0c94 cloth
+B=e9b93c metal
+@6,1
+npom
+:boots slippers
+A=5f8040 cloth
+B=e9b93c metal
+C=8a12b4 cloth
+:icon hat
+......0qp0......
+......0on0......
+....00055000....
+..00aed54dca00..
+.054feed54dcb430
+054ffeed54dccb30
+054ffedd54ddcb30
+0544eddd54dcbb30
+.04400dd54cb0330
+.00000000000000.
+.05qp554444qp30.
+.04on444433on20.
+.00000000000000.
+.0kjkjjijiihhg0.
+..000000000000..
+................
+[ZOMBIE]
+; torn cyan shirt of every zombie, stitched back together
+A=2e9aa0 cloth
+B=5f8040 cloth
+C=1c1a1e leather
+D=8e1a22 cloth
+E=4a3a8a leather
+:chest shirt
+@5,2
+BBBBBB
+.BBBB.
+..BB..
+@4,9
+g.g
+.g.
+g.g
+@8,10
+_XX0
+0XBB
+@1,5
+BB
+@13,5
+BB
+@3,12
+0430_0430_
+00_0__00_0
+__________
+:front
+@1,0
+BBBBBB
+BBBBBB
+..BB..
+@0,7
+g.g.....
+.g...nn.
+g.g..BBn
+:arm
+@0,4
+BBBBBBBBBBBB
+BBBBBBBBBBBB
+CCCBBBBBBBBB
+BBBBBBBBBBBB
+BBBBBBBBBBBB
+:legs pants
+A=4a3a8a cloth
+@3,7
+BB
+.B
+@10,11
+B0B
+_0_
+:boots bandaged
+A=5f8040 cloth
+[REVENANT]
+; nothing but the butcher of the crypts, stained apron and hooks
+A=7a5a48 leather
+B=7f9b5c cloth
+C=c9c0ae cloth
+D=a01018 glow
+E=9aa0a8 metal
+:chest overalls
+C=7f9b5c cloth
+@5,6
+.no.n.
+no..pn
+.n...n
+..on..
+.nop..
+..no..
+...n..
+@1,7
+v
+u
+tv
+@14,7
+v
+u
+t
+:back
+@2,6
+no.n
+.o..
+.n.n
+:legs windings
+A=7f9b5c cloth
+B=3c2c24 leather
+@3,6
+no
+.n
+:boots bandaged
+A=8a7a66 cloth
+@10,9
+no
+[ROTTEN]
+; moldy leather, more holes than leather
+A=8d6a1e leather
+B=3f8a3a cloth
+C=3f8a3a cloth
+D=b7d24a glow
+E=4a3218 leather
+:hat hood
+@3,4
+BB
+.B
+@10,3
+_B
+B_
+:chest jerkin
+A=3f8a3a cloth
+B=8d6a1e leather
+@5,3
+X.
+XX
+@9,10
+XX
+.X
+@8,3
+bc
+cb
+@2,11
+_3
+@12,12
+2_
+:legs pants
+A=3f8a3a cloth
+B=8d6a1e leather
+@3,8
+XX
+X.
+@11,5
+X
+X
+:boots boots
+@11,9
+X
+@3,7
+B
+[HEAVY]
+; so thick you can barely lift an arm
+A=8a8d92 metal
+B=e9ebee metal
+C=3a3c44 leather
+D=c83c34 metal
+:hat box
+A=7d7f86 metal
+B=a9a9a6 metal
+C=2a2c32 leather
+:side
+@0,0
+33344455
+33334445
+33333444
+bbbbcccc
+222gg333
+222gg333
+22222333
+22222233
+:face
+@0,0
+55554433
+55444332
+54444332
+eeddddcc
+4______2
+4______2
+3eddccb2
+33333222
+:nape
+@0,0
+33444433
+33344333
+33333322
+ddccccbb
+22222222
+22222222
+22222222
+22222222
+:chest suit
+B=e9ebee metal
+D=e9ebee metal
+@0,2
+.cddc......cccb.
+cdeedc....cddccb
+bccccb....bcccba
+abaaba....abaaaa
+@4,4
+4444444.
+41111112
+45555431
+44333321
+41111111
+45443321
+:back
+@0,1
+.dccccd.
+.c1111c.
+.c4433c.
+.c1111c.
+.c4433c.
+.dccccd.
+:legs plates
+B=e9ebee metal
+:boots sabatons
+A=e9ebee metal
+B=8a8d92 metal
+@0,9
+1555
+[SUPER_HEAVY]
+; the next size up, pistons on the arms and warning stripes
+A=4d5759 metal
+B=dfe3e2 metal
+C=20242a leather
+D=f2b51e metal
+E=1c1c20 leather
+:hat dive
+A=dfe3e2 metal
+B=4d5759 metal
+D=f2b51e glow
+@3,4
+0KKKKKKKKKK0
+0KpqKKKKpoK0
+0KKKKKKKKKK0
+0KKKKKKKKKK0
+00KKKKKKKK00
+:face
+@0,0
+44444444
+4KKKKKK4
+KpqKKpqK
+KKKKKKKK
+4KKKKKK4
+44333344
+@0,6
+dddddddd
+:chest plate
+@4,2
+pKpKpKpK
+KoKoKoKo
+@0,0
+.11111....11110.
+1eedddc..cddccb0
+1ddccccccccccbb0
+0bbbbb....bbbba0
+@0,6
+.ueu........uet.
+.sts........sts.
+.ueu........uet.
+:front
+@0,0
+........
+pKpKpKpK
+KoKoKoKo
+:back
+@1,2
+pKpKpK
+KoKoKo
+@2,5
+eddc
+eccb
+dccb
+cbba
+:arm
+@0,6
+uevuuevuuevu
+ststststststststs
+uevuuevuuevu
+:legs plates
+B=f2b51e metal
+D=f2b51e metal
+@3,7
+KpK
+@10,7
+KpK
+:boots sabatons
+A=dfe3e2 metal
+B=f2b51e metal
+@0,12
+KpKpKp
+@9,12
+KoKoKoK
+:icon hat
+......0000......
+..000055440000..
+.05555554444330.
+0555555444443330
+0554444444443320
+aaaaaaaaaaaaaaaa
+aKKKKKKKKKKKKKKa
+aKKrWqKKKKqqpKKa
+aKKqqpKKKKppoKKa
+aKKKKKKKKKKKKKKa
+aaaaaaaaaaaaaaaa
+0fe4444444443dc0
+0ed4a3a3a3a32cb0
+.003a3a3a3a2200.
+...0333322220...
+....00000000....
+[METAL]
+; sheet metal bolted into a chest, big rivets
+A=c3c8cf metal
+B=6f7682 metal
+C=4a505c leather
+:chest carapace
+@4,3
+e......c
+@4,6
+e......c
+@4,9
+e......c
+@5,2
+111111
+155432
+144332
+100000
+:front
+@0,0
+44....43
+444..443
+4f4444d3
+34444333
+34443333
+33443332
+22222221
+45444433
+3f4433d2
+33433322
+.222221.
+.233332.
+
+[STEEL]
+; forged and blued, a hammer mark in the middle
+A=98a9bf metal
+B=4b6a94 metal
+C=2c3a52 metal chain
+D=dfe9f6 metal
+E=c8843a leather
+:chest plate
+@5,4
+rrqqpn
+qppoon
+.nwvm.
+..wv..
+..vu..
+..vu..
+..ut..
+:back
+@2,3
+dddd
+dqpc
+.po.
+.po.
+[STONE]
+; cobbles and mortar, moss in the corners
+A=8d8f8c bone brick
+B=6a6d6a bone
+C=5a5c5a bone brick
+D=5f8f3a cloth
+:chest plate
+@4,4
+qp
+.pon
+...on.n
+....onnm
+....q.on
+...p...on
+@1,2
+qpo
+pon
+.n
+@11,3
+.p
+pon
+:front
+@0,0
+44....43
+431..442
+32144432
+11133321
+44311111
+43214443
+32214332
+11113221
+44431111
+43321443
+.221432.
+..1221..
+@0,0
+qp
+pon
+.o
+@5,7
+.qp
+qpoo
+pon
+on
+:back
+@0,0
+44431444
+43321432
+32211321
+11144111
+44314443
+43213332
+32112221
+11444111
+44133214
+43122143
+.211143.
+..1221..
+@4,0
+qqpo
+.pon
+..on
+@0,8
+qp
+pon
+.on
+:arm
+@0,0
+444314443443
+433214332132
+322111221121
+111443111443
+@0,0
+qp
+on

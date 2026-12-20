@@ -1,0 +1,568 @@
+; things from the water
+[ABYSSAL]
+; an anglerfish with its mouth wide open, the lamp hangs in front of it
+A=14606c leather
+B=0a3444 leather
+C=e9f2d8 bone
+D=57e1bf glow
+E=2a8a90 cloth
+:look
+@2,3
+...AAAAAA...
+.AAAAAAAAAA.
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+.AAAAAAAAAA.
+..AAAAAAAA..
+@0,4
+E..............E
+EE............EE
+EEE..........EEE
+EEE..........EEE
+.EE..........EE.
+..E..........E..
+@5,0
+.21...
+3..1..
+2..qr.
+...pq.
+@4,6
+qX....Xq
+@3,8
+.XXXXXXXX.
+XiXjXXjXiX
+XkXkXXkXkX
+XkXXiXXXkX
+XXiXkXiXXX
+1XkXkXkXj0
+@4,14
+23322110
+:face
+32333323
+33233233
+3qX33Xq3
+33rX1r33
+XXXXXXXX
+XXXXXXXX
+XXXXXXXX
+XXXXXXXX
+:side
+33333333
+33333233
+33p33333
+33333333
+XX333p33
+XXX33333
+XXXX3333
+22222222
+:part
+horn B 0,-8.6,-3 thick=1.2,0.8 long=3 n=4 turn=20,0,0 bend=32,0,0 swing
+box D -1,0,-1 2,2,2 grow=0.3 at=0,-12.2,-12 swing
+box A -5,-5.4,-6.6 10,2,3
+box B -5,-0.6,-7.6 10,2,8
+box C -4,-3.4,-6.4 1,3,1 grow=-0.18,0.1,-0.1 both
+box C -2,-3.4,-6.4 1,2,1 grow=-0.18,0.1,-0.1 both
+box C -5,-2.6,-7.4 1,2,1 grow=-0.18,0.1,-0.1 both
+box C -3,-3.2,-7.4 1,3,1 grow=-0.18,0.1,-0.1 both
+box C -1,-2.4,-7.4 1,2,1 grow=-0.18,0.1,-0.1 both
+box E 5,-7,-1 1,6,6 turn=0,32,0 both
+west 0,0 __v_vw/_tvtvw/ututuv/ututv_/ttutu_/ttut__
+east 0,0 wv_v__/wvtvt_/vututu/_vtutu/_ututt/__tutt
+box E -0.5,-12,-1 1,3,7
+west 0,0 ___v_vw/_vtvtvw/tututuv
+east 0,0 wv_v___/wvtvtv_/vututut
+
+[DIVER]
+; a brass diving helmet with a porthole on every side
+A=e0943a metal
+B=6a3c1a leather
+C=ffd98a metal
+D=9af0ff glow
+E=2f7a86 leather
+:look
+@2,1
+...AAAAAA...
+.AAAAAAAAAA.
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+.AAAAAAAAAA.
+@3,3
+..CCCCCC..
+.CCCCCCCC.
+CCCCCCCCCC
+CCCCCCCCCC
+CCCCCCCCCC
+CCCCCCCCCC
+CCCCCCCCCC
+.CCCCCCCC.
+..CCCCCC..
+@5,4
+.opon.
+oqrpon
+orqpom
+pqponm
+oponnm
+nonnmm
+.nmmm.
+@0,5
+CC............CC
+CCC..........CCC
+CCC..........CCC
+CC............CC
+@6,0
+CCCC
+@1,12
+BBBBBBBBBBBBBB
+EEEEEEEEEEEEEE
+EEEEEEEEEEEEEE
+.EEEEEEEEEEEE.
+@3,13
+l..l..l..l
+:face
+33333333
+33kkkk33
+3k____k3
+3k____k3
+3k____k3
+3k____k3
+33kkkk33
+bbbbbbbb
+:side
+33333333
+33333333
+333kkk33
+33kqqqk3
+33kqpok3
+33kpook3
+333kkk33
+bbbbbbbb
+:nape
+33333333
+33333333
+33jjjj33
+33j33j33
+33j33j33
+33jjjj33
+33333333
+bbbbbbbb
+:part
+box C -3.5,-7.6,-6.2 7,1,2
+box C -3.5,-1.6,-6.2 7,1,2
+box C -3.5,-6.6,-6.2 1,5,2
+box C 2.5,-6.6,-6.2 1,5,2
+box C -0.5,-6.6,-6 1,5,1 grow=-0.2
+box C -2.5,-4.6,-6 5,1,1 grow=-0.2
+box C 4.6,-5.6,-2 2,4,4 both
+west 1,1 qp/po
+east 1,1 qp/po
+box C -1,-11,-1 2,2,2
+box A -1.5,-11.6,-1.5 3,1,3
+horn B 0,-5,5 thick=2,2 long=3 n=5 turn=-70,0,0 bend=40,0,0
+box E -5.5,-0.6,-5.5 11,2,11
+north 1,0 l..l.l..l
+south 1,0 l..l.l..l
+west 1,0 l..l.l..l
+east 1,0 l..l.l..l
+
+[SEA_WALKER < FULL]
+; a drowned with kelp in its hair
+A=5a9a6a leather
+B=1f6a4a cloth
+C=f0a8c0 gem
+D=6affea glow
+E=2a8a94 cloth
+:look
+@1,1
+..BBBBBBBBB...
+.BBBBBBBBBBBB.
+BBBBBBBBBBBBBB
+BBB.BB.BB.BBBB
+BB...B.....BB.
+BB.........BB.
+.B..........B.
+BB............
+B.............
+@3,6
+1111..1111
+1qp1..1pq1
+1pp1..1pp1
+@6,9
+0220
+@4,11
+.000000.
+0W0WW0W0
+.000000.
+@10,1
+.CC.
+CCCC
+CCiC
+.CC.
+:face
+BBBBBBBB
+BB3BB3BB
+11133111
+1qp33pq1
+33322333
+33333333
+3W1WW1W3
+33111133
+:side
+BBBBBBBB
+BBBBBBBB
+BBBBB3B3
+BBB3B333
+BB33B333
+B3333333
+B3333333
+33333333
+:nape
+BBBBBBBB
+BBBBBBBB
+BBBBBBBB
+BBBBBBBB
+BBBBBBBB
+B3BB3BBB
+B3B33B3B
+3333333B
+:top
+BBBBBBBB
+BBBBBBBB
+BBBBBBBB
+BBBBBBBB
+BBBBBBBB
+BBBBBBBB
+BBBBBBBB
+BBBBBBBB
+:part
+box C 2.2,-9.6,-5.8 3,3,2
+north 0,0 klk/lik/kkj
+horn B 4.8,-7.5,-2 thick=1,1 long=3 n=3 turn=160,0,-12 bend=-8,0,0 tip=A
+horn B 4.8,-7.5,2 thick=2,1 long=3 n=4 turn=184,0,-12 bend=6,0,0 tip=A
+horn B -4.8,-7.5,-3 thick=2,1 long=3 n=3 turn=170,0,12 bend=-8,0,0 tip=A
+horn B -4.8,-7.5,1 thick=1,1 long=3 n=4 turn=190,0,12 bend=6,0,0 tip=A
+box E -3,-9.8,-3 6,1,7
+
+[SHARK_SCALE]
+; the mouth is open and somebody looks out of it
+A=3f78c8 leather
+B=eef2f6 cloth
+C=8a1c2a cloth
+D=ffe04a glow
+E=2a4a9a leather
+:look
+@6,0
+.AA.
+.AAA
+AAAA
+AAAA
+@1,3
+....AAAAAA....
+..AAAAAAAAAA..
+.AAAAAAAAAAAA.
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+AAAAAAAAAAAAAA
+@0,9
+AAAAAAAAAAAAAAAA
+.AAAAAAAAAAAAAA.
+..BBBBBBBBBBBB..
+..BBBBBBBBBBBB..
+...BBBBBBBBBB...
+....BBBBBBBB....
+@2,6
+K..........K
+Kq........qK
+.K........K.
+@3,8
+.CCCCCCCC.
+CCCCCCCCCC
+CCgggggggC
+CCggggggCC
+.CCCCCCCC.
+@3,8
+.W.WWWW.W.
+W.W.WW.W.W
+@3,11
+W.W....W.W
+.W.WWWW.W.
+:face
+33333333
+33333333
+K333333K
+qK3333Kq
+WWWWWWWW
+1W1WW1W1
+W1W11W1W
+bbbbbbbb
+:side
+33333333
+33333333
+333333K3
+33333KqK
+3v33v333
+3v3v3v33
+bbbbbbbb
+bbbbbbbb
+:part
+box A -5.4,-8,-9 11,4,5
+north 1,0 ...X.X...
+down 0,0 W.W.W.W.W.W
+box B -5.4,-4,-8.8 11,1,1
+north 0,0 W.W.W.W.W.W
+box B -5,-1.6,-8 10,2,4
+north 0,0 W.W.W.W.W.
+box A -0.5,-14,-1 1,6,3 turn=-24,0,0
+box A -0.5,-11,1.4 1,3,4 turn=-14,0,0
+box E 5,-3,-1 1,2,5 turn=20,40,0 both
+
+[SNORKELING < FULL]
+A=20344a leather
+B=ff8a1a leather
+C=2ab8f0 gem
+D=bff4ff glow
+E=101a28 leather
+:look
+@1,4
+.BBBBBBBBBBBB.
+BBBBBBBBBBBBBB
+BBBBBBBBBBBBBB
+BBBBBBBBBBBBBB
+BBBBBBBBBBBBBB
+.BBBBB..BBBBB.
+@3,5
+qpookkkkjj
+ppokkkkjji
+pokkkjjjii
+.kjj..jii.
+@13,0
+BB.
+BBB
+EE.
+EE.
+EE.
+EE.
+EE.
+EE.
+EE.
+EE.
+EE.
+EE.
+EE.
+@8,12
+EEEEEE
+.EEEE.
+:face
+33333333
+dddddddd
+dqpkkjjd
+dpkkjjjd
+ddd22ddd
+33333333
+33111133
+33333333
+:side
+33333333
+33333333
+eeeeeeee
+dddddddd
+33333333
+33333333
+33333333
+22222222
+:nape
+33333333
+33333333
+eeeeeeee
+dddddddd
+33333333
+33333333
+33333333
+22222222
+:part
+box B -5,-7.4,-6.6 10,5,2
+north 1,1 rqpkkjjj/pokkkjjj/kkjjjjii
+box B -1.5,-3.2,-6.8 3,2,2
+box E 5.2,-11,-3 2,11,2
+box B 5,-13.5,-3.2 2,3,2
+box C 5,-14.4,-3.2 2,1,2
+box E 1,-1.4,-6 5,2,2
+box E -1.5,-1.6,-6.2 3,2,1
+
+[THUNDER < FULL]
+; a guardian with spikes that lightning jumps between, its one eye never closes
+A=2aa0a8 gem
+B=1a5a68 gem
+C=f4fbff gem
+D=ffe23a glow
+E=c8447a gem
+:look
+@1,0
+B.....BB.....B
+BB....BB....BB
+.BB........BB.
+@0,6
+BB............BB
+BBB..........BBB
+BB............BB
+@1,12
+.BB........BB.
+BB..........BB
+B............B
+@4,4
+..CCCC..
+.CCCCCC.
+CCCCCCCC
+CCCCCCCC
+CCCCCCCC
+.CCCCCC.
+..CCCC..
+@6,5
+.xw.
+xwvv
+wKKu
+vKKt
+.vu.
+@2,2
+.q
+qr
+.qp
+..q
+@11,9
+.q
+qp
+.rq
+.q
+:face
+33333333
+33llll33
+3lwvvul3
+3lvKKul3
+3lvKKtl3
+33lukk33
+33333333
+33333333
+:side
+3333q333
+333qp333
+33qqq333
+3333p333
+3bb3q333
+3ab33333
+33333333
+22222222
+:nape
+33333333
+333q3333
+33qp3333
+33qqqq33
+3333p333
+333q3333
+33333333
+22222222
+:part
+horn B 3,-8.6,-3 thick=2,1 long=2 n=3 turn=10,0,24 tip=D both
+horn B 3,-8.6,3 thick=2,1 long=2 n=3 turn=-20,0,24 tip=D both
+horn B 4.6,-5,-3 thick=2,1 long=2 n=3 turn=0,20,90 tip=D both
+horn B 4.6,-5,3 thick=2,1 long=2 n=3 turn=0,-20,90 tip=D both
+horn B 4.6,-1.6,0 thick=2,1 long=2 n=2 turn=0,0,110 tip=D both
+horn B 0,-8.6,0 thick=2,1 long=2 n=3 turn=-8,0,0 tip=D
+box C -2,-6.6,-5.8 4,4,1
+north 0,0 xwvv/wKKu/vKKt/vutt
+
+[BACKWATER]
+; a lily pad for a hat and bark with two holes for a face
+A=8a5c34 leather bark
+B=3f9a3a cloth
+C=f29ac4 cloth
+D=ffd84a glow
+E=2a6a34 cloth
+:look
+@2,4
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+AAAAAAAAAAAA
+.AAAAAAAAAA.
+..AAAAAAAA..
+@0,2
+....BBBBBBB.....
+..BBBBBBBBBBBBB.
+BBBBBBBBBBBBBBBB
+.BBBBBBBBBBBBBB.
+...BBBB..BBBB...
+@8,0
+..CC..
+.CCCC.
+CCqqCC
+.CCCC.
+@3,7
+XXX....XXX
+XqpX..XpqX
+.XX....XX.
+@6,10
+.XX.
+XXXX
+@1,5
+EE
+E.
+EE
+.E
+E.
+@13,6
+.E
+EE
+.E
+E.
+:face
+EEEEEEEE
+3E33E33E
+11133111
+1qp33pq1
+33322333
+33111133
+33111133
+23333332
+:side
+EEEEEEEE
+3E3EE3E3
+33E33E33
+3E333E33
+3E33E333
+3333E333
+33333333
+22222222
+:nape
+EEEEEEEE
+E3EE3E3E
+E33E3E33
+33E33E33
+33E33333
+33333333
+33333333
+22222222
+:part
+box B -7.5,-9.6,-7 15,1,14
+box B -5.5,-10.4,-5 11,1,10 light=0.4
+box C 1,-12.4,-4 4,2,4
+up 1,1 qq/qq
+box C 0.4,-11.4,-4.6 5,1,5 light=-0.5
+horn E 6,-9,-5 thick=1,1 long=3 n=2 turn=180,0,0 bend=8,0,0 tip=B
+horn E -6.4,-9,-2 thick=1,1 long=3 n=3 turn=180,0,0 bend=-8,0,0 tip=B
+horn E 6.4,-9,3 thick=1,1 long=3 n=3 turn=180,0,0 bend=6,0,0 tip=B
+horn E -5.5,-9,5 thick=1,1 long=3 n=2 turn=180,0,0 bend=6,0,0 tip=B

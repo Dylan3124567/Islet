@@ -1,0 +1,377 @@
+; books that arent enchanted, letters, cards and tickets
+[BOOKWORM_BOOK < book]
+A=6aa03a leather
+C=f0a0a8 cloth
+&worm 5,3 A=f0a0b0
+[BOOK_OF_PROGRESSION < book]
+A=2a7a5a leather
+C=f2c83a metal
+@6,9
+h
+h
+@8,7
+i
+i
+i
+i
+@10,5
+j
+j
+j
+j
+j
+j
+@12,3
+k
+k
+k
+k
+k
+k
+k
+k
+[DUNGEON_LORE_DIARY < book]
+A=4a3a34 leather
+C=8a8a92 metal
+&skull 5,3
+@13,5
+jih
+ihg
+[DUNGEON_LORE_PAPER < paper]
+A=d8c8a0 cloth
+B=6a5a44 leather
+@5,2
+bb.bbb
+@5,4
+bbb.bb
+@5,6
+bb.bbb
+@3,11
+0
+@9,12
+_22
+__2
+@10,0
+2_
+&skull 5,7 A=a8906a flat
+[FARMING_FOR_DUMMIES < book]
+A=f2c81a leather
+C=2a2a30 cloth
+@4,1
+gggggggggg
+gkgkkgkgkg
+gggggggggg
+&wheat 5,4 A=5a8a2a B=3a5a1a
+[HOT_POTATO_BOOK < book]
+A=e0601a leather
+C=ffd83a glow
+&potato 5,4
+@6,1
+j..j.j
+.j..j.
+j..j..
+[MOBY_DUCK < book]
+A=2a6ab0 leather
+C=f8d03a leather
+D=f08a2a leather
+@5,3
+...jjj..
+...jKj..
+..oojj..
+.....jj.
+h.jjjjjj
+jjjiijjh
+.jiiijh.
+..hhhh..
+[MOBY_DUCK_COLLECTOR_EDITION < MOBY_DUCK]
+A=7a1a3a leather
+B=f8d878 metal
+D=f8e8a0 metal
+@4,1
+qp......po
+@4,11
+po......nm
+@13,5
+qpn
+onm
+[POLARVOID_BOOK < book]
+A=1a1a3a leather
+C=b8e8ff gem
+&bear 5,3 A=d0ecff B=ffffff
+@4,1
+k........i
+@4,11
+i........h
+[RANDOM_BOOK < book]
+A=7a3ac0 leather
+C=ffe04a glow
+@6,3
+.kjjj.
+kj..jj
+....jj
+...jj.
+..jj..
+......
+..jj..
+..ii..
+[RIFT_COMPLETION_MEMENTO < book]
+A=5a1a7a leather
+C=c8f06a glow
+&portal 5,2
+[THE_ART_OF_PEACE < book]
+A=e8ecf4 leather
+C=5ab84a cloth
+&bird 5,2 A=ffffff B=f4f8ff C=5ab84a
+[THE_ART_OF_WAR < book]
+A=a01a1a leather
+C=f2c83a metal
+&sword 5,2
+@4,1
+kj......jh
+@4,11
+ih......hg
+[WET_BOOK < book]
+A=3a7a9a leather
+B=c8e0e8 cloth
+C=6ac8ff gem
+&drop 5,2
+@1,12
+i
+h
+h
+@12,13
+.i
+.h
+.h
+@6,14
+i
+h
+[WIKI_JOURNAL < book]
+A=e8e4dc leather
+C=3a3a44 cloth
+@4,4
+ij..jj..ji
+.ij.jj.ji.
+.ijijijji.
+..jji.jj..
+..ji..ii..
+[GLOOMLOCK_GRIMOIRE < book]
+A=3a2468 leather
+C=8a8ca8 metal
+&eye 4,4 A=2a1a3a B=d8b0ff C=b03aff
+@4,1
+kj......jh
+@4,11
+ih......hg
+; letters
+[AATROX_PHONE_NUMBER < paper]
+A=f0e4c0 cloth
+B=8a1a2a cloth
+C=3a3a44 cloth
+@4,1
+cbbbbbbbb
+@5,4
+b.b.bb
+.b.b..
+@5,11
+iiiiiii
+&demon 4,3 A=b02a2a
+[SIRIUS_PERSONAL_PHONE_NUMBER < paper]
+A=2a2a34 cloth
+B=f2c83a metal
+C=f2c83a metal
+@4,1
+deeeeeeed
+@5,11
+ededede
+&gavel 4,3 A=c88a4a
+[DEAN_LETTER_OF_RECOMMENDATION]
+; an envelope with a wax seal
+A=f4e8cc cloth
+B=d82a44 gem
+................
+................
+.00000000000000.
+0255555555544420
+0525555555444230
+0552555554442330
+05552aaaaa233330
+0555afeedca33330
+0554aeadaca33320
+0542aedacba23320
+05244adcba442220
+024444aaa4444220
+0333333333322220
+.00000000000000.
+................
+................
+[SAULS_RECOMMENDATION < DEAN_LETTER_OF_RECOMMENDATION]
+A=f8d860 cloth
+B=2aa84a gem
+[FAIRY_SOULS_PAMPHLET < paper]
+A=f8d8f0 cloth
+B=c85ab8 cloth
+@4,1
+bbbbbbbbb
+@5,11
+cc.cccc
+.ccc.cc
+&soul 4,3 A=e86ae0
+[POEM_OF_INFINITE_LOVE < paper]
+A=fce8ec cloth
+B=d83a5a cloth
+@5,2
+ccc.cc
+@5,11
+cc.ccc
+ccc.c
+&heart 5,4
+[STOCK_OF_STONKS < paper]
+A=ecf8e0 cloth
+B=1aa84a gem
+C=e83a4a gem
+@4,2
+bbbbb
+@4,4
+.....eee
+......de
+g....d.d
+hg..d...
+.ihd....
+..h.....
+@4,11
+bb.b
+[VERY_SCIENTIFIC_PAPER < paper]
+A=f4f4f0 cloth
+B=3a4a6a cloth
+C=f0502a cloth
+D=3a8af0 cloth
+@5,2
+bbb.bb
+bb.bbb
+@4,6
+.hh...nn
+.iih.ono
+hiiihoon
+bbbbbbbb
+@4,12
+bb.b
+; cards
+[BINGO_CARD]
+A=f8f2dc cloth
+B=2ab84a gem
+.00000000000000.
+0feedddddddccba0
+0222222222222220
+0fe2542442fe2430
+0dc2442442dc2330
+0222222222222220
+0552fe2442442430
+0542dc2442432330
+0222222222222220
+0552542fe2442fe0
+0542442dc2432dc0
+0222222222222220
+0fe2542442fe2430
+0dc2442432dc2330
+.00000000000000.
+................
+[EXTREME_BINGO_CARD < BINGO_CARD]
+A=6a2a34 cloth
+B=ff4a2a glow
+[SECRET_BINGO_CARD < BINGO_CARD]
+A=5a4a80 cloth
+B=b86aff glow
+@5,3
+KKKKKK
+KWWWWK
+KKKKWK
+..KWWK
+.KWWK.
+.KWK..
+.KKK..
+.KWK..
+.KKK..
+[CENTURY_PARTY_INVITATION < DEAN_LETTER_OF_RECOMMENDATION]
+A=ff9ad0 cloth
+B=ffc82a gem
+C=3ad0f0 cloth
+@3,3
+j..e..j..e
+@2,11
+j..........e
+@3,12
+.e..j..e.j
+[SECRET_RAILROAD_PASS < ticket]
+A=c8b890 cloth
+B=3a3a44 cloth
+&train 2,4
+@12,6
+b
+b
+b
+b
+[AGATHA_COUPON < ticket]
+A=8ad06a cloth
+B=f4f0e4 cloth
+&leaf 2,4 A=2a7a2a
+@12,5
+d
+.
+d
+.
+d
+[CARNIVAL_TICKET < ticket]
+A=f0503a cloth
+B=fff0c8 cloth
+&star 2,4 A=ffe04a
+@12,5
+d
+.
+d
+.
+d
+[MINING_RAFFLE_TICKET < ticket]
+A=e8b83a cloth
+B=6a4a1a cloth
+&pick 2,4 A=3a4a6a
+@12,5
+c
+.
+c
+.
+c
+[MIRIA_COUPON < ticket]
+A=b07af0 cloth
+B=f4f0ff cloth
+&fish 2,4 A=ffd0f0
+@12,5
+d
+.
+d
+.
+d
+[SCOTTS_CONTACT_BAKED_IN_BREAD]
+; a loaf with a note in it
+A=dc9444 leather
+B=fff8e8 cloth
+C=3a6ad8 cloth
+.........aaaaaa.
+........afjjjjda
+.......afeeeeda.
+......aejjjjeda.
+...000aeeeeeda..
+.00554adddddca0.
+0555500000004430
+0552544424443330
+0525544244423320
+0555442444233320
+0554424442333220
+0444244423332220
+.04444444333220.
+..000000000000..
+................
+................
+[TEDS_CONTACT_BAKED_IN_BREAD < SCOTTS_CONTACT_BAKED_IN_BREAD]
+A=a8642e leather
+C=e03a3a cloth

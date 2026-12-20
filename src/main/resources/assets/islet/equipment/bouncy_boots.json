@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "islet:bouncy"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "islet:bouncy"
+   }
+  ]
+ }
+}

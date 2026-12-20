@@ -1,0 +1,33 @@
+{
+ "ENCHANTED_BOOK": {
+  "field": "enchantments",
+  "dir": "enchanted_book",
+  "keys": true
+ },
+ "ATTRIBUTE_SHARD": {
+  "field": "attributes",
+  "dir": "attribute_shard",
+  "keys": true
+ },
+ "RUNE": {
+  "field": "runes",
+  "dir": "rune",
+  "keys": true
+ },
+ "UNIQUE_RUNE": {
+  "field": "runes",
+  "dir": "rune",
+  "keys": true
+ },
+ "POTION": {
+  "field": "potion",
+  "dir": "potion",
+  "keys": false,
+  "level": "potion_level",
+  "steps": [
+   3,
+   5
+  ],
+  "flag": "splash"
+ }
+}

@@ -1,0 +1,219 @@
+{
+  "id": "levels",
+  "part": "systems",
+  "title": "Levels, Skills and Stats",
+  "summary": "How your SkyBlock level really grows, what each skill and collection gives you, how the SkyBlock Menu ties it together, and what every stat on your character actually does.",
+  "icon": "SKYBLOCK_MENU",
+  "pages": [
+    {
+      "id": "levels_overview",
+      "title": "Progression at a glance",
+      "summary": "The four numbers that say how far along you are, and where to read them.",
+      "blocks": [
+        {"t": "p", "text": "SkyBlock has no single progress bar, it has four that feed each other: your **SkyBlock level**, your **skill levels**, your **collections**, and your **stats**. Understanding how they connect is the difference between wandering and always knowing what to do next."},
+        {"t": "p", "text": "Everything you open lives in the [[SKYBLOCK_MENU]] (the nether star in the last hotbar slot). Skills, Collections, Pets, the Quest Log, the Calendar, Storage, the Recipe Book and fast travel are all buttons inside it, so if you ever feel lost, open it and look around."},
+        {"t": "list", "items": [
+          "[[#levels_skyblock|SkyBlock level]]: a long term counter that goes up from almost everything you do, and unlocks game features and small permanent stats.",
+          "[[#levels_skills|Skills]]: one level track per activity (mining, farming, combat and so on). They gate recipes, give stats, and add to your SkyBlock level.",
+          "[[#levels_collections|Collections]]: lifetime counters of items you gathered. Reaching a tier unlocks recipes, minion upgrades and trades.",
+          "[[#levels_stats|Stats]]: the numbers on your character that decide how hard you hit and how long you survive."
+        ]},
+        {"t": "h", "text": "Pages in this chapter"},
+        {"t": "list", "items": [
+          "[[#levels_skyblock]] explains SkyBlock levels, where the XP comes from and the unlocks on the way.",
+          "[[#levels_skills]] lists every skill, its level cap and how to level it without wasting time.",
+          "[[#levels_collections]] shows how collections unlock recipes and why you should check them before you grind.",
+          "[[#levels_menu]] walks through the SkyBlock Menu button by button.",
+          "[[#levels_stats]] explains every stat and what a sensible target looks like at each stage.",
+          "[[#levels_faq]] answers the questions new players ask most."
+        ]},
+        {"t": "hint", "kind": "tip", "text": "If you are brand new, read [[#start]] first and come back here when a word on your screen does not make sense. This chapter is the dictionary."}
+      ]
+    },
+    {
+      "id": "levels_skyblock",
+      "title": "SkyBlock levels",
+      "summary": "Your account wide level, the colour next to your name, and what you unlock on the way up.",
+      "blocks": [
+        {"t": "p", "text": "Your SkyBlock level is a profile wide counter. You gain **SkyBlock XP** by finishing tasks, and every 100 XP is one level. The progress is listed in the Leveling menu inside the [[SKYBLOCK_MENU]], and the number appears in brackets before your name in chat and on the tab list."},
+        {"t": "p", "text": "The XP comes in small packets from a huge number of places, which is why the level feels slow at first and then speeds up once you play many parts of the game. Everything below is a source you can tick off."},
+        {"t": "list", "items": [
+          "Core tasks: bank upgrades, unlocking and upgrading basic features, finishing early quests.",
+          "Skill and collection milestones: each skill level and many collection tiers grant a few XP.",
+          "Slaying: killing the big bosses, the Ender Dragons, Arachne, Kuudra and finishing Slayer bosses.",
+          "Dungeons: completing floors and levelling the Catacombs.",
+          "Essence shop upgrades: buying perks with Dragon, Ice, Spider, Undead, Wither and Crimson essence all count.",
+          "Events: the Spooky Festival and other event tasks, see [[#events]].",
+          "Exploration: [[#fairy_souls_overview|Fairy Souls]], the [[#museum]] and [[#abiphone_overview|Abiphone contacts]] each give XP for every unique thing you do.",
+          "Bestiary tiers and milestones also pay out, see [[#bestiary]]."
+        ]},
+        {"t": "h", "text": "What the levels give you"},
+        {"t": "p", "text": "Each SkyBlock level gives **+5 Health**, and every fifth level adds **+1 Strength**. That is small per level but it compounds across hundreds of levels, which is part of why high level players survive hits that kill a fresh profile."},
+        {"t": "table", "head": ["Level", "What unlocks"], "rows": [
+          ["3", "The Community Shop"],
+          ["5", "The Garden and the Wardrobe"],
+          ["6", "Auto pickup for block and mob drops"],
+          ["7", "The Bazaar"],
+          ["12", "The Wizard portal (a route into the Rift)"],
+          ["50", "A higher daily limit for trading coins"],
+          ["100", "An even higher daily limit for trading coins"]
+        ]},
+        {"t": "hint", "kind": "info", "text": "The Bazaar at level 7 and the Garden at level 5 are the two unlocks that change how you earn money. If your level is low, check [[#economy]] and [[#garden]] and chase those levels first."},
+        {"t": "h", "text": "Name colours"},
+        {"t": "p", "text": "The colour of the level in front of your name changes every 40 levels, starting at white on 40. After that the order is yellow, green, dark green, aqua, cyan, blue, pink, purple, gold, red and dark red at 480. A gold or red prefix is a quick way to tell how long someone has been playing."},
+        {"t": "h", "text": "How to level fast"},
+        {"t": "list", "items": [
+          "Do things once that are worth XP forever: donate to the [[#museum]], collect [[#fairy_souls_overview|Fairy Souls]], add Abiphone contacts, and fill your [[#bestiary]].",
+          "Open the Leveling menu and look at the tasks marked as not done. They are a free to do list written by the game itself.",
+          "Play across the whole game. A player who only farms stalls much sooner than one who also does a little mining, fishing and dungeons.",
+          "Do not skip the small stuff early. Early tasks give few XP each, but you can finish them in minutes."
+        ]},
+        {"t": "p", "text": "Later in the game the biggest steady source is simply levelling skills and the Catacombs. See [[#endgame]] for how players approach the very top levels and what a realistic target looks like."}
+      ]
+    },
+    {
+      "id": "levels_skills",
+      "title": "Skills",
+      "summary": "Every skill, the level it stops at, and the habits that level it fastest.",
+      "blocks": [
+        {"t": "p", "text": "A skill levels up from the activity it is named after: mining blocks levels Mining, killing mobs levels Combat, harvesting crops levels Farming. Each level gives a small permanent reward and some coins, and the skill menu also shows what the next level unlocks. Collecting from minions also gives skill XP, but less than doing it yourself."},
+        {"t": "p", "text": "The exact amount of XP you need is the same table for most skills. This table is generated from the game data, read the left column as the level you are going to and the next as the XP for that single step."},
+        {"t": "gen", "what": "skillxp"},
+        {"t": "h", "text": "Level caps"},
+        {"t": "table", "head": ["Skill", "Base level cap"], "rows": [
+          ["Combat", "60"],
+          ["Mining", "60"],
+          ["Enchanting", "60"],
+          ["Farming", "50"],
+          ["Foraging", "50"],
+          ["Fishing", "50"],
+          ["Alchemy", "50"],
+          ["Taming", "50"],
+          ["Carpentry", "50"],
+          ["Hunting", "50"],
+          ["Dungeoneering (Catacombs)", "50"],
+          ["Social", "25"],
+          ["Runecrafting", "25"]
+        ]},
+        {"t": "hint", "kind": "info", "text": "These are the caps in the current game data. Some skills can go past their base cap through extra upgrades. Farming is the clearest example: each Gold medal from [[#events_jacob|Jacob's Contest]] raises the Farming cap for that crop's contribution, up to level 60."},
+        {"t": "h", "text": "What each skill gives"},
+        {"t": "list", "items": [
+          "Combat gives Crit Chance and Magic Find.",
+          "Mining gives Defense and Mining Fortune and is where Heart of the Mountain lives, see [[#hotm]].",
+          "Farming gives Health and Farming Fortune, see [[#garden]] for the late game version.",
+          "Foraging gives Strength and Foraging Fortune. The newer islands are covered in [[#foraging]].",
+          "Fishing gives Health and Fishing Speed and unlocks stronger sea creatures as you level, see [[#fishing]].",
+          "Alchemy and Enchanting give Intelligence, which is your mana for abilities. Enchanting also feeds into [[#enchanting]].",
+          "Taming raises your pet luck and pairs with [[#pets]].",
+          "Social, Runecrafting and Dungeoneering do not show up in your average skill level, but still count towards SkyBlock XP."
+        ]},
+        {"t": "h", "text": "Skill XP boosts"},
+        {"t": "p", "text": "Wisdom is the stat that multiplies the XP a skill gains. You get it from pets, armor pieces, the mayor perks in [[#mayors]] and some potions. A single Wisdom percent matters little, but stacking several is how experienced players level a skill in hours instead of days."},
+        {"t": "hint", "kind": "tip", "text": "Always level the skill you are about to need. Mining 12 gets you into the Crystal Hollows route in [[#crystal_hollows]], Foraging 12 opens Galatea in [[#foraging]], and combat levels make every dungeon in [[#dungeons]] safer."},
+        {"t": "p", "text": "Hunting is the newest skill. You level it by capturing mobs and fusing shards, and it unlocks the Critter Safari at level 15. Read [[#foraging_hunting]] for how it works."}
+      ]
+    },
+    {
+      "id": "levels_collections",
+      "title": "Collections",
+      "summary": "Lifetime item counters that unlock recipes, trades and minions.",
+      "blocks": [
+        {"t": "p", "text": "A collection counts how many of an item you have ever gathered. It only goes up, it ignores what you spend or sell, and what you buy from other players does not count. Each tier you reach can unlock a recipe, an upgraded minion tier, a trade or a few coins of SkyBlock XP."},
+        {"t": "p", "text": "That is why collections are the real tech tree of SkyBlock. You cannot craft the [[ENCHANTED_DIAMOND]] chain of tools until your Diamond collection says so, and you cannot craft many armor sets until the matching material collection is high enough."},
+        {"t": "steps", "items": [
+          "Open the [[SKYBLOCK_MENU]] and click Collections.",
+          "Pick a category (Farming, Mining, Combat, Foraging, Fishing and Boss).",
+          "Click an item. Each tier shows its requirement, and the rewards it unlocks.",
+          "If a recipe in the Recipe Book is locked, the tooltip tells you which collection tier unlocks it."
+        ]},
+        {"t": "hint", "kind": "tip", "text": "Before buying a minion or a crafted tool, search for it in the Recipe Book. If it is locked, spend your time on the collection that unlocks it instead of grinding something else."},
+        {"t": "h", "text": "Collections and co-ops"},
+        {"t": "p", "text": "Collections are shared with your co-op members, which is a quiet reason many players play co-op. If your friend mines 10,000 cobblestone, your cobblestone collection moves too."},
+        {"t": "h", "text": "Which ones matter first"},
+        {"t": "list", "items": [
+          "Wheat, Cobblestone, Coal and Wood unlock the first minion tiers, see [[#minions]].",
+          "Diamond, Gold and Iron lead to the mid game tools and armor in [[#goldmine]] and [[#dwarven]].",
+          "Mithril and Titanium unlock the key mining tools, see [[#hotm]].",
+          "Rotten Flesh and Spider Eye feed the combat recipes in [[#spiders_den]] and [[#hub]].",
+          "Fishing collections unlock most of the rod recipes in [[#fishing]]."
+        ]},
+        {"t": "p", "text": "You do not need to complete every collection. Aim to unlock what you plan to craft in the next few hours, and leave the rest until you grind that item anyway."}
+      ]
+    },
+    {
+      "id": "levels_menu",
+      "title": "The SkyBlock Menu",
+      "summary": "A button by button tour of the item in your last hotbar slot.",
+      "blocks": [
+        {"t": "p", "text": "The [[SKYBLOCK_MENU]] cannot be dropped, traded or lost, and opening it is the fastest way to do almost anything. The exact layout is changed by Hypixel from time to time, so treat the list below as a map of what is usually there rather than a promise of the slot positions."},
+        {"t": "table", "head": ["Button", "What it does"], "rows": [
+          ["Your SkyBlock Profile", "Shows your stats, level, profile picture and the equipment slots"],
+          ["Your Skills", "Opens every skill with its level, progress bar and rewards"],
+          ["Collections", "Opens every collection, see [[#levels_collections]]"],
+          ["Leveling", "The SkyBlock level task list and reward track, see [[#levels_skyblock]]"],
+          ["Pets", "Pick, summon and level your pets, see [[#pets]]"],
+          ["Quest Log", "Your active quests, the fairy soul counter and the Bestiary entry"],
+          ["Calendar and Events", "The SkyBlock calendar with the dates of events and elections, see [[#events]]"],
+          ["Storage", "Chests and backpacks you can open from anywhere"],
+          ["Recipe Book", "Every recipe you have unlocked, and the ones you still miss"],
+          ["Trades", "Collection and skill based NPC trades, one of the best early deals"],
+          ["Fast Travel", "Warps to islands and unlocked spots, many via scrolls found along the way"],
+          ["Settings", "Language, chat options, resource packs, the toggles for features such as auto pickup"],
+          ["Bank and Wardrobe", "Short cuts once you have unlocked them"]
+        ]},
+        {"t": "hint", "kind": "tip", "text": "The Trades button is the one most players forget. NPC trades that appear as you level collections can give you materials or unlock cheap recipes that would otherwise cost real coins."},
+        {"t": "p", "text": "Your equipment slots (cloak, belt, necklace and gloves) also appear in the profile view, along with your armor, and show the stats you are wearing. Learn to read the profile page and you can spot immediately why your damage is low."}
+      ]
+    },
+    {
+      "id": "levels_stats",
+      "title": "Stats explained",
+      "summary": "Health, defense, strength, crit, intelligence, speed, ferocity, magic find and attack speed in plain words.",
+      "blocks": [
+        {"t": "p", "text": "Your stats appear in the profile and on item tooltips as coloured symbols. The base values below are what a fresh character starts with before armor, pets, reforges and enchants."},
+        {"t": "table", "head": ["Stat", "What it does", "Start value"], "rows": [
+          ["Health", "How much damage you can take before dying", "100"],
+          ["Defense", "Reduces damage from normal hits", "0"],
+          ["Strength", "Increases the damage you deal", "0"],
+          ["Crit Chance", "Percent chance for a hit to be a critical hit. At 100 or more every hit crits", "30"],
+          ["Crit Damage", "Extra damage percent on a critical hit", "50"],
+          ["Intelligence", "Raises your mana pool and magic damage", "0"],
+          ["Speed", "Movement speed, with a cap of 400", "100"],
+          ["Ferocity", "Chance of striking again. Every 100 points guarantees one extra hit, capped at 500", "0"],
+          ["Magic Find", "Raises the chance of rare drops, capped at 500", "0"],
+          ["Attack Speed", "Shortens the delay between attacks, capped at 100", "0"]
+        ]},
+        {"t": "h", "text": "How to think about them"},
+        {"t": "list", "items": [
+          "**Health and Defense** are survivability. The game combines them as effective health, which is your health times one plus your defense divided by 100. Doubling defense is as good as a lot of extra health.",
+          "**Strength** scales your base damage. It is the first damage stat to chase and it multiplies with everything else.",
+          "**Crit Chance and Crit Damage** work together. Crit Damage is wasted if your Crit Chance is low, and Crit Chance is wasted if your Crit Damage is tiny. Aim to push both up in similar steps once you are at the dungeon stage in [[#dungeons]].",
+          "**Intelligence** powers abilities such as the teleport of the [[ASPECT_OF_THE_END]], and magic weapons scale with it too.",
+          "**Ferocity** makes a single click land more than once, which is strong with weapons that apply effects on hit.",
+          "**Magic Find** only affects drops that list a rare chance. It does not help with ordinary mob drops.",
+          "**Speed** is a comfort stat in most places, but you need a lot of it for farming and mining routes."
+        ]},
+        {"t": "p", "text": "The final damage formula combines your weapon damage, strength, crit damage, enchantments and many small bonuses. The precise formula has changed often, so use the damage shown in the tooltip of a weapon as your guide, or test it on a mob."},
+        {"t": "hint", "kind": "warn", "text": "Defense and Health look very good on paper, but they do not stop true damage, which ignores defense. When bosses hit you with it, you need health, not more defense."},
+        {"t": "p", "text": "Where the stats come from: armor and weapons in [[#reforges]], [[#enchanting]] and [[#gemstones]], your [[#pets]], your [[#accessories]], and the permanent boosts from levelling. Each linked chapter shows how to stack the stat that matters most for that stage."}
+      ]
+    },
+    {
+      "id": "levels_faq",
+      "title": "Common questions",
+      "summary": "Short answers to the questions that come up every week.",
+      "blocks": [
+        {"t": "h", "text": "Do levels and skills reset on a new profile?"},
+        {"t": "p", "text": "Yes. Everything in this chapter belongs to a **profile**. A new profile starts from level 0, with empty skills and empty collections, though some game wide things like cosmetics and your Bits stay with your account."},
+        {"t": "h", "text": "Why is my skill level lower than my friend's?"},
+        {"t": "p", "text": "Check Wisdom and the way they play. Many players use a pet and a piece of gear that boost the XP of the skill they care about. Look at what they wear, and compare."},
+        {"t": "h", "text": "Should I get every skill to its cap?"},
+        {"t": "p", "text": "Not early. Level the skills that give you the stat or recipe that is your current limit, and let the others rise naturally. The skill average shown in the menu is mostly a bragging number."},
+        {"t": "h", "text": "Is there a skill I can skip?"},
+        {"t": "p", "text": "Social and Runecrafting do not matter for your power. They are for completionists. Everything else feeds into at least one gear or progression chain."},
+        {"t": "h", "text": "Where do I go next?"},
+        {"t": "p", "text": "If you are new, continue in [[#start]] and [[#hub]]. If you want to see what the top of the game looks like, jump to [[#endgame]]."}
+      ]
+    }
+  ]
+}
