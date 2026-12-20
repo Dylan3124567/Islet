@@ -195,7 +195,7 @@ public class CoopTest implements FabricClientGameTest {
     //the real language file when its folder is in ISLET_LANGUAGES, else one that cant be read
     private void local(ClientGameTestContext context) {
         String real = System.getenv("ISLET_LANGUAGES");
-        String name = "translate-pb_en-1_9.argosmodel";
+        String name = "translate-pb_en-1_9_islet.argosmodel";
         try {
             releases.put(name, real == null ? new byte[3_000_000] : Files.readAllBytes(Path.of(real, name)));
         } catch (IOException e) {
@@ -214,10 +214,10 @@ public class CoopTest implements FabricClientGameTest {
         context.takeScreenshot("coop_downloaded");
         String before = asked;
         int count = Coop.lines().size();
-        friend("eu coloquei os diamantes no baú kkkk", false);
+        friend("eu coloquei os diamantes no baú kkkk ;-;", false);
         if (real != null) {
             wait(context, "didnt translate it here", () -> Coop.lines().size() > count && !Coop.lines().getLast().translated.isEmpty());
-            check(Coop.lines().getLast().translated.equals("I put the diamonds in the chest haha"), "it says " + Coop.lines().getLast().translated);
+            check(Coop.lines().getLast().translated.equals("I put the diamonds in the chest lmao ;-;"), "it says " + Coop.lines().getLast().translated);
             check(asked.equals(before), "the website got asked anyway");
             for (String text : List.of("vc viu quanto ta custando a picareta?", "pega o Hyperion no bau. eu to na ilha, vc vem?", "😂 morri de novo")) friend(text, false);
             wait(context, "stopped translating", () -> Coop.lines().size() == count + 4 && !Coop.lines().getLast().translated.isEmpty());

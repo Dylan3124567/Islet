@@ -52,7 +52,7 @@ The item list is downloaded the first time you start the game, so the first star
 - item and recipe data: [NotEnoughUpdates item repo](https://github.com/NotEnoughUpdates/NotEnoughUpdates-REPO), MIT
 - quest and guide facts: [Hypixel SkyBlock Wiki](https://hypixelskyblock.minecraft.wiki), in our own words. The NPC lines the translation looks up were read there too
 - ideas, and the wording of the chat messages Hypixel sends: [Skyblocker](https://github.com/SkyblockerMod/Skyblocker) and [SkyHanni](https://github.com/hannibal002/SkyHanni). No code was copied from them
-- language files for the translator: [Argos Translate](https://github.com/argosopentech/argos-translate), the same ones [LibreTranslate](https://github.com/LibreTranslate/LibreTranslate) uses. They're made from [OPUS-MT](https://github.com/Helsinki-NLP/Opus-MT) by Jörg Tiedemann and Santhosh Thottingal, CC-BY 4.0
+- language files for the translator: [Argos Translate](https://github.com/argosopentech/argos-translate), the same ones [LibreTranslate](https://github.com/LibreTranslate/LibreTranslate) uses, with our own list of chat faces and slang added (`tools/chat`). They're made from [OPUS-MT](https://github.com/Helsinki-NLP/Opus-MT) by Jörg Tiedemann and Santhosh Thottingal, CC-BY 4.0
 
 Not made by or connected to Hypixel.
 

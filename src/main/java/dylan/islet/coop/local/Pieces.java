@@ -8,6 +8,7 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.HashMap;
 import java.util.List;
+import java.util.Locale;
 import java.util.Map;
 
 //cuts a sentence into the pieces the network knows, and puts them back together. reads a sentencepiece file
@@ -81,6 +82,10 @@ class Pieces {
             case 5 -> in.position(in.position() + 4);
             default -> throw new IllegalArgumentException("not a sentencepiece file");
         }
+    }
+
+    float common(String word) {
+        return scores.getOrDefault(SPACE + word.toLowerCase(Locale.ROOT), Float.NEGATIVE_INFINITY);
     }
 
     List<String> cut(String text) {

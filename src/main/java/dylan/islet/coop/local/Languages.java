@@ -130,7 +130,7 @@ public class Languages {
         return CompletableFuture.supplyAsync(() -> {
             try {
                 Language open = pack.open;
-                if (open == null) open = new Language(pack.file, from.substring(0, 2), to.substring(0, 2));
+                if (open == null) open = new Language(pack.file);
                 pack.used = System.currentTimeMillis();
                 pack.open = open;
                 return open.say(text);

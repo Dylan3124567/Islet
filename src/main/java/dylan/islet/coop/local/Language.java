@@ -11,7 +11,6 @@ import java.nio.file.Path;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
-import java.util.Locale;
 import java.util.Map;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
@@ -20,21 +19,16 @@ import java.util.zip.ZipFile;
 
 //one libretranslate file that goes from one language to another
 public class Language {
-    //emojis, links, commands and laughing stay how they are
-    private static final Pattern KEEP = Pattern.compile("[\\p{IsExtended_Pictographic}\\p{IsEmoji_Modifier}\\x{1F1E6}-\\x{1F1FF}\\x{FE0F}\\x{200D}]+|https?://\\S+|(?<!\\S)/\\w.*|haha[,.!]*");
-    private static final Pattern LAUGH = Pattern.compile("(?i)(?<![\\p{L}/.=-])(?:(?:ha|he|ja|rs){2,}h?|k{3,}|lo+l|lmf?ao)(?!\\p{L})");
     private static final Pattern SENTENCE = Pattern.compile("[^.!?…]+(?:[.!?…]+(?!\\s|$)[^.!?…]+)*[.!?…]*\\s*");
-    private static final Pattern WORD = Pattern.compile("\\p{L}+");
-    private static final JsonObject SLANG = slang();
+    private static final Pattern LONG = Pattern.compile("\\p{L}*(\\p{L})\\1\\1\\p{L}*");
 
     private final Pieces pieces;
     private final Brain brain;
     private final List<String> words = new ArrayList<>();
     private final Map<String, Integer> ids = new HashMap<>();
-    private final Map<String, String> before;
-    private final Map<String, String> after;
+    private final Terms terms;
 
-    public Language(Path file, String from, String to) throws IOException {
+    public Language(Path file) throws IOException {
         try (ZipFile zip = new ZipFile(file.toFile())) {
             pieces = new Pieces(read(zip, "sentencepiece.model"));
             JsonArray list = JsonParser.parseString(new String(read(zip, "shared_vocabulary.json"), StandardCharsets.UTF_8)).getAsJsonArray();
@@ -43,9 +37,9 @@ public class Language {
                 ids.put(words.get(i), i);
             }
             brain = new Brain(ByteBuffer.wrap(read(zip, "model.bin")));
+            boolean has = zip.stream().anyMatch(one -> one.getName().endsWith("/chat.json")); //ours, the ones from argos dont have it
+            terms = new Terms(has ? JsonParser.parseString(new String(read(zip, "chat.json"), StandardCharsets.UTF_8)).getAsJsonObject() : new JsonObject());
         }
-        before = map(SLANG.getAsJsonObject("before"), from);
-        after = map(SLANG.getAsJsonObject("after"), to);
     }
 
     private static byte[] read(ZipFile zip, String name) throws IOException {
@@ -55,43 +49,26 @@ public class Language {
         }
     }
 
-    private static JsonObject slang() {
-        try (var reader = new InputStreamReader(Language.class.getResourceAsStream("/assets/islet/coop/slang.json"), StandardCharsets.UTF_8)) {
-            return JsonParser.parseReader(reader).getAsJsonObject();
-        } catch (IOException e) {
-            throw new IllegalStateException(e);
-        }
+    public String say(String text) {
+        return say(text, terms);
     }
 
-    private static Map<String, String> map(JsonObject all, String language) {
-        Map<String, String> out = new HashMap<>();
-        if (all.has(language)) all.getAsJsonObject(language).entrySet().forEach(one -> out.put(one.getKey(), one.getValue().getAsString()));
-        return out;
-    }
-
-    public String say(String chat) {
-        String text = LAUGH.matcher(chat).replaceAll("haha");
-        StringBuilder out = new StringBuilder();
-        Matcher keep = KEEP.matcher(text);
-        int at = 0;
-        while (keep.find()) {
-            out.append(sentences(text.substring(at, keep.start()))).append(keep.group());
-            at = keep.end();
-        }
-        return out.append(sentences(text.substring(at))).toString();
+    public String say(String text, Terms terms) {
+        return terms.say(text, part -> sentences(part, terms));
     }
 
     //it only knows how to do one at a time
-    private String sentences(String text) {
+    private String sentences(String text, Terms terms) {
         return SENTENCE.matcher(text).replaceAll(found -> {
             String plain = found.group().strip();
-            boolean says = plain.codePoints().anyMatch(Character::isLetter) && !plain.equalsIgnoreCase(before.get(plain.toLowerCase(Locale.ROOT)));
-            return Matcher.quoteReplacement(says ? found.group().replace(plain, sentence(plain)) : found.group());
+            boolean says = plain.codePoints().anyMatch(Character::isLetter);
+            return Matcher.quoteReplacement(says ? found.group().replace(plain, terms.alone(plain, part -> sentence(part, terms))) : found.group());
         });
     }
 
-    private String sentence(String text) {
-        List<String> cut = pieces.cut(swap(text, before));
+    private String sentence(String text, Terms terms) {
+        String clean = LONG.matcher(terms.before(text)).replaceAll(found -> Matcher.quoteReplacement(shorter(found.group())));
+        List<String> cut = pieces.cut(clean);
         int end = ids.get("</s>");
         int unknown = ids.get("<unk>");
         int[] in = new int[cut.size() + 1];
@@ -99,17 +76,16 @@ public class Language {
         in[cut.size()] = end;
         List<String> out = new ArrayList<>();
         for (int id : brain.translate(in, ids.getOrDefault("<s>", 0), end, unknown)) out.add(words.get(id));
-        String said = swap(Pieces.join(out), after);
-        return text.startsWith("-") ? said : said.replaceFirst("^- ", ""); //it learned from subtitles
+        String said = terms.after(Pieces.join(out));
+        if (!text.startsWith("-")) said = said.replaceFirst("^- ?", ""); //it learned from subtitles
+        if (Character.isLowerCase(text.charAt(0)) && !said.isEmpty() && !said.matches("I\\b.*")) said = Character.toLowerCase(said.charAt(0)) + said.substring(1);
+        return text.endsWith(".") ? said : said.replaceFirst("(?<!\\.)\\.$", ""); //nobody types those in chat
     }
 
-    private static String swap(String text, Map<String, String> words) {
-        if (words.isEmpty()) return text;
-        return WORD.matcher(text).replaceAll(found -> {
-            String word = found.group();
-            String other = words.get(word.toLowerCase(Locale.ROOT));
-            if (other == null) return Matcher.quoteReplacement(word);
-            return Matcher.quoteReplacement(Character.isUpperCase(word.charAt(0)) ? Character.toUpperCase(other.charAt(0)) + other.substring(1) : other);
-        });
+    //sooooo is so and coooool is cool, whichever it knows better
+    private String shorter(String word) {
+        String one = word.replaceAll("(\\p{L})\\1\\1+", "$1");
+        String two = word.replaceAll("(\\p{L})\\1\\1+", "$1$1");
+        return pieces.common(two) > pieces.common(one) ? two : one;
     }
 }
