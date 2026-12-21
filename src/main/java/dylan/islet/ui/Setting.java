@@ -105,6 +105,7 @@ public class Setting {
             widget = enumButton();
         } else if (type == String.class) {
             EditBox box = new EditBox(Minecraft.getInstance().font, CONTROL, 20, name);
+            box.setMaxLength(Math.max(2048, ((String) get()).length()));
             box.setValue((String) get());
             box.setResponder(this::set);
             widget = box;
@@ -112,7 +113,7 @@ public class Setting {
             Range range = field.getAnnotation(Range.class);
             widget = new Slider(this, range == null ? 0 : range.min(), range == null ? 100 : range.max());
         }
-        if (!tip.getString().isEmpty()) widget.setTooltip(Tooltip.create(tip));
+        widget.setTooltip(Tooltip.create(tip.getString().isEmpty() ? name : name.copy().append("\n").append(tip)));
         return widget;
     }
 

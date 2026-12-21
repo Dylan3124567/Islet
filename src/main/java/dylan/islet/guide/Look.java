@@ -8,7 +8,7 @@ public class Look {
     public static final int LINE = 0xFF2E333F;
     public static final int TEXT = 0xFFD5D8DE;
     public static final int BOLD = 0xFFFFFFFF;
-    public static final int DIM = 0xFF8A909E;
+    public static final int DIM = 0xFFAEB7C7;
     public static final int HEAD = 0xFFFFC857;
     public static final int LINK = 0xFF7DB8FF;
     public static final int GOOD = 0xFF55D68A;

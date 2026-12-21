@@ -9,6 +9,7 @@ import dylan.islet.items.Recipe;
 import dylan.islet.items.Recipe.Kind;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.stream.Collectors;
 import mezz.jei.api.constants.VanillaTypes;
 import mezz.jei.api.ingredients.IIngredientType;
 import mezz.jei.api.ingredients.subtypes.UidContext;
@@ -24,6 +25,10 @@ public class Sync {
     //the ids that jei looks items up by only exist on skyblock, so hiding our items again has to look at them as skyblock ones
     public static volatile boolean leaving;
     private record Hidden<T>(IIngredientType<T> type, List<T> list) {
+        void hide() {
+            visibility().hideIngredients(type, list, LIST);
+        }
+
         void show() {
             visibility().unhideIngredients(type, list, LIST);
         }
@@ -33,15 +38,20 @@ public class Sync {
     private static boolean listening;
     private static int ticks;
     private static IJeiRuntime runtime;
-    private static boolean skyShown;
+    //null means a transition failed partway and must be retried or reversed.
+    private static Boolean skyShown;
+    private static boolean ingredientsAdded;
     private static boolean recipesAdded;
-    private static boolean vanillaHidden;
+    private static Boolean vanillaHidden;
+    private static long retryAt;
     private static List<ItemStack> ours = List.of();
     private static final List<Hidden<?>> HIDDEN = new ArrayList<>();
     private static List<IRecipeType<?>> hiddenCategories = List.of();
 
     public static void start(IJeiRuntime jei) {
         runtime = jei;
+        retryAt = 0;
+        ingredientsAdded = false;
         skyShown = false;
         recipesAdded = false;
         vanillaHidden = false;
@@ -64,71 +74,86 @@ public class Sync {
 
     public static void stop() {
         runtime = null;
+        ours = List.of();
+        HIDDEN.clear();
+        hiddenCategories = List.of();
     }
 
     public static void update() {
-        if (runtime == null) return;
+        if (runtime == null || System.currentTimeMillis() < retryAt) return;
         boolean sky = Skyblock.on() && Items.loaded();
         boolean hide = sky && !Items.settings.showVanilla;
         try {
-            if (hide && !vanillaHidden) hideVanilla();
-            if (sky && !skyShown) showSky();
-            if (!sky && skyShown) hideSky();
-            if (!hide && vanillaHidden) showVanilla();
+            if (skyShown == null || sky != skyShown) {
+                skyShown = null;
+                if (sky) showSky();
+                else hideSky();
+                skyShown = sky;
+            }
+            if (vanillaHidden == null || hide != vanillaHidden) {
+                vanillaHidden = null;
+                if (hide) hideVanilla();
+                else showVanilla();
+                vanillaHidden = hide;
+            }
+            retryAt = 0;
         } catch (RuntimeException e) {
-            Islet.LOG.error("couldnt update jei", e);
+            if (retryAt == 0) Islet.LOG.error("couldnt update jei, retrying in 10 seconds", e);
+            retryAt = System.currentTimeMillis() + 10_000;
         }
     }
 
     private static void hideVanilla() {
-        vanillaHidden = true;
-        for (IIngredientType<?> type : runtime.getIngredientManager().getRegisteredIngredientTypes()) hide(type);
+        for (IIngredientType<?> type : runtime.getIngredientManager().getRegisteredIngredientTypes()) {
+            if (HIDDEN.stream().noneMatch(entry -> entry.type() == type)) remember(type);
+        }
 
         IRecipeManager recipes = runtime.getRecipeManager();
-        hiddenCategories = recipes.createRecipeCategoryLookup().get().<IRecipeType<?>>map(category -> category.getRecipeType()).filter(type -> !type.getUid().getNamespace().equals("islet")).toList();
+        if (hiddenCategories.isEmpty()) hiddenCategories = recipes.createRecipeCategoryLookup().get().<IRecipeType<?>>map(category -> category.getRecipeType()).filter(type -> !type.getUid().getNamespace().equals("islet")).toList();
+        HIDDEN.forEach(Hidden::hide);
         for (var type : hiddenCategories) recipes.hideRecipeCategory(type);
     }
 
     private static void showVanilla() {
-        vanillaHidden = false;
         HIDDEN.forEach(Hidden::show);
-        HIDDEN.clear();
         for (var type : hiddenCategories) runtime.getRecipeManager().unhideRecipeCategory(type);
+        HIDDEN.clear();
         hiddenCategories = List.of();
     }
 
     //fluids count as vanilla too
-    private static <T> void hide(IIngredientType<T> type) {
+    private static <T> void remember(IIngredientType<T> type) {
         List<T> vanilla = runtime.getIngredientManager().getAllIngredients(type).stream().filter(each -> !(each instanceof ItemStack stack) || Keys.of(stack).isEmpty()).toList();
         if (vanilla.isEmpty()) return;
-        visibility().hideIngredients(type, vanilla, LIST);
         HIDDEN.add(new Hidden<>(type, vanilla));
     }
 
     private static void showSky() {
-        skyShown = true;
         long begin = System.currentTimeMillis();
-        if (ours.isEmpty()) {
-            ours = listed();
-            runtime.getIngredientManager().addIngredientsAtRuntime(VanillaTypes.ITEM_STACK, ours);
-        } else {
-            visibility().unhideIngredients(VanillaTypes.ITEM_STACK, ours, LIST);
+        if (!ingredientsAdded) {
+            var ingredients = runtime.getIngredientManager();
+            var present = ingredients.getAllItemStacks().stream().map(Keys::of).filter(key -> !key.isEmpty()).collect(Collectors.toSet());
+            if (ours.isEmpty()) ours = listed();
+            var missing = present.isEmpty() ? ours : ours.stream().filter(stack -> !present.contains(Keys.of(stack))).toList();
+            if (!missing.isEmpty()) ingredients.addIngredientsAtRuntime(VanillaTypes.ITEM_STACK, missing);
+            ingredientsAdded = true;
         }
+        if (!ours.isEmpty()) visibility().unhideIngredients(VanillaTypes.ITEM_STACK, ours, LIST);
 
         IRecipeManager recipes = runtime.getRecipeManager();
         if (!recipesAdded) {
-            recipesAdded = true;
             for (Kind kind : Kind.values()) {
-                List<Recipe> own = Items.recipes().stream().filter(recipe -> recipe.kind() == kind).toList();
+                var present = recipes.createRecipeLookup(Types.of(kind)).includeHidden().get().collect(Collectors.toSet());
+                List<Recipe> own = Items.recipes().stream().filter(recipe -> recipe.kind() == kind && !present.contains(recipe)).toList();
                 if (!own.isEmpty()) recipes.addRecipes(Types.of(kind), own);
             }
+            recipesAdded = true;
         }
         for (Kind kind : Kind.values()) recipes.unhideRecipeCategory(Types.of(kind));
         Islet.LOG.info("showed " + ours.size() + " skyblock items in jei in " + (System.currentTimeMillis() - begin) + " ms");
     }
 
     private static void hideSky() {
-        skyShown = false;
         leaving = true;
         try {
             if (!ours.isEmpty()) visibility().hideIngredients(VanillaTypes.ITEM_STACK, ours, LIST);

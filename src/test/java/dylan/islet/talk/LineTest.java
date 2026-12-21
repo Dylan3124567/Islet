@@ -17,6 +17,26 @@ class LineTest {
         assertEquals(2, line.pages());
         assertEquals("I've seen it all: every island!", Line.of(Component.literal("[NPC] Combat Merchant: §fI've seen it all: every island!")).text().getString());
         assertNull(Line.of(Component.literal("[60] someone: [NPC] Jacob: hi")));
+        assertNull(Line.of(Component.literal("[NPC]  : hi")));
+        assertNull(Line.of(Component.literal("[NPC] Jacob: [1/2]")));
+        assertEquals("hi [1/9999999999999]", Line.of(Component.literal("[NPC] Jacob: hi [1/9999999999999]")).text().getString());
+    }
+
+    @Test
+    void handlesModernInlineAndSplitRepliesWithoutTakingUnrelatedCommands() {
+        var custom = new ClickEvent.Custom(net.minecraft.resources.Identifier.parse("example:reply"), java.util.Optional.empty());
+        Component message = Component.literal("[NPC] Robin: Ready?\nSelect an option: ")
+            .append(Component.literal("[Sure]").withStyle(s -> s.withClickEvent(custom)))
+            .append(option(" [Nah, I'm good] ", "/selectnpcoption robin no"));
+        assertEquals("Ready?", Line.of(message).text().getString());
+        var answers = Line.choices(message);
+        assertEquals(2, answers.size());
+        assertEquals(custom, answers.getFirst().click());
+        assertEquals("Sure", answers.getFirst().label().getString());
+        assertEquals("Nah, I'm good", answers.getLast().label().getString());
+        assertEquals(1, Line.choices(option("  ➜ [Sure]", "/selectnpcoption robin yes")).size());
+        assertEquals(0, Line.choices(option("[Sure]", "/party join stranger")).size());
+        assertEquals(0, Line.choices(option("[42] Jay: Select an option: [Sure]", "/selectnpcoption robin yes")).size());
     }
 
     @Test

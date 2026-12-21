@@ -4,6 +4,8 @@ import dylan.islet.Skyblock;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.screens.inventory.InventoryScreen;
+import net.minecraft.client.input.MouseButtonEvent;
+import com.mojang.blaze3d.platform.InputConstants;
 import net.minecraft.world.inventory.InventoryMenu;
 import net.minecraft.world.inventory.Slot;
 
@@ -69,15 +71,21 @@ public class InventoryLook {
     }
 
     public static void tooltip(InventoryScreen screen, GuiGraphicsExtractor g, int mouseX, int mouseY) {
-        if (!active(screen.getMenu()) || screen.hoveredSlot != null || !screen.getMenu().getCarried().isEmpty()) return;
+        if (!active(screen.getMenu()) || screen.hoveredSlot != null || !screen.getMenu().getCarried().isEmpty() || Pickup.current(screen) != null) return;
         var spot = Frame.at(screen.leftPos, screen.topPos, mouseX, mouseY, false);
         if (spot != null) Frame.tooltip(g, Minecraft.getInstance().font, spot, mouseX, mouseY);
     }
 
     //a press on the grid, the equipment or the pet
-    public static boolean click(InventoryScreen screen, double mouseX, double mouseY) {
-        if (!active(screen.getMenu()) || screen.hoveredSlot != null) return false;
-        var spot = Frame.at(screen.leftPos, screen.topPos, mouseX, mouseY, false);
-        return spot != null && Frame.click(spot);
+    public static boolean click(InventoryScreen screen, MouseButtonEvent event) {
+        if (!active(screen.getMenu())) return false;
+        var spot = Frame.at(screen.leftPos, screen.topPos, event.x(), event.y(), false);
+        if (spot == null) return false;
+        boolean left = event.button() == InputConstants.MOUSE_BUTTON_LEFT;
+        if (spot.kind().equals("craft") && spot.index() >= 0 && (left || event.button() == InputConstants.MOUSE_BUTTON_RIGHT)) {
+            Craft.open(screen, spot.index(), left ? 0 : 1);
+            return true;
+        }
+        return left && Frame.click(spot);
     }
 }

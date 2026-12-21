@@ -32,6 +32,7 @@ public class Xp extends Widget {
     private float flash = -100;
     private long seen = -1000;
     private final List<Gain> gains = new ArrayList<>();
+    private Stats source;
 
     public Xp(Anchor anchor, int dx, int dy) {
         super("skill", anchor, dx, dy);
@@ -53,19 +54,22 @@ public class Xp extends Widget {
     }
 
     private void read(Stats s, float time) {
-        if (s.skillTick == seen) return;
-        boolean fresh = !s.skill.equals(skill) || s.skillTick - seen > SHOW;
+        if (source == s && s.skillTick == seen) return;
+        boolean fresh = source != s || !s.skill.equals(skill) || s.skillTick - seen > SHOW;
+        source = s;
         seen = s.skillTick;
         if (fresh) {
             skill = s.skill;
             sum = 0;
-            counted = 0;
+            counted = Hud.editing ? s.skillGain : 0;
             born = time;
+            flash = -100;
             bar = Math.max(0, s.skillPercent);
             gains.clear();
         }
         sum += s.skillGain;
         last = time;
+        if (Hud.editing) return;
         if (s.skillPercent >= 0 && s.skillPercent < bar - 1) {
             flash = time; //the bar started over, so thats a level
             bar = 0;
@@ -83,7 +87,7 @@ public class Xp extends Widget {
         if (sum - counted < 0.05) counted = sum;
         bar += (Math.max(0, s.skillPercent) - bar) * 0.08;
 
-        float in = Toasts.overshoot(Math.clamp((time - born) / 6, 0, 1));
+        float in = Hud.editing ? 1 : Toasts.overshoot(Math.clamp((time - born) / 6, 0, 1));
         float out = Hud.editing ? 0 : Math.clamp((time - last - SHOW) / OUT, 0, 1);
         float bump = Math.max(0, 1 - (time - last) / 5);
         g.pose().pushMatrix();
@@ -99,12 +103,15 @@ public class Xp extends Widget {
 
         String name = Words.text(skill);
         Component gain = skill.endsWith("XP") ? Component.literal("+" + amount(counted) + " " + name) : Component.translatable("islet.popups.xp", amount(counted), name);
-        Draw.text(g, gain, 26, 5, 0xFFFFFFFF);
+        int room = WIDTH - 32;
         if (s.skillPercent >= 0) {
             String percent = String.format("%.1f%%", s.skillPercent);
             Draw.text(g, Component.literal(percent), WIDTH - 6 - Draw.font().width(percent), 5, 0xFFA8A8A8);
+            room -= Draw.font().width(percent) + 3;
             bar(g, time);
         }
+        if (Draw.font().width(gain) > room) gain = Component.literal(Draw.font().plainSubstrByWidth(gain.getString(), room - 6) + "…");
+        Draw.text(g, gain, 26, 5, 0xFFFFFFFF);
         if (time - flash < 20) g.fill(2, 2, WIDTH - 2, HEIGHT - 2, (int) ((1 - (time - flash) / 20) * 200) << 24 | 0xFFF3B0);
         g.pose().popMatrix();
 

@@ -1,7 +1,9 @@
 package dylan.islet.items;
 
+import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
+import com.google.gson.JsonPrimitive;
 import dylan.islet.items.Recipe.Kind;
 import java.util.ArrayList;
 import java.util.List;
@@ -88,13 +90,18 @@ public class Recipes {
     public static List<Recipe> essence(JsonObject costs) {
         List<Recipe> found = new ArrayList<>();
         for (Map.Entry<String, JsonElement> entry : costs.entrySet()) {
-            JsonObject item = entry.getValue().getAsJsonObject();
-            String essence = "ESSENCE_" + item.get("type").getAsString().toUpperCase() + ":";
+            if (!(entry.getValue() instanceof JsonObject item) || !(item.get("type") instanceof JsonPrimitive type) || !type.isString()) continue;
+            if (item.has("items") && !item.get("items").isJsonObject()) continue;
+            String essence = "ESSENCE_" + type.getAsString().toUpperCase(Locale.ROOT) + ":";
             JsonObject extra = item.has("items") ? item.getAsJsonObject("items") : new JsonObject();
             for (String star : item.keySet()) {
-                if (!star.chars().allMatch(Character::isDigit)) continue;
-                List<String> in = new ArrayList<>(List.of(essence + item.get(star).getAsInt()));
-                if (extra.has(star)) in.addAll(strings(extra.getAsJsonArray(star)));
+                if (star.isEmpty() || !star.chars().allMatch(Character::isDigit)) continue;
+                if (!(item.get(star) instanceof JsonPrimitive cost) || !cost.getAsString().matches("[0-9]{1,9}")) continue;
+                List<String> in = new ArrayList<>(List.of(essence + cost.getAsString()));
+                if (extra.has(star)) {
+                    if (!(extra.get(star) instanceof JsonArray items) || items.asList().stream().anyMatch(token -> !token.isJsonPrimitive())) continue;
+                    in.addAll(strings(items));
+                }
                 found.add(new Recipe(Kind.ESSENCE, "", in, List.of(entry.getKey() + ":1"), List.of(), List.of("Upgrade to star " + star), ""));
             }
         }

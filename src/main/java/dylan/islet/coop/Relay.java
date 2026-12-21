@@ -46,13 +46,28 @@ public class Relay {
         return online;
     }
 
+    static boolean valid(String server) {
+        try {
+            URI uri = URI.create(server);
+            return ("https".equalsIgnoreCase(uri.getScheme()) || "http".equalsIgnoreCase(uri.getScheme()))
+                && uri.getHost() != null && uri.getPort() <= 65535 && uri.getPort() != 0
+                && uri.getUserInfo() == null && uri.getQuery() == null && uri.getFragment() == null;
+        } catch (IllegalArgumentException e) {
+            return false;
+        }
+    }
+
     private void listen() {
         long wait = 1000;
         while (!closed) {
             try {
-                var request = HttpRequest.newBuilder(URI.create(url + "/json?since=" + (last.isEmpty() ? "all" : last))).build();
+                var request = HttpRequest.newBuilder(URI.create(url + "/json?since=" + (last.isEmpty() ? "all" : last))).timeout(Duration.ofSeconds(30)).build();
                 var answer = HTTP.send(request, HttpResponse.BodyHandlers.ofInputStream());
                 stream = answer.body();
+                if (closed) {
+                    hangUp();
+                    return;
+                }
                 heard = System.currentTimeMillis();
                 if (answer.statusCode() == 200) {
                     online = true;
@@ -81,10 +96,16 @@ public class Relay {
         for (String line = reader.readLine(); line != null && !closed; line = reader.readLine()) {
             heard = System.currentTimeMillis();
             if (line.isBlank()) continue;
-            JsonObject json = JsonParser.parseString(line).getAsJsonObject();
-            if (!json.get("event").getAsString().equals("message")) continue;
-            last = json.get("id").getAsString();
-            ear.hear(last, json.get("time").getAsLong() * 1000, json.get("message").getAsString(), file(json));
+            try {
+                JsonObject json = JsonParser.parseString(line).getAsJsonObject();
+                if (!json.get("event").getAsString().equals("message")) continue;
+                String id = json.get("id").getAsString();
+                if (!id.matches("[A-Za-z0-9_-]{1,128}")) continue;
+                last = id;
+                ear.hear(id, json.get("time").getAsLong() * 1000, json.get("message").getAsString(), file(json));
+            } catch (RuntimeException e) {
+                Islet.LOG.debug("skipped an invalid relay message", e);
+            }
         }
     }
 
@@ -92,7 +113,17 @@ public class Relay {
     private String file(JsonObject json) {
         if (!json.has("attachment")) return "";
         String file = json.getAsJsonObject("attachment").get("url").getAsString();
-        return file.matches("https?://.*") && URI.create(file).getAuthority().equals(URI.create(url).getAuthority()) ? file : "";
+        return sameServer(url, file) ? file : "";
+    }
+
+    static boolean sameServer(String server, String file) {
+        if (!valid(server) || file == null || file.isEmpty()) return false;
+        try {
+            URI base = URI.create(server), target = URI.create(file);
+            return base.getScheme().equalsIgnoreCase(target.getScheme()) && base.getAuthority().equalsIgnoreCase(target.getAuthority());
+        } catch (IllegalArgumentException e) {
+            return false;
+        }
     }
 
     //a line can be dead without anybody telling us

@@ -78,10 +78,12 @@ public class Book {
 
     //null when its not in here
     public Runs find(Runs text) {
+        if (text.runs().isEmpty()) return null;
         Key key = Key.of(text);
         String found = words.get(key.text());
         if (found != null) return fill(found, key, true);
         found = plain.get(key.plain());
+        if (found == null && (!key.numbers().isEmpty() || !key.icons().isEmpty())) found = plain.get(text.plain());
         //the icon in front of a place is missing in some of the english lines
         if (found == null && !key.plain().startsWith("*")) found = plain.get(key.plain().replace("* ", ""));
         return found == null ? null : fill(found, key, false);
@@ -105,6 +107,7 @@ public class Book {
         int at = 0;
         while (slot.find()) {
             int which = slot.group(1).charAt(0) - '0';
+            if (which > m.groupCount() || m.start(which) < 0 || m.start(which) == m.end(which)) return null;
             flush(out, new StringBuilder(shape.words.substring(at, slot.start())), style);
             Runs name = text.cut(m.start(which), m.end(which));
             if (slot.group(2).isEmpty()) {

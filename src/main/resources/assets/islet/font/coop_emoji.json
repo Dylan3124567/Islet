@@ -1,0 +1,13 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "islet:font/coop_emoji.png",
+      "height": 9,
+      "ascent": 8,
+      "chars": ["😀😁😂😉😎😍😭😡😮🤔😴💀", "❤💔👍👎👋🔥🎉⭐💎⛏✅❌"]
+    },
+    { "type": "space", "advances": { "\ufe0f": 0 } },
+    { "type": "reference", "id": "minecraft:default" }
+  ]
+}

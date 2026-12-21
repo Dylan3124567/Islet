@@ -10,6 +10,7 @@ import dylan.islet.test.mixin.ChatLinesAccessor;
 import java.util.List;
 import net.fabricmc.fabric.api.client.gametest.v1.FabricClientGameTest;
 import net.fabricmc.fabric.api.client.gametest.v1.context.ClientGameTestContext;
+import net.fabricmc.fabric.api.client.message.v1.ClientReceiveMessageEvents;
 import net.minecraft.client.gui.screens.inventory.InventoryScreen;
 import net.minecraft.network.chat.ClickEvent;
 import net.minecraft.network.chat.Component;
@@ -42,7 +43,22 @@ public class TalkTest implements FabricClientGameTest {
             context.runOnClient(mc -> mc.gui.chatListener().handleSystemMessage(choices, true));
             context.waitTicks(8);
             context.takeScreenshot("talk_choices");
-            context.runOnClient(mc -> mc.gui.setScreen(null));
+            inChat(context, false, "Sure thing");
+            context.runOnClient(mc -> mc.gui.screen().onClose());
+            inChat(context, true, "Sure thing");
+            context.runOnClient(mc -> {
+                mc.gui.setScreen(new InventoryScreen(mc.player));
+                mc.player.inventoryMenu.setCarried(new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.IRON_INGOT));
+                mc.gui.chatListener().handleSystemMessage(choices, true);
+                if (!(mc.gui.screen() instanceof InventoryScreen) || mc.player.inventoryMenu.getCarried().isEmpty())
+                    throw new AssertionError("NPC prompt interrupted a carried item");
+                mc.player.inventoryMenu.setCarried(net.minecraft.world.item.ItemStack.EMPTY);
+            });
+            context.waitTicks(2);
+            context.runOnClient(mc -> {
+                if (!(mc.gui.screen() instanceof dylan.islet.talk.ChoiceScreen)) throw new AssertionError("inventory swallowed NPC replies");
+                mc.gui.setScreen(null);
+            });
             context.waitTicks(160);
 
             say(context, "You earned 173 GEXP + 346 Event EXP from playing SkyBlock!");
@@ -77,6 +93,29 @@ public class TalkTest implements FabricClientGameTest {
             context.waitTicks(30);
             context.takeScreenshot("popups_level");
             context.waitTicks(150);
+
+            String rule = "▬".repeat(64);
+            String offline = "   CO-OP » Unlocked while you were offline";
+            for (String line : List.of(rule, "  §6§lCOLLECTION LEVEL UP §eBone §8II➜§eIII", offline, "", "  REWARDS",
+                    "    §7§7[Lvl 1] §fSkeleton §7Recipe", rule, "§a§lCOLLECTION UNLOCKED! §aRaw Porkchop",
+                    offline, rule, "  §6§lCOLLECTION LEVEL UP §eFeather §eI", offline, rule)) say(context, line);
+            context.waitTicks(12);
+            inChat(context, false, "COLLECTION", "Raw Porkchop", "Unlocked while", "Skeleton Recipe", "▬▬▬▬");
+            context.runOnClient(mc -> {
+                if (!Banner.busy()) throw new AssertionError("missing offline rewards");
+                Banner.clear();
+            });
+            say(context, "  NEW AREA DISCOVERED!");
+            say(context, "    ⏣ Village");
+            context.waitTicks(12);
+            context.runOnClient(mc -> {
+                var titles = ClientReceiveMessageEvents.ALLOW_TITLE.invoker();
+                if (titles.allowReceiveTitle(Component.literal("§6New Area Discovered!"))) throw new AssertionError("duplicate discovery title");
+                if (titles.allowReceiveTitle(Component.literal("⏣ Village"))) throw new AssertionError("duplicate location title");
+                if (!titles.allowReceiveTitle(Component.literal("Level up!"))) throw new AssertionError("unrelated title suppressed");
+                Banner.clear();
+            });
+            context.waitTicks(32);
 
             say(context, "");
             say(context, "  §6§lOBJECTIVE COMPLETE");
@@ -141,14 +180,25 @@ public class TalkTest implements FabricClientGameTest {
             inChat(context, true, "Party Members", "Party Leader", "accept the trade request");
             context.runOnClient(mc -> Social.clear());
 
-            //a long one with something to click in it, only the popup is left
+            //a long one with an action the banner cannot offer
             say(context, "§3§l▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬");
             context.runOnClient(mc -> mc.gui.chatListener().handleSystemMessage(option(" §6§lBESTIARY §b§lZombie §8IV➜§bV", "/bestiary"), true));
             for (int i = 1; i <= 13; i++) say(context, "    §8+§b" + i + " §7Bestiary Stat");
             say(context, "§3§l▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬");
             context.waitTicks(80);
             context.takeScreenshot("popups_bestiary");
-            inChat(context, false, "BESTIARY", "Bestiary Stat", "▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬§3");
+            inChat(context, false, "Bestiary Stat", "▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬§3");
+            clickable(context, "/bestiary");
+            say(context, "You received 20 Wheat.", "/viewrecipe WHEAT");
+            clickable(context, "/viewrecipe WHEAT");
+            say(context, dashes);
+            say(context, "Unrelated server message");
+            say(context, dashes);
+            inChat(context, true, "Unrelated server message");
+
+            for (int i = 0; i < 5; i++) say(context, "Robin" + i + " has sent you a trade request. Click here to accept!", "/trade Robin" + i);
+            clickable(context, "/trade Robin0");
+            inChat(context, false, "Robin4");
 
             //the same cards for friends who play in another language
             for (String language : new String[] {"pt_br", "ru_ru"}) {
@@ -179,8 +229,24 @@ public class TalkTest implements FabricClientGameTest {
                 context.waitTicks(40);
                 context.takeScreenshot("social_scale" + scale);
             }
-            context.runOnClient(mc -> dylan.islet.Skyblock.set(false));
+            say(context, "[NPC] Smelter Sienna: Open the Forge", "/forge");
+            clickable(context, "/forge");
+            say(context, choices);
+            context.runOnClient(mc -> {
+                if (!(mc.gui.screen() instanceof dylan.islet.talk.ChoiceScreen)) throw new AssertionError("missing NPC choices");
+                dylan.islet.Skyblock.set(false);
+                if (mc.gui.screen() != null || dylan.islet.talk.Talk.showing() || Social.busy() || Banner.busy() || Toasts.busy()) throw new AssertionError("SkyBlock UI leaked to another world");
+            });
         }
+    }
+
+    private static void clickable(ClientGameTestContext context, String command) {
+        context.runOnClient(mc -> {
+            var click = new ClickEvent.RunCommand(command);
+            long lines = ((ChatLinesAccessor) mc.gui.hud.getChat()).lines().stream()
+                .filter(line -> dylan.islet.Runs.of(line.content()).runs().stream().anyMatch(run -> click.equals(run.style().getClickEvent()))).count();
+            if (lines != 1) throw new AssertionError(command + " should be clickable once, found " + lines);
+        });
     }
 
     private static void inChat(ClientGameTestContext context, boolean there, String... parts) {

@@ -30,7 +30,7 @@ public class Search {
 
     private final List<Entry> all = new ArrayList<>();
     private volatile Alt[] alts; //the same titles in the players language, same order as all
-    private volatile String probe = "";
+    private volatile int probe = -1;
 
     public Search(Doc doc, Library lib) {
         for (Info info : lib.ordered) all.add(new Entry(Kind.ITEM, info.name, "item:" + info.id, info.id, info.stage, low(info.name), words(info.name), low(String.join(" ", info.lore)), low(String.join(" ", info.lore))));
@@ -54,13 +54,11 @@ public class Search {
 
     //when a language is on, the titles are translated once on a thread of their own, so searching works in both languages
     public void refresh() {
-        String now = Words.on() ? Words.text("Sword") : "";
-        if (now.equals(probe)) return;
+        int now = Words.on() ? Words.version() : -1;
+        if (now == probe) return;
         probe = now;
-        if (!Words.on()) {
-            alts = null;
-            return;
-        }
+        alts = null;
+        if (now == -1) return;
         Thread thread = new Thread(() -> {
             Alt[] made = new Alt[all.size()];
             for (int i = 0; i < made.length; i++) {
@@ -68,10 +66,14 @@ public class Search {
                 String title = Words.text(entry.title);
                 made[i] = new Alt(low(title), words(title), entry.kind == Kind.TEXT ? low(Words.text(entry.body)) : entry.bodyLow);
             }
-            if (probe.equals(now)) alts = made;
+            if (probe == now) alts = made;
         }, "Islet guide words");
         thread.setDaemon(true);
         thread.start();
+    }
+
+    public boolean translated() {
+        return alts != null;
     }
 
     //the sentence without its markup, which is what the player reads

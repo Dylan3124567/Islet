@@ -1,4 +1,5 @@
 classTweaker	v1	official
+accessible	field	net/minecraft/client/gui/Font	provider	Lnet/minecraft/client/gui/Font$Provider;
 accessible	method	net/minecraft/client/gui/components/PlayerTabOverlay	getPlayerInfos	()Ljava/util/List;
 accessible	field	net/minecraft/world/inventory/Slot	x	I
 mutable	field	net/minecraft/world/inventory/Slot	x	I

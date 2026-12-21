@@ -37,6 +37,7 @@ public abstract class InventoryScreenMixin {
     @Inject(method = "init", at = @At("TAIL"))
     private void book(CallbackInfo ci) {
         InventoryScreen screen = (InventoryScreen) (Object) this;
+        InventoryLook.place(screen, true);
         if (!InventoryLook.active(screen.getMenu())) return;
         for (var child : screen.children()) {
             if (child instanceof ImageButton button) {

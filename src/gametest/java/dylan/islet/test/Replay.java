@@ -21,10 +21,10 @@ public class Replay {
     };
     private static int id = 100;
 
-    //set ISLET_TEST to a class name to only run that one
+    //set ISLET_TEST to a comma-separated list of suites for a targeted replay
     public static boolean wanted(Object test) {
         String only = System.getenv("ISLET_TEST");
-        return only == null || only.equals(test.getClass().getSimpleName());
+        return only == null || java.util.Arrays.asList(only.split(",")).contains(test.getClass().getSimpleName());
     }
 
     public static void inWorld(ClientGameTestContext context, Runnable run) {

@@ -52,7 +52,10 @@ public class Compass extends Widget {
 
     private boolean extraLine() {
         List<Goal> goals = goals();
-        return !goals.isEmpty() && goals.get(0).target() != null && !goals.get(0).target().via().isEmpty();
+        if (goals.isEmpty()) return false;
+        Goal goal = goals.getFirst();
+        return !goal.step().isEmpty() || goal.target() == null || !goal.target().via().isEmpty() ||
+            goal.target().exact() && !goal.text().contains(goal.target().label());
     }
 
     @Override
@@ -121,17 +124,17 @@ public class Compass extends Widget {
     private static Double bearingTo(Target target) {
         Minecraft mc = Minecraft.getInstance();
         if (target == null) return null;
-        if (!target.exact()) return Double.isNaN(target.arrow()) ? null : target.arrow();
+        if (!target.exact()) return Double.isNaN(target.arrow()) || mc.player == null ? null : Current.bearing(mc.player.getYRot() + target.arrow());
         if (Hud.editing || mc.player == null) return 50.0;
-        double dx = target.x() + 0.5 - mc.player.getX(), dz = target.z() + 0.5 - mc.player.getZ();
-        return Current.bearing(Math.toDegrees(Math.atan2(-dx, dz)));
+        double dx = target.x() - mc.player.getX(), dz = target.z() - mc.player.getZ();
+        return Current.direction(dx, dz);
     }
 
     private void text(GuiGraphicsExtractor g, List<Goal> goals) {
         Goal goal = goals.get(0);
         int y = STRIP + 3;
-        Component line = Words.line(Component.literal(goal.text()));
-        if (!goal.step().isEmpty()) line = Component.translatable("islet.quests.stepOf", line, Words.text(goal.step()));
+        boolean pinned = !goal.step().isEmpty();
+        Component line = pinned ? Component.literal("◆ " + Words.text(goal.step())) : Words.line(Component.literal(goal.text()));
         Component more = goals.size() > 1 ? Component.translatable("islet.quests.more", goals.size() - 1) : null;
         Component away = away(goal.target());
         int free = WIDTH - 4 - (away == null ? 0 : Draw.font().width(away) + 6) - (more == null ? 0 : Draw.font().width(more) + 6);
@@ -148,8 +151,12 @@ public class Compass extends Widget {
         if (more != null) g.text(Draw.font(), more, x, y, 0xFF9A9A9A, true);
         if (extraLine()) {
             Target t = goal.target();
-            Component route = t.warp().isEmpty() ? Component.translatable("islet.quests.via", Words.text(t.via())) : Component.translatable("islet.quests.viaWarp", Words.text(t.via()), t.warp());
-            String shown = Draw.font().plainSubstrByWidth(route.getString(), WIDTH + 40);
+            Component route;
+            if (t == null) route = Component.translatable("islet.quests.nowhere");
+            else if (!t.via().isEmpty()) route = t.route();
+            else if (t.exact() && !goal.step().contains(t.label())) route = Component.literal(Words.text(t.label()));
+            else route = Component.literal(Words.text(goal.text()));
+            String shown = Draw.font().plainSubstrByWidth(route.getString(), WIDTH - 6);
             g.fill(WIDTH / 2 - Draw.font().width(shown) / 2 - 3, y + Draw.LINE - 1, WIDTH / 2 + (Draw.font().width(shown) + 1) / 2 + 3, y + 2 * Draw.LINE - 1, 0x55000000);
             g.centeredText(Draw.font(), shown, WIDTH / 2, y + Draw.LINE, 0xFF9FD8FF);
         }
@@ -160,8 +167,8 @@ public class Compass extends Widget {
         Minecraft mc = Minecraft.getInstance();
         if (target == null || !target.exact()) return null;
         if (Hud.editing || mc.player == null) return Component.translatable("islet.quests.meters", 42).append(" ▲");
-        double dx = target.x() + 0.5 - mc.player.getX(), dz = target.z() + 0.5 - mc.player.getZ(), dy = target.y() - mc.player.getY();
+        double dx = target.x() - mc.player.getX(), dz = target.z() - mc.player.getZ(), dy = target.y() - mc.player.getY();
         String arrow = dy > 4 ? " ▲" : dy < -4 ? " ▼" : "";
-        return Component.translatable("islet.quests.meters", Math.round(Math.sqrt(dx * dx + dz * dz))).append(arrow);
+        return Component.translatable("islet.quests.meters", Math.round(Math.sqrt(dx * dx + dy * dy + dz * dz))).append(arrow);
     }
 }

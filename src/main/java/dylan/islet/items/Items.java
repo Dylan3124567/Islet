@@ -17,6 +17,7 @@ import java.util.Comparator;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.TreeMap;
 import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.client.Minecraft;
 import net.minecraft.core.HolderLookup;
@@ -35,10 +36,11 @@ public class Items {
     private static final Identifier PROBE = Identifier.fromNamespaceAndPath("islet", "no_such_model");
 
     private static volatile Map<String, Entry> entries = Map.of();
+    private static volatile Map<String, ItemStack> icons = Map.of();
     private static volatile List<Recipe> recipes = List.of();
-    private static boolean started;
+    private static volatile boolean started;
 
-    //the repo loads the first time skyblock is on, so other servers never pay for it
+    //Load only on joining SkyBlock or explicitly opening the guide.
     public static void setup() {
         Skyblock.onChange(on -> {
             if (on) start();
@@ -46,17 +48,19 @@ public class Items {
         if (Skyblock.on()) start();
     }
 
-    private static synchronized void start() {
+    public static synchronized void start() {
         if (started) return;
         started = true;
         var registries = Minecraft.getInstance().getConnection() == null ? VanillaRegistries.createWorldLookup() : Minecraft.getInstance().getConnection().registryAccess(); //the real ones, vanillas have unbound tags and the tooltip fails on enchanted items
         Thread thread = new Thread(() -> {
-            Repo.update(ZIP, STATE);
-            if (!java.nio.file.Files.exists(ZIP)) return;
             long begin = System.currentTimeMillis();
-            try (Repo repo = new Repo(ZIP)) {
-                load(repo, registries);
+            try {
+                Repo.update(ZIP, STATE);
+                try (Repo repo = new Repo(ZIP)) {
+                    load(repo, registries);
+                }
             } catch (Exception e) {
+                started = false; //retry when the player next joins SkyBlock
                 Islet.LOG.error("couldnt read the item repo", e);
                 return;
             }
@@ -92,7 +96,12 @@ public class Items {
         List<Entry> sorted = new ArrayList<>(found.values());
         sorted.sort(Comparator.comparingInt(Entry::category).thenComparingInt(Entry::rarity).thenComparing(Entry::name, String.CASE_INSENSITIVE_ORDER));
         Map<String, Entry> ordered = new LinkedHashMap<>();
-        for (Entry entry : sorted) ordered.put(entry.id(), entry);
+        Map<String, ItemStack> names = new TreeMap<>(String.CASE_INSENSITIVE_ORDER);
+        for (Entry entry : sorted) {
+            ordered.put(entry.id(), entry);
+            names.putIfAbsent(entry.name(), entry.stack());
+        }
+        icons = names;
         recipes = Collections.unmodifiableList(all);
         entries = Collections.unmodifiableMap(ordered);
     }
@@ -142,6 +151,11 @@ public class Items {
         return !entries.isEmpty();
     }
 
+    //Shared read-only icon. Menus and popups can open before the repository finishes loading.
+    public static ItemStack icon(String name) {
+        return icons.getOrDefault(name, ItemStack.EMPTY);
+    }
+
     //a copy of the repo item, or EMPTY when there isnt one
     public static ItemStack get(String id) {
         Entry entry = entries.get(id);
@@ -171,9 +185,8 @@ public class Items {
 
     //turns ENCHANTED_DIAMOND:16 into a stack. coins and items the repo doesnt know become something readable
     public static ItemStack stack(String token) {
-        int split = token.lastIndexOf(':');
-        String id = split < 0 ? token : token.substring(0, split);
-        int count = split < 0 ? 1 : (int) Double.parseDouble(token.substring(split + 1));
+        String id = Recipe.base(token);
+        int count = Recipe.count(token);
         if (id.equals(COINS)) {
             ItemStack coins = new ItemStack(net.minecraft.world.item.Items.GOLD_NUGGET);
             coins.set(DataComponents.CUSTOM_NAME, Codes.parse("§6" + String.format(java.util.Locale.ROOT, "%,d", count) + " Coins"));
@@ -184,7 +197,7 @@ public class Items {
             stack = new ItemStack(net.minecraft.world.item.Items.PAPER);
             stack.set(DataComponents.CUSTOM_NAME, Component.literal(id));
         }
-        stack.setCount(count);
+        stack.setCount(Math.max(1, count));
         return shown(stack);
     }
 

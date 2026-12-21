@@ -7,6 +7,7 @@ import dylan.islet.SkyItem;
 import dylan.islet.Skyblock;
 import dylan.islet.quests.Objectives;
 import dylan.islet.quests.Quests;
+import dylan.islet.popups.Rules;
 import dylan.islet.ui.SettingsScreen;
 import java.util.ArrayList;
 import java.util.HashMap;
@@ -73,7 +74,7 @@ public class Hud {
         hide(VanillaHudElements.ARMOR_BAR, () -> bars() && on("defense"));
         hide(VanillaHudElements.FOOD_BAR, () -> active() && !stats.rift && settings.hideFood);
         hide(VanillaHudElements.SCOREBOARD, () -> active() && settings.replaceScoreboard && on("board"));
-        hide(VanillaHudElements.OVERLAY_MESSAGE, () -> active() && settings.replaceActionBar && on("actionbar"));
+        hide(VanillaHudElements.OVERLAY_MESSAGE, () -> active() && settings.replaceActionBar && on("actionbar") && actionTime > 0);
 
         ClientTickEvents.END_CLIENT_TICK.register(Hud::tick);
         ClientReceiveMessageEvents.GAME.register((text, overlay) -> {
@@ -140,6 +141,7 @@ public class Hud {
     }
 
     public static void reset() {
+        pending = null;
         stats = new Stats();
         board = List.of();
         objectives = List.of();
@@ -147,6 +149,8 @@ public class Hud {
         lastTab = List.of();
         bar = null;
         barText = "";
+        rest = Component.empty();
+        restFor = -1;
         actionTime = 0;
         ticks = 0;
         Pickups.clear();
@@ -157,20 +161,30 @@ public class Hud {
         if (pending != null && !(mc.gui.screen() instanceof ChatScreen)) {
             Supplier<Screen> screen = pending;
             pending = null;
-            mc.gui.setScreen(screen.get());
+            if (mc.player != null && mc.gui.screen() == null) mc.gui.setScreen(screen.get());
         }
         while (Keys.SETTINGS.consumeClick()) {
-            if (mc.gui.screen() == null) mc.gui.setScreen(new SettingsScreen(null));
+            if (mc.player != null && mc.gui.screen() == null) mc.gui.setScreen(new SettingsScreen(null));
         }
-        if (!active() || mc.player == null) return;
+        if (!Skyblock.on() || mc.player == null || !settings.enabled && !Quests.settings.enabled) return;
 
         ticks++;
-        if (actionTime > 0) actionTime--;
+        if (actionTime > 0 && --actionTime == 0) {
+            stats.drillFuel = stats.secrets = stats.riftTime = "";
+            bar = null;
+            barText = "";
+            version++;
+        }
         if (Skyblock.sidebar() != seenSidebar) {
             seenSidebar = Skyblock.sidebar();
             sidebar(seenSidebar);
         }
         if (ticks % 20 == 0) readTab(mc);
+        if (!settings.enabled || !settings.pickupLog) {
+            if (!Pickups.log().isEmpty()) version++;
+            Pickups.clear();
+        }
+        if (!settings.enabled) return;
         if (settings.pickupLog && ticks > 100 && Pickups.tick(mc, ticks)) version++;
         if (stats.abilityEnd >= ticks || ticks - stats.abilityTick <= 40 || !Pickups.log().isEmpty()) version++; //these change every tick
     }
@@ -178,10 +192,20 @@ public class Hud {
     //the tests feed these too, singleplayer has no scoreboard to read
     public static void sidebar(List<Component> lines) {
         List<String> plain = lines.stream().map(Skyblock::plain).toList();
+        boolean rift = stats.rift;
         boolean[] keep = Sidebar.read(plain, stats);
+        if (rift != stats.rift) {
+            stats.seenBars = false;
+            stats.ability = stats.drillFuel = stats.secrets = stats.riftTime = "";
+            stats.skillTick = stats.abilityTick = stats.abilityEnd = -1000;
+            stats.defense = 0;
+            actionTime = 0;
+            bar = null;
+            barText = "";
+        }
         objectives = Objectives.sidebar(plain);
         boolean[] objective = Objectives.lines(plain);
-        boolean hide = Quests.settings.enabled && Quests.settings.compass && Quests.settings.replaceServerObjective;
+        boolean hide = Quests.canReplace() && !objectives.isEmpty();
         List<Component> kept = new ArrayList<>();
         for (int i = 0; i < keep.length; i++) {
             if (keep[i] && !(hide && objective[i])) kept.add(lines.get(i));
@@ -211,9 +235,10 @@ public class Hud {
         actionTime = ACTION_BAR_TICKS;
         if (coded.equals(barText)) return;
         barText = coded;
+        stats.drillFuel = stats.secrets = stats.riftTime = "";
         bar = new ActionBar(coded, stats, ticks);
         restFor = -1;
-        if (stats.abilityTick == ticks) readAbility(Minecraft.getInstance().player.getMainHandItem());
+        if (stats.abilityTick == ticks && Minecraft.getInstance().player != null) readAbility(Minecraft.getInstance().player.getMainHandItem());
         version++;
     }
 
@@ -228,7 +253,7 @@ public class Hud {
     }
 
     private static boolean taken(ActionBar.Kind kind) {
-        boolean bars = !stats.rift;
+        boolean bars = !stats.rift && stats.seenBars;
         return switch (kind) {
             case HEALTH -> bars && on("health");
             case MANA -> bars && on("mana");
@@ -239,7 +264,7 @@ public class Hud {
     }
 
     private static void chat(String text) {
-        if (!active()) return;
+        if (!active() || Rules.fromPlayer(text) || Minecraft.getInstance().player == null) return;
         Matcher m = ON_COOLDOWN.matcher(text);
         if (!m.find()) return;
         ItemStack held = Minecraft.getInstance().player.getMainHandItem();

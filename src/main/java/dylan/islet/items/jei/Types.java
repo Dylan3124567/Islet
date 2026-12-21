@@ -10,6 +10,6 @@ public class Types {
     private static final Map<Kind, IRecipeType<Recipe>> TYPES = new EnumMap<>(Kind.class);
 
     public static IRecipeType<Recipe> of(Kind kind) {
-        return TYPES.computeIfAbsent(kind, each -> IRecipeType.create("islet", each.name().toLowerCase(), Recipe.class));
+        return TYPES.computeIfAbsent(kind, each -> IRecipeType.create("islet", each.name().toLowerCase(java.util.Locale.ROOT), Recipe.class));
     }
 }

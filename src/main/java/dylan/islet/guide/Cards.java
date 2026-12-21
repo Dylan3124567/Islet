@@ -18,7 +18,7 @@ public class Cards extends Box {
     private final int cellWidth;
 
     public Cards(Font font, List<Card> cards, int width) {
-        int columns = Math.max(1, width / 190);
+        int columns = Math.max(1, Math.min(cards.size(), width / 190));
         cellWidth = (width - (columns - 1) * GAP) / columns;
         int y = 0;
         for (int start = 0; start < cards.size(); start += columns) {
@@ -27,7 +27,8 @@ public class Cards extends Box {
             for (int c = 0; c < columns && start + c < cards.size(); c++) {
                 Card card = cards.get(start + c);
                 int inner = cellWidth - PAD * 2 - ICON - 6;
-                Flow title = new Flow(font, "**" + card.title + "**", inner, Look.BOLD);
+                int badge = card.mark.isEmpty() ? 0 : font.width(card.mark) + 12;
+                Flow title = new Flow(font, "**" + card.title + "**", inner - badge, Look.BOLD);
                 Flow text = new Flow(font, card.text, inner, Look.DIM);
                 int h = Math.max(ICON + PAD * 2 + 4, PAD * 2 + title.height + Math.min(text.height, Flow.LINE * 3) + 4);
                 row.add(new Made(card, title, text, c * (cellWidth + GAP), y, h));

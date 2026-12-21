@@ -44,15 +44,21 @@ public class Social {
 
     private static class Card {
         final Invite invite;
+        final List<Component> original;
         final List<FormattedCharSequence> lines = new ArrayList<>();
         final int life;
         int age;
         int closing = -1; //ticks since it started to close
         float y = -1;
 
-        Card(Invite invite) {
+        Card(Invite invite, List<Component> original) {
             this.invite = invite;
+            this.original = original;
             for (Component line : invite.text()) lines.addAll(font().split(invite.chat() ? line : Words.line(line), WRAP));
+            if (invite.chat() && lines.size() > 5) {
+                lines.subList(4, lines.size()).clear();
+                lines.add(Component.literal("…").getVisualOrderText());
+            }
             life = (invite.seconds() > 0 ? invite.seconds() : Popups.settings.seconds) * 20;
         }
 
@@ -115,15 +121,33 @@ public class Social {
     }
 
     public static void add(Invite invite) {
+        add(invite, List.of());
+    }
+
+    static void add(Invite invite, List<Component> original) {
         //an answer or a newer one takes the place of what you were asked
-        CARDS.removeIf(card -> card.asks() && card.invite.chat() == invite.chat() && !invite.who().isEmpty() && card.invite.who().equalsIgnoreCase(invite.who()) || card.invite.text().equals(invite.text()));
-        CARDS.addFirst(new Card(invite));
+        CARDS.removeIf(card -> card.invite.equals(invite) || card.asks() && !invite.who().isEmpty()
+            && card.invite.who().equalsIgnoreCase(invite.who()) && (card.invite.chat() && invite.chat() || !card.invite.chat() && invite.choices().isEmpty()));
+        CARDS.addFirst(new Card(invite, original));
+        fit();
+        if (Popups.settings.sounds && !CARDS.isEmpty()) Minecraft.getInstance().getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.END_PORTAL_FRAME_FILL, invite.choices().isEmpty() ? 1.5f : 1.1f, 0.5f));
+    }
+
+    //A window resize or a new dialogue can take away space after a request arrived.
+    private static void fit() {
+        if (CARDS.isEmpty()) return;
         int room = bottom() - GAP;
-        for (int i = 0; i < CARDS.size(); i++) {
-            room -= CARDS.get(i).height() + GAP;
-            if (i >= MAX || i > 0 && room < 0) CARDS.get(i).close();
+        int shown = 0;
+        for (var it = CARDS.iterator(); it.hasNext();) {
+            Card card = it.next();
+            if (shown >= MAX || card.height() > room || left(card) < GAP) {
+                if (card.closing < 0) Popups.keep(card.original);
+                it.remove();
+                continue;
+            }
+            shown++;
+            room -= card.height() + GAP;
         }
-        if (Popups.settings.sounds) Minecraft.getInstance().getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.END_PORTAL_FRAME_FILL, invite.choices().isEmpty() ? 1.5f : 1.1f, 0.5f));
     }
 
     public static void tick(Minecraft mc) {
@@ -133,9 +157,11 @@ public class Social {
             else if (card.age > card.life) card.close();
         }
         CARDS.removeIf(card -> card.closing > CLOSE);
-        boolean walking = mc.gui.screen() == null;
-        while (accept.consumeClick()) if (walking) answer(choice -> !choice.no());
-        while (deny.consumeClick()) if (walking) answer(Invite.Choice::no);
+        fit();
+        boolean walking = mc.gui.screen() == null && !mc.gui.hud.isHidden();
+        boolean yes = accept.consumeClick(), no = deny.consumeClick();
+        while (accept.consumeClick() || deny.consumeClick()) { }
+        if (walking && yes != no) answer(yes ? Social::yes : Invite.Choice::no);
     }
 
     //the keys answer the newest one
@@ -160,11 +186,13 @@ public class Social {
         for (Card card : CARDS) {
             int x = left(card);
             int y = Math.round(card.y);
-            if (card.closing >= 0 || mx < x || mx >= x + card.width() || my < y || my >= y + card.height()) continue;
-            if (button != InputConstants.MOUSE_BUTTON_LEFT || !card.asks()) {
+            if (card.y < 0 || mx < x || mx >= x + card.width() || my < y || my >= y + card.height()) continue;
+            if (card.closing >= 0 || card.age < OPEN) return true;
+            if (button == InputConstants.MOUSE_BUTTON_RIGHT || !card.asks()) {
                 card.close();
                 return true;
             }
+            if (button != InputConstants.MOUSE_BUTTON_LEFT) return true;
             int at = x + PAD;
             for (Invite.Choice choice : card.invite.choices()) {
                 if (over(card, at, choice, mx, my)) pick(card, choice);
@@ -206,7 +234,9 @@ public class Social {
     private static String hint(Card card, Invite.Choice choice) {
         if (card != asking()) return "";
         KeyMapping key = yes(choice) ? accept : choice.no() ? deny : null;
-        return key == null || key.isUnbound() ? "" : key.getTranslatedKeyMessage().getString().toUpperCase(Locale.ROOT);
+        if (key == null || key.isUnbound()) return "";
+        String label = key.getTranslatedKeyMessage().getString().toUpperCase(Locale.ROOT);
+        return font().width(label) > 32 ? "" : label;
     }
 
     private static int buttonWidth(Card card, Invite.Choice choice) {
@@ -240,7 +270,7 @@ public class Social {
         for (int i = CARDS.size() - 1; i >= 0; i--) {
             Card card = CARDS.get(i);
             float y = bottom - card.height();
-            card.y = card.y < 0 ? y + RISE : card.y + (y - card.y) * 0.2f;
+            card.y = card.y < 0 ? y + RISE : Math.min(y + RISE, card.y + (y - card.y) * 0.2f);
             if (Math.abs(card.y - y) < 0.5f) card.y = y;
             float out = out(card, tick);
             one(g, card, mx, my, tick, out);

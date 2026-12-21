@@ -65,8 +65,8 @@ class Rows extends ContainerObjectSelectionList<Rows.Row> {
 
             int room = w - RESET - Setting.CONTROL - 16;
             boolean hasTip = !tip.getString().isEmpty();
-            g.text(font, name, x + 4, y + (hasTip ? 5 : 10), 0xFFFFFFFF, true);
-            if (hasTip) g.text(font, fit(font, tip.getString(), room), x + 4, y + 16, 0xFF909090, false);
+            g.text(font, fit(font, name.getString(), room), x + 4, y + (hasTip ? 5 : 10), 0xFFFFFFFF, true);
+            if (hasTip) g.text(font, fit(font, tip.getString(), room), x + 4, y + 16, 0xFFB8B8B8, false);
         }
 
         //cuts the text with dots, the full tip is in the tooltip of the control

@@ -76,7 +76,8 @@ public class Toasts {
     public static void add(Popup popup) {
         for (Toast toast : SHOWN) {
             if (popup.key().isEmpty() || !toast.popup.key().equals(popup.key()) || toast.age > life()) continue;
-            boolean same = toast.popup.title().getString().equals(popup.title().getString());
+            boolean same = toast.popup.title().equals(popup.title()) && toast.popup.lines().equals(popup.lines());
+            if (same && toast.popup.count() > Integer.MAX_VALUE - popup.count()) continue;
             toast.set(same ? popup.with(toast.popup.count() + popup.count()) : popup);
             toast.age = Math.min(toast.age, ENTER);
             toast.bump = 0;

@@ -73,7 +73,7 @@ public class Recorder {
         json.addProperty("size", screen.getMenu().slots.size());
         json.add("slots", slots);
 
-        String file = title.replaceAll("[^A-Za-z0-9]+", "_").toLowerCase();
+        String file = title.replaceAll("[^A-Za-z0-9]+", "_").toLowerCase(java.util.Locale.ROOT);
         Settings.write(FOLDER.resolve("menus").resolve(file + ".json"), new GsonBuilder().setPrettyPrinting().create().toJson(json));
         mc.gui.hud.setOverlayMessage(Component.translatable("islet.dump.saved", file), false);
     }

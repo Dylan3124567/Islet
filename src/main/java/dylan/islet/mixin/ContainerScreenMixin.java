@@ -1,13 +1,16 @@
 package dylan.islet.mixin;
 
+import com.llamalad7.mixinextras.injector.ModifyExpressionValue;
 import com.llamalad7.mixinextras.injector.wrapmethod.WrapMethod;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.mojang.blaze3d.platform.InputConstants;
 import dylan.islet.SkyItem;
 import dylan.islet.Skyblock;
 import dylan.islet.inventory.InventoryLook;
+import dylan.islet.inventory.Craft;
 import dylan.islet.inventory.Keys;
 import dylan.islet.inventory.Locks;
+import dylan.islet.inventory.Pickup;
 import dylan.islet.inventory.Tabs;
 import dylan.islet.inventory.Watch;
 import dylan.islet.menus.Ghost;
@@ -21,7 +24,9 @@ import net.minecraft.client.input.MouseButtonEvent;
 import net.minecraft.client.renderer.Rect2i;
 import net.minecraft.world.inventory.ContainerInput;
 import net.minecraft.world.inventory.Slot;
+import net.minecraft.world.item.ItemStack;
 import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
@@ -30,6 +35,8 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 //tabs, the inventory look, keys and slot locks all hang off the one base screen so every container screen gets them
 @Mixin(AbstractContainerScreen.class)
 public abstract class ContainerScreenMixin implements ExtraAreas {
+    @Unique private int islet$consumedButton;
+
     private AbstractContainerScreen<?> self() {
         return (AbstractContainerScreen<?>) (Object) this;
     }
@@ -66,16 +73,53 @@ public abstract class ContainerScreenMixin implements ExtraAreas {
 
     @Inject(method = "mouseClicked", at = @At("HEAD"), cancellable = true)
     private void click(MouseButtonEvent event, boolean doubled, CallbackInfoReturnable<Boolean> cir) {
-        if (Tabs.click(self(), event.x(), event.y(), event.button()) || event.button() == InputConstants.MOUSE_BUTTON_LEFT && inventory() != null && InventoryLook.click(inventory(), event.x(), event.y())) cir.setReturnValue(true);
+        if (inventory() != null) Craft.cancel();
+        if (Tabs.click(self(), event.x(), event.y(), event.button()) || inventory() != null && InventoryLook.click(inventory(), event)) {
+            islet$consumedButton = event.button();
+            cir.setReturnValue(true);
+            return;
+        }
+        Pickup pick = Pickup.current(self());
+        if (pick != null && (event.button() == InputConstants.MOUSE_BUTTON_LEFT || event.button() == InputConstants.MOUSE_BUTTON_RIGHT)) {
+            //Outside clicks cancel a selection without ever dropping its stack into the world.
+            if (event.x() < self().leftPos || event.y() < self().topPos || event.x() >= self().leftPos + self().imageWidth
+                || event.y() >= self().topPos + self().imageHeight || !pick.send(self())) {
+                Pickup.clear(self());
+                islet$consumedButton = event.button();
+                cir.setReturnValue(true);
+            }
+        }
+    }
+
+    @Inject(method = "slotClicked(Lnet/minecraft/world/inventory/Slot;ILnet/minecraft/client/input/MouseButtonEvent;Lnet/minecraft/world/inventory/ContainerInput;)V", at = @At("HEAD"), cancellable = true)
+    private void select(Slot slot, int slotId, MouseButtonEvent event, ContainerInput input, CallbackInfo ci) {
+        int button = event.button() == InputConstants.MOUSE_BUTTON_LEFT ? 0 : event.button() == InputConstants.MOUSE_BUTTON_RIGHT ? 1 : -1;
+        if (Pickup.select(self(), slot, button, input)) ci.cancel();
+    }
+
+    @ModifyExpressionValue(method = {"extractCarriedItem", "extractTooltip"}, at = @At(value = "INVOKE", target = "Lnet/minecraft/world/inventory/AbstractContainerMenu;getCarried()Lnet/minecraft/world/item/ItemStack;"))
+    private ItemStack selection(ItemStack actual) {
+        Pickup pick = Pickup.current(self());
+        return pick == null ? actual : pick.carried();
+    }
+
+    @ModifyExpressionValue(method = "extractSlot", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/inventory/Slot;getItem()Lnet/minecraft/world/item/ItemStack;"))
+    private ItemStack remainder(ItemStack actual, GuiGraphicsExtractor g, Slot slot, int mouseX, int mouseY) {
+        return Pickup.remaining(self(), slot, actual);
     }
 
     @Inject(method = "mouseReleased", at = @At("HEAD"), cancellable = true)
     private void release(MouseButtonEvent event, CallbackInfoReturnable<Boolean> cir) {
-        if (Tabs.release(self(), event.x(), event.y())) cir.setReturnValue(true);
+        //Vanilla treats releasing over a tab as dropping the cursor stack outside the window.
+        if (Tabs.release(self(), event.x(), event.y()) || event.button() == islet$consumedButton) {
+            islet$consumedButton = 0;
+            cir.setReturnValue(true);
+        }
     }
 
     @Inject(method = "keyPressed", at = @At("HEAD"), cancellable = true)
     private void key(KeyEvent event, CallbackInfoReturnable<Boolean> cir) {
+        if (inventory() != null) Craft.cancel();
         if (Keys.screenKey(self(), event)) cir.setReturnValue(true);
     }
 
@@ -84,7 +128,7 @@ public abstract class ContainerScreenMixin implements ExtraAreas {
         if (!Locks.on()) return;
         var carried = self().getMenu().getCarried();
         boolean thrown = slot != null && input == ContainerInput.THROW && Locks.locked(slot);
-        boolean dropped = slot == null && slotId == -999 && !carried.isEmpty() && Locks.locked(carried, -1);
+        boolean dropped = slot == null && slotId == -999 && input != ContainerInput.QUICK_CRAFT && !carried.isEmpty() && Locks.locked(carried, -1);
         if (thrown || dropped) ci.cancel();
     }
 
@@ -103,6 +147,8 @@ public abstract class ContainerScreenMixin implements ExtraAreas {
 
     @Inject(method = "removed", at = @At("HEAD"))
     private void restore(CallbackInfo ci) {
+        if (inventory() != null) Craft.cancel();
+        Pickup.clear(self());
         Tabs.leave();
         if (inventory() != null) InventoryLook.place(inventory(), false);
     }

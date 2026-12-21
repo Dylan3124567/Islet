@@ -3,6 +3,7 @@ package dylan.islet.inventory;
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
+import com.google.gson.JsonPrimitive;
 import com.mojang.serialization.JsonOps;
 import dylan.islet.Islet;
 import dylan.islet.Settings;
@@ -16,7 +17,6 @@ import java.util.Map;
 import java.util.Set;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientLifecycleEvents;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
-import net.fabricmc.fabric.api.client.networking.v1.ClientPlayConnectionEvents;
 import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.client.Minecraft;
 import net.minecraft.core.HolderLookup;
@@ -55,13 +55,15 @@ public class Saved {
         ClientTickEvents.END_CLIENT_TICK.register(mc -> {
             if (mc.player != null && mc.player.tickCount % SAVE_EVERY == 0) current().save();
         });
-        ClientPlayConnectionEvents.DISCONNECT.register((listener, mc) -> current.save());
         ClientLifecycleEvents.CLIENT_STOPPING.register(mc -> current.save());
     }
 
     public static Saved current() {
         HolderLookup.Provider now = registries();
-        if (now != null && current.from != now) current = current.from == null ? current.on(now) : current.moved(now);
+        if (now != null && current.from != now) {
+            if (current.from != null) current = current.moved(now);
+            else current = current.id.isEmpty() ? current.on(now) : load(current.id);
+        }
         return current;
     }
 
@@ -92,8 +94,7 @@ public class Saved {
 
     public void save() {
         if (!dirty || id.isEmpty() || from == null) return;
-        dirty = false;
-        Settings.write(file(id), toJson(from.createSerializationContext(JsonOps.INSTANCE)).toString());
+        dirty = !Settings.write(file(id), toJson(from.createSerializationContext(JsonOps.INSTANCE)).toString());
     }
 
     public static Saved load(String id) {
@@ -152,35 +153,59 @@ public class Saved {
 
     //a broken part is skipped so one bad item never costs the rest
     public void fromJson(JsonObject json, RegistryOps<JsonElement> ops) {
-        try {
-            if (json.has("equipment")) {
-                List<ItemStack> gear = readStacks(ops, json.getAsJsonArray("equipment"));
-                for (int i = 0; i < 4 && i < gear.size(); i++) equipment[i] = gear.get(i);
+        if (json.get("lockedIds") instanceof JsonArray ids) {
+            for (var value : ids) if (value instanceof JsonPrimitive id && id.isString() && !id.getAsString().isBlank()) lockedIds.add(id.getAsString());
+        }
+        if (json.get("lockedSlots") instanceof JsonArray slots) {
+            for (var value : slots) {
+                long slot = number(value);
+                if (slot >= 0 && slot <= 40) lockedSlots.add((int) slot);
             }
-            equipmentKnown = json.has("equipmentKnown") && json.get("equipmentKnown").getAsBoolean();
-            if (json.has("pet")) pet = readStack(ops, json.get("pet"));
-            if (json.has("scroll")) scroll = json.get("scroll").getAsInt();
-
-            if (json.has("layout")) {
-                for (JsonElement element : json.getAsJsonArray("layout")) {
+        }
+        if (json.get("equipment") instanceof JsonArray gear) {
+            for (int i = 0; i < equipment.length && i < gear.size(); i++) equipment[i] = readStack(ops, gear.get(i));
+            equipmentKnown = json.get("equipmentKnown") instanceof JsonPrimitive known && known.getAsBoolean();
+        }
+        if (json.has("pet")) pet = readStack(ops, json.get("pet"));
+        scroll = Math.clamp(number(json.get("scroll")), 0, Integer.MAX_VALUE);
+        if (json.get("layout") instanceof JsonArray entries) {
+            Set<String> seen = new HashSet<>();
+            for (JsonElement element : entries) {
+                try {
                     JsonObject entry = element.getAsJsonObject();
-                    layout.add(new Page(entry.get("key").getAsString(), entry.get("name").getAsString(), entry.get("slots").getAsInt(), entry.get("state").getAsString()));
+                    Page page = new Page(entry.get("key").getAsString(), entry.get("name").getAsString(), Math.toIntExact(number(entry.get("slots"))), entry.get("state").getAsString());
+                    if (page.key().matches("ec[1-9]|bp([1-9]|1[0-8])") && page.slots() >= 0 && page.slots() <= Pages.ENDER_SLOTS
+                        && List.of(Page.OPEN, Page.LOCKED, Page.EMPTY).contains(page.state()) && seen.add(page.key())) layout.add(page);
+                } catch (RuntimeException e) {
+                    Islet.LOG.warn("skipped an unreadable storage entry for {}", id);
                 }
             }
-            if (json.has("pages")) {
-                json.getAsJsonObject("pages").entrySet().forEach(entry -> pages.put(entry.getKey(), readStacks(ops, entry.getValue().getAsJsonArray())));
+        }
+        if (json.get("pages") instanceof JsonObject stored) {
+            for (var entry : stored.entrySet()) {
+                if (entry.getValue() instanceof JsonArray array && array.size() <= Pages.ENDER_SLOTS) pages.put(entry.getKey(), readStacks(ops, array));
             }
-            if (json.has("sacks")) {
-                json.getAsJsonObject("sacks").entrySet().forEach(sack -> {
-                    Map<String, Long> items = new LinkedHashMap<>();
-                    sack.getValue().getAsJsonObject().entrySet().forEach(item -> items.put(item.getKey(), item.getValue().getAsLong()));
-                    sacks.put(sack.getKey(), items);
-                });
+        }
+        if (json.get("sacks") instanceof JsonObject stored) {
+            for (var sack : stored.entrySet()) {
+                if (!(sack.getValue() instanceof JsonObject contents)) continue;
+                Map<String, Long> items = new LinkedHashMap<>();
+                for (var item : contents.entrySet()) {
+                    long count = number(item.getValue());
+                    if (count >= 0) items.put(item.getKey(), count);
+                }
+                sacks.put(sack.getKey(), items);
             }
-            if (json.has("lockedIds")) json.getAsJsonArray("lockedIds").forEach(id -> lockedIds.add(id.getAsString()));
-            if (json.has("lockedSlots")) json.getAsJsonArray("lockedSlots").forEach(slot -> lockedSlots.add(slot.getAsInt()));
-        } catch (RuntimeException e) {
-            Islet.LOG.warn("part of the saved data for " + id + " was unreadable, skipping it", e);
+        }
+    }
+
+    //Gson's getAsInt can wrap an oversized value into a real inventory index.
+    private static long number(JsonElement value) {
+        if (!(value instanceof JsonPrimitive number) || !number.isNumber()) return -1;
+        try {
+            return Long.parseLong(number.getAsString());
+        } catch (NumberFormatException e) {
+            return -1;
         }
     }
 
@@ -201,6 +226,11 @@ public class Saved {
     }
 
     private static ItemStack readStack(RegistryOps<JsonElement> ops, JsonElement element) {
-        return ItemStack.OPTIONAL_CODEC.parse(ops, element).resultOrPartial(message -> Islet.LOG.warn("skipped a saved item: " + message)).orElse(ItemStack.EMPTY);
+        try {
+            return ItemStack.OPTIONAL_CODEC.parse(ops, element).resultOrPartial(message -> Islet.LOG.warn("skipped a saved item: " + message)).orElse(ItemStack.EMPTY);
+        } catch (RuntimeException e) {
+            Islet.LOG.warn("skipped an unreadable saved item", e);
+            return ItemStack.EMPTY;
+        }
     }
 }

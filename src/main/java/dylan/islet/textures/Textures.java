@@ -208,7 +208,7 @@ public class Textures {
             if (!file.getNamespace().equals("islet")) continue;
             Identifier id = items.fileToId(file);
             int slash = id.getPath().indexOf('/');
-            if (slash < 0) newModels.put(id.getPath().toUpperCase(), id);
+            if (slash < 0) newModels.put(id.getPath().toUpperCase(java.util.Locale.ROOT), id);
             else folders.computeIfAbsent(id.getPath().substring(0, slash), k -> new HashMap<>()).put(id.getPath().substring(slash + 1), id);
         }
 
@@ -218,7 +218,7 @@ public class Textures {
         for (Identifier file : new TreeSet<>(equipment.listMatchingResources(manager).keySet())) {
             if (!file.getNamespace().equals("islet")) continue;
             Identifier id = equipment.fileToId(file);
-            newWorn.computeIfAbsent(id.getPath().split("/")[0].toUpperCase(), k -> new ArrayList<>()).add(ResourceKey.create(EquipmentAssets.ROOT_ID, id));
+            newWorn.computeIfAbsent(id.getPath().split("/")[0].toUpperCase(java.util.Locale.ROOT), k -> new ArrayList<>()).add(ResourceKey.create(EquipmentAssets.ROOT_ID, id));
         }
         Worn.load(manager);
 

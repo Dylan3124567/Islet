@@ -1,6 +1,7 @@
 package dylan.islet.test;
 
 import com.google.gson.JsonObject;
+import com.mojang.blaze3d.platform.InputConstants;
 import dylan.islet.guide.Book;
 import dylan.islet.guide.Guide;
 import dylan.islet.guide.GuideScreen;
@@ -10,6 +11,8 @@ import java.nio.file.Path;
 import net.fabricmc.fabric.api.client.gametest.v1.FabricClientGameTest;
 import net.fabricmc.fabric.api.client.gametest.v1.context.ClientGameTestContext;
 import net.fabricmc.loader.api.FabricLoader;
+import net.minecraft.client.gui.components.EditBox;
+import net.minecraft.client.input.KeyEvent;
 
 //the guide: the start page, chapters, search, item pages, npc pages and a small window
 public class GuideTest implements FabricClientGameTest {
@@ -21,9 +24,17 @@ public class GuideTest implements FabricClientGameTest {
             return;
         }
 
-        Replay.inWorld(context, () -> {
-            for (int i = 0; i < 1200 && !context.computeOnClient(mc -> Items.loaded()); i++) context.waitTicks(5);
-            context.runOnClient(mc -> Guide.start());
+        try (var world = context.worldBuilder().create()) {
+            world.getConnection().waitForChunksRender();
+            context.getInput().resizeWindow(1600, 900);
+            context.runOnClient(mc -> {
+                mc.options.guiScale().set(2);
+                dylan.islet.Skyblock.set(false);
+                Guide.start();
+            });
+            for (int i = 0; i < 1200 && !Items.loaded(); i++) context.waitTicks(5);
+            if (!Items.loaded() || context.computeOnClient(mc -> dylan.islet.guide.Icons.of("ASPECT_OF_THE_END").isEmpty()))
+                throw new AssertionError("opening the guide outside SkyBlock must load its item icons");
             for (int i = 0; i < 1200 && Guide.book() == null; i++) context.waitTicks(5);
             Book book = Guide.book();
             if (book == null) throw new AssertionError("the guide did not load");
@@ -32,6 +43,10 @@ public class GuideTest implements FabricClientGameTest {
             context.runOnClient(mc -> Guide.open(mc, ""));
             context.waitTicks(20);
             context.takeScreenshot("guide_start");
+            for (String index : java.util.List.of("journey", "systems", "items")) {
+                show(context, index);
+                context.takeScreenshot("guide_" + index);
+            }
 
             show(context, "page:" + book.doc().find("hub").id());
             context.takeScreenshot("guide_chapter");
@@ -42,6 +57,15 @@ public class GuideTest implements FabricClientGameTest {
 
             look(context, "aspect end");
             context.takeScreenshot("guide_search");
+            context.runOnClient(mc -> {
+                var guide = (GuideScreen) mc.gui.screen();
+                guide.keyPressed(new KeyEvent(InputConstants.KEY_RETURN, 0, 0));
+                guide.keyPressed(new KeyEvent(InputConstants.KEY_LEFT, 0, InputConstants.MOD_ALT));
+                if (!(guide.getFocused() instanceof EditBox search) || !search.getValue().equals("aspect end")) throw new AssertionError("Enter failed or Back lost the query");
+                mc.resizeGui();
+                guide.keyPressed(new KeyEvent(InputConstants.KEY_RIGHT, 0, InputConstants.MOD_ALT));
+                if (guide.getFocused() instanceof EditBox) throw new AssertionError("Forward left a stale query after resizing");
+            });
             look(context, "asepct of teh end");
             context.takeScreenshot("guide_search_typo");
             look(context, "");
@@ -74,7 +98,7 @@ public class GuideTest implements FabricClientGameTest {
             context.getInput().resizeWindow(1600, 900);
             context.waitTicks(10);
             context.runOnClient(mc -> mc.gui.setScreen(null));
-        });
+        }
     }
 
     private static void show(ClientGameTestContext context, String go) {

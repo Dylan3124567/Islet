@@ -32,6 +32,7 @@ public class HudEditor extends Screen {
     @Override
     protected void init() {
         Hud.editing = true;
+        grabbed = null;
         helpLines = font.split(Component.translatable("islet.hud.editor.help"), TRAY - 10);
         int y = 8 + helpLines.size() * 10 + 4;
 
@@ -58,7 +59,7 @@ public class HudEditor extends Screen {
         int each = (TRAY - 10 - 8) / 3;
         int left = width / 2 - TRAY / 2 + 5;
         addRenderableWidget(Button.builder(Component.translatable("islet.hud.reset"), b -> reset()).bounds(left, y, each, 18).build());
-        addRenderableWidget(Button.builder(Component.translatable("islet.hud.settings"), b -> minecraft.gui.setScreen(new SettingsScreen(this))).bounds(left + each + 4, y, each, 18).build());
+        addRenderableWidget(Button.builder(Component.translatable("islet.hud.settings"), b -> minecraft.gui.setScreen(parent instanceof SettingsScreen ? parent : new SettingsScreen(this))).bounds(left + each + 4, y, each, 18).build());
         addRenderableWidget(Button.builder(CommonComponents.GUI_DONE, b -> onClose()).bounds(left + (each + 4) * 2, y, each, 18).build());
         trayBottom = y + 22;
     }

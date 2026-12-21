@@ -12,7 +12,7 @@ import net.minecraft.world.item.ItemStack;
 //reads how much a sack holds off the lore. normal items say Stored: 1,234/2.2k, gemstones have a line per quality and runes a line per level
 public class Sack {
     public static final Pattern TITLE = Pattern.compile("^(Sack of Sacks|.* Sack)$");
-    private static final String NUMBER = "([0-9][0-9.,]*[kKmMbB]?)";
+    private static final String NUMBER = "([0-9][0-9,]*(?:\\.[0-9]+)?[kKmMbB]?)(?![0-9.,])";
     private static final Pattern STORED = Pattern.compile("Stored: " + NUMBER + "/" + NUMBER);
     private static final Pattern QUALITY = Pattern.compile("^(Rough|Flawed|Fine): " + NUMBER);
     private static final Pattern LEVEL = Pattern.compile("^(I{1,3}): " + NUMBER);
@@ -76,6 +76,6 @@ public class Sack {
 
     private static String shorten(long value, long scale, String suffix) {
         double scaled = (double) value / scale;
-        return scaled < 10 ? String.format("%.1f", scaled).replace(".0", "") + suffix : Math.round(scaled) + suffix;
+        return scaled < 10 ? String.format(java.util.Locale.ROOT, "%.1f", scaled).replace(".0", "") + suffix : Math.round(scaled) + suffix;
     }
 }

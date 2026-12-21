@@ -36,12 +36,8 @@ public class Marker {
         POINT.set((float) (x - eye.x), (float) (y - eye.y), (float) (z - eye.z), 1);
         MATRIX.transform(POINT);
         boolean front = POINT.w > 0.001f;
-        float w = front ? POINT.w : -POINT.w;
+        float w = Math.max(Math.abs(POINT.w), 0.001f);
         float nx = POINT.x / w, ny = POINT.y / w;
-        if (!front) {
-            nx = -nx;
-            ny = -ny;
-        }
         return new Spot((nx * 0.5f + 0.5f) * width, (0.5f - ny * 0.5f) * height, POINT.w, front);
     }
 
@@ -62,9 +58,9 @@ public class Marker {
         int width = g.guiWidth(), height = g.guiHeight();
         double lift = target.via().isEmpty() ? LIFT : 1.6;
         Vec3 eye = camera.position();
-        double dx = target.x() + 0.5 - eye.x, dy = target.y() + lift - eye.y, dz = target.z() + 0.5 - eye.z;
+        double dx = target.x() - eye.x, dy = target.y() - eye.y, dz = target.z() - eye.z;
         double distance = Math.sqrt(dx * dx + dy * dy + dz * dz);
-        Spot top = project(camera, target.x() + 0.5, target.y() + lift, target.z() + 0.5, width, height);
+        Spot top = project(camera, target.x(), target.y() + lift, target.z(), width, height);
         float bob = (float) Math.sin(Util.getMillis() / 380.0) * 1.2f;
 
         boolean visible = top.inFront() && top.x() > EDGE && top.x() < width - EDGE && top.y() > EDGE && top.y() < height - EDGE;
@@ -77,7 +73,7 @@ public class Marker {
         if (toCenter < 26) fade *= 0.35f + 0.65f * toCenter / 26; //looking right at it, get out of the way
         int size = Math.round(Mth.clamp(22 - (float) distance / 30f, 12, 22)) / 2 * 2 + (main ? 2 : -2);
 
-        Spot ground = project(camera, target.x() + 0.5, target.y(), target.z() + 0.5, width, height);
+        Spot ground = project(camera, target.x(), target.y(), target.z(), width, height);
         beam(g, top, ground, size, fade, main);
         float y = top.y() + bob;
         glow(g, top.x(), y, size, fade);
@@ -119,7 +115,8 @@ public class Marker {
         Component far = Component.translatable("islet.quests.meters", Math.round(distance));
         Component via = target.via().isEmpty() ? null : Component.translatable("islet.quests.via", dylan.islet.words.Words.text(target.via()));
         int lines = via == null ? 2 : 3, widest = Math.max(font.width(name), Math.max(font.width(far), via == null ? 0 : font.width(via)));
-        int x = Math.round(cx), top = Math.round(y);
+        int x = Math.clamp(Math.round(cx), widest / 2 + 4, Math.max(widest / 2 + 4, g.guiWidth() - widest / 2 - 4));
+        int top = Math.min(Math.round(y), g.guiHeight() - lines * 9 - 3);
         g.fill(x - widest / 2 - 3, top - 1, x + (widest + 1) / 2 + 3, top + lines * 9 + 1, ARGB.color(Math.round(Math.max(fade, 0.7f) * 150), 0x14100A));
         g.centeredText(font, name, x, top, ARGB.color(Math.round(Math.max(fade, 0.7f) * 255), 0xFFE9A8));
         g.centeredText(font, far, x, top + 9, ARGB.color(Math.round(Math.max(fade, 0.7f) * 255), 0xD8D8D8));

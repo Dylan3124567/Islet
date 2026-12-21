@@ -46,6 +46,13 @@ public class Builder {
         this.title = title;
         findState();
         for (Cell cell : cells) {
+            if (cell.slot() == 48 && (title.equals("Auctions Browser") || title.startsWith("Auctions: "))
+                    && cell.item().endsWith("_sign") && cell.name().equalsIgnoreCase("Search")) {
+                out.searchSlot = cell.slot();
+                used.add(cell.slot());
+                out.hidden.add(cell.slot());
+                continue;
+            }
             Designs.Role role = Designs.role(cell);
             if (role != null) roles.computeIfAbsent(role.role(), key -> new ArrayList<>()).add(new Button(cell, role.label()));
             else if (!cell.pane() || !cell.blank()) continue;
@@ -91,14 +98,19 @@ public class Builder {
     }
 
     public void scroll(Rect area, int max, int at) {
-        out.scrollArea = area;
-        out.scrollMax = max;
-        out.scrollAt = at;
-        int thumb = Math.max(10, area.h() / (max + 1));
+        if (out.scrollArea != null) {
+            //A server can add a second list. Let the wheel advance both until the longer reaches the end.
+            int top = Math.min(area.y(), out.scrollArea.y());
+            int bottom = Math.max(area.y() + area.h(), out.scrollArea.y() + out.scrollArea.h());
+            out.scrollArea = new Rect(MARGIN, top, out.width - 2 * MARGIN, bottom - top);
+        } else out.scrollArea = area;
+        out.scrollMax = Math.max(max, out.scrollMax);
+        out.scrollAt = Math.max(at, out.scrollAt);
+        int thumb = Math.clamp(area.h() * area.h() / (area.h() + max * 26), 10, area.h());
         int top = area.y() + (area.h() - thumb) * at / max;
         out.under.add((g, font, mx, my) -> {
             Ui.inset(g, area.x() + area.w() + 1, area.y(), 4, area.h());
-            g.fill(area.x() + area.w() + 2, top + 1, area.x() + area.w() + 4, top + thumb - 1, 0xFF8B8B8B);
+            g.fill(area.x() + area.w() + 2, top + 1, area.x() + area.w() + 4, top + thumb - 1, Ui.TEXT);
         });
     }
 
@@ -199,7 +211,12 @@ public class Builder {
     }
 
     public Block block(String type, JsonObject spec, List<Cell> picked) {
-        return type.equals("grid") ? new Grid(spec, picked) : new Cards(spec, picked, screenWidth);
+        return type.equals("grid") ? new Grid(spec, picked) : new Cards(spec, picked, available() - 2 * MARGIN);
+    }
+
+    //Two columns of tabs on the left, JEI on the right.
+    private int available() {
+        return Math.max(176, screenWidth - 100);
     }
 
     //the slot that has the same name as the menu, like Your Skills in Your Skills. only in the top row, further down
@@ -251,8 +268,10 @@ public class Builder {
 
     private Foot foot(Cell cell, String label, boolean right) {
         String shown = Look.tr(label);
-        return new Foot(cell, shown, Math.clamp(Look.width(shown) + 12, 34, 150), right, false);
+        return new Foot(cell, shown, Math.clamp(Look.width(shown) + 12, 34, footLimit), right, false);
     }
+
+    private int footLimit = 150;
 
     //how many rows of buttons the footer needs at this width
     private int footRows(List<Foot> feet, int width) {
@@ -273,7 +292,7 @@ public class Builder {
     public Layout finish(List<Block> blocks, List<Cell> barCells, String inventory, int screenHeight) {
         int contentW = 162;
         for (Block block : blocks) contentW = Math.max(contentW, block.width());
-        out.width = Math.max(Math.max(176, minWidth), contentW + 2 * MARGIN);
+        out.width = Math.min(available(), Math.max(minWidth, contentW + 2 * MARGIN));
         int inner = out.width - 2 * MARGIN;
         List<Foot> feet = footer(barCells, inner);
         int top = band != null ? 5 : TOP;
@@ -283,12 +302,17 @@ public class Builder {
 
         int rows = footRows(feet, inner);
         boolean keep = inventory.equals("true");
-        int base = top + blocksHeight(blocks) + (rows > 0 ? (blocks.isEmpty() ? 0 : GAP) + rows * (FOOT + 2) - 2 : 0);
-        int excess = base + 97 - screenHeight;
+        if (rows > 1 && top + blocksHeight(blocks) + rows * (FOOT + 2) + (keep ? 100 : 10) > screenHeight) {
+            footLimit = (inner - 6) / 3;
+            feet = footer(barCells, inner);
+            rows = footRows(feet, inner);
+        }
+        int fixed = top + (rows > 0 ? (blocks.isEmpty() ? 0 : GAP) + rows * (FOOT + 2) - 2 : 0);
+        int excess = fixed + blocksHeight(blocks) + (inventory.equals("false") ? MARGIN : 95) - screenHeight;
         for (Block block : blocks) {
             if (excess > 0) excess -= block.shrink(excess);
         }
-        base = top + blocksHeight(blocks) + (rows > 0 ? (blocks.isEmpty() ? 0 : GAP) + rows * (FOOT + 2) - 2 : 0);
+        if (excess > (keep || inventory.equals("false") ? 0 : 95 - MARGIN)) blocks.forEach(Block::compact);
 
         int y = top;
         for (Block block : blocks) {
@@ -299,12 +323,12 @@ public class Builder {
         if (rows > 0) y = placeFooter(feet, y + (blocks.isEmpty() ? 0 : GAP), inner);
         if (!state.isEmpty() && !stateUsed) y = stateStrip(y + 3);
 
-        boolean show = keep || inventory.equals("fit") && y + 97 <= screenHeight;
+        boolean show = keep || inventory.equals("fit") && y + 95 <= screenHeight;
         if (show) {
             out.invX = (out.width - 162) / 2 + 1;
             out.invY = y + 15;
             out.invLabelY = y + 3;
-            out.height = y + 97;
+            out.height = y + 95;
         } else {
             out.height = y + MARGIN;
         }
@@ -325,13 +349,13 @@ public class Builder {
             if (!place.text.isEmpty()) count++;
         }
         count += out.hidden.size();
-        if (count < 20) return;
+        boolean searchable = out.searchSlot >= 0 || count >= 20 || out.scrollArea != null;
         if (band != null) {
-            int left = band.rect.x() + band.rect.w() - band.valueWidth() - 90;
-            if (left - band.rect.x() >= 26 + Math.min(Look.width(Look.server(title)), 90)) out.search = new Rect(left, band.rect.y() + 6, 84, 12);
+            band.controls(title.equals("SkyBlock Menu"), searchable);
             return;
         }
-        int room = out.width - MARGIN - 84 - Look.width(out.title == null ? title : out.title) - 16;
+        if (!searchable) return;
+        int room = out.width - MARGIN - 84 - Look.width(Look.server(out.title == null ? title : out.title)) - 16;
         if (room >= 0) out.search = new Rect(out.width - MARGIN - 84, 3, 84, 12);
     }
 
@@ -355,7 +379,7 @@ public class Builder {
             }
             Rect rect = new Rect(x, row, foot.width, FOOT);
             if (foot.cell == null) {
-                out.under.add((g, font, mx, my) -> g.text(font, foot.label, rect.x() + 4, rect.y() + 4, Ui.FAINT, false));
+                out.under.add((g, font, mx, my) -> g.text(font, foot.label, rect.x() + 4, rect.y() + 4, Look.SECONDARY, false));
             } else {
                 out.places.put(foot.cell.slot(), new Place(x, row).frame(Place.Frame.NONE).hit(rect));
                 out.places.get(foot.cell.slot()).hideItem = true;

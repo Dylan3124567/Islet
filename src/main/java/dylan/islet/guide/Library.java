@@ -99,15 +99,11 @@ public class Library {
 
     //ENCHANTED_DIAMOND:16 is ENCHANTED_DIAMOND, FROG;0:1 is FROG;0
     public static String base(String token) {
-        int split = token.lastIndexOf(':');
-        if (split <= 0) return token;
-        return token.substring(split + 1).matches("[0-9.]+") ? token.substring(0, split) : token;
+        return Recipe.base(token);
     }
 
     public static int count(String token) {
-        int split = token.lastIndexOf(':');
-        if (split <= 0 || !token.substring(split + 1).matches("[0-9.]+")) return 1;
-        return Math.max(1, (int) Double.parseDouble(token.substring(split + 1)));
+        return Math.max(1, Recipe.count(token));
     }
 
     public String name(String id) {

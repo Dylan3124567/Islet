@@ -11,7 +11,7 @@ public record Money(String text, double coins) {
     private static final Pattern COINS = Pattern.compile("(?i)^([\\d,.]+[kmb]?)\\s*coins?$");
     private static final Pattern BUY = Pattern.compile("(?i)^\\s*(?:Insta-?buy|Instant buy|Buy)(?: price)?\\s*:\\s*(.+?)\\s*$");
     private static final Pattern SELL = Pattern.compile("(?i)^\\s*(?:Insta-?sell|Instant sell|Sell)(?: price)?\\s*:\\s*(.+?)\\s*$");
-    private static final Pattern PURSE = Pattern.compile("(?:Purse|Piggy): ([\\d,.]+)");
+    private static final Pattern PURSE = Pattern.compile("(?:Purse|Piggy):\\s*([\\d,.]+[kKmMbB]?)");
 
     //null when the lore has no price
     public static Money of(List<String> lore) {

@@ -15,6 +15,11 @@ public class SackRow {
     private static int tick = -1;
     private static Object owner;
 
+    static void reset() {
+        owner = null;
+        cache = List.of();
+    }
+
     //looked up once a tick, the lore is slow to read and every frame asks
     public static List<Bags.Sack> list() {
         var player = Minecraft.getInstance().player;

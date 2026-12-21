@@ -16,6 +16,8 @@ public class Layout {
     public int invLabelY;
     public int invY = -1; //where the first player slot sits, -1 when the inventory is hidden
     public Rect search; //where the search box goes, null when the menu is too small to need one
+    public Rect quests;
+    public int searchSlot = -1;
     public Rect scrollArea; //the list that moves with the mouse wheel
     public int scrollMax;
     public int scrollAt;
@@ -31,6 +33,7 @@ public class Layout {
 
     //null when every named slot can be reached, otherwise what is wrong
     public String problem(List<Cell> cells) {
+        if (searchSlot >= 0 && search == null) return "auction search unavailable";
         List<Rect> hits = new ArrayList<>();
         for (Cell cell : cells) {
             if (!cell.air() && !cell.blank() && !places.containsKey(cell.slot()) && !hidden.contains(cell.slot())) return "slot " + cell.slot() + " " + cell.name() + " has no place";
@@ -38,6 +41,7 @@ public class Layout {
         for (var entry : places.entrySet()) {
             Rect hit = entry.getValue().hit;
             if (hit.x() < 0 || hit.y() < 0 || hit.x() + hit.w() > width || hit.y() + hit.h() > height) return "slot " + entry.getKey() + " is outside the window";
+            if (search != null && hit.touches(search) || quests != null && hit.touches(quests)) return "slot " + entry.getKey() + " overlaps a local control";
             for (Rect other : hits) {
                 if (hit.touches(other)) return "slot " + entry.getKey() + " overlaps another";
             }

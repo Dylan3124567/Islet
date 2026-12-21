@@ -56,13 +56,10 @@ public class Table extends Box {
             return sizes;
         }
         int floor = Math.min(70, width / natural.length);
-        int fixed = 0, flexible = 0;
-        for (int n : natural) {
-            if (n <= floor) fixed += n;
-            else flexible += n;
-        }
+        int minimum = 0;
+        for (int n : natural) minimum += Math.min(floor, n);
         for (int c = 0; c < sizes.length; c++) {
-            if (natural[c] > floor) sizes[c] = Math.max(floor, (int) ((long) (width - fixed) * natural[c] / Math.max(1, flexible)));
+            if (natural[c] > floor) sizes[c] = floor + (int) ((long) (width - minimum) * (natural[c] - floor) / (sum - minimum));
         }
         return sizes;
     }

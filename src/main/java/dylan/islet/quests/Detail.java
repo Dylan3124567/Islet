@@ -38,6 +38,23 @@ class Detail {
         Parchment.divider(g, x, y, w);
         y += 6;
 
+        int next = progress.next(quest);
+        if (next >= 0) {
+            Quest.Step stop = quest.steps().get(next);
+            String heading = progress.pinned(quest.id()) ? "islet.quests.pinned" : "islet.quests.next";
+            y = header(screen, g, heading, x, y, w);
+            y = paragraph(screen, g, Words.text(stop.text()), x, y, w, Parchment.INK);
+            if (state != null && state.objective == next && !state.lastCount.isEmpty())
+                y = paragraph(screen, g, Component.translatable("islet.quests.lastCount", state.lastCount).getString(), x, y, w, Parchment.GREEN);
+            Npc target = stop.destination(quest.island());
+            if (target != null) {
+                String place = Words.text(target.name()) + "  " + target.x() + ", " + target.y() + ", " + target.z();
+                y = paragraph(screen, g, place, x, y, w, 0xFF2F6080);
+            } else if (stop.island() != null) {
+                y = paragraph(screen, g, Words.text(Catalog.islandName(stop.island())), x, y, w, 0xFF2F6080);
+            }
+            y += 5;
+        }
         y = paragraph(screen, g, Words.text(quest.story()), x, y, w, Parchment.INK) + 4;
         y = starts(screen, g, quest, x, y, w);
         y = steps(screen, g, quest, x, y, w, mx, my);
@@ -56,12 +73,12 @@ class Detail {
         String key = status == Progress.Status.DONE ? "islet.quests.status.done" : status == Progress.Status.ACTIVE ? (state.inferred ? "islet.quests.status.guess" : "islet.quests.status.active") : "islet.quests.status.unknown";
         int color = status == Progress.Status.DONE ? Parchment.GREEN : status == Progress.Status.ACTIVE ? Parchment.GOLD : Parchment.FADED;
         Component text = Component.translatable(key);
-        g.text(font, text, x, y, color, false);
         float fraction = Progress.now().fraction(quest);
         int steps = quest.steps().size();
         int barX = x + font.width(text) + 8, barW = w - font.width(text) - 8;
         Component count = steps == 0 ? null : Component.translatable("islet.quests.stepCount", Progress.now().quests.containsKey(quest.id()) ? (status == Progress.Status.DONE ? steps : state.steps.size()) : 0, steps);
         if (count != null) barW -= font.width(count) + 6;
+        g.text(font, font.plainSubstrByWidth(text.getString(), w - (count == null ? 0 : font.width(count) + 4)), x, y, color, false);
         if (barW > 20) Parchment.bar(g, barX, y + 2, barW, 5, fraction, color);
         if (count != null) g.text(font, count, x + w - font.width(count), y, Parchment.INK, false);
         return y + LINE + 3;
@@ -83,24 +100,19 @@ class Detail {
 
     private static int starts(QuestScreen screen, GuiGraphicsExtractor g, Quest quest, int x, int y, int w) {
         y = header(screen, g, "islet.quests.starts", x, y, w);
-        Npc npc = quest.npc().isEmpty() ? null : Catalog.npc(quest.npc(), quest.island());
+        Npc npc = quest.npc().isEmpty() ? null : quest.person(quest.npc());
         String island = npc == null ? quest.island() : npc.island();
         String where = Words.text(quest.place().isEmpty() ? Catalog.islandName(island) : quest.place());
         if (!quest.npc().isEmpty()) y = paragraph(screen, g, Words.text(quest.npc()) + (npc == null ? "" : "  " + npc.x() + ", " + npc.y() + ", " + npc.z()), x, y, w, Parchment.INK);
         if (!where.isEmpty()) y = paragraph(screen, g, where, x, y, w, Parchment.FADED);
         if (quest.npc().isEmpty() && where.isEmpty()) y = paragraph(screen, g, Component.translatable("islet.quests.nowhere").getString(), x, y, w, Parchment.FADED);
-        String here = Current.island();
-        if (npc != null && !here.isEmpty() && !npc.island().equals(here)) {
-            String warp = Catalog.warp(npc.island());
-            Component route = warp.isEmpty() ? Component.translatable("islet.quests.via", Words.text(Catalog.islandName(npc.island()))) : Component.translatable("islet.quests.viaWarp", Words.text(Catalog.islandName(npc.island())), warp);
-            y = paragraph(screen, g, route.getString(), x, y, w, 0xFF2F6A9A);
-        }
         return y + 4;
     }
 
     private static int steps(QuestScreen screen, GuiGraphicsExtractor g, Quest quest, int x, int y, int w, int mx, int my) {
         y = header(screen, g, "islet.quests.steps", x, y, w);
         if (quest.steps().isEmpty()) return paragraph(screen, g, Component.translatable("islet.quests.noSteps").getString(), x, y, w, Parchment.FADED) + 4;
+        y = paragraph(screen, g, Component.translatable("islet.quests.local").getString(), x, y, w, Parchment.FADED) + 3;
         Progress progress = Progress.now();
         for (int i = 0; i < quest.steps().size(); i++) {
             boolean done = progress.done(quest, i);
@@ -115,7 +127,7 @@ class Detail {
                 g.text(screen.font(), line, x + 14, y, done ? Parchment.FADED : Parchment.INK, false);
                 y += LINE;
             }
-            if (done) g.fill(x + 14, first + 4, x + 14 + Math.min(w - 14, screen.font().width(lines.get(0))), first + 5, 0x88604020);
+            if (done && !lines.isEmpty()) g.fill(x + 14, first + 4, x + 14 + Math.min(w - 14, screen.font().width(lines.get(0))), first + 5, 0x88604020);
             screen.click(x, first, w, Math.max(LINE, y - first), () -> progress.tick(quest, step));
             y += 3;
         }
@@ -127,7 +139,7 @@ class Detail {
         y = header(screen, g, "islet.quests.people", x, y, w);
         Progress progress = Progress.now();
         for (String name : quest.npcs()) {
-            Npc npc = Catalog.npc(name, quest.island());
+            Npc npc = quest.person(name);
             String text = Words.text(name) + (npc == null ? "" : "  " + Words.text(Catalog.islandName(npc.island())) + " " + npc.x() + ", " + npc.y() + ", " + npc.z());
             y = paragraph(screen, g, (progress.talked.contains(name) ? "✔ " : "• ") + text, x, y, w, Parchment.INK);
         }

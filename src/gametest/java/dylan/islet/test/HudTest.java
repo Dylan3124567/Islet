@@ -88,6 +88,15 @@ public class HudTest implements FabricClientGameTest {
             context.getInput().typeChars("rarity");
             context.waitTicks(3);
             context.takeScreenshot("settings_search");
+            context.runOnClient(mc -> {
+                var settings = mc.gui.screen();
+                button(settings, "islet.ui.hudEditor");
+                if (!(mc.gui.screen() instanceof HudEditor)) throw new AssertionError("editor didn't open");
+                button(mc.gui.screen(), "islet.hud.settings");
+                if (mc.gui.screen() != settings || Hud.editing) throw new AssertionError("settings screens kept stacking");
+                settings.onClose();
+                if (mc.gui.screen() != null) throw new AssertionError("closing settings reopened the editor");
+            });
 
             context.runOnClient(mc -> mc.gui.setScreen(null));
             context.getInput().resizeWindow(854, 480);
@@ -111,6 +120,13 @@ public class HudTest implements FabricClientGameTest {
             context.runOnClient(mc -> mc.gui.setScreen(null));
             context.runOnClient(mc -> Hud.widget("pet").place.on = true);
         });
+    }
+
+    private static void button(net.minecraft.client.gui.screens.Screen screen, String key) {
+        var button = screen.children().stream().filter(child -> child instanceof net.minecraft.client.gui.components.Button)
+            .map(child -> (net.minecraft.client.gui.components.Button) child)
+            .filter(b -> b.getMessage().getString().equals(Component.translatable(key).getString())).findFirst().orElseThrow();
+        button.onPress(new net.minecraft.client.input.KeyEvent(InputConstants.KEY_RETURN, 0, 0));
     }
 
     private static JsonObject json(String file) {
@@ -169,6 +185,8 @@ public class HudTest implements FabricClientGameTest {
             mc.gui.setScreen(null);
             Hud.sidebar(List.of(coded("&7\u0444 &dWizard Tower"), coded("Motes: &d1,000")));
             Hud.actionBar(coded("&a2m 30s \u0444 Left"));
+            if (Hud.widget("purse").shows() || Hud.widget("skill").shows() || Hud.stats.seenBars) throw new AssertionError("island widgets survived a Rift transfer");
+            if (!Hud.rest().getString().isBlank() || !Hud.stats.riftTime.equals("2m 30s")) throw new AssertionError("Rift timer lost or duplicated");
         });
         context.waitTicks(3);
         context.takeScreenshot("hud_rift");

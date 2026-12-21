@@ -2,6 +2,8 @@ package dylan.islet.inventory;
 
 import com.google.gson.Gson;
 import dylan.islet.Islet;
+import dylan.islet.quests.QuestScreen;
+import dylan.islet.quests.Quests;
 import java.io.InputStreamReader;
 import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
@@ -46,6 +48,16 @@ public class Commands {
 
     //what a button or key does. the sack button opens the biggest sack in the inventory first
     public static boolean run(Entry entry) {
+        if (entry.id().equals("quests")) {
+            Minecraft mc = Minecraft.getInstance();
+            if (mc.player == null || !Carry.empty(mc)) return false;
+            if (!Quests.settings.enabled) {
+                Hint.show(net.minecraft.network.chat.Component.translatable("islet.quests.disabled"));
+                return false;
+            }
+            mc.gui.setScreen(new QuestScreen(mc.gui.screen()));
+            return true;
+        }
         if (entry.bag() && Inventories.sacks.openFromInventory && Bags.open()) return true;
         return run(entry.command());
     }

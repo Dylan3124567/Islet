@@ -1,6 +1,7 @@
 package dylan.islet.items.jei;
 
 import dylan.islet.Skyblock;
+import dylan.islet.inventory.Commands;
 import dylan.islet.items.Codes;
 import dylan.islet.items.Items;
 import dylan.islet.items.Recipe;
@@ -17,7 +18,6 @@ import mezz.jei.api.recipe.IFocusGroup;
 import mezz.jei.api.recipe.RecipeIngredientRole;
 import mezz.jei.api.recipe.category.IRecipeCategory;
 import mezz.jei.api.recipe.types.IRecipeType;
-import net.minecraft.client.Minecraft;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.FormattedText;
 
@@ -54,7 +54,7 @@ public class SkyCategory implements IRecipeCategory<Recipe> {
 
     @Override
     public Component getTitle() {
-        return Component.translatable("islet.items.category." + kind.name().toLowerCase());
+        return Component.translatable("islet.items.category." + kind.name().toLowerCase(java.util.Locale.ROOT));
     }
 
     @Override
@@ -116,8 +116,7 @@ public class SkyCategory implements IRecipeCategory<Recipe> {
     //one click sends one command, the menu it opens has the supercraft button
     private static void viewButton(IRecipeExtrasBuilder builder, String id, int x) {
         builder.addButton(46, 14, () -> {
-            var player = Minecraft.getInstance().player;
-            if (player != null && Skyblock.on()) player.connection.sendCommand("viewrecipe " + id);
+            if (Skyblock.on()) Commands.run("/viewrecipe " + id);
         }).setMessage(Component.translatable("islet.items.view")).setTooltip(Component.translatable("islet.items.view.tooltip")).setPosition(x - 10, 42);
     }
 }

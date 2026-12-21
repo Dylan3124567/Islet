@@ -27,17 +27,22 @@ public class Pads {
 
     public static WorldSettings settings;
     private static volatile Map<BlockPos, Pad> pads = Map.of(); //read while chunks are built, so its swapped and never changed
-    private static ClientLevel seen;
 
     public static void setup() {
         settings = Settings.add("world", new WorldSettings());
         ModelLoadingPlugin.register(plugin -> plugin.modifyBlockModelAfterBake().register((model, context) ->
-            context.state().is(Blocks.SLIME_BLOCK) ? new PadModel(model, context.baker()) : model));
+            context.state().is(Blocks.SLIME_BLOCK) ? new PadModel(model, context.baker())
+                : MithrilModel.wrap(model, context.baker(), context.state())));
         ClientTickEvents.END_CLIENT_TICK.register(mc -> {
-            if (mc.player != null && mc.player.tickCount % 20 == 0) find(mc);
+            if (mc.player != null && mc.player.tickCount % 20 == 0) {
+                find(mc);
+                MithrilModel.update(mc);
+            }
         });
         Skyblock.onChange(on -> {
+            if (!on) NoteMusic.reset();
             if (!on) set(Minecraft.getInstance().level, Map.of());
+            if (!on) MithrilModel.update(Minecraft.getInstance());
         });
     }
 
@@ -48,15 +53,11 @@ public class Pads {
 
     public static void find(Minecraft mc) {
         ClientLevel level = mc.level;
-        if (level != seen) {
-            seen = level;
-            pads = Map.of();
-        }
-        if (!Skyblock.on() || Skyblock.onIsland() || !settings.boosterPads) {
+        if (level == null || !Skyblock.on() || Skyblock.onIsland() || !settings.boosterPads) {
             set(level, Map.of());
             return;
         }
-        Map<BlockPos, Pad> found = new HashMap<>(pads);
+        Map<BlockPos, Pad> found = new HashMap<>();
         Set<BlockPos> done = new HashSet<>();
         for (Entity entity : level.entitiesForRendering()) {
             Component text = entity instanceof Display.TextDisplay display ? display.getText() : entity.getCustomName();
@@ -78,7 +79,11 @@ public class Pads {
         if (level == null) return;
         Set<BlockPos> changed = new HashSet<>(before.keySet());
         changed.addAll(next.keySet());
-        for (BlockPos pos : changed) level.sendBlockUpdated(pos, level.getBlockState(pos), level.getBlockState(pos), 3);
+        for (BlockPos pos : changed) {
+            if (java.util.Objects.equals(before.get(pos), next.get(pos)) || !level.getChunkSource().hasChunk(pos.getX() >> 4, pos.getZ() >> 4)) continue;
+            var state = level.getBlockState(pos);
+            level.sendBlockUpdated(pos, state, state, 3);
+        }
     }
 
     private static BlockPos slime(ClientLevel level, BlockPos sign) {

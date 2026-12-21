@@ -2,15 +2,30 @@ package dylan.islet.test;
 
 import com.mojang.blaze3d.platform.InputConstants;
 import dylan.islet.Skyblock;
+import dylan.islet.menus.MenuScreen;
+import dylan.islet.menus.SkiffScreen;
+import dylan.islet.quests.QuestScreen;
+import dylan.islet.quests.Quests;
+import dylan.islet.ui.WindowEditor;
 import java.util.List;
 import net.fabricmc.fabric.api.client.gametest.v1.FabricClientGameTest;
 import net.fabricmc.fabric.api.client.gametest.v1.context.ClientGameTestContext;
+import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.components.EditBox;
+import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
+import net.minecraft.client.gui.screens.inventory.AbstractSignEditScreen;
+import net.minecraft.client.gui.screens.inventory.SignEditScreen;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.network.chat.Component;
+import net.minecraft.network.protocol.game.ClientboundContainerClosePacket;
+import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.entity.SignBlockEntity;
+import net.minecraft.world.level.block.entity.SignText;
+import net.minecraft.world.level.block.entity.SignTextSlot;
 
 //pictures of every saved and made up menu in the revamped screens, big window and small one
 public class MenusTest implements FabricClientGameTest {
@@ -40,6 +55,25 @@ public class MenusTest implements FabricClientGameTest {
             longer(context);
             ghost(context);
             search(context);
+            auctionSearch(context);
+            context.runOnClient(mc -> {
+                var editor = new WindowEditor(null);
+                mc.gui.setScreen(editor);
+                for (int i = 0; i < 4; i++) editor.mouseScrolled(0, 0, 0, -1);
+            });
+            context.waitTicks(2);
+            context.getInput().setCursorPos(800, 450);
+            context.getInput().holdMouse(InputConstants.MOUSE_BUTTON_LEFT);
+            context.getInput().setCursorPos(936, 392);
+            context.waitTicks(3);
+            context.getInput().releaseMouse(InputConstants.MOUSE_BUTTON_LEFT);
+            context.takeScreenshot("window_editor");
+            quests(context);
+            context.takeScreenshot("scaled_menu");
+            context.runOnClient(mc -> mc.gui.setScreen(new WindowEditor(null)));
+            context.getInput().setCursorPos(696, 870);
+            context.getInput().pressMouse(InputConstants.MOUSE_BUTTON_LEFT);
+            context.waitTicks(2);
             Replay.open(context, "skyblock_menu");
             context.getInput().setCursorPos(790, 330);
             context.waitTicks(2);
@@ -52,6 +86,35 @@ public class MenusTest implements FabricClientGameTest {
                 context.waitTicks(1);
                 context.takeScreenshot("small_" + menu);
             }
+            enchanting(context, 19);
+            enchanting(context, 13);
+            quests(context);
+            skiff(context);
+        });
+    }
+
+    private static void quests(ClientGameTestContext context) {
+        Replay.open(context, "skyblock_menu");
+        var menu = context.computeOnClient(mc -> (MenuScreen) mc.gui.screen());
+        int[] at = context.computeOnClient(mc -> {
+            var label = Component.translatable("islet.inventory.button.quests").getString();
+            var button = menu.children().stream().filter(c -> c instanceof Button).map(c -> (Button) c)
+                .filter(b -> b.visible && b.getMessage().getString().equals(label)).findFirst().orElseThrow();
+            int scale = (int) mc.getWindow().getGuiScale();
+            var t = WindowEditor.transform(menu);
+            if (menu.width >= 600 ? t.scale() != .8f || t.x() < 100 : t != WindowEditor.Transform.NONE)
+                throw new AssertionError("window move/scale/reset " + t);
+            return new int[]{Math.round((t.x() + (button.getX() + button.getWidth() / 2) * t.scale()) * scale),
+                Math.round((t.y() + (button.getY() + 8) * t.scale()) * scale)};
+        });
+        context.getInput().setCursorPos(at[0], at[1]);
+        context.waitTicks(2);
+        context.getInput().pressMouse(InputConstants.MOUSE_BUTTON_LEFT);
+        context.waitTicks(2);
+        context.runOnClient(mc -> {
+            if (!(mc.gui.screen() instanceof QuestScreen quests)) throw new AssertionError("local Quests button did not open the log");
+            quests.onClose();
+            if (mc.gui.screen() != menu || mc.player.containerMenu != menu.getMenu()) throw new AssertionError("quest log lost the server menu");
         });
     }
 
@@ -110,6 +173,40 @@ public class MenusTest implements FabricClientGameTest {
         if (!placed) throw new AssertionError("an item slot should show the item right away");
     }
 
+    // Test the empty table, the server filling the list, and an unexpected input position.
+    private static void enchanting(ClientGameTestContext context, int input) {
+        context.runOnClient(mc -> {
+            var chest = Fake.filled(54);
+            java.util.Arrays.setAll(chest, i -> Fake.pane());
+            chest[input] = ItemStack.EMPTY;
+            chest[23] = Fake.named(Items.DYE.gray(), "Enchant Item");
+            chest[28] = Fake.named(Items.ENCHANTING_TABLE, "Enchanting");
+            chest[49] = Fake.named(Items.BARRIER, "Close");
+            chest[50] = Fake.named(Items.BOOK, "Enchantments");
+            chest[51] = Fake.named(Items.HOPPER, "Sort");
+            Fake.open(mc, 6, "Enchant Item", chest);
+            mc.player.containerMenu.getSlot(54).set(new ItemStack(Items.DIAMOND_SWORD));
+        });
+        context.waitTicks(5);
+        click(context, 54);
+        click(context, input);
+        context.runOnClient(mc -> {
+            var menu = mc.player.containerMenu;
+            if (!menu.getSlot(input).getItem().is(Items.DIAMOND_SWORD) || menu.getSlot(54).hasItem() || !menu.getCarried().isEmpty())
+                throw new AssertionError("could not place sword into enchanting slot " + input);
+            menu.getSlot(23).set(Fake.named(Items.ENCHANTED_BOOK, "Sharpness V"));
+        });
+        context.waitTicks(5);
+        context.takeScreenshot("enchant_sword_" + input);
+        click(context, input);
+        click(context, 54);
+        context.runOnClient(mc -> {
+            var menu = mc.player.containerMenu;
+            if (!menu.getSlot(54).getItem().is(Items.DIAMOND_SWORD) || menu.getSlot(input).hasItem() || !menu.getCarried().isEmpty())
+                throw new AssertionError("could not retrieve sword from enchanting slot " + input);
+        });
+    }
+
     //typing in the box dims what doesnt match, and the wheel moves the list
     private static void search(ClientGameTestContext context) {
         Replay.open(context, "unknown_many");
@@ -128,6 +225,125 @@ public class MenusTest implements FabricClientGameTest {
         context.getInput().scroll(-3);
         context.waitTicks(2);
         context.takeScreenshot("scrolled");
+        context.getInput().typeChars("e");
+        context.waitTicks(2);
+        if (!context.computeOnClient(mc -> mc.gui.screen() instanceof MenuScreen menu && menu.getFocused() instanceof EditBox edit && edit.getValue().equals("roe")))
+            throw new AssertionError("inventory key interrupted search");
+        context.getInput().setCursorPos(box[0], box[1]);
+        context.getInput().pressMouse(InputConstants.MOUSE_BUTTON_RIGHT);
+        context.waitTicks(2);
+        if (!context.computeOnClient(mc -> mc.gui.screen().getFocused() instanceof EditBox edit && edit.getValue().isEmpty()))
+            throw new AssertionError("right click did not clear search");
+    }
+
+    //Use the real sign editor in the replay world, including the container close before the sign arrives.
+    private static SignEditScreen sign(Minecraft mc, String prompt) {
+        mc.player.connection.handleContainerClose(new ClientboundContainerClosePacket(mc.player.containerMenu.containerId));
+        var sign = new SignBlockEntity(mc.player.blockPosition().above(), Blocks.OAK_SIGN.defaultBlockState());
+        sign.setLevel(mc.level);
+        List<Component> lines = List.of(Component.empty(), Component.literal("^^^^^^^^^^^^^^^"), Component.literal(prompt), Component.literal("here"));
+        sign.setText(new SignText(lines, lines, DyeColor.BLACK, false), SignTextSlot.FRONT);
+        mc.player.openTextEdit(sign, SignTextSlot.FRONT);
+        return (SignEditScreen) mc.gui.screen();
+    }
+
+    //Vanilla removed() sends these four strings, including the server's three prompt lines.
+    private static void checkSign(SignEditScreen screen, String value, String prompt) {
+        try {
+            var field = AbstractSignEditScreen.class.getDeclaredField("messages");
+            field.setAccessible(true);
+            var lines = List.of((String[]) field.get(screen));
+            if (!lines.equals(List.of(value, "^^^^^^^^^^^^^^^", prompt, "here"))) throw new AssertionError("wrong sign submission " + lines);
+        } catch (ReflectiveOperationException e) {
+            throw new AssertionError(e);
+        }
+    }
+
+    private static void auctionSearch(ClientGameTestContext context) {
+        var input = context.getInput();
+        for (String mode : List.of("typing", "early enter", "ordinary sign")) {
+            Replay.open(context, "auction_browser");
+            var browser = context.computeOnClient(mc -> (MenuScreen) mc.gui.screen());
+            int[] at = context.computeOnClient(mc -> {
+                var slot = browser.getMenu().getSlot(48);
+                if (!slot.getItem().is(Items.OAK_SIGN) || slot.x >= 0 || slot.y >= 0) throw new AssertionError("duplicate auction sign control");
+                var box = browser.searchBox();
+                if (!box.visible || browser.children().stream().filter(c -> c instanceof EditBox e && e.visible).count() != 1)
+                    throw new AssertionError("auction browser must have one visible search field");
+                int scale = (int) mc.getWindow().getGuiScale();
+                return new int[] {(box.getX() + 8) * scale, (box.getY() + 6) * scale};
+            });
+            input.setCursorPos(at[0], at[1]);
+            input.pressMouse(InputConstants.MOUSE_BUTTON_LEFT);
+            input.typeChars("ender");
+            boolean early = mode.equals("early enter");
+            boolean ordinary = mode.equals("ordinary sign");
+            if (early) input.pressKey(InputConstants.KEY_RETURN);
+            context.waitTicks(3);
+            String prompt = ordinary ? "Enter amount" : "Enter search";
+            var editor = context.computeOnClient(mc -> {
+                if (!browser.searchBox().getValue().equals("ender") || !browser.getMenu().getCarried().isEmpty()
+                    || !browser.getMenu().getSlot(48).getItem().is(Items.OAK_SIGN)) throw new AssertionError("auction search lost input or picked up the sign");
+                return sign(mc, prompt);
+            });
+            context.waitTicks(2);
+            if (!early) {
+                boolean shared = context.computeOnClient(mc -> editor.children().contains(browser.searchBox()));
+                if (shared == ordinary) throw new AssertionError("wrong sign binding for " + mode);
+                input.typeChars(ordinary ? "42" : " pearl");
+                context.waitTicks(2);
+                context.takeScreenshot(ordinary ? "auction_ordinary_sign" : "auction_search_typing");
+                input.pressKey(ordinary ? InputConstants.KEY_ESCAPE : InputConstants.KEY_RETURN);
+                context.waitTicks(1);
+            }
+            context.runOnClient(mc -> {
+                if (mc.gui.screen() == editor) throw new AssertionError("sign still open after " + mode);
+                checkSign(editor, ordinary ? "42" : early ? "ender" : "ender pearl", prompt);
+            });
+        }
+    }
+
+    private static void skiff(ClientGameTestContext context) {
+        boolean enabled = context.computeOnClient(mc -> Quests.settings.enabled);
+        context.runOnClient(mc -> Quests.settings.enabled = false);
+        try {
+            Replay.open(context, "skyblock_menu");
+            var menu = context.computeOnClient(mc -> (MenuScreen) mc.gui.screen());
+            var input = context.getInput();
+            int[] at = context.computeOnClient(mc -> {
+                int scale = (int) mc.getWindow().getGuiScale();
+                return new int[]{(menu.leftPos + menu.imageWidth - 19) * scale, (menu.topPos + 17) * scale};
+            });
+            input.setCursorPos(at[0], at[1]);
+            context.waitTicks(3);
+            context.takeScreenshot("skiff_hint");
+            context.runOnClient(mc -> menu.getMenu().setCarried(new ItemStack(Items.DIAMOND, 3)));
+            input.pressMouse(InputConstants.MOUSE_BUTTON_LEFT);
+            context.waitTicks(2);
+            var game = context.computeOnClient(mc -> (SkiffScreen) mc.gui.screen());
+            context.takeScreenshot("skiff_ready");
+            input.pressKey(InputConstants.KEY_SPACE);
+            context.waitTicks(54);
+            input.pressKey(InputConstants.KEY_LEFT);
+            context.waitTicks(4);
+            context.takeScreenshot("skiff_sailing");
+            input.pressKey(InputConstants.KEY_ESCAPE);
+            context.waitTicks(2);
+            context.runOnClient(mc -> {
+                ItemStack carried = mc.player.containerMenu.getCarried();
+                if (mc.gui.screen() != menu || mc.player.containerMenu != menu.getMenu() || !carried.is(Items.DIAMOND) || carried.getCount() != 3)
+                    throw new AssertionError("Star Skiff lost its menu or changed the cursor");
+                menu.getMenu().setCarried(ItemStack.EMPTY);
+            });
+            Replay.open(context, "bank");
+            context.runOnClient(mc -> {
+                var replacement = mc.gui.screen();
+                game.onClose();
+                if (mc.gui.screen() != replacement) throw new AssertionError("stale skiff changed the replacement menu");
+            });
+        } finally {
+            context.runOnClient(mc -> Quests.settings.enabled = enabled);
+        }
     }
 
     //the scoreboard isnt there in a test world, so the purse is put where the layouts look for it

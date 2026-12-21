@@ -10,7 +10,7 @@
   {"id": "levels", "command": "/sblevels", "group": "you", "title": "^SkyBlock Leveling$"},
   {"id": "recipes", "command": "/recipebook", "group": "you", "title": "^Recipe Book$"},
   {"id": "profile", "command": "/profiles", "group": "you", "title": "^Profile Management$"},
-  {"id": "quests", "command": "/islet quests", "group": "you"},
+  {"id": "quests", "command": "/islet quests", "group": "you", "show": true},
   {"id": "guide", "command": "/islet guide", "group": "you"},
   {"id": "chat", "command": "/islet chat", "group": "you", "show": true},
 

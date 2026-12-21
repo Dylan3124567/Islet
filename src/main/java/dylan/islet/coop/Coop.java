@@ -10,7 +10,6 @@ import dylan.islet.coop.local.Languages;
 import dylan.islet.inventory.Commands;
 import dylan.islet.popups.Invite;
 import dylan.islet.popups.Social;
-import java.awt.image.BufferedImage;
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -47,6 +46,7 @@ public class Coop {
     public static CoopSettings settings;
     private static final List<Line> lines = new ArrayList<>();
     private static Room room;
+    private static Room archiving;
     private static String last = ""; //the newest message we got from the relay
     private static Relay relay;
     private static String connected = "";
@@ -66,6 +66,7 @@ public class Coop {
         ClientLifecycleEvents.CLIENT_STOPPING.register(mc -> {
             save();
             if (relay != null) relay.close();
+            Archive.IO.close();
         });
         ClientCommandRegistrationCallback.EVENT.register((commands, access) -> commands.register(
             ClientCommands.literal("islet").then(ClientCommands.literal("chat")
@@ -73,6 +74,10 @@ public class Coop {
                     pending = new CoopScreen();
                     return 1;
                 })
+                .then(ClientCommands.literal("archive").executes(run -> {
+                    Archive.open();
+                    return 1;
+                }))
                 .then(ClientCommands.literal("join").then(ClientCommands.argument("code", StringArgumentType.greedyString()).executes(run -> {
                     Room found = Room.read(StringArgumentType.getString(run, "code"));
                     if (found != null && !found.equals(room)) join(found);
@@ -83,6 +88,11 @@ public class Coop {
     }
 
     private static void tick(Minecraft mc) {
+        Room wanted = settings.archive ? room : null;
+        if (wanted != archiving) {
+            archiving = wanted;
+            if (wanted != null) for (Line line : lines) Archive.capture(wanted, line);
+        }
         //the chat screen closes itself after a command, so ours opens on the next tick
         if (pending != null && !(mc.gui.screen() instanceof ChatScreen)) {
             mc.gui.setScreen(pending);
@@ -94,7 +104,7 @@ public class Coop {
             run.run();
         }
         if (++ticks % 20 == 0) {
-            connect();
+            if (!(mc.gui.screen() instanceof dylan.islet.ui.SettingsScreen)) connect();
             languages(mc);
         }
         if (ticks % SAVE_EVERY == 0) save();
@@ -107,13 +117,23 @@ public class Coop {
     private static void languages(Minecraft mc) {
         Languages.tick();
         if (!settings.local) {
-            if (mc.gui.screen() == null) Languages.forget(); //not while youre still clicking around in the settings
+            if (mc.gui.screen() != null) return;
+            if (settings.translate && lines.stream().anyMatch(line -> (line.local || line.receivedLocal && line.translating) && !mine(line) && !line.text.isEmpty() && Translate.foreign(line))) return;
+            Languages.forget();
             return;
         }
         if (!settings.translate) return;
         for (Line line : lines) {
-            if (!mine(line) && Translate.foreign(line)) Languages.need(Translate.code(line.lang), Translate.mine(), Translate.name(line.lang));
+            if (!mine(line) && !line.text.isEmpty() && Translate.foreign(line)) Languages.need(Translate.code(line.lang), Translate.mine(), Translate.name(line.lang));
         }
+    }
+
+    static boolean offline(Line line) {
+        if (settings.local && !line.receivedLocal) {
+            line.receivedLocal = true;
+            dirty = true;
+        }
+        return line.local || line.receivedLocal;
     }
 
     static void soon(int ticks, Runnable run) {
@@ -131,10 +151,10 @@ public class Coop {
         connected = wanted;
         if (relay != null) relay.close();
         relay = null;
-        if (wanted.isEmpty() || !settings.server.startsWith("http")) return;
+        if (wanted.isEmpty() || !Relay.valid(settings.server)) return;
         Room now = room;
         relay = new Relay(settings.server, now.topic(), last, (id, time, sealed, file) -> Minecraft.getInstance().execute(() -> {
-            if (now.equals(room)) hear(id, time, sealed, file);
+            if (now == room && wanted.equals(connected)) hear(id, time, sealed, file);
         }));
     }
 
@@ -146,14 +166,25 @@ public class Coop {
         if (line == null) return;
         for (Line old : lines) {
             if (!old.id.equals(line.id)) continue;
-            old.sent = true;
+            if (!old.who.equals(line.who)) return;
+            old.local |= line.local;
+            if (old.picture() && !file.isEmpty()) {
+                old.url = file;
+                old.gone = false;
+            }
+            if (!old.sent) {
+                old.sent = true;
+                Archive.capture(room, old);
+            }
             old.failed = false;
             return;
         }
         line.url = file;
+        line.gone = line.picture() && file.isEmpty();
         add(line);
         if (line.picture()) Pictures.fetch(line, room);
         if (mine(line)) return; //from another computer
+        line.receivedLocal = settings.local;
         boolean open = Minecraft.getInstance().gui.screen() instanceof CoopScreen;
         if (!open) unread++;
         boolean fresh = System.currentTimeMillis() - time < FRESH;
@@ -162,11 +193,12 @@ public class Coop {
     }
 
     private static void arrived(Line line, boolean fresh) {
+        if (!lines.contains(line)) return;
         dirty = true;
         if (!settings.popups || Minecraft.getInstance().gui.screen() instanceof CoopScreen) return;
         if (!fresh) missed++;
         else if (line.joined()) card(line.name, Component.translatable("islet.coop.joined", line.name));
-        else card(line.name, Component.literal(line.name).withStyle(ChatFormatting.LIGHT_PURPLE), line.text.isEmpty() ? Component.translatable("islet.coop.sentPicture") : Component.literal(shown(line)));
+        else card(line.name, Component.literal(line.name).withStyle(ChatFormatting.LIGHT_PURPLE), line.text.isEmpty() ? Component.translatable("islet.coop.sentPicture") : Emoji.text(shown(line)));
     }
 
     private static void card(String who, Component... text) {
@@ -181,13 +213,16 @@ public class Coop {
         //the order they come in is right, the relays clock only knows seconds
         if (!lines.isEmpty()) line.time = Math.max(line.time, lines.getLast().time);
         lines.add(line);
+        Archive.capture(room, line);
         while (lines.size() > KEEP) Pictures.forget(lines.removeFirst());
         dirty = true;
     }
 
     private static Line write(String text) {
         var user = Minecraft.getInstance().getUser();
-        return new Line(user.getProfileId(), user.getName(), Minecraft.getInstance().getLanguageManager().getSelected(), Line.clean(text));
+        Line line = new Line(user.getProfileId(), user.getName(), Minecraft.getInstance().getLanguageManager().getSelected(), Line.clean(text));
+        line.local = settings.local;
+        return line;
     }
 
     public static void send(String text) {
@@ -196,28 +231,36 @@ public class Coop {
         post(line);
     }
 
-    public static void send(String text, BufferedImage picture) {
+    static void send(String text, Pictures.Attachment picture) {
         Line line = write(text);
         Room now = room;
+        line.wide = picture.width();
+        line.high = picture.height();
         Util.ioPool().execute(() -> {
             try {
-                BufferedImage small = Pictures.fit(picture, Pictures.WIDEST);
-                line.wide = small.getWidth();
-                line.high = small.getHeight();
-                Pictures.keep(line, Pictures.pack(small));
+                Pictures.keep(line, picture.data());
                 Minecraft.getInstance().execute(() -> {
-                    if (!now.equals(room)) return;
+                    if (now != room) {
+                        Pictures.forget(line);
+                        return;
+                    }
                     add(line);
                     post(line);
                 });
             } catch (IOException e) {
-                Islet.LOG.warn("couldnt pack a chat picture", e);
+                Islet.LOG.warn("couldnt store a chat picture", e);
+                Minecraft.getInstance().execute(() -> {
+                    if (now == room) card("", Component.translatable("islet.coop.saveFailed"));
+                });
             }
         });
     }
 
     //again for one that didnt make it
     public static void post(Line line) {
+        if (!lines.contains(line)) return;
+        line.local |= settings.local;
+        dirty = true;
         line.failed = relay == null;
         if (relay == null) return;
         byte[] file = null;
@@ -229,8 +272,13 @@ public class Coop {
             return;
         }
         relay.send(room.seal(line.pack()), file, code -> Minecraft.getInstance().execute(() -> {
-            line.failed = code != 200;
-            line.sent = code == 200;
+            if (!lines.contains(line)) return;
+            //The relay can echo the message before its HTTP response times out.
+            if (!line.sent && code == 200) {
+                line.sent = true;
+                Archive.capture(room, line);
+            }
+            line.failed = !line.sent;
             dirty = true;
         }));
     }
@@ -251,6 +299,7 @@ public class Coop {
     }
 
     public static void leave() {
+        Languages.reset();
         room = null;
         last = "";
         unread = 0;
@@ -308,9 +357,25 @@ public class Coop {
         JsonObject json = Settings.read(PATH);
         try {
             if (json.has("code")) room = Room.read(json.get("code").getAsString());
-            if (json.has("last")) last = json.get("last").getAsString();
-            if (json.has("lines")) lines.addAll(List.of(GSON.fromJson(json.get("lines"), Line[].class)));
-            lines.forEach(line -> line.failed |= !line.sent);
+            if (room == null) return;
+            if (json.has("last") && json.get("last").isJsonPrimitive() && json.get("last").getAsString().matches("[A-Za-z0-9_-]{1,128}"))
+                last = json.get("last").getAsString();
+            if (!json.has("lines")) return;
+            var history = json.getAsJsonArray("lines");
+            for (int i = Math.max(0, history.size() - KEEP); i < history.size(); i++) {
+                try {
+                    Line line = GSON.fromJson(history.get(i), Line.class);
+                    if (line == null || !line.valid()) continue;
+                    if (!Relay.sameServer(settings.server, line.url)) {
+                        line.url = "";
+                        if (line.picture()) line.gone = !Files.isRegularFile(Pictures.file(line));
+                    }
+                    line.failed |= !line.sent;
+                    lines.add(line);
+                } catch (RuntimeException e) {
+                    Islet.LOG.warn("skipped a damaged chat message", e);
+                }
+            }
         } catch (RuntimeException e) {
             Islet.LOG.warn("couldnt read the co-op chat", e);
         }
@@ -318,11 +383,10 @@ public class Coop {
 
     private static void save() {
         if (!dirty) return;
-        dirty = false;
         JsonObject json = new JsonObject();
         if (room != null) json.addProperty("code", room.shown());
         json.addProperty("last", last);
         json.add("lines", GSON.toJsonTree(lines));
-        Settings.write(PATH, json.toString());
+        dirty = !Settings.write(PATH, json.toString());
     }
 }

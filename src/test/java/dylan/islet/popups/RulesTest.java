@@ -5,6 +5,7 @@ import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertNull;
 
 import java.util.List;
+import net.minecraft.network.chat.ClickEvent;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.HoverEvent;
 import org.junit.jupiter.api.Test;
@@ -30,6 +31,8 @@ class RulesTest {
 
     @Test
     void knowsTheGameLines() {
+        assertEquals("+173 GEXP + 346 Event EXP", find("You earned 173 GEXP + 346 Event EXP from playing SkyBlock!").lines().getFirst().getString());
+        assertEquals("3 leveling rewards", find("You have 3 unclaimed leveling rewards!").lines().getFirst().getString());
         for (String line : new String[] {
             "You earned 173 GEXP + 346 Event EXP from playing SkyBlock!", "You have 1 unclaimed leveling reward!", "Sending to server mini8BP...", "Warping...",
             "§aYou are playing on profile: §eWatermelon§b (Co-op)", "Profile ID: 1b6f8cd9-3a5e-4f6a-9c2d-0a1b2c3d4e5f", "Mushroom Soup Flight expires in 60s",
@@ -49,6 +52,10 @@ class RulesTest {
         assertEquals("islet:icon/quests", rules.head("  NEW OBJECTIVE"));
         assertEquals("islet:icon/confirm", rules.head("  OBJECTIVE COMPLETE"));
         assertNotNull(rules.head("  NEW AREA DISCOVERED!"));
+        assertNotNull(rules.head("NEW AREA DISCOVERED!"));
+        assertEquals("islet:icon/collections", rules.head("  COLLECTION LEVEL UP Bone II➜III"));
+        assertEquals("islet:icon/collections", rules.head("COLLECTION UNLOCKED! Raw Porkchop"));
+        assertNull(rules.head("[20] Robin: COLLECTION LEVEL UP Bone II➜III"));
         assertNotNull(rules.head("  TASK COMPLETE"));
         assertNotNull(rules.head("  TASKS COMPLETE"));
         assertNull(rules.head("  Kill Zombies"));
@@ -71,6 +78,16 @@ class RulesTest {
         assertEquals(64, first.count());
         assertEquals(first.key(), find("You sold Wheat x2 for 5 Coins!").key());
         assertEquals(1, find("You sold Stick for 0.5 Coins!").count());
+        assertNull(find("You received 999999999999999 Wheat."));
+    }
+
+    @Test
+    void onlyRepresentableInvitesBecomeButtons() {
+        Component text = Component.literal("Sunny sent you a trade request. You have 9999999999999 seconds to accept.");
+        assertNull(Invite.read(List.of(text.copy().withStyle(s -> s.withClickEvent(new ClickEvent.RunCommand("/something else"))))));
+        Invite invite = Invite.read(List.of(text.copy().withStyle(s -> s.withClickEvent(new ClickEvent.RunCommand("/trade Sunny")))));
+        assertEquals(60, invite.seconds());
+        assertEquals(List.of(new Invite.Choice("accept", "/trade Sunny"), new Invite.Choice("later", "")), invite.choices());
     }
 
     //these look like game lines but a player typed them

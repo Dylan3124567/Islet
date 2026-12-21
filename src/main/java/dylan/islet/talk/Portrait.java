@@ -22,8 +22,14 @@ public class Portrait {
     private static LivingEntity entity;
     private static ItemStack head = ItemStack.EMPTY;
 
+    static void clear() {
+        entity = null;
+        head = ItemStack.EMPTY;
+        name = "";
+    }
+
     public static void find(String npc) {
-        if (npc.equals(name) && entity != null && !entity.isRemoved()) return;
+        if (npc.equals(name) && entity != null && !entity.isRemoved() && entity.level() == Minecraft.getInstance().level) return;
         name = npc;
         entity = near(npc);
         ItemStack found = Items.get(npc.toUpperCase(Locale.ROOT).replace("'", "").replace('.', ' ').trim().replaceAll("[^A-Z0-9]+", "_") + "_NPC");
@@ -51,7 +57,7 @@ public class Portrait {
     }
 
     public static void draw(GuiGraphicsExtractor g, int x, int y, int width, int height, float nod) {
-        if (entity != null && !entity.isRemoved()) {
+        if (entity != null && !entity.isRemoved() && entity.level() == Minecraft.getInstance().level) {
             body(g, entity, x, y, width, height, nod);
             return;
         }
@@ -60,7 +66,7 @@ public class Portrait {
             g.pose().pushMatrix();
             g.pose().translate(x + width / 2f, y + height / 2f);
             g.pose().scale(3, 3);
-            g.centeredText(font, name.substring(0, 1), 0, -4, 0xFFE8D8B0);
+            g.centeredText(font, name.substring(0, name.offsetByCodePoints(0, 1)), 0, -4, 0xFFE8D8B0);
             g.pose().popMatrix();
             return;
         }

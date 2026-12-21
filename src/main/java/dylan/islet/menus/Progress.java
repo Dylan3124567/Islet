@@ -18,27 +18,32 @@ public record Progress(float fraction, String text) {
         }
         for (String line : lore) {
             Matcher filled = FILLED.matcher(line);
-            float total = filled.find() ? number(filled.group(2)) : 0;
-            if (total > 0) return new Progress(number(filled.group(1)) / total, Math.round(number(filled.group(1)) * 100 / total) + "%");
+            double total = filled.find() ? number(filled.group(2)) : 0;
+            if (total > 0) {
+                double fraction = number(filled.group(1)) / total;
+                return new Progress((float) fraction, Math.round(fraction * 100) + "%");
+            }
         }
         for (String line : lore) {
             Matcher ratio = RATIO.matcher(line);
             if (!ratio.matches()) continue;
-            float total = number(ratio.group(2));
+            double total = number(ratio.group(2));
             if (total <= 0) continue;
-            return new Progress(number(ratio.group(1)) / total, ratio.group(1) + "/" + ratio.group(2));
+            return new Progress((float) (number(ratio.group(1)) / total), ratio.group(1) + "/" + ratio.group(2));
         }
         return null;
     }
 
     //2,790.6 or 7.5k
-    static float number(String text) {
+    static double number(String text) {
         text = text.replace(",", "");
+        if (text.isEmpty()) return 0;
         char last = Character.toLowerCase(text.charAt(text.length() - 1));
-        float scale = last == 'k' ? 1e3f : last == 'm' ? 1e6f : last == 'b' ? 1e9f : 1f;
-        if (scale != 1f) text = text.substring(0, text.length() - 1);
+        double scale = last == 'k' ? 1e3 : last == 'm' ? 1e6 : last == 'b' ? 1e9 : 1;
+        if (scale != 1) text = text.substring(0, text.length() - 1);
         try {
-            return Float.parseFloat(text) * scale;
+            double value = Double.parseDouble(text) * scale;
+            return Double.isFinite(value) ? value : 0;
         } catch (NumberFormatException e) {
             return 0;
         }

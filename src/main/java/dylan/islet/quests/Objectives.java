@@ -10,24 +10,37 @@ public class Objectives {
     public record Seen(String text, double arrow) {
     }
 
-    private static final Pattern HEAD = Pattern.compile("Objective\\s*([←↖↑↗→↘↓↙])?\\s*");
-    private static final Pattern BAR = Pattern.compile("Objective:\\s*(.+)");
+    record Match(Quest quest, int step, String count) {
+        Quest.Step stop() {
+            return quest.steps().get(step);
+        }
+    }
+
+    private static final Pattern HEAD = Pattern.compile("(?i)Objective:?\\s*([←↖↑↗→↘↓↙])?\\s*");
+    private static final Pattern BAR = Pattern.compile("(?i)Objective:\\s*(.+)");
+    private static final Pattern END = Pattern.compile("(?i)(?:Purse|Piggy|Bits|Bank|Area|Profile|Server):.*|www\\.hypixel\\.net|[⏣ф\\ue067].*");
+    private static final Pattern COUNT = Pattern.compile("[\\[(]?\\d+\\s*/\\s*\\d+[\\])]?");
+    private static final Pattern PROGRESS = Pattern.compile("(.+?)(?:\\s*:\\s*|\\s+|(?=[\\[(]))[\\[(]?(\\d{1,6})\\s*/\\s*([1-9]\\d{0,5})[\\])]?");
+    private static final Pattern ACTION = Pattern.compile("(?i)^(?:talk to|speak to|return to|visit|meet|give|bring|deliver|show|find|help)\\s+");
+    private static final Pattern BADGE = Pattern.compile("\\p{Co}\\s*|\\.$");
     private static final String ARROWS = "↑↗→↘↓↙←↖"; //clockwise from straight ahead
     private static final int MAX = 4;
 
     //the lines under the Objective heading, up to the next empty line. arrow is the heading arrow in degrees to the right
     public static List<Seen> sidebar(List<String> lines) {
         List<Seen> found = new ArrayList<>();
+        boolean[] block = lines(lines);
+        double arrow = Double.NaN;
         for (int i = 0; i < lines.size(); i++) {
-            Matcher head = HEAD.matcher(lines.get(i).trim());
-            if (!head.matches()) continue;
-            double arrow = head.group(1) == null ? Double.NaN : ARROWS.indexOf(head.group(1).charAt(0)) * 45.0;
-            for (int j = i + 1; j < lines.size() && found.size() < MAX; j++) {
-                String text = lines.get(j).trim();
-                if (text.isEmpty()) break;
-                found.add(new Seen(text, arrow));
-            }
-            break;
+            if (!block[i]) continue;
+            String text = lines.get(i).trim();
+            Matcher head = HEAD.matcher(text);
+            if (head.matches()) {
+                if (head.group(1) != null) arrow = ARROWS.indexOf(head.group(1)) * 45.0;
+            } else if (!found.isEmpty() && COUNT.matcher(text).matches()) {
+                Seen previous = found.removeLast();
+                found.add(new Seen(previous.text() + " " + text, previous.arrow()));
+            } else found.add(new Seen(text, found.isEmpty() ? arrow : Double.NaN));
         }
         return found;
     }
@@ -48,21 +61,77 @@ public class Objectives {
         for (int i = 0; i < hide.length; i++) {
             if (!HEAD.matcher(lines.get(i).trim()).matches()) continue;
             hide[i] = true;
-            for (int j = i + 1; j < hide.length && !lines.get(j).trim().isEmpty() && j - i <= MAX; j++) hide[j] = true;
+            for (int j = i + 1; j < hide.length && j - i <= MAX; j++) {
+                String text = lines.get(j).trim();
+                if (text.isEmpty() || END.matcher(text).matches()) break;
+                hide[j] = true;
+            }
             break;
         }
         return hide;
     }
 
-    //the npc named in the text, the last one when there are two like in Give X to Y. null when none
+    static String key(String text) {
+        Matcher count = PROGRESS.matcher(text.trim());
+        return Catalog.key(BADGE.matcher(count.matches() ? count.group(1) : text).replaceAll(""));
+    }
+
+    //A boss bar may supply the count while only the sidebar has the arrow.
+    static void merge(List<Seen> found, Seen boss) {
+        for (int i = 0; i < found.size(); i++) {
+            Seen side = found.get(i);
+            if (!key(side.text()).equals(key(boss.text()))) continue;
+            if (PROGRESS.matcher(boss.text()).matches() && match(boss.text()) != null)
+                found.set(i, new Seen(boss.text(), side.arrow()));
+            return;
+        }
+        found.add(boss);
+    }
+
+    //After a hand-in Hypixel reuses the greeting label, e.g. "Talk to the Bartender".
+    static Match current(String text) {
+        Match match = match(text);
+        if (match == null || match.step() != 0 || match.stop().npc().isEmpty()) return match;
+        Quest quest = match.quest();
+        int next = Progress.now().next(quest);
+        if (quest.ordered() && next >= 2 && quest.steps().get(next).npc().equals(match.stop().npc())
+            && quest.steps().get(next).place() == null) return new Match(quest, next, "");
+        return match;
+    }
+
+    //Only an entire step or an explicit server label can identify a quest. A shared NPC cannot.
+    static Match match(String text) {
+        Matcher count = PROGRESS.matcher(text.trim());
+        String total = count.matches() ? count.group(3) : null;
+        if (total != null && Integer.parseInt(count.group(2)) > Integer.parseInt(total)) return null;
+        String key = key(text);
+        if (key.isEmpty()) return null;
+        Match found = null;
+        for (Quest quest : Catalog.quests()) {
+            for (int i = 0; i < quest.steps().size(); i++) {
+                Quest.Step step = quest.steps().get(i);
+                if (!step.text().equalsIgnoreCase(key) && (step.objectives() == null ||
+                    step.objectives().stream().noneMatch(key::equalsIgnoreCase))) continue;
+                //The same action can appear in different challenges. Require a matching quota.
+                if (total != null && !List.of(step.text().split(" ")).contains(total)) continue;
+                if (found != null) return null;
+                found = new Match(quest, i, total == null ? "" : count.group(2) + "/" + total);
+            }
+        }
+        return found;
+    }
+
+    //The recipient comes last in "Give X to Y". Prefer the complete name over a suffix.
     public static Npc npcIn(String text, String island) {
         String lower = Catalog.key(text);
+        if (!ACTION.matcher(lower).find()) return null;
         String best = null;
         int bestAt = -1;
         for (String name : Catalog.npcs().keySet()) {
             int at = lower.lastIndexOf(name);
             if (at < 0 || !boundary(lower, at, name.length())) continue;
-            if (at > bestAt || at == bestAt && name.length() > best.length()) {
+            if (best == null || at + name.length() > bestAt + best.length() ||
+                at + name.length() == bestAt + best.length() && name.length() > best.length()) {
                 best = name;
                 bestAt = at;
             }
@@ -71,8 +140,8 @@ public class Objectives {
     }
 
     private static boolean boundary(String text, int at, int length) {
-        boolean before = at == 0 || !Character.isLetter(text.charAt(at - 1));
-        boolean after = at + length >= text.length() || !Character.isLetter(text.charAt(at + length));
+        boolean before = at == 0 || !Character.isLetterOrDigit(text.charAt(at - 1));
+        boolean after = at + length >= text.length() || !Character.isLetterOrDigit(text.charAt(at + length));
         return before && after;
     }
 }

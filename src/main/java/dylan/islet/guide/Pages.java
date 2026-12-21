@@ -18,6 +18,7 @@ public class Pages {
             case "item" -> ItemPage.build(font, book, id, width);
             case "stage" -> stage(font, book, id, width);
             case "npcs" -> npcs(font, book, width);
+            case "journey", "systems", "items" -> index(font, book, progress, kind, width);
             default -> home(font, book, progress, width);
         };
         return new View(boxes);
@@ -64,7 +65,6 @@ public class Pages {
         Doc doc = book.doc();
         List<Box> boxes = new ArrayList<>();
         boxes.add(new Heading(font, L.p("home.title"), width, true));
-        boxes.add(new Flow(font, L.t("home.intro"), width, Look.TEXT));
         int here = progress.here(doc), next = progress.next(doc);
         if (here >= 0) {
             Doc.Chapter chapter = doc.journey.get(here);
@@ -72,11 +72,30 @@ public class Pages {
             if (next >= 0 && next != here) text += " " + L.t("home.next", "[[#" + doc.journey.get(next).id() + "]]");
             boxes.add(new Hint(font, "tip", text, width));
         }
-        boxes.add(new Heading(font, L.p("part.journey"), width, false));
-        boxes.add(new Cards(font, chapterCards(doc, doc.journey, progress, here, next), width));
-        boxes.add(new Heading(font, L.p("part.systems"), width, false));
-        boxes.add(new Cards(font, chapterCards(doc, doc.systems, progress, -1, -1), width));
-        boxes.add(new Heading(font, L.p("home.itemsHead"), width, false));
+        var journey = chapterCards(doc, doc.journey, progress, here, next);
+        var featured = new ArrayList<Cards.Card>();
+        if (!journey.isEmpty()) featured.add(journey.get(Math.max(0, here)));
+        if (next > here) featured.add(journey.get(next));
+        boxes.add(new Cards(font, featured, width));
+        boxes.add(new Heading(font, L.p("kind.page"), width, false));
+        boxes.add(new Cards(font, List.of(
+            new Cards.Card("COMPASS", L.p("part.journey"), L.p("home.count", doc.journey.size()), "journey", 0, ""),
+            new Cards.Card("REDSTONE", L.p("part.systems"), L.p("home.count", doc.systems.size()), "systems", 0, ""),
+            new Cards.Card("DIAMOND", L.p("home.itemsHead"), L.p("home.count", book.lib().ordered.size()), "items", 0, ""),
+            new Cards.Card("AGATHA_NPC", L.p("home.npcs"), L.p("home.count", book.lib().npcs.size()), "npcs", 0, "")), width));
+        return boxes;
+    }
+
+    private static List<Box> index(Font font, Book book, Progress progress, String kind, int width) {
+        Doc doc = book.doc();
+        if (!kind.equals("items")) {
+            boolean journey = kind.equals("journey");
+            return List.of(new Heading(font, L.p("part." + kind), width, true),
+                new Cards(font, chapterCards(doc, journey ? doc.journey : doc.systems, progress,
+                    journey ? progress.here(doc) : -1, journey ? progress.next(doc) : -1), width));
+        }
+        List<Box> boxes = new ArrayList<>();
+        boxes.add(new Heading(font, L.p("home.itemsHead"), width, true));
         boxes.add(new Flow(font, L.t("home.items", book.lib().ordered.size()), width, Look.TEXT));
         List<Cards.Card> stages = new ArrayList<>();
         int[] counts = new int[doc.journey.size()];
@@ -87,7 +106,6 @@ public class Pages {
         }
         stages.add(new Cards.Card(book.lib().npcs.isEmpty() ? "" : book.lib().npcs.get(0).id, L.p("home.npcs"), L.p("home.count", book.lib().npcs.size()), "npcs", 0, ""));
         boxes.add(new Cards(font, stages, width));
-        boxes.add(new Flow(font, L.t("home.guess"), width, Look.DIM));
         return boxes;
     }
 

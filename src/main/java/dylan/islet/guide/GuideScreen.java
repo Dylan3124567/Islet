@@ -3,6 +3,7 @@ package dylan.islet.guide;
 import com.mojang.blaze3d.platform.InputConstants;
 import dylan.islet.SkyItem;
 import dylan.islet.guide.Search.Kind;
+import dylan.islet.items.Items;
 import dylan.islet.ui.Ui;
 import dylan.islet.words.Words;
 import java.net.URI;
@@ -40,7 +41,7 @@ public class GuideScreen extends Screen {
     private View view;
     private Rows results;
     private int px, py, pw, ph, bodyY, bodyH, tocW, contentX, contentW, colW, top, bottom;
-    private boolean tocOpen, dragging;
+    private boolean tocOpen, dragging, icons, translated;
     private float scroll, target;
     private long last;
     private String shown = "";
@@ -55,20 +56,24 @@ public class GuideScreen extends Screen {
 
     @Override
     protected void init() {
+        dragging = false;
         search = new EditBox(font, 0, 0, 100, HEADER - 2, L.c("search"));
         search.setHint(L.c("search"));
         search.setMaxLength(60);
         search.setResponder(this::typed);
         addRenderableWidget(search);
         layout();
-        if (book != null) ready();
+        if (book != null) {
+            syncSearch();
+            relayout();
+        }
     }
 
     private void layout() {
         int pad = width < SMALL ? 3 : 8;
-        px = pad;
+        pw = Math.min(680, width - pad * 2);
+        px = (width - pw) / 2;
         py = pad;
-        pw = width - pad * 2;
         ph = height - pad * 2;
         bodyY = py + HEADER + 10;
         bodyH = ph - HEADER - 14;
@@ -76,7 +81,7 @@ public class GuideScreen extends Screen {
         tocW = narrow ? (tocOpen ? pw - 12 : 0) : Math.clamp(pw / 4, 120, 170);
         contentX = narrow ? px + 6 : px + 6 + tocW + 6;
         contentW = px + pw - 6 - contentX;
-        colW = Math.min(contentW - 16, 560);
+        colW = Math.min(contentW - 16, 454);
         top = bodyY + 2;
         bottom = bodyY + bodyH - 2;
         int x = px + 6, y = py + 5;
@@ -102,38 +107,42 @@ public class GuideScreen extends Screen {
     //first frame with the data: opens where you were, or at the words from the command
     private void ready() {
         book.search().refresh();
-        if (query.isBlank()) {
+        if (!search.getValue().isBlank()) typed(search.getValue());
+        else if (query.isBlank()) {
             String go = progress.last.isEmpty() ? "home" : progress.last;
             if (go.startsWith("page:") && book.doc().find(go.substring(5)) == null) go = "home";
             nav.go(go, "");
             nav.scrolled(progress.scroll);
+            afterMove();
         } else {
+            setFocused(search);
             search.setValue(query);
-            typed(query);
         }
-        relayout();
-        scroll = target = nav.now.scroll();
     }
 
     private void typed(String text) {
         if (book == null) return;
+        if (!Nav.isSearch(nav.now.go())) nav.scrolled((int) target);
+        if (tocOpen) {
+            tocOpen = false;
+            layout();
+        }
         if (text.isBlank()) {
             nav.leaveSearch();
-            results = null;
         } else {
             nav.go("search:" + text, "");
-            runSearch();
         }
+        scroll = target = nav.now.scroll();
         relayout();
-        scroll = target = 0;
     }
 
     private void runSearch() {
         String query = nav.now.go().substring(7);
         List<Rows.Row> rows = new ArrayList<>();
         for (Search.Hit hit : book.search().find(query, kinds, stageFilter, RESULTS)) rows.add(row(hit.entry(), query));
+        int selected = results != null && shown.equals(nav.now.go()) ? results.selected : 0;
         results = new Rows(font, rows, colW);
-        results.selected = rows.isEmpty() ? -1 : 0;
+        results.selected = rows.isEmpty() ? -1 : Math.clamp(selected, 0, rows.size() - 1);
     }
 
     private Rows.Row row(Search.Entry entry, String query) {
@@ -179,31 +188,33 @@ public class GuideScreen extends Screen {
         if (book == null) return;
         String go = nav.now.go();
         words = Words.version();
+        icons = Items.loaded();
+        translated = book.search().translated();
         shownWidth = colW;
-        shown = go;
         if (Nav.isSearch(go)) {
-            if (results == null) runSearch();
-            else results = new Rows(font, rebuild(), colW);
+            runSearch();
             view = new View(List.of(results));
         } else {
+            results = null;
             view = Pages.of(font, book, progress, go, colW);
-            if (go.startsWith("page:")) progress.visited.add(book.doc().find(go.substring(5)).id());
+            Doc.Page page = go.startsWith("page:") ? book.doc().find(go.substring(5)) : null;
+            if (page != null) progress.visited.add(page.id());
             progress.last = go;
         }
-        if (!nav.now.find().isEmpty()) {
-            int found = view.find(nav.now.find());
-            if (found >= 0) target = Math.max(0, found - 24);
-        }
+        shown = go;
         toc.build(font, book, progress, Nav.isSearch(go) ? "" : go, tocW);
         int at = toc.where(go);
         if (at >= 0 && (at < toc.scroll || at > toc.scroll + bodyH - 30)) toc.scroll = Math.max(0, at - bodyH / 3);
+        toc.scroll = Math.min(toc.scroll, Math.max(0, toc.height() - bodyH));
         clamp();
     }
 
-    private List<Rows.Row> rebuild() {
-        List<Rows.Row> rows = new ArrayList<>();
-        for (int i = 0; i < results.count(); i++) rows.add(results.row(i));
-        return rows;
+    private void syncSearch() {
+        boolean searching = Nav.isSearch(nav.now.go());
+        search.setResponder(text -> { });
+        search.setValue(searching ? nav.now.go().substring(7) : "");
+        search.setResponder(this::typed);
+        setFocused(searching ? search : null);
     }
 
     private void open(String go) {
@@ -215,15 +226,9 @@ public class GuideScreen extends Screen {
         }
         nav.scrolled((int) target);
         nav.go(go, find);
-        if (!Nav.isSearch(go) && !search.getValue().isEmpty()) {
-            search.setResponder(text -> {
-            });
-            search.setValue("");
-            search.setResponder(this::typed);
-            results = null;
-        }
-        relayout();
-        scroll = target = find.isEmpty() ? 0 : target;
+        afterMove();
+        scroll = target = find.isEmpty() ? 0 : Math.max(0, view.find(find) - 24);
+        clamp();
     }
 
     //for tests: jumps to a place
@@ -237,26 +242,27 @@ public class GuideScreen extends Screen {
     }
 
     private void goBack() {
+        if (!nav.canBack()) return;
         nav.scrolled((int) target);
         nav.back();
         afterMove();
     }
 
     private void goForward() {
+        if (!nav.canForward()) return;
         nav.scrolled((int) target);
         nav.forward();
         afterMove();
     }
 
     private void afterMove() {
-        if (Nav.isSearch(nav.now.go())) {
-            search.setResponder(text -> {
-            });
-            search.setValue(nav.now.go().substring(7));
-            search.setResponder(this::typed);
+        if (tocOpen) {
+            tocOpen = false;
+            layout();
         }
-        relayout();
+        syncSearch();
         scroll = target = nav.now.scroll();
+        relayout();
     }
 
     @Override
@@ -264,7 +270,7 @@ public class GuideScreen extends Screen {
         if (book == null) {
             book = Guide.book();
             if (book != null) ready();
-        } else if (words != Words.version()) {
+        } else if (words != Words.version() || icons != Items.loaded() || translated != book.search().translated()) {
             book.search().refresh();
             relayout();
         }
@@ -319,17 +325,14 @@ public class GuideScreen extends Screen {
     private void content(GuiGraphicsExtractor g, Paint p, int mx, int my) {
         g.fill(contentX, bodyY, contentX + contentW, bodyY + bodyH, Look.BACK);
         int filterH = 0;
-        if (Nav.isSearch(nav.now.go())) {
-            filters(g, mx, my);
-            filterH = 20;
-        }
+        if (Nav.isSearch(nav.now.go())) filterH = filters(g, mx, my);
         top = bodyY + 2 + filterH;
         bottom = bodyY + bodyH - 2;
         clamp();
         p.top = top;
         p.bottom = bottom;
         g.enableScissor(contentX, top, contentX + contentW, bottom);
-        view.draw(p, contentX + 8, top - Math.round(scroll) + 4);
+        view.draw(p, contentX + (contentW - colW) / 2, top - Math.round(scroll) + 8);
         g.disableScissor();
         scrollbar(g);
         if (Nav.isSearch(nav.now.go()) && results != null && results.count() == 0) g.text(font, L.c("nothing"), contentX + 12, top + 8, Look.DIM, false);
@@ -348,33 +351,42 @@ public class GuideScreen extends Screen {
     private final List<Button> chips = new ArrayList<>();
 
     //what to look for, and in which part of the game
-    private void filters(GuiGraphicsExtractor g, int mx, int my) {
+    private int filters(GuiGraphicsExtractor g, int mx, int my) {
         chips.clear();
         int x = contentX + 6, y = bodyY + 3;
         for (Kind kind : Kind.values()) {
-            Component label = L.c("kind." + kind.name().toLowerCase());
+            Component label = L.c("kind." + kind.name().toLowerCase(java.util.Locale.ROOT));
             int w = font.width(label) + 10;
+            if (x + w > contentX + contentW - 6) {
+                x = contentX + 6;
+                y += 17;
+            }
             chips.add(new Button(x, y, w, 14, label, () -> toggle(kind), kinds.contains(kind)));
             x += w + 3;
         }
         Doc doc = book.doc();
         Component stage = stageFilter < 0 ? L.c("stage.any") : Component.literal(Markup.plain(doc.journey.get(stageFilter).title()));
         int w = font.width(stage) + 10;
+        if (x + w + 6 > contentX + contentW - 6) {
+            x = contentX;
+            y += 17;
+        }
         chips.add(new Button(x + 6, y, w, 14, stage, this::nextStage, stageFilter >= 0));
         for (Button chip : chips) drawButton(g, chip, mx, my);
+        return y + 17 - bodyY;
     }
 
     private void toggle(Kind kind) {
         if (kinds.contains(kind) && kinds.size() > 1) kinds.remove(kind);
         else kinds.add(kind);
-        runSearch();
+        results = null;
         relayout();
         target = scroll = 0;
     }
 
     private void nextStage() {
         stageFilter = stageFilter + 1 >= book.doc().journey.size() ? -1 : stageFilter + 1;
-        runSearch();
+        results = null;
         relayout();
         target = scroll = 0;
     }
@@ -388,7 +400,7 @@ public class GuideScreen extends Screen {
 
     private Hot hot(int mx, int my) {
         if (view == null || mx < contentX || mx >= contentX + contentW || my < top || my >= bottom || (width < SMALL && tocOpen)) return null;
-        int lx = mx - contentX - 8, ly = my - (top - Math.round(scroll) + 4);
+        int lx = mx - contentX - (contentW - colW) / 2, ly = my - (top - Math.round(scroll) + 8);
         return view.at(lx, ly, new int[2]);
     }
 
@@ -403,7 +415,7 @@ public class GuideScreen extends Screen {
     @Override
     public boolean mouseClicked(MouseButtonEvent event, boolean doubleClick) {
         int mx = (int) event.x(), my = (int) event.y();
-        if (book == null) return false;
+        if (book == null || event.button() != InputConstants.MOUSE_BUTTON_LEFT) return false;
         for (Button b : buttons) {
             if (mx >= b.x && my >= b.y && mx < b.x + b.w && my < b.y + b.h) {
                 b.run.run();
@@ -412,7 +424,7 @@ public class GuideScreen extends Screen {
         }
         if (super.mouseClicked(event, doubleClick)) return true;
         for (Button b : chips) {
-            if (mx >= b.x && my >= b.y && mx < b.x + b.w && my < b.y + b.h && Nav.isSearch(nav.now.go())) {
+            if (!tocOpen && mx >= b.x && my >= b.y && mx < b.x + b.w && my < b.y + b.h && Nav.isSearch(nav.now.go())) {
                 b.run.run();
                 return true;
             }
@@ -434,7 +446,7 @@ public class GuideScreen extends Screen {
             return true;
         }
         Hot hot = hot(mx, my);
-        if (hot != null && !hot.go().isEmpty() && event.button() == InputConstants.MOUSE_BUTTON_LEFT) {
+        if (hot != null && !hot.go().isEmpty()) {
             go(hot.go());
             return true;
         }
@@ -495,9 +507,15 @@ public class GuideScreen extends Screen {
     public boolean keyPressed(KeyEvent event) {
         int key = event.input();
         if (key == InputConstants.KEY_ESCAPE) {
+            if (tocOpen) {
+                tocOpen = false;
+                layout();
+                relayout();
+                return true;
+            }
             if (!search.getValue().isEmpty()) {
                 search.setValue("");
-                search.setFocused(false);
+                setFocused(null);
                 return true;
             }
             onClose();
@@ -532,7 +550,7 @@ public class GuideScreen extends Screen {
             clamp();
             return true;
         }
-        if (listing && event.isConfirmation() && search.isFocused()) {
+        if (listing && event.isConfirmation()) {
             Rows.Row row = results.row(results.selected);
             if (row != null) go(row.go());
             return true;

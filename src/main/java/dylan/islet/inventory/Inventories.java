@@ -18,6 +18,10 @@ public class Inventories {
         keys = Settings.add("keys", new KeySettings());
 
         Profile.setup();
+        Profile.onChange(id -> {
+            Pet.reset();
+            SackRow.reset();
+        });
         Saved.setup();
         Keys.setup();
         ClientTickEvents.END_CLIENT_TICK.register(mc -> {

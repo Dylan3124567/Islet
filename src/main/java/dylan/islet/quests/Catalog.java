@@ -28,6 +28,10 @@ public class Catalog {
     private static JsonArray warps = new JsonArray();
 
     public static void load() {
+        CATEGORIES.clear();
+        QUESTS.clear();
+        NPCS.clear();
+        ISLAND_NAMES.clear();
         try {
             for (JsonElement cat : read("index.json").getAsJsonArray()) {
                 CATEGORIES.add(cat.getAsString());
@@ -77,6 +81,9 @@ public class Catalog {
 
     //the island id for what the tab list calls the area, empty when it is not one of them
     public static String islandId(String name) {
+        if (name.equalsIgnoreCase("Your Island")) return "dynamic";
+        if (name.equalsIgnoreCase("Hub Island")) return "hub";
+        if (name.equalsIgnoreCase("Gold Mine")) return "mining_1";
         for (var entry : ISLAND_NAMES.entrySet()) {
             if (entry.getValue().equalsIgnoreCase(name.trim())) return entry.getKey();
         }
@@ -120,6 +127,7 @@ public class Catalog {
 
     //the warp command that lands on that island, empty when there is none
     public static String warp(String island) {
+        if (island.equals("hub")) return "hub";
         for (JsonElement element : warps) {
             JsonObject warp = element.getAsJsonObject();
             if (warp.get("mode").getAsString().equals(island)) return warp.get("warp").getAsString();

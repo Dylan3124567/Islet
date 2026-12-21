@@ -6,6 +6,9 @@ import com.mojang.serialization.JsonOps;
 import dylan.islet.Skyblock;
 import dylan.islet.items.Items;
 import dylan.islet.items.Keys;
+import dylan.islet.items.Recipe;
+import dylan.islet.items.jei.Sync;
+import dylan.islet.items.jei.Types;
 import java.io.InputStreamReader;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
@@ -93,7 +96,16 @@ public class ItemsTest implements FabricClientGameTest {
             int back = context.computeOnClient(mc -> filtered().size());
             System.out.println("jei back on vanilla: " + back + " items");
             if (back < 1000) throw new AssertionError("vanilla items did not come back");
-            context.runOnClient(mc -> Skyblock.set(true));
+            context.runOnClient(mc -> {
+                var runtime = JeiHandle.runtime;
+                var crafting = Types.of(Recipe.Kind.CRAFTING);
+                long before = runtime.getRecipeManager().createRecipeLookup(crafting).includeHidden().get().count();
+                Skyblock.set(true);
+                Sync.start(runtime); //simulate retry after JEI already accepted recipes
+                long after = runtime.getRecipeManager().createRecipeLookup(crafting).includeHidden().get().count();
+                if (before == 0 || before != after) throw new AssertionError("JEI retry changed crafting count from " + before + " to " + after);
+            });
+            waitFor(context, () -> filtered().stream().anyMatch(stack -> !Keys.of(stack).isEmpty()), "JEI to re-show SkyBlock items");
         });
     }
 

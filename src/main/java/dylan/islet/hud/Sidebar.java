@@ -17,6 +17,7 @@ public class Sidebar {
     public static boolean[] read(List<String> lines, Stats stats) {
         boolean[] keep = new boolean[lines.size()];
         stats.rift = false;
+        stats.location = stats.server = stats.date = stats.time = stats.purse = stats.bits = "";
         for (int i = 0; i < keep.length; i++) {
             String line = lines.get(i).trim();
             keep[i] = !line.isEmpty() && !take(line, stats);

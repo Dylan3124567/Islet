@@ -132,20 +132,15 @@ public class Frame {
     //items and pictures of the spots that arent slots of the menu. relative to the panel, mouse is absolute
     public static void gear(GuiGraphicsExtractor g, Font font, int left, int top, int mouseX, int mouseY, boolean worn) {
         Minecraft mc = Minecraft.getInstance();
-        Saved saved = Saved.current();
         if (worn) {
             for (int i = 0; i < 4; i++) item(g, font, mc.player.getItemBySlot(WORN[i]), armor(i), null);
             item(g, font, mc.player.getOffhandItem(), offhand(), null);
         }
         if (Inventories.inventory.equipment) {
-            for (int i = 0; i < 4; i++) {
-                Identifier icon = Islet.id("slot/" + BAUBLES[i]);
-                if (!saved.equipmentKnown) item(g, font, ItemStack.EMPTY, bauble(i), icon, 0x70FFFFFF);
-                else item(g, font, saved.equipment[i], bauble(i), icon);
-            }
+            for (int i = 0; i < 4; i++) equipment(g, font, i, bauble(i));
         }
         if (Inventories.inventory.pet) {
-            ItemStack stack = Pet.stack(saved);
+            ItemStack stack = Pet.stack(Saved.current());
             item(g, font, stack, pet(), PET, Pet.name().isEmpty() && stack.isEmpty() ? 0x70FFFFFF : 0xFFFFFFFF);
         }
         Spot hover = at(left, top, mouseX, mouseY, worn);
@@ -153,6 +148,11 @@ public class Frame {
             int[] spot = place(hover);
             g.fill(spot[0], spot[1], spot[0] + 16, spot[1] + 16, HOVER);
         }
+    }
+
+    static void equipment(GuiGraphicsExtractor g, Font font, int index, int[] spot) {
+        Saved saved = Saved.current();
+        item(g, font, saved.equipment[index], spot, Islet.id("slot/" + BAUBLES[index]), saved.equipmentKnown ? 0xFFFFFFFF : 0x70FFFFFF);
     }
 
     private static void item(GuiGraphicsExtractor g, Font font, ItemStack stack, int[] spot, Identifier empty) {
@@ -196,19 +196,17 @@ public class Frame {
         for (int i = 0; !worn && i < 3; i++) {
             if (over(left, top, quick(i), mouseX, mouseY)) return new Spot("quick", i);
         }
-        if (!worn && inCraft(left, top, mouseX, mouseY)) return new Spot("craft", 0);
+        if (!worn) {
+            for (int i = 0; i < 9; i++) {
+                if (over(left, top, grid(i), mouseX, mouseY)) return new Spot("craft", i);
+            }
+            if (over(left, top, output(), mouseX, mouseY)) return new Spot("craft", -1);
+        }
         return null;
     }
 
     private static boolean over(int left, int top, int[] spot, double mouseX, double mouseY) {
         return mouseX >= left + spot[0] - 1 && mouseX < left + spot[0] + 17 && mouseY >= top + spot[1] - 1 && mouseY < top + spot[1] + 17;
-    }
-
-    //the nine cells and the result
-    private static boolean inCraft(int left, int top, double mouseX, double mouseY) {
-        double x = mouseX - left;
-        double y = mouseY - top;
-        return y >= row(0) - 1 && y < row(2) + 17 && (x >= col(4) - 1 && x < col(6) + 17 || x >= col(8) - 1 && x < col(8) + 17);
     }
 
     public static void tooltip(GuiGraphicsExtractor g, Font font, Spot spot, int mouseX, int mouseY) {

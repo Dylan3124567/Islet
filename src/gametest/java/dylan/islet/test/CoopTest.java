@@ -16,6 +16,7 @@ import dylan.islet.inventory.Commands;
 import dylan.islet.popups.Social;
 import dylan.islet.ui.SettingsScreen;
 import java.awt.image.BufferedImage;
+import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 import java.io.OutputStream;
 import java.net.InetAddress;
@@ -26,6 +27,7 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.security.GeneralSecurityException;
 import java.security.MessageDigest;
+import java.util.Arrays;
 import java.util.HexFormat;
 import java.util.List;
 import java.util.Map;
@@ -33,12 +35,17 @@ import java.util.UUID;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.CopyOnWriteArrayList;
 import java.util.concurrent.Executors;
+import javax.imageio.IIOImage;
+import javax.imageio.ImageIO;
 import net.fabricmc.fabric.api.client.gametest.v1.FabricClientGameTest;
 import net.fabricmc.fabric.api.client.gametest.v1.context.ClientGameTestContext;
 import net.fabricmc.loader.api.FabricLoader;
 import net.fabricmc.loader.api.Version;
 import net.fabricmc.loader.api.VersionParsingException;
 import net.minecraft.client.Minecraft;
+import net.minecraft.client.gui.components.EditBox;
+import net.minecraft.client.input.MouseButtonEvent;
+import net.minecraft.client.input.MouseButtonInfo;
 import net.minecraft.network.chat.Component;
 
 //the co-op chat with a relay, a translator and a github of our own, nothing leaves this computer
@@ -161,6 +168,57 @@ public class CoopTest implements FabricClientGameTest {
         check(Coop.lines().get(5).text.equals("kkkk"), "the messages are in the wrong order");
         check(Coop.lines().stream().noneMatch(line -> line.text.contains("stranger")), "a stranger got in");
         context.takeScreenshot("coop_chat");
+        Line retry = Coop.lines().getLast();
+        context.runOnClient(mc -> Coop.post(retry));
+        wait(context, "a full relay prevented retry", () -> retry.sent && !retry.failed);
+        emojis(context);
+    }
+
+    private void emojis(ClientGameTestContext context) {
+        var input = context.getInput();
+        input.typeChars("go :heart: !");
+        input.pressKey(InputConstants.KEY_LEFT);
+        click(context, 208, 1);
+        context.waitTicks(3);
+        context.takeScreenshot("coop_emoji_picker");
+        context.runOnClient(mc -> {
+            var screen = mc.gui.screen();
+            int tall = Math.clamp(screen.height - 24, 150, 260);
+            var shiftClick = new MouseButtonEvent(screen.width / 2 - 150 + 69, (screen.height - tall) / 2 + tall - 70,
+                new MouseButtonInfo(InputConstants.MOUSE_BUTTON_LEFT, InputConstants.MOD_SHIFT));
+            check(screen.mouseClicked(shiftClick, false), "Shift-click missed the picker");
+        });
+        click(context, 69, 2);
+        String message = "go ❤ 😂😂!";
+        check(context.computeOnClient(mc -> mc.gui.screen().getFocused() instanceof EditBox box && box.getValue().equals(message)), "emoji did not insert at cursor");
+        input.pressKey(InputConstants.KEY_RETURN);
+        wait(context, "emoji message not sent", () -> Coop.lines().getLast().text.equals(message) && Coop.lines().getLast().sent);
+        check(Coop.room().open(heard.getLast().body()).contains(message), "emoji lost in transit");
+        input.typeChars("draft");
+        input.pressKey(InputConstants.KEY_UP);
+        check(context.computeOnClient(mc -> ((EditBox) mc.gui.screen().getFocused()).getValue().equals(message)), "failed to recall emoji");
+        input.pressKey(InputConstants.KEY_DOWN);
+        context.runOnClient(mc -> {
+            EditBox box = (EditBox) mc.gui.screen().getFocused();
+            check(box.getValue().equals("draft"), "lost draft");
+            box.setValue("a".repeat(Line.LONGEST - 1));
+        });
+        click(context, 208, 1);
+        input.pressKey(InputConstants.KEY_RIGHT); //wink
+        input.pressKey(InputConstants.KEY_RETURN);
+        context.runOnClient(mc -> {
+            EditBox box = (EditBox) mc.gui.screen().getFocused();
+            check(box.getValue().equals("a".repeat(Line.LONGEST - 1)), "split a surrogate pair");
+            box.setHighlightPos(Line.LONGEST - 2);
+        });
+        input.pressKey(InputConstants.KEY_RETURN);
+        context.runOnClient(mc -> {
+            EditBox box = (EditBox) mc.gui.screen().getFocused();
+            check(box.getValue().equals("a".repeat(Line.LONGEST - 2) + "😉"), "failed to replace selection at limit");
+            box.setValue("");
+        });
+        context.waitTicks(3);
+        context.takeScreenshot("coop_emoji_chat");
     }
 
     //with the chat closed a message is a card, and J opens the chat
@@ -192,47 +250,139 @@ public class CoopTest implements FabricClientGameTest {
         check(room.equals(Coop.room()), "J didnt join");
     }
 
-    //the real language file when its folder is in ISLET_LANGUAGES, else one that cant be read
+    //The first message has to wait for its pack. With no fixtures, exercise the broken pack path.
     private void local(ClientGameTestContext context) {
         String real = System.getenv("ISLET_LANGUAGES");
         String name = "translate-pb_en-1_9_islet.argosmodel";
+        String reverse = "translate-en_pb-1_9_islet.argosmodel";
         try {
             releases.put(name, real == null ? new byte[3_000_000] : Files.readAllBytes(Path.of(real, name)));
+            releases.put(reverse, real == null ? new byte[3_000_000] : Files.readAllBytes(Path.of(real, reverse)));
         } catch (IOException e) {
             throw new AssertionError(e);
         }
+        String before = asked;
         Path file = FabricLoader.getInstance().getConfigDir().resolve("islet/languages").resolve(name);
         context.runOnClient(mc -> {
             Social.clear();
             Coop.settings.local = true;
         });
-        friend("bora fazer a masmorra?", false);
+        friend("vc viu quanto ta custando a picareta?", false);
         wait(context, "never started to download", () -> Languages.done() > 0.3);
         context.takeScreenshot("coop_download");
         wait(context, "the language never got here", () -> Files.exists(file));
+        wait(context, "first local message stalled", () -> !Coop.lines().getLast().translating);
+        check(Coop.lines().getLast().translated.equals(real == null ? "" : "did you see how much the pickaxe is costing?"), "first message missed the local translator");
         context.waitTicks(20);
         context.takeScreenshot("coop_downloaded");
-        String before = asked;
         int count = Coop.lines().size();
         friend("eu coloquei os diamantes no baú kkkk ;-;", false);
+        wait(context, "second translation stalled", () -> Coop.lines().size() > count && !Coop.lines().getLast().translating);
         if (real != null) {
-            wait(context, "didnt translate it here", () -> Coop.lines().size() > count && !Coop.lines().getLast().translated.isEmpty());
             check(Coop.lines().getLast().translated.equals("I put the diamonds in the chest lmao ;-;"), "it says " + Coop.lines().getLast().translated);
-            check(asked.equals(before), "the website got asked anyway");
             for (String text : List.of("vc viu quanto ta custando a picareta?", "pega o Hyperion no bau. eu to na ilha, vc vem?", "😂 morri de novo")) friend(text, false);
             wait(context, "stopped translating", () -> Coop.lines().size() == count + 4 && !Coop.lines().getLast().translated.isEmpty());
             context.waitTicks(10);
             context.takeScreenshot("coop_local");
         } else {
-            context.waitTicks(40);
-            friend("bora fazer a masmorra?", false);
-            wait(context, "a broken file stopped the translating", () -> !Coop.lines().getLast().translated.isEmpty());
+            check(Coop.lines().getLast().translated.isEmpty(), "a broken pack changed the original");
         }
+        Line both = new Line(UUID.randomUUID(), "Robin", "pt_br", "morri de novo kkkkkk");
+        both.local = true;
+        take(Coop.room().topic(), Coop.room().seal(both.pack()), null);
+        wait(context, "both-offline translation stalled", () -> Coop.lines().getLast().id.equals(both.id) && !Coop.lines().getLast().translating);
+        check(Coop.lines().getLast().translated.equals(real == null ? "" : "I died again lmao"), "both-offline translation was wrong");
+        //Offline when first sent, or newly enabled before a retry. Preserve the stricter choice.
+        for (boolean first : new boolean[] {true, false}) {
+            full = true;
+            context.runOnClient(mc -> {
+                Coop.settings.local = first;
+                Coop.send("check the chest");
+            });
+            wait(context, "a retry was not offered", () -> Coop.lines().getLast().failed);
+            full = false;
+            String id = Coop.lines().getLast().id;
+            int sent = heard.size();
+            context.runOnClient(mc -> {
+                Coop.settings.local = !first;
+                Coop.post(Coop.lines().getLast());
+            });
+            wait(context, "message never retried", () -> heard.size() > sent && Coop.lines().getLast().sent);
+            Line copy = Line.unpack(Coop.room().open(heard.getLast().body()), 0);
+            check(copy.local && copy.id.equals(id), "a retry lost the offline request");
+        }
+        try {
+            Path other = Files.createTempFile(file.getParent(), "translate-xx_yy-", ".argosmodel");
+            context.runOnClient(mc -> {
+                Coop.settings.local = false;
+                mc.gui.setScreen(null);
+            });
+            context.waitTicks(25);
+            check(Files.exists(file), "an offline peer still needs this pack");
+            context.runOnClient(mc -> Coop.settings.translate = false);
+            wait(context, "unused pack remained after disabling translation", () -> !Files.exists(file));
+            context.runOnClient(mc -> Coop.settings.translate = true);
+            context.waitTicks(2);
+            check(Files.deleteIfExists(other), "removed an unrelated translation model");
+        } catch (IOException e) {
+            throw new AssertionError(e);
+        }
+        //Replay the sent packet as the other player, with only the sender requesting offline.
+        String original = context.computeOnClient(mc -> mc.getLanguageManager().getSelected());
+        context.runOnClient(mc -> mc.getLanguageManager().setSelected("pt_br"));
+        try {
+            Line peer = Line.unpack(Coop.room().open(heard.getLast().body()), 0);
+            peer.id = UUID.randomUUID().toString();
+            peer.who = UUID.nameUUIDFromBytes("friend".getBytes());
+            peer.name = "Robin";
+            take(Coop.room().topic(), Coop.room().seal(peer.pack()), null);
+            wait(context, "peer-only local translation stalled", () -> Coop.lines().getLast().id.equals(peer.id) && !Coop.lines().getLast().translating);
+            context.waitTicks(25);
+            check(!Coop.settings.local && Files.exists(file.resolveSibling(reverse)), "sender-only pack was cancelled or purged");
+            check(Coop.lines().getLast().translated.equals(real == null ? "" : "verifique o baú"), "sender's offline request was ignored");
+        } finally {
+            context.runOnClient(mc -> mc.getLanguageManager().setSelected(original));
+        }
+        Line unsupported = new Line(UUID.randomUUID(), "Robin", "de_de", "Guten Tag!");
+        unsupported.local = true;
+        take(Coop.room().topic(), Coop.room().seal(unsupported.pack()), null);
+        wait(context, "unsupported pair stalled", () -> Coop.lines().getLast().id.equals(unsupported.id) && !Coop.lines().getLast().translating);
+        check(Coop.shown(Coop.lines().getLast()).equals(unsupported.text), "unsupported language changed");
+        context.runOnClient(mc -> Translate.ask(Coop.lines().getLast(), () -> {}));
+        wait(context, "manual offline retry stalled", () -> !Coop.lines().getLast().translating);
+        context.runOnClient(mc -> {
+            Coop.settings.local = true;
+            Coop.settings.translate = false;
+        });
+        friend("vc viu quanto ta custando a picareta?", false);
+        wait(context, "disabled translation blocked delivery", () -> Coop.lines().getLast().text.equals("vc viu quanto ta custando a picareta?"));
         context.runOnClient(mc -> {
             Coop.settings.local = false;
-            mc.gui.setScreen(null);
+            Translate.ask(Coop.lines().getLast(), () -> {});
         });
-        wait(context, "the file is still there", () -> !Files.exists(file));
+        context.waitTicks(25);
+        check(Coop.lines().getLast().translated.isEmpty() && asked.equals(before), "offline or disabled message reached MyMemory");
+        context.runOnClient(mc -> {
+            Coop.settings.translate = true;
+            Translate.ask(Coop.lines().getLast(), () -> {});
+        });
+        wait(context, "manual translation stalled", () -> !Coop.lines().getLast().translating);
+        check(asked.equals(before), "a manual retry lost the original receiver's offline preference");
+        check(Coop.lines().getLast().translated.equals(real == null ? "" : "did you see how much the pickaxe is costing?"), "manual retry ignored the local pack");
+        //Switch rooms during a peer-requested download. Ignore its completion in the next room.
+        String cancelled = "translate-fr_en-1_9_islet.argosmodel";
+        releases.put(cancelled, new byte[100_000]);
+        Line previous = new Line(UUID.randomUUID(), "Robin", "fr_fr", "Bonjour");
+        previous.local = true;
+        take(Coop.room().topic(), Coop.room().seal(previous.pack()), null);
+        wait(context, "peer download never began", () -> Languages.done() > 0.1);
+        Line pending = context.computeOnClient(mc -> Coop.lines().getLast());
+        context.runOnClient(mc -> {
+            Coop.make();
+            Social.clear();
+        });
+        wait(context, "room change left a queued translation", () -> !pending.translating && Coop.online());
+        check(Coop.lines().size() == 1 && Coop.lines().getFirst().joined() && !Files.exists(file.resolveSibling(cancelled)) && asked.equals(before), "stale translation in a new room");
         context.runOnClient(mc -> mc.gui.setScreen(new SettingsScreen(null, "coop")));
         context.waitTicks(5);
         context.takeScreenshot("coop_settings");
@@ -261,6 +411,14 @@ public class CoopTest implements FabricClientGameTest {
             check(Updates.look(own, mine, "26.3").equals("0.2.0") && Files.size(next) == 5_000_000, "didnt get the new one");
             Updates.cleanup(own);
             check(Files.exists(own), "removed the one thats running");
+            Path marker = FabricLoader.getInstance().getConfigDir().resolve("islet/replaced.txt");
+            for (String other : List.of("jei.jar", "islet-0.1.0+26.4.jar", "islet-0.3.0+26.3.jar")) {
+                Path unrelated = Files.writeString(mods.resolve(other), "unrelated");
+                Files.writeString(marker, other);
+                Updates.cleanup(next);
+                check(Files.exists(unrelated), "updater removed " + other);
+            }
+            Files.writeString(marker, own.getFileName().toString());
             Updates.cleanup(next);
             check(!Files.exists(own) && Files.exists(next), "the old one is still there");
         } catch (IOException | InterruptedException | VersionParsingException e) {
@@ -329,6 +487,10 @@ public class CoopTest implements FabricClientGameTest {
         take(room.topic(), room.seal(line.pack()), room.seal(packed));
         wait(context, "the picture never came", () -> java.nio.file.Files.exists(Pictures.file(line)));
         //one thats gone by now, and a name that wants to get out of the folder
+        Line missing = new Line(line.who, "Robin", "en_us", "");
+        missing.wide = missing.high = 100;
+        take(room.topic(), room.seal(missing.pack()), null);
+        wait(context, "missing attachment kept loading", () -> Coop.lines().getLast().id.equals(missing.id) && Coop.lines().getLast().gone);
         Line gone = new Line(line.who, "Robin", "en_us", "");
         gone.wide = gone.high = 300;
         take(room.topic(), room.seal(gone.pack()), new byte[0]);
@@ -351,7 +513,7 @@ public class CoopTest implements FabricClientGameTest {
         check(Pictures.read(room.open(mine.file())).getWidth() == 1600, "the picture came out wrong");
         context.waitTicks(30);
         context.takeScreenshot("coop_pictures");
-        check(Coop.lines().stream().anyMatch(old -> old.gone), "didnt notice one is gone");
+        check(Coop.lines().stream().anyMatch(old -> old.id.equals(gone.id) && old.gone), "didnt notice one is gone");
         double[] at = context.computeOnClient(mc -> new double[] {mc.getWindow().getWidth() / 2.0 + 200, mc.getWindow().getHeight() / 2.0 + 150});
         context.getInput().setCursorPos(at[0], at[1]);
         context.waitTicks(2);
@@ -363,6 +525,7 @@ public class CoopTest implements FabricClientGameTest {
         context.runOnClient(mc -> mc.gui.screen().onFilesDrop(List.of(mc.gameDirectory.toPath().resolve("options.txt"))));
         context.waitTicks(40);
         context.takeScreenshot("coop_notapicture");
+        gifs(context, room, line.who);
         System.out.println("a picture on the clipboard: " + context.computeOnClient(mc -> org.lwjgl.sdl.SDLClipboard.SDL_HasClipboardData("image/bmp")));
         java.nio.file.Path kept = Pictures.file(line);
         context.runOnClient(mc -> Coop.join(room));
@@ -372,13 +535,85 @@ public class CoopTest implements FabricClientGameTest {
         context.waitTicks(20);
     }
 
-    //the camera is 1, the green button above it is 3
+    private void gifs(ClientGameTestContext context, Room room, UUID friend) {
+        try {
+            var bytes = new ByteArrayOutputStream();
+            var writer = ImageIO.getImageWritersByFormatName("gif").next();
+            try (var output = ImageIO.createImageOutputStream(bytes)) {
+                writer.setOutput(output);
+                writer.prepareWriteSequence(null);
+                for (int color : new int[] {0xF34387, 0xF9BE42, 0x33EADB, 0x9E75FE}) {
+                    var tile = new BufferedImage(128, 96, BufferedImage.TYPE_INT_RGB);
+                    for (int y = 0; y < 96; y++) for (int x = 0; x < 128; x++)
+                        tile.setRGB(x, y, Math.abs(x - 64) + Math.abs(y - 48) < 40 ? color : 0x231339);
+                    writer.writeToSequence(new IIOImage(tile, null, null), null);
+                }
+                writer.endWriteSequence();
+            } finally {
+                writer.dispose();
+            }
+            byte[] gif = bytes.toByteArray();
+            Path sample = Files.createTempFile(FabricLoader.getInstance().getGameDir(), "sample", ".gif");
+            try {
+                Files.write(sample, gif);
+                context.runOnClient(mc -> mc.gui.screen().onFilesDrop(List.of(sample)));
+                context.waitTicks(30);
+                click(context, 208, 1);
+                context.getInput().pressKey(InputConstants.KEY_RETURN);
+                context.getInput().typeChars(" :fire:");
+                context.waitTicks(3);
+                context.takeScreenshot("coop_gif_preview");
+                int before = heard.size();
+                context.getInput().pressKey(InputConstants.KEY_RETURN);
+                wait(context, "GIF did not send", () -> heard.size() > before && Coop.lines().getLast().sent);
+                check(Coop.lines().getLast().text.equals("😀 🔥"), "GIF caption lost its emoji");
+                byte[] sent = heard.getLast().file();
+                check(sent != null && !Arrays.equals(sent, gif) && Arrays.equals(gif, room.open(sent)), "GIF changed or sent without encryption");
+            } finally {
+                Files.deleteIfExists(sample);
+            }
+            Line reply = new Line(friend, "Robin", "en_us", "");
+            reply.wide = 128;
+            reply.high = 96;
+            take(room.topic(), room.seal(reply.pack()), room.seal(gif));
+            wait(context, "GIF did not download", () -> Files.exists(Pictures.file(reply)));
+            check(Arrays.equals(gif, Files.readAllBytes(Pictures.file(reply))), "received GIF changed");
+            context.waitTicks(15);
+            context.takeScreenshot("coop_gif_chat");
+            context.getInput().setCursorPos(650, 600);
+            context.waitTicks(2);
+            context.getInput().pressMouse(InputConstants.MOUSE_BUTTON_LEFT);
+            context.waitTicks(12);
+            int first = middle(context.takeScreenshot("coop_gif_zoom"));
+            int next = first;
+            for (int i = 0; i < 5 && first == next; i++) {
+                context.waitTicks(3 + i);
+                next = middle(context.takeScreenshot("coop_gif_frame" + i));
+            }
+            check(first != next, "GIF is frozen");
+            context.getInput().pressKey(InputConstants.KEY_SPACE);
+            context.waitTicks(3);
+            int paused = middle(context.takeScreenshot("coop_gif_paused"));
+            context.waitTicks(6);
+            check(paused == middle(context.takeScreenshot("coop_gif_still")), "GIF did not pause");
+            context.getInput().pressKey(InputConstants.KEY_ESCAPE);
+        } catch (IOException e) {
+            throw new AssertionError(e);
+        }
+    }
+
+    private static int middle(Path screenshot) throws IOException {
+        var image = ImageIO.read(screenshot.toFile());
+        return image.getRGB(image.getWidth() / 2, image.getHeight() / 2);
+    }
+
+    //1 for the composer controls, 2 for emoji, 3 for the screenshot button
     private static void click(ClientGameTestContext context, int x, int what) {
         double[] at = context.computeOnClient(mc -> {
             var screen = mc.gui.screen();
             int tall = Math.clamp(screen.height - 24, 150, 260);
             double scale = mc.getWindow().getGuiScale();
-            int y = (screen.height - tall) / 2 + tall - (what == 1 ? 19 : 84);
+            int y = (screen.height - tall) / 2 + tall - (what == 1 ? 19 : what == 2 ? 70 : 84);
             return new double[] {(screen.width / 2 - 150 + x + (what == 1 ? 14 : 0)) * scale, y * scale};
         });
         context.getInput().setCursorPos(at[0], at[1]);

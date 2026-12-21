@@ -58,9 +58,9 @@ public class Widgets {
         return Hud.editing ? List.of(text("Slayer Quest", ChatFormatting.LIGHT_PURPLE), text("Boss slain!", ChatFormatting.GREEN), text("Objective: Mine", ChatFormatting.YELLOW)) : Hud.board.stream().map(Words::line).toList();
     }
 
-    private static final Pattern SKILL = Pattern.compile("(.+?) (\\d+|[IVXL]+): ([\\d.]+)%");
+    private static final Pattern SKILL = Pattern.compile("(.+?) (\\d+|[IVXL]+): (\\d{1,3}(?:\\.\\d+)?)%");
     private static final Pattern MINION = Pattern.compile("(\\d+)x (.+?) \\[(.+)]");
-    private static final Pattern PERCENT = Pattern.compile("(.*?)\\(?(\\d+)%\\)?");
+    private static final Pattern PERCENT = Pattern.compile("(.*?)\\(?(\\d{1,3})%\\)?");
     private static final Pattern STAT = Pattern.compile("(.+?): ?(.+)");
     private static final Map<String, String> ICONS = Map.of("Skills", "skills", "Event", "calendar", "Fire Sales", "calendar", "Election", "calendar", "Stats", "equipment");
 

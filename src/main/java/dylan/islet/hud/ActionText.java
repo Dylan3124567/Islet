@@ -17,7 +17,7 @@ public class ActionText extends Widget {
 
     @Override
     public boolean shows() {
-        return Hud.actionTime > 0 && !text().getString().isBlank();
+        return Hud.settings.replaceActionBar && Hud.actionTime > 0 && !text().getString().isBlank();
     }
 
     @Override

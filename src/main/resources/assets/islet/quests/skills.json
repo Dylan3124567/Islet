@@ -1,5 +1,39 @@
 [
  {
+  "id": "enchant_pickaxe",
+  "ordered": true,
+  "name": "Enchant a Pickaxe",
+  "category": "skills",
+  "island": "mining_2",
+  "npc": "Elder Paige",
+  "story": "Use the enchanting table behind Elder Paige in the Enchanted Cultgrounds.",
+  "npcs": ["Elder Paige"],
+  "place": "Enchanted Cultgrounds",
+  "requires": [],
+  "steps": [
+   {"text": "Enchant a Pickaxe", "npc": "Elder Paige", "place": "Enchanted Cultgrounds", "at": [-43, 108, -512]},
+   {"text": "Talk to Elder Paige", "npc": "Elder Paige"}
+  ],
+  "rewards": [{"text": "75 Enchanting XP"}, {"text": "5 SkyBlock XP"}]
+ },
+ {
+  "id": "personal_compactor",
+  "ordered": true,
+  "name": "Craft a Personal Compactor",
+  "category": "skills",
+  "island": "mining_2",
+  "npc": "Redstone Miner",
+  "story": "Check your Redstone Dust collection for the Personal Mining Compactor recipe.",
+  "npcs": ["Redstone Miner"],
+  "place": "Redstone Caverns",
+  "requires": [],
+  "steps": [
+   {"text": "Craft a Personal Compactor", "npc": ""},
+   {"text": "Talk to the Redstone Miner", "npc": "Redstone Miner"}
+  ],
+  "rewards": []
+ },
+ {
   "id": "relic_hunting",
   "name": "Relic Hunting",
   "category": "skills",
@@ -106,6 +140,7 @@
    },
    {
     "text": "Travel to the Crimson Isle",
+    "island": "crimson_isle",
     "npc": ""
    }
   ],

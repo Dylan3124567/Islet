@@ -10,7 +10,7 @@ import java.util.regex.Pattern;
 public class TabList {
     private static final Pattern LEVEL = Pattern.compile("SB Level: \\[(\\d+)] (\\S+) XP");
     private static final Pattern PET = Pattern.compile("\\[Lvl (\\d+)] (.+)");
-    private static final Pattern PET_XP = Pattern.compile("(\\S+) XP \\(([\\d.]+)%\\)");
+    private static final Pattern PET_XP = Pattern.compile("(\\S+) XP \\((\\d{1,3}(?:\\.\\d+)?)%\\)");
     private static final Pattern KEY = Pattern.compile("([A-Z][A-Za-z ']*?): ?(.*)");
     private static final int MAX_LINES = 3; //of each section, the election lists every candidate
 

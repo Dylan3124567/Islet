@@ -47,12 +47,12 @@ public class Ways {
     public static String token(Library lib, String token) {
         String id = Library.base(token);
         int count = Library.count(token);
-        if (id.equals("SKYBLOCK_COIN")) return L.t("coins", L.coins((long) Double.parseDouble(token.substring(token.lastIndexOf(':') + 1))));
+        if (id.equals("SKYBLOCK_COIN")) return L.t("coins", L.coins(token.equals(id) ? 1 : (long) Double.parseDouble(token.substring(id.length() + 1))));
         String name = lib.items.containsKey(id) ? "[[" + id + "]]" : id;
         return count > 1 ? count + "x " + name : name;
     }
 
-    private static String tokens(Library lib, List<String> list) {
+    static String tokens(Library lib, List<String> list) {
         List<String> parts = new ArrayList<>();
         for (String each : list) if (!each.isEmpty()) parts.add(token(lib, each));
         return String.join(", ", parts);
@@ -82,6 +82,10 @@ public class Ways {
             }
             canvas.slot(x, y, in);
             x += Canvas.STEP;
+        }
+        if (x + 90 > width) {
+            x = 6;
+            y += Canvas.STEP;
         }
         canvas.arrow(x + 2, y + 5);
         canvas.slot(x + 22, y, recipe.out().get(0));

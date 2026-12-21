@@ -43,6 +43,14 @@ class BookTest {
     }
 
     @Test
+    void literalNumbersAndMissingCaptures() {
+        Book book = Book.read("pt", new StringReader("{\"100% renewable energy!\":\"Energia 100% renovável!\", \"Get {1}!\":\"Pegue {2}!\"}"));
+        assertEquals("Energia 100% renovável!", book.find(runs("100% renewable energy!")).plain());
+        assertNull(book.shape(runs("Get Wheat!"), name -> name));
+        assertNull(book.find(runs("")));
+    }
+
+    @Test
     void takesNamesApart() {
         Words.settings = new WordsSettings();
         Words.reading(true);
@@ -56,7 +64,7 @@ class BookTest {
         assertEquals("✆ Привет, Steve. Есть минутка?", Words.name(Component.literal("✆ Hi, Steve. Got a minute?")).getString());
         assertEquals("[NPC] Dr. Stone: Пшеница", Words.name(Component.literal("[NPC] Dr. Stone: Wheat")).getString());
         assertEquals("﴾ [Lv30] Садан 2,000/2,000❤ ﴿", Words.name(Component.literal("﴾ [Lv30] Sadan 2,000/2,000❤ ﴿")).getString());
-        for (String player : new String[] {"Steve: hi", "[MVP+] Steve: hi", "[123] [VIP] Steve: hi", "Party > Steve: hi"}) assertTrue(Words.said(player), player);
+        for (String player : new String[] {"Steve: hi", "[MVP+] Steve: hi", "[123] [VIP] Steve: hi", "Party > Steve: hi", "Party > Steve", "From Alice", "To Alex"}) assertTrue(Words.said(player), player);
         for (String server : new String[] {"[BOSS] Storm: hi", "[NPC] Jerry: hi", "Wheat: 3"}) assertFalse(Words.said(server), server);
         assertEquals("Используйте: Садан", Words.name(Component.literal("Use the Sadan")).getString());
         assertEquals("Use in the crafting grid.", Words.name(Component.literal("Use in the crafting grid.")).getString());

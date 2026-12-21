@@ -40,6 +40,7 @@ public class Banner {
     }
 
     public static void add(Popup popup) {
+        if (popup.group().equals("progress") && (popup.equals(WAITING.peekLast()) || age < OPEN && popup.equals(now))) return;
         WAITING.add(popup);
         if (now != null && life - age > 30) life = Math.max(age + 1, Math.min(life, 40)); //hurry up when more are waiting
     }
@@ -59,7 +60,7 @@ public class Banner {
         }
         age = 0;
         life = Popups.settings.seconds * 20 + lines.size() * 8;
-        if (!WAITING.isEmpty()) life = Math.min(life, 50);
+        if (!WAITING.isEmpty()) life = Math.min(life, 50 + lines.size() * 3);
         if (Popups.settings.sounds) {
             var sound = now.group().equals("drops") ? SoundEvents.PLAYER_LEVELUP : SoundEvents.UI_TOAST_CHALLENGE_COMPLETE;
             Minecraft.getInstance().getSoundManager().play(SimpleSoundInstance.forUI(sound, 1, 0.5f));

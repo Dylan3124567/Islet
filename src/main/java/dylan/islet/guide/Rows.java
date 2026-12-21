@@ -62,8 +62,9 @@ public class Rows extends Box {
 
     @Override
     public Hot at(int lx, int ly) {
+        if (lx < 0 || lx >= width) return null;
         int i = rowAt(ly);
-        if (i < 0 || rows.get(i).header || rows.get(i).go.isEmpty()) return null;
+        if (i < 0 || ly >= ys[i] + ROW - 2 || rows.get(i).header || rows.get(i).go.isEmpty()) return null;
         Row row = rows.get(i);
         return new Hot(0, ys[i], width, ROW, row.go, row.icon);
     }

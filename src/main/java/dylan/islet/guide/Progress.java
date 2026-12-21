@@ -15,7 +15,7 @@ import net.minecraft.client.multiplayer.PlayerInfo;
 //which pages you have read and where you were, remembered between sessions, and a guess of where in the game you are
 public class Progress {
     private static final Path FILE = FabricLoader.getInstance().getGameDir().resolve("islet/guide.json");
-    private static final Pattern LEVEL = Pattern.compile("SB Level: \\[(\\d+)]");
+    private static final Pattern LEVEL = Pattern.compile("SB Level: \\[(\\d{1,5})]");
 
     public final Set<String> visited = new HashSet<>();
     public String last = "home";
@@ -24,10 +24,15 @@ public class Progress {
     public static Progress load() {
         Progress progress = new Progress();
         JsonObject saved = Settings.read(FILE);
-        if (saved.has("last")) progress.last = saved.get("last").getAsString();
-        if (saved.has("scroll")) progress.scroll = saved.get("scroll").getAsInt();
-        if (saved.has("level")) progress.level = saved.get("level").getAsInt();
-        if (saved.has("visited")) saved.getAsJsonArray("visited").forEach(each -> progress.visited.add(each.getAsString()));
+        try {
+            if (saved.has("last")) progress.last = saved.get("last").getAsString();
+            if (saved.has("scroll")) progress.scroll = saved.get("scroll").getAsInt();
+            if (saved.has("level")) progress.level = saved.get("level").getAsInt();
+            if (saved.has("visited")) saved.getAsJsonArray("visited").forEach(each -> progress.visited.add(each.getAsString()));
+        } catch (RuntimeException e) {
+            Settings.backup(FILE);
+            dylan.islet.Islet.LOG.warn("Couldn't read guide progress", e);
+        }
         return progress;
     }
 
@@ -44,7 +49,7 @@ public class Progress {
 
     //the SkyBlock level the tab list shows, kept from last time when it isnt there
     public void look(Minecraft mc) {
-        if (mc.getConnection() == null) return;
+        if (!dylan.islet.Skyblock.on() || mc.getConnection() == null) return;
         for (PlayerInfo info : mc.getConnection().getOnlinePlayers()) {
             if (info.getTabListDisplayName() == null) continue;
             Matcher found = LEVEL.matcher(dylan.islet.Skyblock.plain(info.getTabListDisplayName()));

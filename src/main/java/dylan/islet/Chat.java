@@ -1,5 +1,6 @@
 package dylan.islet;
 
+import dylan.islet.popups.Popups;
 import java.util.ArrayList;
 import java.util.List;
 import net.fabricmc.fabric.api.client.message.v1.ClientReceiveMessageEvents;
@@ -20,6 +21,12 @@ public class Chat {
 
     public static void setup() {
         ClientReceiveMessageEvents.ALLOW_GAME.register((text, overlay) -> overlay || !taken(text));
+        //Some server dialogue uses profileless chat. Never turn a player's signed text into buttons.
+        ClientReceiveMessageEvents.ALLOW_CHAT.register((text, signed, sender, type, time) -> {
+            if (signed != null || sender != null || !Skyblock.on()) return true;
+            String plain = Skyblock.plain(text).stripLeading();
+            return !(plain.startsWith("[NPC] ") || plain.startsWith("Select an option:")) || !taken(text);
+        });
     }
 
     public static void onLine(Reader reader) {
@@ -34,7 +41,7 @@ public class Chat {
     private static boolean taken(Component text) {
         String plain = Skyblock.plain(text);
         for (Reader reader : READERS) reader.read(text, plain);
-        if (!Skyblock.on()) return false;
+        if (!Skyblock.on()) return Popups.joining(text, plain);
         for (Taker taker : TAKERS) {
             if (taker.take(text, plain)) return true;
         }

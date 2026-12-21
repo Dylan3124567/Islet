@@ -6,6 +6,7 @@ import com.google.gson.JsonObject;
 import dylan.islet.SkyItem;
 import dylan.islet.items.Recipe;
 import dylan.islet.items.Recipe.Kind;
+import java.net.URI;
 import java.net.URLEncoder;
 import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
@@ -88,7 +89,7 @@ public class ItemPage {
                 switch (kind) {
                     case SHOP -> {
                         Info npc = lib.items.get(recipe.source());
-                        if (npc != null) return L.t("advice.shop", "[[" + npc.id + "]]", Place.of(lib, npc), Ways.token(lib, recipe.in().get(0)));
+                        if (npc != null && !recipe.in().isEmpty()) return L.t("advice.shop", "[[" + npc.id + "]]", Place.of(lib, npc), Ways.tokens(lib, recipe.in()));
                     }
                     case CRAFTING -> {
                         return L.t("advice.craft", ingredients(recipe));
@@ -219,7 +220,11 @@ public class ItemPage {
     }
 
     private void wiki() {
-        String url = info.wiki.isEmpty() ? "https://hypixelskyblock.minecraft.wiki/w/" + URLEncoder.encode(info.name.replace(' ', '_'), StandardCharsets.UTF_8) : info.wiki;
+        String url = "https://hypixelskyblock.minecraft.wiki/w/" + URLEncoder.encode(info.name.replace(' ', '_'), StandardCharsets.UTF_8);
+        try {
+            URI link = URI.create(info.wiki);
+            if ("https".equalsIgnoreCase(link.getScheme()) && link.getHost() != null) url = info.wiki;
+        } catch (IllegalArgumentException ignored) { } //Use the item name when the repository link is malformed.
         Canvas canvas = new Canvas();
         Flow link = new Flow(font, L.t("item.wiki"), width, Look.LINK);
         canvas.put(0, 4, link);

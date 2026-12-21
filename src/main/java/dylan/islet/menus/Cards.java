@@ -19,7 +19,8 @@ public class Cards implements Block {
     private final List<Cell> cells;
     private final String title;
     private final int cols;
-    private final int cardH;
+    private int cardH;
+    private boolean tight;
     private final boolean compact;
     private final boolean fill;
     private final boolean bars;
@@ -64,8 +65,7 @@ public class Cards implements Block {
         cardW = spec.has("cardWidth") ? spec.get("cardWidth").getAsInt() : needed();
         cardH = spec.has("cardHeight") ? spec.get("cardHeight").getAsInt() : compact ? 20 : bars ? 32 : itemCosts() ? 36 : 26;
         int want = Math.max(1, Math.min(spec.has("columns") ? spec.get("columns").getAsInt() : 2, cells.size()));
-        //fewer columns when the window is small, the room on the right is for jei
-        while (want > 1 && want * (cardW + GAP) - GAP > screenWidth - 100) want--;
+        while (want > 1 && want * ((fill ? 64 : cardW) + GAP) - GAP > screenWidth) want--;
         cols = want;
         int all = (cells.size() + cols - 1) / cols;
         shown = spec.has("visible") ? reserve ? spec.get("visible").getAsInt() : Math.min(all, spec.get("visible").getAsInt()) : all;
@@ -131,7 +131,7 @@ public class Cards implements Block {
     }
 
     private int header() {
-        return title.isEmpty() ? 0 : HEADER;
+        return tight || title.isEmpty() ? 0 : HEADER;
     }
 
     @Override
@@ -155,9 +155,14 @@ public class Cards implements Block {
         if (fill) cardW = (width - (total() > shown ? 6 : 0) + GAP) / cols - GAP;
     }
 
+    boolean canShrink() {
+        return shown > 2 && (!compact || reserve || total() > shown);
+    }
+
     @Override
     public int shrink(int excess) {
-        int rows = Math.min(shown - 3, (excess + cardH + GAP - 1) / (cardH + GAP));
+        if (!canShrink()) return 0;
+        int rows = Math.min(shown - 2, (excess + cardH + GAP - 1) / (cardH + GAP));
         if (rows <= 0) return 0;
         shown -= rows;
         stretch(room);
@@ -165,8 +170,14 @@ public class Cards implements Block {
     }
 
     @Override
+    public void compact() {
+        tight = true;
+        cardH = 20;
+    }
+
+    @Override
     public void place(Builder builder, int x, int y) {
-        if (!title.isEmpty()) builder.out.under.add((g, font, mx, my) -> Look.heading(g, font, title, x, y, width()));
+        if (header() > 0) builder.out.under.add((g, font, mx, my) -> Look.heading(g, font, title, x, y, width()));
         int offset = Math.clamp(builder.scroll, 0, Math.max(0, total() - shown));
         int top = y + header();
         for (int i = 0; i < cells.size(); i++) {
@@ -182,7 +193,7 @@ public class Cards implements Block {
             Place place = new Place(rect.x() + 5, rect.y() + (cardH - 16) / 2).hit(rect);
             place.real = real;
             place.hideCount = levels;
-            place.text = cell.name().toLowerCase();
+            place.search(cell);
             builder.out.places.put(cell.slot(), place);
             builder.out.under.add(card(i, cell, rect, builder.out.texts));
         }
@@ -190,13 +201,16 @@ public class Cards implements Block {
         if (!empty.isEmpty() && free < shown * cols && free % cols == 0) {
             int row = Math.max(0, free + cols - 1) / cols;
             Rect rect = new Rect(x, top + row * (cardH + GAP), width(), cardH);
-            builder.out.under.add((g, font, mx, my) -> g.text(font, empty, rect.x() + (rect.w() - font.width(empty)) / 2, rect.y() + (rect.h() - 8) / 2, Ui.FAINT, false));
+            builder.out.under.add((g, font, mx, my) -> {
+                String shown = Look.fit(font, empty, rect.w() - 4);
+                g.text(font, shown, rect.x() + (rect.w() - font.width(shown)) / 2, rect.y() + (rect.h() - 8) / 2, Look.SECONDARY, false);
+            });
         }
         if (total() > shown) builder.scroll(new Rect(x, top, width(), height() - header()), total() - shown, offset);
     }
 
     private Piece card(int index, Cell cell, Rect rect, List<Rect> texts) {
-        Progress progress = bars ? Progress.of(cell.lore()) : null;
+        Progress progress = bars && !tight ? Progress.of(cell.lore()) : null;
         String name = names[index];
         String level = null;
         if (levels) {
@@ -216,32 +230,33 @@ public class Cards implements Block {
         boolean enabled = !cell.name().contains("Locked");
         int textX = rect.x() + SIDE - 4;
         int avail = rect.w() - SIDE - 2;
-        int priceW = itemCost ? 0 : money != null ? Look.priceWidth(money) : both != null ? Look.pairWidth(both) : shownOther != null ? Math.min(90, Look.width(shownOther)) : 0;
+        int naturalPriceW = itemCost ? 0 : money != null ? Look.priceWidth(money) : both != null ? Look.pairWidth(both) : shownOther != null ? Math.min(90, Look.width(shownOther)) : 0;
+        int priceW = Math.min(avail, naturalPriceW);
         int besidePrice = avail - (priceW == 0 ? 0 : priceW + 6);
         int nameW = Look.width(name);
         boolean oneLine = nameW <= besidePrice;
-        boolean below = !oneLine && priceW > 0 && !compact && progress == null && nameW <= avail;
-        boolean twoLines = !oneLine && !below;
-        int lineW = below ? avail - priceW - 6 : avail;
-        boolean subtitle = !itemCost && !line.isEmpty() && (oneLine || below) && Look.width(line) <= lineW;
-        int top = rect.y() + 4;
+        boolean below = !oneLine && priceW > 0;
+        boolean twoLines = !oneLine && !below && (!itemCost || cardH >= 30);
+        boolean subtitle = !tight && !itemCost && oneLine && !line.isEmpty() && (money == null || !line.contains(money.text())) && Look.width(line) <= avail;
+        int top = rect.y() + (cardH <= 20 ? 2 : 4);
         int middle = rect.y() + (rect.h() - 8) / 2 + 1;
         int nameY = progress != null || subtitle || below ? top : middle;
-        int priceY = below ? rect.y() + 14 : twoLines ? rect.y() + (rect.h() - 18) / 2 + 1 : nameY;
-        List<String> lines = twoLines ? Look.wrapTwo(name, besidePrice) : List.of(name);
+        int priceY = below ? top + (cardH <= 20 || progress != null ? 9 : 10) : nameY;
+        List<String> lines = twoLines ? Look.wrapTwo(name, avail) : List.of(name);
         int start = twoLines ? progress != null ? top : rect.y() + (rect.h() - lines.size() * 9) / 2 + 1 : nameY;
         //a cost in items sits under the name, with the item before it when the repo knows it
         String cost = itemCost ? Look.server(money.text()) : "";
         int costY = 0;
         if (itemCost) {
-            lines = Look.wrapTwo(name, avail);
             start = rect.y() + (rect.h() - (lines.size() + 1) * 9) / 2 + 1;
             costY = start + lines.size() * 9;
             texts.add(new Rect(textX, costY, 11 + Math.min(avail - 11, Look.width(cost)), 8));
         }
         for (int i = 0; i < lines.size(); i++) texts.add(new Rect(textX, start + i * 9, Math.min(avail, Look.width(lines.get(i))), 8));
         if (priceW > 0) texts.add(new Rect(rect.x() + rect.w() - 5 - priceW, priceY, priceW, 8));
-        if (progress != null) texts.add(new Rect(textX + avail - Look.width(progress.text()), rect.y() + rect.h() - 11, Look.width(progress.text()), 8));
+        String progressText = progress == null ? "" : Look.width(progress.text()) <= avail ? progress.text() : Math.round(progress.fraction() * 100) + "%";
+        int progressW = Math.min(avail, Look.width(progressText));
+        if (progress != null) texts.add(new Rect(textX + avail - progressW, rect.y() + rect.h() - 11, progressW, 8));
         else if (subtitle) texts.add(new Rect(textX, rect.y() + 14, Look.width(line), 8));
         List<String> drawn = lines;
         int firstY = start;
@@ -251,19 +266,24 @@ public class Cards implements Block {
             if (accent != 0 || on) g.fill(rect.x() + 1, rect.y() + 2, rect.x() + 3, rect.y() + rect.h() - 2, on ? 0xFF3FA83F : accent);
             int right = rect.x() + rect.w() - 5;
             if (itemCost) Look.cost(g, font, cost, textX, costAt, avail);
-            else if (money != null) Look.price(g, font, money, right, priceY, purse);
-            else if (both != null) Look.pair(g, font, both, right, priceY);
-            else if (shownOther != null) {
-                String fitted = Look.fit(font, shownOther, 90);
-                g.text(font, fitted, right - font.width(fitted), priceY, value.equals("selected") || value.equals("auto") ? Ui.FAINT : Look.GOLD, false);
+            else if (money != null || both != null) {
+                g.pose().pushMatrix();
+                g.pose().translate(right, priceY);
+                if (naturalPriceW > avail) g.pose().scale((float) avail / naturalPriceW, 1f);
+                if (money != null) Look.price(g, font, money, 0, 0, purse);
+                else Look.pair(g, font, both, 0, 0);
+                g.pose().popMatrix();
             }
-            for (int i = 0; i < drawn.size(); i++) g.text(font, Look.fit(font, drawn.get(i), twoLines || itemCost ? avail : 9999), textX, firstY + i * 9, Ui.TEXT, false);
+            else if (shownOther != null) {
+                String fitted = Look.fit(font, shownOther, priceW);
+                g.text(font, fitted, right - font.width(fitted), priceY, value.equals("selected") || value.equals("auto") ? Look.SECONDARY : Look.GOLD, false);
+            }
+            for (int i = 0; i < drawn.size(); i++) Look.text(g, font, drawn.get(i), textX, firstY + i * 9, avail);
             if (progress != null) {
-                int percentW = font.width(progress.text());
-                g.text(font, progress.text(), textX + avail - percentW, rect.y() + rect.h() - 11, Ui.FAINT, false);
-                Look.progress(g, textX, rect.y() + rect.h() - 9, avail - percentW - 3, progress.fraction());
+                g.text(font, Look.fit(font, progressText, progressW), textX + avail - progressW, rect.y() + rect.h() - 11, Look.SECONDARY, false);
+                Look.progress(g, textX, rect.y() + rect.h() - 9, avail - progressW - 3, progress.fraction());
             } else if (subtitle) {
-                g.text(font, line, textX, rect.y() + 14, Ui.FAINT, false);
+                g.text(font, line, textX, rect.y() + 14, Look.SECONDARY, false);
             }
         };
     }

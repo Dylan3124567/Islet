@@ -2,12 +2,9 @@ package dylan.islet.coop;
 
 import com.mojang.blaze3d.platform.InputConstants;
 import com.mojang.blaze3d.platform.NativeImage;
-import com.mojang.blaze3d.systems.RenderSystem;
-import com.mojang.renderpearl.api.textures.FilterMode;
 import dylan.islet.coop.local.Languages;
 import dylan.islet.textures.Icon;
 import dylan.islet.ui.Ender;
-import java.awt.image.BufferedImage;
 import java.nio.file.Path;
 import java.time.Instant;
 import java.time.LocalDate;
@@ -20,6 +17,9 @@ import java.util.IdentityHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.UUID;
+import java.util.concurrent.CompletableFuture;
+import java.util.concurrent.CompletionException;
+import java.util.function.Consumer;
 import net.minecraft.client.Screenshot;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.components.EditBox;
@@ -27,7 +27,6 @@ import net.minecraft.client.gui.components.PlayerFaceExtractor;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.input.KeyEvent;
 import net.minecraft.client.input.MouseButtonEvent;
-import net.minecraft.client.renderer.texture.DynamicTexture;
 import net.minecraft.network.chat.Component;
 import net.minecraft.util.FormattedCharSequence;
 import net.minecraft.world.item.component.ResolvableProfile;
@@ -42,6 +41,8 @@ public class CoopScreen extends Screen {
     private static final int WRAP = 180;
     private static final int PICTURE = 110; //the tallest one in the chat
     private static final int PANEL = 66; //where you pick one
+    private static final int COLUMNS = 12;
+    private static final int COUNT = 19;
     private static final int RECENT = 4;
     private static final int FACE = 16;
     private static final int GROUP = 300_000; //ms between messages that still belong together
@@ -58,7 +59,7 @@ public class CoopScreen extends Screen {
     }
 
     //something to click that isnt a button
-    private record Hot(int x, int y, int width, int height, Runnable run) {
+    private record Hot(int x, int y, int width, int height, Consumer<MouseButtonEvent> run) {
     }
 
     //a bubble, or a line in the middle when line is null
@@ -88,6 +89,7 @@ public class CoopScreen extends Screen {
     private final List<Button> buttons = new ArrayList<>();
     private final List<Hot> hots = new ArrayList<>();
     private Button save;
+    private Button playback;
     private List<Item> items = List.of();
     private EditBox box;
     private Component hint; //the box hides its own while you can type in it
@@ -95,13 +97,20 @@ public class CoopScreen extends Screen {
     private boolean inviting;
     private boolean leaving; //asks once more
     private boolean copied;
+    private int copiedUntil;
+    private boolean emojis;
+    private int selected;
+    private List<String> history = List.of();
+    private int recall = -1;
+    private String draft = "";
     private boolean picking;
-    private BufferedImage attached;
-    private DynamicTexture preview;
-    private boolean unreadable; //the last file wasnt a picture
+    private CompletableFuture<Pictures.Attachment> opening;
+    private Pictures.Attachment attached;
+    private Pictures.Shown preview;
+    private String error;
     private List<Path> recent = List.of();
     private Line zoomed;
-    private boolean saved;
+    private String saveLabel;
     private int tall;
     private int left;
     private int top;
@@ -117,7 +126,7 @@ public class CoopScreen extends Screen {
     private CoopScreen(String typed, NativeImage shot) {
         this();
         this.typed = typed;
-        attach(Pictures.image(shot));
+        attach(Pictures.screenshot(shot));
         shot.close();
     }
 
@@ -129,31 +138,42 @@ public class CoopScreen extends Screen {
         boolean in = Coop.room() != null;
         int y = in ? tall - 22 : tall - 46;
         hint = Component.translatable(in ? "islet.coop.write" : "islet.coop.code");
-        box = new EditBox(font, left + PAD + 5, top + y, WIDTH - PAD * 2 - 60, 12, hint);
+        int wide = in ? composerWidth() - COUNT - 10 : WIDTH - PAD * 2 - 60;
+        box = new EditBox(in ? Emoji.input(font) : font, left + PAD + 5, top + y, wide, 12, hint);
         box.setBordered(false);
         box.setMaxLength(in ? Line.LONGEST : 40);
         box.setValue(typed);
-        box.setResponder(text -> typed = text);
+        box.setResponder(this::edit);
         addRenderableWidget(box);
         setInitialFocus(box);
         Coop.read();
     }
 
-    private void attach(BufferedImage image) {
+    private void edit(String text) {
+        if (text.equals(typed)) return;
+        typed = text;
+        int cursor = box.getCursorPosition();
+        if (Coop.room() == null || cursor == 0 || text.indexOf(':') < 0) return;
+        String before = Emoji.expand(text.substring(0, cursor));
+        if (before.length() == cursor) return;
+        box.setValue(before + text.substring(cursor));
+        box.moveCursorTo(before.length(), false);
+    }
+
+    private void attach(CompletableFuture<Pictures.Attachment> image) {
         detach();
+        emojis = false;
         picking = true;
-        unreadable = image == null;
-        if (image == null) return;
-        attached = image;
-        NativeImage small = Pictures.pixels(Pictures.fit(image, 400));
-        preview = new DynamicTexture(() -> "islet chat preview", small);
+        opening = image;
     }
 
     private void detach() {
+        if (opening != null) opening.cancel(false);
         if (preview != null) preview.close();
+        opening = null;
         preview = null;
         attached = null;
-        unreadable = false;
+        error = null;
     }
 
     @Override
@@ -165,18 +185,30 @@ public class CoopScreen extends Screen {
     //closes the chat for a moment, so only the game is on it
     private void shoot() {
         String text = typed;
+        Room room = Coop.room();
+        var level = minecraft.level;
         minecraft.gui.setScreen(null);
-        Coop.soon(2, () -> Screenshot.takeScreenshot(minecraft.gameRenderer.mainRenderTarget(), shot -> minecraft.execute(() -> minecraft.gui.setScreen(new CoopScreen(text, shot)))));
+        Coop.soon(2, () -> {
+            if (minecraft.level != level || minecraft.gui.screen() != null || room != Coop.room()) return;
+            Screenshot.takeScreenshot(minecraft.gameRenderer.mainRenderTarget(), shot -> minecraft.execute(() -> {
+                if (minecraft.level == level && minecraft.gui.screen() == null && room == Coop.room()) minecraft.gui.setScreen(new CoopScreen(text, shot));
+                else shot.close();
+            }));
+        });
     }
 
     @Override
     public void onFilesDrop(List<Path> files) {
-        if (Coop.room() != null) Pictures.open(files.getFirst(), this::attach);
+        if (Coop.room() != null && !files.isEmpty()) attach(Pictures.open(files.getFirst()));
     }
 
     private void again() {
         detach();
-        picking = false;
+        picking = emojis = false;
+        recall = -1;
+        history = List.of();
+        draft = "";
+        splits.clear();
         typed = "";
         inviting = leaving = copied = false;
         rebuildWidgets();
@@ -185,6 +217,14 @@ public class CoopScreen extends Screen {
     @Override
     public void tick() {
         age++;
+        if (opening == null || !opening.isDone()) return;
+        try {
+            attached = opening.join();
+            preview = new Pictures.Shown(CompletableFuture.completedFuture(attached.preview()), new Pictures.Playback());
+        } catch (CompletionException e) {
+            error = e.getCause() instanceof Frames.TooLarge ? "tooLarge" : "badPicture";
+        }
+        opening = null;
     }
 
     @Override
@@ -247,6 +287,12 @@ public class CoopScreen extends Screen {
         g.fill(PAD, y, PAD + wide, y + 18, 0xB0080410);
         g.outline(PAD, y, wide, 18, box.isFocused() ? 0xFF8A4FD0 : 0xFF472070);
         if (typed.isEmpty()) g.text(font, hint, PAD + 9, y + 5, 0xFF6A5890, false);
+        if (Coop.room() != null) {
+            int remaining = Line.LONGEST - typed.length();
+            String count = Integer.toString(remaining);
+            if (!typed.isEmpty()) small(g, count, PAD + wide - 4 - font.width(count) * SMALL, y + 6, remaining < 20 ? PINK : Ender.FAINT);
+            wide -= COUNT;
+        }
         box.setWidth(wide - 10);
         box.setPosition(left + PAD + 5, top + y + 5);
     }
@@ -262,17 +308,27 @@ public class CoopScreen extends Screen {
     private void room(GuiGraphicsExtractor g, int mx, int my) {
         int at = PAD + 8 + font.width(title);
         g.fill(at, 13, at + 4, 17, Coop.online() ? TEAL : PINK);
-        if (!Coop.online()) small(g, Component.translatable(Coop.settings.enabled ? "islet.coop.connecting" : "islet.coop.off").getString(), at + 8, 12, PINK);
         double done = Languages.done();
-        if (done >= 0 && Coop.online()) small(g, Component.translatable("islet.coop.language.progress", (int) (done * 100)).getString(), at + 8, 12, TEAL);
-        int x = WIDTH - PAD - widthOf("invite");
-        button("invite", false, x, 7, () -> {
+        int invite = WIDTH - PAD - widthOf("invite");
+        int x = invite;
+        if (Coop.settings.archive) {
+            x -= widthOf("archive") + 4;
+            button("archive", false, x, 7, Archive::open);
+        }
+        Component status = age < copiedUntil ? Component.translatable("islet.coop.copied")
+            : !Coop.online() ? Component.translatable(Coop.settings.enabled ? "islet.coop.connecting" : "islet.coop.off")
+            : done >= 0 ? Component.translatable("islet.coop.language.progress", (int) (done * 100)) : Component.empty();
+        String visible = font.plainSubstrByWidth(status.getString(), Math.max(0, (int) ((x - at - 12) / SMALL)));
+        small(g, visible, at + 8, 12, Coop.online() || age < copiedUntil ? TEAL : PINK);
+        at += 8 + (int) (font.width(visible) * SMALL);
+        button("invite", false, invite, 7, () -> {
             inviting = !inviting;
             leaving = copied = false;
         });
         int shown = 0;
-        for (var member : Coop.members().entrySet()) {
-            if (++shown > 6) break;
+        var members = Coop.members();
+        for (var member : members.entrySet()) {
+            if (++shown > 6 || x - 15 < at) break;
             x -= 15;
             face(g, member.getKey(), member.getValue(), x, 9, 12);
         }
@@ -294,7 +350,7 @@ public class CoopScreen extends Screen {
             if (y + item.height() >= from && y < to) draw(g, item, y, mx, my);
         }
         g.disableScissor();
-        if (Coop.members().size() < 2 && !inviting) {
+        if (members.size() < 2 && !inviting && Coop.lines().stream().allMatch(Line::joined)) {
             Component alone = Component.translatable("islet.coop.alone");
             int y = from + (to - from) / 2;
             for (FormattedCharSequence line : font.split(alone, WIDTH - 60)) {
@@ -307,12 +363,23 @@ public class CoopScreen extends Screen {
             int y = to - length - (int) ((to - from - length) * scroll / (content - (to - from)));
             g.fill(WIDTH - 8, y, WIDTH - 6, y + length, 0xFF8A4FD0);
         }
-        if (picking) panel(g, mx, my);
-        field(g, tall - 28, WIDTH - PAD * 2 - 4 - widthOf("send") - 18);
+        if (emojis) picker(g, mx, my);
+        else if (picking) panel(g, mx, my);
+        field(g, tall - 28, composerWidth());
         int camera = WIDTH - PAD - widthOf("send") - 18;
+        int smile = camera - 20;
+        boolean over = mx >= smile && mx < smile + 18 && my >= tall - 28 && my < tall - 10;
+        if (over || emojis) g.fill(smile, tall - 28, smile + 18, tall - 10, 0x508A4FD0);
+        emoji(g, Emoji.SMILE, smile + 9, tall - 19, 1.5f);
+        if (over && !emojis && !picking && zoomed == null) g.setTooltipForNextFrame(font, Component.translatable("islet.coop.emoji"), mx + left, my + top);
+        hots.add(new Hot(smile, tall - 28, 18, 18, event -> emojis = !emojis));
         if (mx >= camera && mx < camera + 16 && my >= tall - 27 && my < tall - 11 || picking) g.fill(camera - 1, tall - 28, camera + 17, tall - 10, 0x508A4FD0);
         Icon.draw(g, "camera", camera, tall - 27, 16);
-        hots.add(new Hot(camera, tall - 27, 16, 16, () -> {
+        hots.add(new Hot(camera, tall - 27, 16, 16, event -> {
+            if (emojis) {
+                emojis = false;
+                if (picking) return;
+            }
             picking = !picking;
             detach();
             recent = Pictures.newest(RECENT);
@@ -320,8 +387,54 @@ public class CoopScreen extends Screen {
         button("send", true, WIDTH - PAD - widthOf("send"), tall - 27, this::send);
     }
 
+    private int composerWidth() {
+        return WIDTH - PAD * 2 - 4 - widthOf("send") - 38;
+    }
+
     private int bottom() {
-        return tall - FOOT - 2 - (picking ? PANEL : 0);
+        return tall - FOOT - 2 - (picking || emojis ? PANEL : 0);
+    }
+
+    private void emoji(GuiGraphicsExtractor g, Emoji emoji, int x, int y, float scale) {
+        Component glyph = Emoji.text(emoji.symbol);
+        g.pose().pushMatrix();
+        g.pose().translate(x - (font.width(glyph) - 1) * scale / 2, y - 3.5f * scale);
+        g.pose().scale(scale, scale);
+        g.text(font, glyph, 0, 0, 0xFFFFFFFF, false);
+        g.pose().popMatrix();
+    }
+
+    private void picker(GuiGraphicsExtractor g, int mx, int my) {
+        int y = bottom() + 2;
+        g.fill(PAD - 4, y, WIDTH - PAD + 4, y + PANEL - 2, 0xE0100820);
+        for (Emoji entry : Emoji.ALL) {
+            int col = PAD + 2 + entry.ordinal() % COLUMNS * 23;
+            int row = y + 15 + entry.ordinal() / COLUMNS * 23;
+            boolean over = minecraft.getLastInputType().isMouse() && mx >= col && mx < col + 22 && my >= row && my < row + 22;
+            if (over) selected = entry.ordinal();
+            g.fill(col, row, col + 22, row + 22, over ? 0xFF593483 : 0xFF271440);
+            if (over || entry.ordinal() == selected) g.outline(col, row, 22, 22, over ? TEAL : 0xFF9563D9);
+            emoji(g, entry, col + 11, row + 11, 2);
+            hots.add(new Hot(col, row, 22, 22, event -> insert(entry, event.hasShiftDown())));
+        }
+        Component label = Emoji.ALL.get(selected).label();
+        boolean full = !fits(Emoji.ALL.get(selected));
+        g.text(font, label, PAD + 3, y + 4, full ? PINK : TEAL, false);
+        String keys = Component.translatable(full ? "islet.coop.emoji.full" : "islet.coop.emoji.keys").getString();
+        if (font.width(label) + font.width(keys) * SMALL < WIDTH - PAD * 2 - 10)
+            small(g, keys, WIDTH - PAD - 3 - font.width(keys) * SMALL, y + 5, full ? PINK : Ender.FAINT);
+    }
+
+    private boolean fits(Emoji emoji) {
+        return typed.length() - box.getHighlighted().length() + emoji.symbol.length() <= Line.LONGEST;
+    }
+
+    private void insert(Emoji emoji, boolean keepOpen) {
+        if (!fits(emoji)) return;
+        selected = emoji.ordinal();
+        box.insertText(emoji.symbol);
+        emojis = keepOpen;
+        setFocused(box);
     }
 
     //where the picture comes from, and then how it looks before you send it
@@ -330,33 +443,38 @@ public class CoopScreen extends Screen {
         g.fill(PAD - 4, y, WIDTH - PAD + 4, y + PANEL - 2, 0x90100820);
         if (preview != null) {
             int high = PANEL - 10;
-            NativeImage small = preview.getPixels();
-            float scale = Math.min((float) high / small.getHeight(), 200f / small.getWidth());
-            int wide = Math.round(small.getWidth() * scale);
-            high = Math.round(small.getHeight() * scale);
-            g.blit(preview.getTextureView(), RenderSystem.getSamplerCache().getClampToEdge(FilterMode.LINEAR), PAD, y + 4, PAD + wide, y + 4 + high, 0, 1, 0, 1);
+            float scale = Math.min((float) high / attached.height(), 200f / attached.width());
+            int wide = Math.max(1, Math.round(attached.width() * scale));
+            high = Math.max(1, Math.round(attached.height() * scale));
+            preview.draw(g, PAD, y + 4, wide, high);
             g.outline(PAD - 1, y + 3, wide + 2, high + 2, 0xFF8A4FD0);
             button("remove", false, WIDTH - PAD - widthOf("remove"), y + 4, this::detach);
+            if (preview.animated()) {
+                String action = preview.clock.paused() ? "play" : "pause";
+                button(action, false, WIDTH - PAD - widthOf(action), y + 24, preview.clock::toggle);
+            }
             return;
         }
         Button shot = button("screenshot", true, PAD, y + 4, this::shoot);
-        button("choose", false, PAD + shot.width() + 4, y + 4, () -> Pictures.choose(file -> Pictures.open(file, this::attach)));
+        button("choose", false, PAD + shot.width() + 4, y + 4, () -> Pictures.choose(file -> {
+            if (minecraft.gui.screen() == this && Coop.room() != null) attach(Pictures.open(file));
+        }));
         int x = PAD;
         for (Path file : recent) {
             boolean over = mx >= x && mx < x + 56 && my >= y + 24 && my < y + 56;
             if (!Pictures.draw(g, file, 200, x, y + 24, 56, 32)) g.fill(x, y + 24, x + 56, y + 56, 0xFF1F1136);
             g.outline(x - 1, y + 23, 58, 34, over ? TEAL : 0xFF472070);
-            hots.add(new Hot(x, y + 24, 56, 32, () -> Pictures.open(file, this::attach)));
+            hots.add(new Hot(x, y + 24, 56, 32, event -> attach(Pictures.open(file))));
             x += 62;
         }
-        Component tip = Component.translatable(unreadable ? "islet.coop.badPicture" : "islet.coop.drop");
+        Component tip = opening != null ? Component.literal("...") : Component.translatable("islet.coop." + (error == null ? "drop" : error));
         int textY = y + 5;
         int from = PAD + shot.width() + widthOf("choose") + 12;
         for (FormattedCharSequence line : font.split(tip, (int) ((WIDTH - PAD - from) / SMALL))) {
             g.pose().pushMatrix();
             g.pose().translate(from, textY);
             g.pose().scale(SMALL, SMALL);
-            g.text(font, line, 0, 0, unreadable ? PINK : Ender.FAINT, true);
+            g.text(font, line, 0, 0, error != null ? PINK : Ender.FAINT, true);
             g.pose().popMatrix();
             textY += 8;
         }
@@ -396,8 +514,8 @@ public class CoopScreen extends Screen {
         String shown = Coop.shown(line);
         Split old = splits.get(line);
         if (old != null && old.shown().equals(shown)) return old;
-        List<FormattedCharSequence> original = shown.equals(line.text) ? List.of() : font.split(Component.literal(line.text), (int) (WRAP / SMALL));
-        Split fresh = new Split(shown, shown.isEmpty() ? List.of() : font.split(Component.literal(shown), WRAP), original);
+        List<FormattedCharSequence> original = shown.equals(line.text) ? List.of() : font.split(Emoji.text(line.text), (int) (WRAP / SMALL));
+        Split fresh = new Split(shown, shown.isEmpty() ? List.of() : font.split(Emoji.text(shown), WRAP), original);
         splits.put(line, fresh);
         return fresh;
     }
@@ -473,14 +591,14 @@ public class CoopScreen extends Screen {
         g.fill(x, y + 1, x + 1, y + height - 1, color);
         g.fill(x + width - 1, y + 1, x + width, y + height - 1, color);
         g.fill(x + 1, y, x + width - 1, y + 1, light);
-        if ((line.picture() || !mine && line.translated.isEmpty()) && mx >= x && mx < x + width && my >= y && my < y + height) g.fill(x, y + 1, x + width, y + height, 0x20FFFFFF);
+        if (mx >= x && mx < x + width && my >= y && my < y + height && (line.picture() || line.failed || canTranslate(line))) g.fill(x, y + 1, x + width, y + height, 0x20FFFFFF);
         int textY = y + 4;
         if (line.picture()) {
             int wide = item.wide();
             int high = item.high();
             if (!Pictures.thumb(g, line, x + 3, y + 3, wide, high)) {
                 g.fill(x + 3, y + 3, x + 3 + wide, y + 3 + high, 0x60000000);
-                String wait = line.gone ? Component.translatable("islet.coop.gone").getString() : ".".repeat(1 + age / 6 % 3);
+                String wait = line.gone ? Component.translatable("islet.coop.gone").getString() : Pictures.broken(line) ? Component.translatable("islet.coop.badPicture").getString() : ".".repeat(1 + age / 6 % 3);
                 g.pose().pushMatrix();
                 g.pose().translate(x + 7, y + 7);
                 g.pose().scale(SMALL, SMALL);
@@ -509,25 +627,68 @@ public class CoopScreen extends Screen {
         }
     }
 
+    private static boolean canTranslate(Line line) {
+        return Coop.settings.translate && !Coop.mine(line) && !line.translating && line.translated.isEmpty()
+            && line.text.codePoints().anyMatch(Character::isLetter) && (!Coop.offline(line) || Translate.foreign(line));
+    }
+
     private void send() {
+        if (opening != null) return;
         String text = Line.clean(typed);
         if (text.isEmpty() && attached == null) return;
         if (attached == null) Coop.send(text);
         else Coop.send(text, attached);
         detach();
-        picking = false;
+        picking = emojis = false;
+        recall = -1;
         box.setValue("");
         scroll = 0;
+    }
+
+    private void recall(int step) {
+        if (recall < 0) {
+            if (step < 0) return;
+            draft = typed;
+            history = Coop.lines().reversed().stream().filter(Coop::mine).map(line -> line.text).filter(text -> !text.isEmpty()).distinct().toList();
+        }
+        recall = Math.clamp(recall + step, -1, history.size() - 1);
+        box.setValue(recall < 0 ? draft : history.get(recall));
+    }
+
+    @Override
+    protected Component getUsageNarration() {
+        if (Coop.room() == null) return super.getUsageNarration();
+        if (!emojis) return Component.translatable("islet.coop.emoji");
+        Emoji emoji = Emoji.ALL.get(selected);
+        return emoji.label().copy().append(" ").append(Component.translatable(fits(emoji) ? "islet.coop.emoji.keys" : "islet.coop.emoji.full"));
     }
 
     @Override
     public boolean keyPressed(KeyEvent event) {
         if (zoomed != null) {
             if (event.isEscape()) zoomed = null;
+            else if (event.key() == InputConstants.KEY_SPACE && playback != null) playback.run().run();
+            return true;
+        }
+        if (Coop.room() != null && event.hasControlDownWithQuirk() && event.key() == InputConstants.KEY_E) {
+            emojis = !emojis;
+            return true;
+        }
+        if (emojis) {
+            if (event.isEscape()) emojis = false;
+            else if (event.key() == InputConstants.KEY_RETURN || event.key() == InputConstants.KEY_NUMPADENTER) insert(Emoji.ALL.get(selected), event.hasShiftDown());
+            else if (event.isLeft() || event.isRight() || event.isUp() || event.isDown()) {
+                int step = event.isLeft() ? -1 : event.isRight() ? 1 : event.isUp() ? -COLUMNS : COLUMNS;
+                selected = Math.floorMod(selected + step, Emoji.ALL.size());
+            } else return super.keyPressed(event);
+            return true;
+        }
+        if (Coop.room() != null && box.isFocused() && (event.isUp() || event.isDown())) {
+            recall(event.isUp() ? 1 : -1);
             return true;
         }
         if (event.isPaste() && Coop.room() != null) {
-            BufferedImage pasted = Pictures.pasted();
+            var pasted = Pictures.pasted();
             if (pasted != null) {
                 attach(pasted);
                 return true;
@@ -546,13 +707,22 @@ public class CoopScreen extends Screen {
         double mx = event.x() - left;
         double my = event.y() - top;
         if (zoomed != null) {
-            if (save.over(event.x(), event.y())) save.run().run();
+            if (save != null && save.over(event.x(), event.y())) save.run().run();
+            else if (playback != null && playback.over(event.x(), event.y())) playback.run().run();
             else zoomed = null;
+            return true;
+        }
+        if (event.button() != InputConstants.MOUSE_BUTTON_LEFT) {
+            if (event.button() != InputConstants.MOUSE_BUTTON_RIGHT || Coop.room() == null) return false;
+            Line line = at(mx, my);
+            if (line == null || line.text.isEmpty()) return false;
+            minecraft.keyboardHandler.setClipboard(line.text);
+            copiedUntil = age + 30;
             return true;
         }
         for (Hot hot : List.copyOf(hots)) {
             if (mx < hot.x() || mx >= hot.x() + hot.width() || my < hot.y() || my >= hot.y() + hot.height()) continue;
-            hot.run().run();
+            hot.run().accept(event);
             return true;
         }
         for (Button button : List.copyOf(buttons)) {
@@ -563,11 +733,12 @@ public class CoopScreen extends Screen {
         Line line = Coop.room() == null ? null : at(mx, my);
         if (line != null) {
             if (line.failed) Coop.post(line);
-            else if (line.picture()) {
+            else if (line.picture() && !line.gone && !Pictures.broken(line)) {
                 zoomed = line;
-                saved = false;
+                save = playback = null;
+                saveLabel = "save";
             }
-            else if (!Coop.mine(line) && line.translated.isEmpty()) Translate.ask(line, () -> { });
+            else if (canTranslate(line)) Translate.ask(line, () -> { });
             return true;
         }
         return super.mouseClicked(event, twice);
@@ -594,6 +765,7 @@ public class CoopScreen extends Screen {
 
     @Override
     public void extractRenderState(GuiGraphicsExtractor g, int mx, int my, float a) {
+        Pictures.beginFrame();
         super.extractRenderState(g, mx, my, a);
         if (zoomed != null) zoom(g, mx, my);
     }
@@ -610,10 +782,22 @@ public class CoopScreen extends Screen {
         //the small one until the big one is ready
         if (!Pictures.draw(g, Pictures.file(zoomed), Pictures.WIDEST, x, y, wide, high)) Pictures.thumb(g, zoomed, x, y, wide, high);
         g.outline(x - 1, y - 1, wide + 2, high + 2, 0xFF8A4FD0);
-        String name = saved ? "saved" : "save";
-        save = new Button(Component.translatable("islet.coop." + name), true, (width - widthOf(name)) / 2, height - 20, widthOf(name), () -> {
-            if (!saved) Pictures.save(zoomed);
-            saved = true;
+        var clock = Pictures.playback(zoomed);
+        String action = clock != null && clock.paused() ? "play" : "pause";
+        int start = (width - widthOf(saveLabel) - (clock == null ? 0 : widthOf(action) + 4)) / 2;
+        playback = null;
+        if (clock != null) {
+            playback = new Button(Component.translatable("islet.coop." + action), false, start, height - 20, widthOf(action), clock::toggle);
+            Ender.button(g, font, playback.label(), start, playback.y(), playback.width(), false, playback.over(mx, my));
+            start += playback.width() + 4;
+        }
+        save = new Button(Component.translatable("islet.coop." + saveLabel), true, start, height - 20, widthOf(saveLabel), () -> {
+            if (saveLabel.equals("saved") || saveLabel.equals("saving")) return;
+            saveLabel = "saving";
+            Line target = zoomed;
+            Pictures.save(target, ok -> {
+                if (zoomed == target) saveLabel = ok ? "saved" : "saveFailed";
+            });
         });
         Ender.button(g, font, save.label(), save.x(), save.y(), save.width(), true, save.over(mx, my));
     }

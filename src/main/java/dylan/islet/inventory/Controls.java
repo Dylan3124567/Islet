@@ -1,11 +1,13 @@
 package dylan.islet.inventory;
 
+import com.mojang.blaze3d.platform.InputConstants;
 import dylan.islet.Skyblock;
 import dylan.islet.ui.Ui;
 import java.util.ArrayList;
 import java.util.List;
 import net.minecraft.client.gui.Font;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.input.MouseButtonEvent;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.inventory.Slot;
 import net.minecraft.world.item.ItemStack;
@@ -17,13 +19,21 @@ public class Controls {
     private static final int GAP = 2;
     private static final int MIN = 26; //an other button thats narrower than this shows its item instead
 
-    public record Button(Slot slot, String kind, Component text, int x, int w) {
+    public record Button(Slot slot, String kind, Component text, int x, int w, ItemStack displayed) {
+        Button(Slot slot, String kind, Component text, int x, int w) {
+            this(slot, kind, text, x, w, slot.getItem());
+        }
+
+        boolean accepts(MouseButtonEvent event) {
+            return slot.getItem() == displayed && !displayed.isEmpty() &&
+                (event.button() == InputConstants.MOUSE_BUTTON_LEFT || event.button() == InputConstants.MOUSE_BUTTON_RIGHT);
+        }
     }
 
     private List<Button> list = List.of();
 
     public static String kind(ItemStack stack) {
-        String name = Skyblock.plain(stack.getHoverName()).trim().toLowerCase();
+        String name = Skyblock.plain(stack.getHoverName()).trim().toLowerCase(java.util.Locale.ROOT);
         if (stack.is(Items.BARRIER) || name.equals("close")) return "close";
         if (name.equals("go back") || name.equals("back")) return "back";
         if (name.startsWith("next")) return "next";

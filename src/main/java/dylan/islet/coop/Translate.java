@@ -12,7 +12,7 @@ import java.nio.charset.StandardCharsets;
 import java.time.Duration;
 import net.minecraft.client.Minecraft;
 
-//does it here when you have the language file. else it asks mymemory, thats free and needs no account. only the text goes there, never who wrote it
+//Only the recipient translates. Either player can keep the text away from MyMemory.
 public class Translate {
     public static String url = "https://api.mymemory.translated.net/get"; //the test has its own
     private static final long REST = 3_600_000; //ms, when todays 5000 letters are used up
@@ -30,7 +30,7 @@ public class Translate {
     static String code(String minecraft) {
         String[] parts = minecraft.split("_");
         if (parts[0].length() != 2) return "en"; //pirate and lolcat
-        return parts.length > 1 && (parts[0].equals("pt") || parts[0].equals("zh")) ? parts[0] + "-" + parts[1].toUpperCase() : parts[0];
+        return parts.length > 1 && (parts[0].equals("pt") || parts[0].equals("zh")) ? parts[0] + "-" + parts[1].toUpperCase(java.util.Locale.ROOT) : parts[0];
     }
 
     public static boolean foreign(Line line) {
@@ -49,24 +49,38 @@ public class Translate {
 
     //then runs on the game thread, also when nothing came back
     public static void ask(Line line, Runnable then) {
-        boolean words = line.text.codePoints().anyMatch(Character::isLetter);
-        if (words && Coop.settings.local && Languages.ready(code(line.lang), mine())) {
-            Languages.say(code(line.lang), mine(), line.text).whenComplete((text, error) -> Minecraft.getInstance().execute(() -> {
-                if (error == null) put(line, text);
-                else Islet.LOG.warn("couldnt translate a message", error);
+        boolean local = Coop.offline(line);
+        if (!Coop.settings.translate || line.translating || line.text.codePoints().noneMatch(Character::isLetter)) {
+            then.run();
+            return;
+        }
+        Room room = Coop.room();
+        String to = mine();
+        if (local) {
+            if (!foreign(line)) { //offline packs cannot autodetect
+                then.run();
+                return;
+            }
+            line.translating = true;
+            Languages.say(code(line.lang), to, name(line.lang), line.text).whenComplete((text, error) -> Minecraft.getInstance().execute(() -> {
+                line.translating = false;
+                if (error != null) Islet.LOG.warn("couldnt translate a message", error);
+                else if (room == Coop.room() && Coop.settings.translate && to.equals(mine())) put(line, text);
                 then.run();
             }));
             return;
         }
-        if (out() || !words) {
+        if (out()) {
             then.run();
             return;
         }
-        String pair = (foreign(line) ? code(line.lang) : "autodetect") + "|" + mine();
+        line.translating = true;
+        String pair = (foreign(line) ? code(line.lang) : "autodetect") + "|" + to;
         String query = url + "?q=" + URLEncoder.encode(line.text, StandardCharsets.UTF_8) + "&langpair=" + URLEncoder.encode(pair, StandardCharsets.UTF_8);
         Relay.HTTP.sendAsync(HttpRequest.newBuilder(URI.create(query)).timeout(Duration.ofSeconds(6)).build(), HttpResponse.BodyHandlers.ofString())
             .whenComplete((answer, error) -> Minecraft.getInstance().execute(() -> {
-                if (error == null) read(line, answer);
+                line.translating = false;
+                if (error == null && room == Coop.room() && Coop.settings.translate && !Coop.offline(line) && to.equals(mine())) read(line, answer);
                 then.run();
             }));
     }

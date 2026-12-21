@@ -5,10 +5,29 @@ import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import dylan.islet.words.Book;
+import dylan.islet.words.Words;
+import dylan.islet.words.WordsSettings;
 import java.util.List;
+import net.minecraft.network.chat.Component;
 import org.junit.jupiter.api.Test;
 
 public class InventoryParseTest {
+    @Test
+    void storageSearchAcceptsBothLanguages() {
+        Words.settings = new WordsSettings();
+        Words.reading(true);
+        Words.use(Book.open("pt_br"));
+        try {
+            Component wheat = Component.literal("§6Wheat");
+            assertTrue(StorageScreen.contains(wheat, "wheat"));
+            assertTrue(StorageScreen.contains(wheat, "trigo"));
+        } finally {
+            Words.use(null);
+            Words.reading(false);
+        }
+    }
+
     @Test
     void sackAmounts() {
         assertEquals(28183, Sack.amount("28,183"));
@@ -41,6 +60,9 @@ public class InventoryParseTest {
         assertEquals("Large Backpack", Pages.fromTitle("Large Backpack (Slot #3)", 36).name());
         assertNull(Pages.fromTitle("Chest", 27));
         assertEquals(9, Pages.enderTotal("Ender Chest (1/9)"));
+        assertEquals(0, Pages.enderTotal("Ender Chest (1/9999999999999)"));
+        assertNull(Pages.fromTitle("Large Backpack (Slot #9999999999999)", 36));
+        assertEquals("bp18", Pages.fromTitle("Large Backpack (Slot #18)", 45).key());
     }
 
     @Test
@@ -62,6 +84,8 @@ public class InventoryParseTest {
         Profile.read("Profile ID: 1b6f8cd9-3a5e-4f6a-9c2d-0a1b2c3d4e5f");
         assertEquals("1b6f8cd9-3a5e-4f6a-9c2d-0a1b2c3d4e5f", Profile.id());
         Profile.read("CLICK THIS TO SUGGEST IT IN CHAT [CLICK HERE!]");
+        Profile.read("Profile ID: ------------------------------------");
+        Profile.read("Profile ID: 1234567890abcdef1234567890abcdef0");
         assertEquals("1b6f8cd9-3a5e-4f6a-9c2d-0a1b2c3d4e5f", Profile.id());
     }
 
@@ -95,6 +119,7 @@ public class InventoryParseTest {
         assertEquals(2, rune.parts().size());
 
         assertEquals(5968, Sack.parse(List.of("Amount: 5,968")).stored());
+        assertNull(Sack.parse(List.of("Stored: 1..2/12k", "Fine: 1.2.3")));
         assertNull(Sack.parse(List.of("Click to open")));
     }
 }

@@ -73,6 +73,10 @@ public class ParseTest {
         new ActionBar("§3+10.5 Farming (45.2%)", s, 9);
         assertEquals(45.2, s.skillPercent, 0.01);
         assertEquals("172/172\ue010", plain(bar.rest(kind -> kind == ActionBar.Kind.SKILL)));
+        new ActionBar("+5 Mining (250,000,000/1B)", s, 10);
+        assertEquals(25, s.skillPercent, 0.01);
+        assertEquals("+2..5 Mining (45.2%)", new ActionBar("+2..5 Mining (45.2%)", s, 11).rest(ALL::contains));
+        assertEquals(10, s.skillTick);
     }
 
     @Test
@@ -100,6 +104,11 @@ public class ParseTest {
         assertEquals("Your Island", s.location);
         assertEquals("17,798", s.purse);
         for (int i = 0; i < keep.length; i++) assertEquals(i == 6, keep[i], "line " + i);
+        Sidebar.read(List.of("ф Wizard Tower", "Motes: 300"), s);
+        assertTrue(s.rift);
+        assertEquals("", s.purse + s.server + s.time + s.date);
+        assertEquals(17798, Purse.parse("17,798.9"));
+        assertEquals(-1, Purse.parse("99999999999999999999999"));
     }
 
     @Test

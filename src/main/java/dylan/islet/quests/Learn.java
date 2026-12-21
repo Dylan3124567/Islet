@@ -5,105 +5,181 @@ import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
+import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.inventory.Slot;
 import net.minecraft.world.item.ItemStack;
 
-//works out quest progress from what the server shows. nothing is marked without a line that says it
+//Chat and the server's own quest log supply evidence. Neither movement nor a nearby kill does.
 public class Learn {
-    private static final Pattern STARTED = Pattern.compile("(?i)^\\W*(?:new objective|new quest|quest started)\\W*(.*)$");
-    private static final Pattern FINISHED = Pattern.compile("^\\W*(OBJECTIVE COMPLETE|QUEST COMPLETE(?:D)?)\\W*(.*)$");
+    private static final Pattern HEADER = Pattern.compile("(?i)^(NEW OBJECTIVE|NEW QUEST|QUEST STARTED|(?:OBJECTIVE|QUEST) COMPLETED?)!?(?:\\s*[:»➜-]\\s*|\\s+|$)(.*)$");
     private static final Pattern TALK = Pattern.compile("^\\[NPC] (.+?):");
-    private static final Pattern LOG_TITLE = Pattern.compile("Quest Log|Quests & Chapters|Quests and Chapters");
-    private static final int MENU_EVERY = 20;
+    private static final Pattern LOG_TITLE = Pattern.compile("(?i)(?:\\(\\d+/\\d+\\)\\s*)?(Quest Log|Quests & Chapters|Quests and Chapters|Completed Quests|Active Quests)(?:\\s*\\(\\d+/\\d+\\))?");
+    private static final Pattern DONE = Pattern.compile("(?i)(?:Status:\\s*)?(?:[✔✓]\\s*)?(?:Quest )?Completed?!?(?:\\s*[✔✓])?");
+    private static final Pattern ACTIVE = Pattern.compile("(?i)(?:Status:\\s*)?(?:In progress|Active)");
+    private static final Pattern CHECK = Pattern.compile("^[✔✓]\\s*|\\s*[✔✓]$");
+    private static String pending = "";
+    private static Objectives.Match candidate;
+    private static int remaining;
 
-    private static String context = ""; //the quest the last objective belonged to
+    static void reset() {
+        pending = "";
+        candidate = null;
+        remaining = 0;
+    }
 
-    public static void chat(String line) {
-        Progress progress = Progress.now();
-        Matcher talk = TALK.matcher(line);
+    public static void chat(String message) {
+        for (String line : message.split("\\R")) read(line);
+    }
+
+    private static void read(String line) {
+        String text = line.strip();
+        String event = pending;
+        Objectives.Match previous = candidate;
+        reset();
+        if (previous != null && (text.isEmpty() || text.startsWith("+") || text.startsWith("REWARD") ||
+            HEADER.matcher(text).matches() || previous.quest().rewards().stream().anyMatch(reward -> reward.text().equalsIgnoreCase(line.strip())))) {
+            anonymous(previous, event);
+            event = "";
+        }
+        Matcher talk = TALK.matcher(text);
         if (talk.find()) {
-            talked(progress, talk.group(1).trim());
+            Progress progress = Progress.now();
+            String name = talk.group(1).trim();
+            if (progress.talked.add(name)) progress.touch();
+            if (name.equals("Auction Master")) progress.finish("auctioneer");
+            if (name.equals("Lazy Miner")) {
+                String dialogue = text.substring(talk.end()).strip();
+                if (dialogue.startsWith("Gotten your hands on any ") && dialogue.endsWith("Mining Fortune yet?")
+                    || dialogue.startsWith("I wonder what happens past 100 ") && dialogue.endsWith("Mining Fortune?"))
+                    progress.finish("cobblestone_quota");
+                else if (dialogue.startsWith("Thanks for the Cobblestone!")) objective("Return to the Lazy Miner");
+                else if (dialogue.contains("x16 Cobblestone")) objective("Mine 16 Cobblestone");
+            }
             return;
         }
-        Matcher done = FINISHED.matcher(line);
-        if (done.find()) {
-            finished(progress, done.group(1).startsWith("QUEST"), done.group(2));
-            return;
+        Matcher header = HEADER.matcher(text);
+        if (header.matches()) {
+            event = header.group(1).toUpperCase(java.util.Locale.ROOT);
+            text = header.group(2).trim();
+            if (text.isEmpty()) {
+                //Bind a bare completion to the live server objective before the bars can change.
+                pending = event;
+                if (event.contains("COMPLETE")) candidate = liveStep();
+                remaining = 20;
+                return;
+            }
+        } else {
+            if (event.isEmpty() || text.isEmpty()) return;
+            if ((text.contains(":") || !line.startsWith("  ")) && Objectives.match(text) == null && byName(text) == null) return;
         }
-        Matcher start = STARTED.matcher(line);
-        if (start.find()) {
-            Quest quest = byName(start.group(1));
-            if (quest != null) {
+
+        Progress progress = Progress.now();
+        if (event.equals("NEW OBJECTIVE")) {
+            Current.announce(text);
+        } else if (event.startsWith("OBJECTIVE")) {
+            Objectives.Match match = Objectives.current(text);
+            if (match != null) confirm(match);
+        } else {
+            Quest quest = byName(text);
+            if (quest == null) return;
+            if (event.contains("COMPLETE")) progress.finish(quest.id());
+            else {
                 progress.start(quest.id(), false);
-                context = quest.id();
+                progress.suggest(quest);
             }
         }
     }
 
-    private static void talked(Progress progress, String npc) {
-        if (progress.talked.add(npc)) progress.touch();
-        for (Quest quest : Catalog.quests()) {
-            if (progress.status(quest.id()) != Progress.Status.ACTIVE) continue;
-            for (int i = 0; i < quest.steps().size(); i++) {
-                String step = quest.steps().get(i).text();
-                if (step.startsWith("Talk to ") && step.contains(npc) && !progress.done(quest, i)) progress.tick(quest, i);
-            }
+    private static Objectives.Match liveStep() {
+        if (Current.seen().size() != 1) return null;
+        Objectives.Match match = Objectives.current(Current.seen().getFirst().text());
+        if (match == null || Progress.now().done(match.quest(), match.step())) return null;
+        //An unrelated completion can arrive while an old counter is still displayed.
+        String count = Progress.now().state(match.quest().id()).lastCount;
+        if (!count.isEmpty()) {
+            int slash = count.indexOf('/');
+            if (Integer.parseInt(count.substring(0, slash)) + 1 < Integer.parseInt(count.substring(slash + 1))) return null;
         }
+        return match;
     }
 
-    private static void finished(Progress progress, boolean wholeQuest, String name) {
-        Quest quest = byName(name);
-        if (quest == null) quest = Catalog.quest(context);
-        if (quest == null) return;
-        if (wholeQuest) progress.finish(quest.id());
-        else if (quest.steps().size() > 0) {
-            int step = Current.nextStep(quest);
-            if (step >= 0) progress.tick(quest, step);
-        }
+    private static void anonymous(Objectives.Match match, String event) {
+        //Never assign an unnamed quest reward to a pin or an unrelated, unfinished chain.
+        if (event.startsWith("QUEST")) {
+            if (match.step() + 1 == match.quest().steps().size()) Progress.now().finish(match.quest().id());
+        } else confirm(match);
+    }
+
+    private static void confirm(Objectives.Match match) {
+        Progress progress = Progress.now();
+        if (match.quest().ordered()) progress.observe(match.quest(), match.step(), match.count());
+        progress.complete(match.quest(), match.step());
     }
 
     public static Quest byName(String name) {
         String key = Catalog.key(name);
         if (key.isEmpty()) return null;
-        for (Quest quest : Catalog.quests()) {
-            if (Catalog.key(quest.name()).equals(key)) return quest;
-        }
-        return null;
-    }
-
-    //an objective names an npc, and only one quest has that npc, so that quest is probably the active one
-    public static void objective(String text) {
-        Quest quest = questFor(text);
-        if (quest == null) return;
-        context = quest.id();
-        Progress.now().start(quest.id(), true);
-    }
-
-    public static Quest questFor(String text) {
-        Npc npc = Objectives.npcIn(text, Current.island());
-        if (npc == null) return null;
         Quest found = null;
         for (Quest quest : Catalog.quests()) {
-            if (!quest.npcs().contains(npc.name()) && !quest.npc().equals(npc.name())) continue;
+            if (!Catalog.key(quest.name()).equals(key)) continue;
             if (found != null) return null;
             found = quest;
         }
         return found;
     }
 
-    //the quest log menus list quests with their state, read while the player has one open
+    public static void objective(String text) {
+        Objectives.Match match = Objectives.current(text);
+        if (match != null) Progress.now().observe(match.quest(), match.step(), match.count());
+    }
+
+    static Progress.Status status(String line) {
+        if (DONE.matcher(line.trim()).matches()) return Progress.Status.DONE;
+        if (ACTIVE.matcher(line.trim()).matches()) return Progress.Status.ACTIVE;
+        return Progress.Status.UNKNOWN;
+    }
+
     public static void tick(Minecraft mc) {
-        if (mc.player == null || mc.player.tickCount % MENU_EVERY != 0 || !Skyblock.on()) return;
+        if (remaining > 0 && --remaining == 0) {
+            if (candidate != null) anonymous(candidate, pending);
+            reset();
+        }
+        if (mc.player == null || mc.player.tickCount % 5 != 0 || !Skyblock.on()) return;
         if (!(mc.gui.screen() instanceof AbstractContainerScreen<?> screen)) return;
-        if (!LOG_TITLE.matcher(Skyblock.plain(screen.getTitle()).trim()).matches()) return;
-        Progress progress = Progress.now();
+        String title = Skyblock.plain(screen.getTitle()).strip();
+        if (!LOG_TITLE.matcher(title).matches()) return;
         for (Slot slot : screen.getMenu().slots) {
+            if (slot.container instanceof Inventory) continue;
             ItemStack stack = slot.getItem();
-            Quest quest = stack.isEmpty() ? null : byName(Skyblock.plain(stack.getHoverName()));
-            if (quest == null) continue;
-            String lore = String.join("\n", dylan.islet.SkyItem.lore(stack).stream().map(Skyblock::plain).toList()).toLowerCase();
-            if (lore.contains("completed") || lore.contains("✔")) progress.finish(quest.id());
-            else if (lore.contains("in progress") || lore.contains("active") || lore.contains("objective")) progress.start(quest.id(), false);
+            if (stack.isEmpty()) continue;
+            entry(title, Skyblock.plain(stack.getHoverName()), dylan.islet.SkyItem.lore(stack).stream().map(Skyblock::plain).toList());
+        }
+    }
+
+    //Hypixel's Completed Quests pages list old completions without a separate status line.
+    static void entry(String title, String name, java.util.List<String> lore) {
+        Matcher page = LOG_TITLE.matcher(title);
+        if (!page.matches()) return;
+        Matcher checked = CHECK.matcher(name.strip());
+        Quest quest = byName(checked.replaceAll(""));
+        if (quest == null) return;
+        Progress progress = Progress.now();
+        if (page.group(1).equalsIgnoreCase("Completed Quests") || checked.reset().find()) {
+            progress.finish(quest.id());
+            return;
+        }
+        if (page.group(1).equalsIgnoreCase("Active Quests")) progress.start(quest.id(), false);
+        for (String line : lore) {
+            Progress.Status status = status(line);
+            if (status == Progress.Status.DONE) {
+                progress.finish(quest.id());
+                return;
+            }
+            if (status == Progress.Status.ACTIVE) progress.start(quest.id(), false);
+            Matcher step = CHECK.matcher(line.strip());
+            if (!step.find()) continue;
+            Objectives.Match match = Objectives.match(step.replaceAll(""));
+            if (match != null && match.quest() == quest) confirm(match);
         }
     }
 }

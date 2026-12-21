@@ -2,7 +2,6 @@ package dylan.islet.menus;
 
 import com.google.gson.JsonObject;
 import dylan.islet.popups.Icons;
-import java.util.List;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
@@ -18,7 +17,8 @@ public class Band implements Block {
     private final Cell cell;
     private final Layout out;
     private int width = 100;
-    public Rect rect;
+    private Rect rect;
+    private int titleWidth;
 
     public Band(Builder builder, JsonObject spec, String menuTitle, Cell cell) {
         String named = spec.has("title") ? spec.get("title").getAsString() : "$title";
@@ -51,8 +51,27 @@ public class Band implements Block {
     }
 
     //how much room the value takes on the right, 0 when there is none
-    public int valueWidth() {
-        return value.isEmpty() ? 0 : Look.width(Look.server(value)) + (coins ? 18 : 0) + 8;
+    private int valueWidth() {
+        return value.isEmpty() ? 0 : Math.min(width - 65, Look.width(Look.server(value)) + (coins ? 18 : 0) + 12);
+    }
+
+    void controls(boolean main, boolean searchable) {
+        int right = rect.x() + width - valueWidth() - 5;
+        if (main) {
+            //Keep the last 23 px of the band clear for the local minigame.
+            int w = Math.min(width - 96, Look.width(Look.tr("islet.inventory.button.quests")) + 12);
+            out.quests = new Rect(right - 23 - w, rect.y() + 4, w, 16);
+            right = out.quests.x() - 5;
+        }
+        int box = Math.min(84, right - rect.x() - 31 - Math.min(90, Look.width(title)));
+        if (searchable && box >= 52) {
+            out.search = new Rect(right - box, rect.y() + 5, box, 14);
+            right -= box + 5;
+        }
+        titleWidth = right - rect.x() - 26;
+        out.texts.add(new Rect(rect.x() + 26, rect.y() + 8, Math.min(Look.width(title), titleWidth), 8));
+        if (cell != null && (main || out.search != null))
+            out.places.get(cell.slot()).hit(new Rect(rect.x(), rect.y(), right - rect.x(), HEIGHT));
     }
 
     @Override
@@ -84,21 +103,20 @@ public class Band implements Block {
             builder.out.places.put(cell.slot(), place);
         }
         String shown = Look.server(value);
-        builder.out.texts.add(new Rect(x + 26, y + 8, Math.min(Look.width(title), width - 26 - valueWidth()), 8));
         if (!value.isEmpty()) builder.out.texts.add(new Rect(x + width - valueWidth() + 4, y + 8, valueWidth() - 8, 8));
         builder.out.under.add((g, font, mx, my) -> {
-            boolean hover = cell != null && rect.has(mx, my);
+            boolean hover = cell != null && out.places.get(cell.slot()).hit.has(mx, my);
             g.fill(x, y, x + width, y + HEIGHT, color);
             g.fill(x, y, x + width, y + 1, 0x55FFFFFF);
             g.fill(x, y + HEIGHT - 2, x + width, y + HEIGHT, 0x55000000);
             if (hover) g.fill(x, y, x + width, y + HEIGHT, 0x22FFFFFF);
             Icons.draw(g, icon, x + 5, y + 4);
-            int room = (out.search != null ? out.search.x() - 6 : x + width - valueWidth()) - (x + 26);
-            g.text(font, Look.fit(font, title, room), x + 26, y + 8, 0xFFFFFFFF, true);
+            g.text(font, Look.fit(font, title, titleWidth), x + 26, y + 8, 0xFFFFFFFF, true);
             if (value.isEmpty()) return;
             int right = x + width - 7;
-            g.text(font, shown, right - font.width(shown), y + 8, coins ? 0xFFFFE070 : 0xFFFFFFFF, true);
-            if (coins) Look.purse(g, right - font.width(shown) - 18, y + 4);
+            String fitted = Look.fit(font, shown, valueWidth() - (coins ? 30 : 12));
+            g.text(font, fitted, right - font.width(fitted), y + 8, coins ? 0xFFFFE070 : 0xFFFFFFFF, true);
+            if (coins) Look.purse(g, right - font.width(fitted) - 18, y + 4);
         });
     }
 }

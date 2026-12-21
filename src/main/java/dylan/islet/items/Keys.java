@@ -7,6 +7,7 @@ import java.io.InputStreamReader;
 import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Locale;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.nbt.ListTag;
 import net.minecraft.world.item.ItemStack;
@@ -19,6 +20,7 @@ public class Keys {
     public static String of(ItemStack stack) {
         CompoundTag data = SkyItem.data(stack);
         String id = data.getStringOr("id", "");
+        if (id.isEmpty()) return "";
         try {
             return switch (id) {
                 case "PET" -> pet(data.getStringOr("petInfo", ""));
@@ -51,15 +53,17 @@ public class Keys {
     private static String single(CompoundTag tag, String prefix, String suffix, String fallback) {
         if (tag.size() != 1) return fallback;
         String name = tag.keySet().iterator().next();
-        return prefix + name.toUpperCase() + suffix + ";" + tag.getIntOr(name, 1);
+        return prefix + name.toUpperCase(Locale.ROOT) + suffix + ";" + tag.getIntOr(name, 1);
     }
 
     private static String potion(CompoundTag data, String fallback) {
-        if (data.contains("potion") && !data.contains("dungeon_potion")) return "POTION_" + data.getStringOr("potion", "").toUpperCase() + ";" + data.getIntOr("potion_level", 1);
+        boolean dungeon = data.getBooleanOr("dungeon_potion", false);
+        if (dungeon && data.contains("potion_level")) return "POTION_DUNGEON;" + data.getIntOr("potion_level", 1);
+        if (data.contains("potion") && !dungeon) return "POTION_" + data.getStringOr("potion", "").toUpperCase(Locale.ROOT) + ";" + data.getIntOr("potion_level", 1);
         ListTag effects = data.getListOrEmpty("effects");
         if (effects.isEmpty()) return fallback + variant(data);
         CompoundTag effect = effects.getCompoundOrEmpty(0);
-        String kind = data.contains("dungeon_potion") ? "DUNGEON" : effect.getStringOr("effect", "").toUpperCase();
+        String kind = dungeon ? "DUNGEON" : effect.getStringOr("effect", "").toUpperCase(Locale.ROOT);
         return "POTION_" + kind + ";" + effect.getIntOr("level", 1);
     }
 

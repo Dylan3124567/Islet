@@ -1,8 +1,18 @@
 package dylan.islet.quests;
 
-//where an objective points. exact is false when only the server arrow is known, then x y z are unused.
-//via is the island the player still has to travel to, island is where the marker stands now
+import dylan.islet.words.Words;
+import net.minecraft.network.chat.Component;
+
+//Non-exact targets use a relative server arrow or travel advice. NaN means no known direction.
+//via is the next island. island is where the marker stands now.
 public record Target(String label, String island, double x, double y, double z, boolean exact, String via, String warp, double arrow) {
+    public Component route() {
+        String area = Words.text(via);
+        if (!exact) return Component.literal(area + (warp.isEmpty() ? "" : " · /warp " + warp));
+        return warp.isEmpty() ? Component.translatable("islet.quests.via", area)
+            : Component.translatable("islet.quests.viaWarp", area, warp);
+    }
+
     public static Target arrow(String label, double relative) {
         return new Target(label, "", 0, 0, 0, false, "", "", relative);
     }

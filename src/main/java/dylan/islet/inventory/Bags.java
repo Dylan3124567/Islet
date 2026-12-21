@@ -44,7 +44,7 @@ public class Bags {
     public static long capacity(ItemStack stack) {
         for (Component line : SkyItem.lore(stack)) {
             Matcher match = CAPACITY.matcher(dylan.islet.Skyblock.plain(line));
-            if (match.find()) return Long.parseLong(match.group(1).replace(",", ""));
+            if (match.find()) return dylan.islet.inventory.Sack.amount(match.group(1));
         }
         return 0;
     }
@@ -62,10 +62,11 @@ public class Bags {
     //one right click on the slot, sent as it is so nothing gets picked up on our side while we wait
     public static void click(Sack sack) {
         Minecraft mc = Minecraft.getInstance();
-        if (!Carry.empty(mc) || !Commands.ready(400)) return;
+        if (mc.player == null || !Carry.empty(mc)) return;
         var menu = mc.player.containerMenu;
         for (Slot slot : menu.slots) {
             if (slot.container != mc.player.getInventory() || slot.getContainerSlot() != sack.slot()) continue;
+            if (!isSack(slot.getItem()) || !ItemStack.matches(slot.getItem(), sack.stack()) || !Commands.ready(Commands.COOLDOWN)) return;
             mc.player.connection.send(new ServerboundContainerClickPacket(menu.containerId, menu.getStateId(), (short) slot.index, (byte) RIGHT, ContainerInput.PICKUP, new Int2ObjectOpenHashMap<>(), HashedStack.EMPTY));
             Commands.sent = "sack " + sack.slot();
             return;

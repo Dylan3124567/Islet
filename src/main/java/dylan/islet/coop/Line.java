@@ -14,6 +14,9 @@ public class Line {
     public String lang;
     public String text;
     public long time; //ms
+    public boolean local; //sender's request, also on retries
+    boolean receivedLocal; //keep a manual retry private after a settings change
+    public transient boolean translating;
     public String translated = "";
     public int wide; //of the picture, 0 without one
     public int high;
@@ -41,6 +44,7 @@ public class Line {
         json.addProperty("name", name);
         json.addProperty("lang", lang);
         json.addProperty("text", text);
+        json.addProperty("local", local);
         if (picture()) {
             json.addProperty("wide", wide);
             json.addProperty("high", high);
@@ -56,20 +60,32 @@ public class Line {
             line.id = json.get("id").getAsString();
             line.time = time;
             line.sent = true;
+            if (json.has("local")) {
+                if (!json.getAsJsonPrimitive("local").isBoolean()) return null;
+                line.local = json.get("local").getAsBoolean();
+            }
             if (json.has("wide")) {
                 line.wide = Math.clamp(json.get("wide").getAsInt(), 1, Pictures.WIDEST);
                 line.high = Math.clamp(json.get("high").getAsInt(), 1, Pictures.WIDEST);
             }
             //the id is the name of the pictures file too
-            return line.name.matches("\\w{1,16}") && line.lang.matches("[a-z_]{1,10}") && line.id.matches("[0-9a-f-]{36}") ? line : null;
+            return line.valid() ? line : null;
         } catch (RuntimeException e) {
             return null;
         }
     }
 
+    boolean valid() {
+        return who != null && text != null && translated != null && name != null && name.matches("\\w{1,16}")
+            && lang != null && lang.matches("[a-z]{2,3}(?:_[a-z0-9]{1,8})?")
+            && id != null && id.matches("[0-9a-f-]{36}")
+            && (wide == 0 && high == 0 || wide > 0 && high > 0 && wide <= Pictures.WIDEST && high <= Pictures.WIDEST);
+    }
+
     public static String clean(String text) {
         String clean = text.replaceAll("[\\p{Cntrl}§]", " ").strip();
-        return clean.length() > LONGEST ? clean.substring(0, LONGEST) : clean;
+        if (clean.length() <= LONGEST) return clean;
+        return clean.substring(0, Character.isHighSurrogate(clean.charAt(LONGEST - 1)) ? LONGEST - 1 : LONGEST);
     }
 
     public boolean joined() {

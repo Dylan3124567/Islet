@@ -20,5 +20,9 @@ public interface Block {
         return 0;
     }
 
+    //Keep the controls and their hit boxes when the panel still needs less height.
+    default void compact() {
+    }
+
     void place(Builder builder, int x, int y);
 }

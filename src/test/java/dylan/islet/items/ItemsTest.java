@@ -44,10 +44,20 @@ public class ItemsTest {
     }
 
     @Test
+    void damagedCacheIsNotUsable() throws IOException, URISyntaxException {
+        Path cache = zip(Paths.get(ItemsTest.class.getResource("/repo/NotEnoughUpdates-REPO-master").toURI()));
+        assertTrue(Repo.usable(cache));
+        Files.writeString(cache, "incomplete");
+        assertFalse(Repo.usable(cache));
+    }
+
+    @Test
     void sword() {
         ItemStack sword = Items.get("ASPECT_OF_THE_END");
         assertEquals("diamond_sword", sword.getItem().toString().replace("minecraft:", ""));
         assertEquals("Aspect of the End", Skyblock.plain(sword.getHoverName()));
+        assertEquals("ASPECT_OF_THE_END", Items.key(Items.icon("aspect of the end")));
+        assertTrue(Items.icon("Unknown example").isEmpty());
         assertEquals("ASPECT_OF_THE_END", SkyItem.id(sword));
         assertEquals(SkyItem.Rarity.RARE, SkyItem.rarity(sword));
         assertEquals(11, SkyItem.lore(sword).size());
@@ -95,7 +105,18 @@ public class ItemsTest {
         assertEquals("SHARPNESS;1", Items.key(Items.get("SHARPNESS;1")));
         assertEquals("MUSIC_RUNE;1", Items.key(Items.get("MUSIC_RUNE;1")));
         assertEquals("POTION_AGILITY;1", Items.key(Items.get("POTION_AGILITY;1")));
+        ItemStack potion = Items.get("POTION_AGILITY;1");
+        var tag = SkyItem.data(potion);
+        tag.putString("id", "POTION");
+        tag.putBoolean("dungeon_potion", true);
+        tag.putInt("potion_level", 7);
+        potion.set(DataComponents.CUSTOM_DATA, net.minecraft.world.item.component.CustomData.of(tag));
+        assertEquals("POTION_DUNGEON;7", Items.key(potion));
         assertEquals("", Items.key(new ItemStack(net.minecraft.world.item.Items.DIAMOND_SWORD)));
+        var custom = new net.minecraft.nbt.CompoundTag();
+        custom.putString("model", "other_mod");
+        potion.set(DataComponents.CUSTOM_DATA, net.minecraft.world.item.component.CustomData.of(custom));
+        assertEquals("", Items.key(potion));
     }
 
     @Test
@@ -109,6 +130,19 @@ public class ItemsTest {
     void unknownIsEmpty() {
         assertTrue(Items.get("NOT_A_THING").isEmpty());
         assertEquals("Coins", Skyblock.plain(Items.stack("SKYBLOCK_COIN:5").getHoverName()).replaceAll("[^A-Za-z]", ""));
+    }
+
+    @Test
+    void recipeTokens() {
+        assertEquals("FROG;1", Recipe.base("FROG;1:16"));
+        assertEquals(16, Recipe.count("FROG;1:16"));
+        assertEquals("minecraft:paper", Recipe.base("minecraft:paper"));
+        assertEquals(1, Recipe.count("COAL:1..2"));
+        assertEquals(0, Recipe.count("SKYBLOCK_COIN:0.0"));
+        var costs = com.google.gson.JsonParser.parseString("""
+            {"bad":null,"other":{},"sword":{"type":"Wither","1":20,"2":null,"3":50,"items":{"3":[null]}}}
+            """).getAsJsonObject();
+        assertEquals(List.of("ESSENCE_WITHER:20"), Recipes.essence(costs).stream().flatMap(recipe -> recipe.in().stream()).toList());
     }
 
     @Test

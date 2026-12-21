@@ -14,8 +14,9 @@ import net.minecraft.network.chat.Component;
 
 //small drawing pieces the layouts share
 public class Look {
-    public static final int GOLD = 0xFF9A6A00; //coins, readable on the light panel
-    public static final int RED = 0xFFB03030;
+    public static final int GOLD = 0xFF704700; //coins, readable on the light panel
+    public static final int RED = 0xFF921D24;
+    public static final int SECONDARY = 0xFF42494F;
     public static final int GREEN = 0xFF2F8A2F;
 
     private static final Map<String, Integer> DYES = Map.ofEntries(
@@ -51,7 +52,9 @@ public class Look {
     }
 
     public static String fit(Font font, String text, int width) {
+        if (width <= 0) return "";
         if (font.width(text) <= width) return text;
+        if (width < font.width("...")) return font.plainSubstrByWidth(text, width);
         return font.plainSubstrByWidth(text, width - font.width("...")) + "...";
     }
 
@@ -98,7 +101,7 @@ public class Look {
 
     //a section title with a thin line after it
     public static void heading(GuiGraphicsExtractor g, Font font, String text, int x, int y, int width) {
-        g.text(font, text, x + 1, y + 1, Ui.TEXT, false);
+        g.text(font, fit(font, text, width - 2), x + 1, y + 1, Ui.TEXT, false);
         int from = x + font.width(text) + 6;
         if (from >= x + width) return;
         g.fill(from, y + 5, x + width, y + 6, 0xFF8B8B8B);
@@ -112,6 +115,7 @@ public class Look {
     }
 
     public static void progress(GuiGraphicsExtractor g, int x, int y, int width, float fraction) {
+        if (width < 4) return;
         Ui.inset(g, x, y, width, 5);
         int filled = Math.round((width - 2) * Math.clamp(fraction, 0f, 1f));
         if (filled > 0) g.fill(x + 1, y + 1, x + 1 + filled, y + 4, 0xFF5CB83C);
@@ -137,23 +141,12 @@ public class Look {
         return lines.size() > 2 ? List.of(lines.get(0), String.join(" ", lines.subList(1, lines.size()))) : lines;
     }
 
-    private static Map<String, net.minecraft.world.item.ItemStack> known;
-
-    //the stack the repo has for an item name, EMPTY when it doesnt know it
-    private static net.minecraft.world.item.ItemStack stackNamed(String name) {
-        if (known == null) {
-            known = new java.util.HashMap<>();
-            for (var entry : dylan.islet.items.Items.entries()) known.putIfAbsent(entry.name().replaceAll("\\u00a7.", "").toLowerCase(), entry.stack());
-        }
-        return known.getOrDefault(name.toLowerCase(), net.minecraft.world.item.ItemStack.EMPTY);
-    }
-
     private static final java.util.regex.Pattern COST = java.util.regex.Pattern.compile("^(?:[\\d,]+x?\\s+)?(.+?)(?:\\s+x[\\d,]+)?$");
 
     //an item cost with its small icon before it when the repo knows the item
     public static void cost(GuiGraphicsExtractor g, Font font, String text, int x, int y, int width) {
         java.util.regex.Matcher match = COST.matcher(text);
-        var stack = match.matches() ? stackNamed(match.group(1)) : net.minecraft.world.item.ItemStack.EMPTY;
+        var stack = match.matches() ? dylan.islet.items.Items.icon(match.group(1)) : net.minecraft.world.item.ItemStack.EMPTY;
         int at = x;
         if (!stack.isEmpty()) {
             g.pose().pushMatrix();
@@ -163,7 +156,7 @@ public class Look {
             g.pose().popMatrix();
             at += 11;
         }
-        g.text(font, fit(font, text, width - (at - x)), at, y, Ui.FAINT, false);
+        g.text(font, fit(font, text, width - (at - x)), at, y, Look.SECONDARY, false);
     }
 
     public static int priceWidth(Money money) {
@@ -186,7 +179,7 @@ public class Look {
             if (prices[i] == null) continue;
             String text = server(prices[i].text());
             g.text(font, text, at - font.width(text), y, GOLD, false);
-            g.text(font, labels[1 - i], at - font.width(text) - font.width(labels[1 - i]) - 3, y, Ui.FAINT, false);
+            g.text(font, labels[1 - i], at - font.width(text) - font.width(labels[1 - i]) - 3, y, Look.SECONDARY, false);
             at -= font.width(text) + font.width(labels[1 - i]) + 12;
         }
         return at + 6;
@@ -196,7 +189,7 @@ public class Look {
     public static int price(GuiGraphicsExtractor g, Font font, Money money, int right, int y, double purse) {
         if (!money.isCoins()) {
             String text = fit(font, server(money.text()), 70);
-            g.text(font, text, right - font.width(text), y, Ui.FAINT, false);
+            g.text(font, text, right - font.width(text), y, Look.SECONDARY, false);
             return right - font.width(text);
         }
         int color = purse >= 0 && money.coins() > purse ? RED : GOLD;

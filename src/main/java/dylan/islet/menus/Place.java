@@ -1,5 +1,6 @@
 package dylan.islet.menus;
 
+import java.util.Locale;
 import net.minecraft.resources.Identifier;
 
 //where one real slot goes and how it looks. x and y are where the item sits
@@ -26,6 +27,11 @@ public class Place {
     public Place frame(Frame frame) {
         this.frame = frame;
         return this;
+    }
+
+    public void search(Cell cell) {
+        String shown = Look.server(cell.name());
+        text = (shown.equals(cell.name()) ? shown : shown + "\n" + cell.name()).toLowerCase(Locale.ROOT);
     }
 
     public Place hit(Rect hit) {

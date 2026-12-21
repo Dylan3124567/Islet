@@ -24,14 +24,25 @@ public class Settings {
         T section = defaults;
         if (saved.has(name)) {
             try {
-                section = (T) GSON.fromJson(saved.get(name), defaults.getClass());
-            } catch (RuntimeException e) {
+                section = section(saved.getAsJsonObject(name), defaults);
+            } catch (IllegalAccessException | RuntimeException e) {
                 Islet.LOG.warn("couldnt read the " + name + " settings, using defaults", e);
                 backup(PATH);
             }
         }
         SECTIONS.put(name, section);
         return section;
+    }
+
+    static <T> T section(JsonObject json, T defaults) throws IllegalAccessException {
+        T loaded = (T) GSON.fromJson(json, defaults.getClass());
+        for (var field : defaults.getClass().getFields()) {
+            if (field.get(loaded) == null) field.set(loaded, field.get(defaults));
+            Range range = field.getAnnotation(Range.class);
+            if (range != null && field.getType() == int.class)
+                field.setInt(loaded, Math.clamp(field.getInt(loaded), (int) range.min(), (int) range.max()));
+        }
+        return loaded;
     }
 
     public static Map<String, Object> sections() {
@@ -54,18 +65,20 @@ public class Settings {
     }
 
     //writes next to it and swaps, so a crash halfway never eats the old file
-    public static void write(Path path, String text) {
+    public static boolean write(Path path, String text) {
         try {
             Files.createDirectories(path.getParent());
             Path temp = path.resolveSibling(path.getFileName() + ".tmp");
             Files.writeString(temp, text);
             Files.move(temp, path, StandardCopyOption.REPLACE_EXISTING);
+            return true;
         } catch (IOException e) {
             Islet.LOG.error("couldnt save " + path.getFileName(), e);
+            return false;
         }
     }
 
-    private static void backup(Path path) {
+    public static void backup(Path path) {
         try {
             Files.copy(path, path.resolveSibling(path.getFileName() + ".bak"), StandardCopyOption.REPLACE_EXISTING);
         } catch (IOException e) {

@@ -35,7 +35,11 @@ public class GitHub {
         try {
             for (JsonElement one : JsonParser.parseString(answer.body()).getAsJsonObject().getAsJsonArray("assets")) {
                 JsonObject file = one.getAsJsonObject();
-                files.add(new Download(file.get("name").getAsString(), file.get("size").getAsLong(), file.get("digest").getAsString(), file.get("browser_download_url").getAsString()));
+                if (!file.has("digest") || file.get("digest").isJsonNull()) continue;
+                String digest = file.get("digest").getAsString();
+                long size = file.get("size").getAsLong();
+                if (size > 0 && digest.matches("sha256:[0-9a-f]{64}"))
+                    files.add(new Download(file.get("name").getAsString(), size, digest, file.get("browser_download_url").getAsString()));
             }
         } catch (RuntimeException e) {
             throw new IOException("github said something odd", e);
@@ -46,7 +50,7 @@ public class GitHub {
     //it only lands at to when every byte is right. done goes from 0 to 1
     public static void get(Download file, Path to, DoubleConsumer done) throws IOException, InterruptedException {
         Files.createDirectories(to.getParent());
-        Path part = to.resolveSibling(to.getFileName() + ".part");
+        Path part = Files.createTempFile(to.getParent(), to.getFileName().toString(), ".part");
         try {
             var answer = HTTP.send(HttpRequest.newBuilder(URI.create(file.url())).timeout(Duration.ofSeconds(30)).build(), HttpResponse.BodyHandlers.ofInputStream());
             MessageDigest sha = MessageDigest.getInstance("SHA-256");
@@ -54,12 +58,14 @@ public class GitHub {
                 if (answer.statusCode() != 200) throw new IOException("github answered " + answer.statusCode());
                 byte[] some = new byte[1 << 16];
                 long got = 0;
-                for (int count = in.read(some); count >= 0 && got <= file.size(); count = in.read(some)) {
+                for (int count; (count = in.read(some)) >= 0;) {
+                    got += count;
+                    if (got > file.size()) throw new IOException(file.name() + " exceeds its declared size");
                     out.write(some, 0, count);
                     sha.update(some, 0, count);
-                    got += count;
                     done.accept((double) got / file.size());
                 }
+                if (got != file.size()) throw new IOException(file.name() + " download incomplete");
             }
             if (!file.sha().equals("sha256:" + HexFormat.of().formatHex(sha.digest()))) throw new IOException(file.name() + " came out broken");
             Files.move(part, to, StandardCopyOption.REPLACE_EXISTING);

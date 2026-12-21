@@ -14,6 +14,7 @@ public class Fixed implements Block {
 
     private final JsonObject spec;
     private final Builder builder;
+    private boolean compact;
 
     //it takes its slots right away so nothing else grabs them
     public Fixed(Builder builder, JsonObject spec) {
@@ -32,7 +33,12 @@ public class Fixed implements Block {
 
     @Override
     public int height() {
-        return spec.get("height").getAsInt();
+        return spec.get(compact && spec.has("compactHeight") ? "compactHeight" : "height").getAsInt();
+    }
+
+    @Override
+    public void compact() {
+        compact = true;
     }
 
     @Override
@@ -42,23 +48,30 @@ public class Fixed implements Block {
             int px = x + part.get("x").getAsInt();
             int py = y + part.get("y").getAsInt();
             if (part.has("arrow")) arrow(builder, part, px, py);
-            else if (part.has("text")) builder.out.under.add(label(part, px, py));
-            else slot(builder, part, px, py);
+            else if (part.has("text")) {
+                if (py < y + height()) builder.out.under.add(label(part, px, py, x + width() - px, y + height() - py));
+            } else slot(builder, part, px, py);
         }
     }
 
     //a caption. with a width it wraps and sits in the middle of it
-    private static Piece label(JsonObject spec, int x, int y) {
+    private static Piece label(JsonObject spec, int x, int y, int available, int height) {
         String text = Look.tr(spec.get("text").getAsString());
         int width = spec.has("w") ? spec.get("w").getAsInt() : 0;
         return (g, font, mx, my) -> {
             if (width == 0) {
-                g.text(font, text, x, y, Ui.FAINT, false);
+                g.text(font, Look.fit(font, text, Math.min(spec.has("max") ? spec.get("max").getAsInt() : available, available)), x, y, Look.SECONDARY, false);
+                return;
+            }
+            if (height < 17) {
+                String shown = Look.fit(font, text, width);
+                g.text(font, shown, x + (width - font.width(shown)) / 2, y, Look.SECONDARY, false);
                 return;
             }
             int line = y;
             for (var part : font.split(Component.literal(text), width)) {
-                g.text(font, part, x + (width - font.width(part)) / 2, line, Ui.FAINT, false);
+                if (line + 8 > y + height) break;
+                g.text(font, part, x + (width - font.width(part)) / 2, line, Look.SECONDARY, false);
                 line += 9;
             }
         };

@@ -6,18 +6,21 @@ import dylan.islet.hud.Hud;
 import java.util.ArrayList;
 import java.util.List;
 import net.minecraft.client.Minecraft;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.decoration.ArmorStand;
 import net.minecraft.world.entity.player.Player;
 
-//what the marker and the compass point at: the tracked quest, or what the server asks for
+//A pin belongs to the profile. A sidebar arrow belongs only to the current server objective.
 public class Current {
-    private static final int DISAGREE_TICKS = 60; //the server arrow lags, so a wrong looking target has to stay wrong for a while
+    private static final int DISAGREE_TICKS = 60;
     private static final double DISAGREE_DEGREES = 100;
     private static final int FAR = 15;
 
     private static List<Objectives.Seen> seen = List.of();
     private static List<Goal> goals = List.of();
-    private static int wrongFor;
-    private static String builtFor = "";
+    private static String announced = "", builtIsland;
+    private static int wrongFor, remaining;
 
     public static List<Goal> goals() {
         return goals;
@@ -27,15 +30,35 @@ public class Current {
         return !goals.isEmpty();
     }
 
+    static void invalidate() {
+        builtIsland = null;
+    }
+
+    //A chat announcement can precede the scoreboard. Don't let an unchanged old board undo it.
+    static void announce(String text) {
+        Learn.objective(text);
+        Objectives.Match match = Objectives.current(text);
+        if (match != null) Progress.now().suggest(match.quest());
+        announced = text;
+        remaining = 200;
+        builtIsland = null;
+    }
+
     public static void objectives(List<Objectives.Seen> now) {
         if (now.equals(seen)) return;
-        seen = now;
-        for (Objectives.Seen one : now) Learn.objective(one.text());
-        builtFor = "";
+        boolean changed = !now.isEmpty() && !now.stream().map(Objectives.Seen::text).toList()
+            .equals(seen.stream().map(Objectives.Seen::text).toList());
+        seen = List.copyOf(now);
+        if (changed) {
+            announced = "";
+            remaining = 0;
+            for (Objectives.Seen one : now) Learn.objective(one.text());
+        }
+        builtIsland = null;
     }
 
     public static List<Objectives.Seen> seen() {
-        return seen;
+        return announced.isEmpty() ? seen : List.of(new Objectives.Seen(announced, Double.NaN));
     }
 
     public static String island() {
@@ -44,105 +67,169 @@ public class Current {
 
     public static void tick(Minecraft mc) {
         if (mc.player == null) return;
-        String key = Progress.now().tracked + "|" + seen + "|" + island();
-        if (!key.equals(builtFor)) {
-            builtFor = key;
-            goals = build();
-            wrongFor = 0;
-        }
+        update(island());
+        if (mc.level != null && mc.player.tickCount % 10 == 0) alignMarkers(mc);
         checkArrow(mc.player);
     }
 
+    static void update(String here) {
+        if (remaining > 0 && --remaining == 0) {
+            announced = "";
+            builtIsland = null;
+        }
+        if (here.equals(builtIsland)) return;
+        wrongFor = 0;
+        Progress progress = Progress.now();
+        Quest pinned = Catalog.quest(progress.tracked);
+        if (pinned != null) {
+            List<Goal> out = new ArrayList<>();
+            out.add(tracked(pinned, here, true));
+            for (String id : progress.extraPins) out.add(tracked(Catalog.quest(id), here, true));
+            goals = List.copyOf(out);
+        } else {
+            Goal goal = automatic(progress, here);
+            goals = goal == null ? List.of() : List.of(goal);
+        }
+        builtIsland = here;
+    }
+
+    //Changing zones changes Hypixel's suggestions, not the quest the player is working on.
+    private static Goal automatic(Progress progress, String here) {
+        Quest focus = Catalog.quest(progress.focus);
+        if (focus != null) return tracked(focus, here, false);
+        Objectives.Seen other = null;
+        for (Objectives.Seen one : seen()) {
+            Objectives.Match match = Objectives.current(one.text());
+            if (match == null) {
+                if (other == null) other = one;
+                continue;
+            }
+            if (progress.done(match.quest(), match.step())) continue;
+            progress.suggest(match.quest());
+            return tracked(match.quest(), here, false);
+        }
+        if (other == null) return null;
+        Npc npc = Objectives.npcIn(other.text(), here);
+        Target target = npc == null ? arrow(other.text(), other.arrow()) : toward(npc, here, other.arrow());
+        return new Goal(other.text(), "", target, null);
+    }
+
     public static void reset() {
+        Learn.reset();
         seen = List.of();
         goals = List.of();
-        builtFor = "";
+        announced = "";
+        builtIsland = null;
+        remaining = wrongFor = 0;
     }
 
-    private static List<Goal> build() {
-        List<Goal> out = new ArrayList<>();
-        Quest quest = Catalog.quest(Progress.now().tracked);
-        if (quest != null) {
-            out.add(tracked(quest));
-            return out;
+    private static Goal tracked(Quest quest, String here, boolean pin) {
+        int step = Progress.now().next(quest);
+        Quest.Step stop = step < 0 ? null : quest.steps().get(step);
+        String text = stop == null ? "" : stop.objectives() == null ? stop.text() : stop.objectives().getFirst();
+        double arrow = Double.NaN;
+        for (Objectives.Seen one : seen()) {
+            Objectives.Match match = Objectives.current(one.text());
+            if (match != null && match.quest() == quest && match.step() == step) {
+                text = one.text();
+                arrow = one.arrow();
+                break;
+            }
         }
-        for (Objectives.Seen one : seen) out.add(new Goal(one.text(), "", resolve(one.text(), absolute(one.arrow())), Learn.questFor(one.text())));
-        return out;
+        Npc npc = stop == null ? Catalog.npc(quest.npc(), quest.island()) : stop.destination(quest.island());
+        Target target = npc == null ? travel(stop, here, arrow) : toward(npc, here, arrow);
+        Progress.State state = Progress.now().quests.get(quest.id());
+        if (state != null && state.objective == step && !state.lastCount.isEmpty() && !text.contains("/"))
+            text += " (" + state.lastCount + ")";
+        return pin || text.isEmpty() ? new Goal(quest.name(), text, target, quest) : new Goal(text, "", target, quest);
     }
 
-    private static Goal tracked(Quest quest) {
-        int step = nextStep(quest);
-        String text = step >= 0 ? quest.steps().get(step).text() : "";
-        if (step >= 0 && quest.steps().get(step).at() != null) {
-            Quest.Step stop = quest.steps().get(step);
-            return new Goal(quest.name(), text, toward(new Npc(stop.npc(), stop.island(), stop.at()[0], stop.at()[1], stop.at()[2]), Double.NaN), quest);
-        }
-        Target target = null;
-        for (String name : candidates(quest, step)) {
-            if ((target = resolve(name, Double.NaN)) != null && target.exact()) break;
-        }
-        return new Goal(quest.name(), text, target, quest);
+    private static Target arrow(String text, double arrow) {
+        return Double.isFinite(arrow) ? Target.arrow(text, arrow) : null;
     }
 
-    //the npc of this step, else the one from the last step that had one, else whoever starts the quest
-    private static List<String> candidates(Quest quest, int step) {
-        List<String> names = new ArrayList<>();
-        for (int i = Math.max(step, 0); i >= 0 && !quest.steps().isEmpty(); i--) {
-            String npc = quest.steps().get(i).npc();
-            if (npc != null && !npc.isEmpty()) names.add(npc);
-        }
-        if (!quest.npc().isEmpty()) names.add(quest.npc());
-        names.addAll(quest.npcs());
-        return names;
+    //A travel step needs a portal until arrival, then no further position.
+    private static Target travel(Quest.Step stop, String here, double arrow) {
+        if (stop == null) return null;
+        String to = stop.island();
+        if (to == null || to.equals(here)) return arrow(stop.text(), arrow);
+        return route(Catalog.islandName(to), to, here, arrow);
     }
 
-    public static int nextStep(Quest quest) {
-        for (int i = 0; i < quest.steps().size(); i++) {
-            if (!Progress.now().done(quest, i)) return i;
-        }
-        return -1;
+    static Target toward(Npc npc, String here, double arrow) {
+        if (npc.island().equals(here)) return Target.at(npc.name(), here, npc.x() + 0.5 + npc.dx(), npc.y(), npc.z() + 0.5 + npc.dz(), "", "");
+        return route(npc.name(), npc.island(), here, arrow);
     }
 
-    //the server arrow is relative to where you look, the compass needs a bearing where 0 is north
-    private static double absolute(double relative) {
-        Player player = Minecraft.getInstance().player;
-        return Double.isNaN(relative) || player == null ? Double.NaN : bearing(player.getYRot() + relative);
+    //The catalogue identifies the intended NPC. Use its actual feet once its nameplate loads.
+    private static void alignMarkers(Minecraft mc) {
+        List<Goal> aligned = null;
+        for (int i = 0; i < goals.size(); i++) {
+            Goal goal = goals.get(i);
+            Target t = goal.target();
+            if (t == null || !t.exact() || !t.via().isEmpty() || !Catalog.npcs().containsKey(Catalog.key(t.label()))) continue;
+            if (mc.player.distanceToSqr(t.x(), t.y(), t.z()) > 96 * 96) continue;
+            Entity tag = null;
+            double closest = 24 * 24;
+            for (Entity entity : mc.level.entitiesForRendering()) {
+                if (!entity.hasCustomName() || entity == mc.player) continue;
+                double distance = entity.distanceToSqr(t.x(), t.y(), t.z());
+                if (distance >= closest || !Skyblock.plain(entity.getCustomName()).trim().equalsIgnoreCase(t.label())) continue;
+                closest = distance;
+                tag = entity;
+            }
+            if (tag == null) continue;
+            double x = tag.getX(), y = tag.getY(), z = tag.getZ();
+            if (tag instanceof ArmorStand) {
+                y = t.y(); //a hologram alone doesn't identify the ground height
+                double best = 0.6 * 0.6;
+                for (Entity body : mc.level.entitiesForRendering()) {
+                    if (!(body instanceof LivingEntity) || body instanceof ArmorStand || body == mc.player) continue;
+                    if (body.getY() > tag.getY() || tag.getY() - body.getY() > 4) continue;
+                    double dx = tag.getX() - body.getX(), dz = tag.getZ() - body.getZ();
+                    if (dx * dx + dz * dz >= best) continue;
+                    best = dx * dx + dz * dz;
+                    x = body.getX();
+                    y = body.getY();
+                    z = body.getZ();
+                }
+            }
+            if (x == t.x() && y == t.y() && z == t.z()) continue;
+            if (aligned == null) aligned = new ArrayList<>(goals);
+            aligned.set(i, new Goal(goal.text(), goal.step(), Target.at(t.label(), t.island(), x, y, z, "", ""), goal.quest()));
+        }
+        if (aligned != null) goals = List.copyOf(aligned);
+    }
+
+    //The first portal can lead to an intermediate island. A direct warp is only a suggestion.
+    private static Target route(String name, String to, String here, double arrow) {
+        JsonObject hop = Catalog.hop(here, to);
+        String warp = Catalog.warp(to);
+        if (hop == null) return new Target(name, "", 0, 0, 0, false, Catalog.islandName(to), warp, arrow);
+        return Target.at(name, here, hop.get("x").getAsDouble(), hop.get("y").getAsDouble(), hop.get("z").getAsDouble(),
+            Catalog.islandName(hop.get("to").getAsString()), warp);
     }
 
     public static double bearing(double yaw) {
-        return (yaw + 180 + 360) % 360;
+        return ((yaw + 180) % 360 + 360) % 360;
     }
 
-    //the npc in the text if there is one, else just the server arrow
-    static Target resolve(String text, double arrow) {
-        Npc npc = Objectives.npcIn(text, island());
-        if (npc == null) return Double.isNaN(arrow) ? null : Target.arrow(text, arrow);
-        return toward(npc, arrow);
+    public static double direction(double dx, double dz) {
+        return bearing(Math.toDegrees(Math.atan2(-dx, dz)));
     }
 
-    //straight to the npc, or to the way off this island
-    private static Target toward(Npc npc, double arrow) {
-        String here = island();
-        if (here.isEmpty() || npc.island().equals(here)) return Target.at(npc.name(), npc.island(), npc.x(), npc.y(), npc.z(), "", "");
-        JsonObject hop = Catalog.hop(here, npc.island());
-        String via = Catalog.islandName(npc.island()), warp = Catalog.warp(npc.island());
-        if (hop == null) return Double.isNaN(arrow) ? Target.arrow(npc.name(), 0) : Target.arrow(npc.name(), arrow);
-        return Target.at(npc.name(), here, hop.get("x").getAsDouble(), hop.get("y").getAsDouble(), hop.get("z").getAsDouble(), via, warp);
-    }
-
-    //when hypixel picked the objective and the arrow it shows disagrees with where we think it is for long enough, trust the arrow
+    //Only override an unpinned, exact guess after sustained disagreement with the same live arrow.
     private static void checkArrow(Player player) {
-        if (Progress.now().tracked.length() > 0 || goals.size() != 1 || seen.size() != 1) return;
-        Goal goal = goals.get(0);
-        if (goal.target() == null) return; //some objectives have no npc and no arrow
-        double arrow = seen.get(0).arrow();
-        if (!goal.target().exact() || Double.isNaN(arrow) || !goal.target().via().isEmpty()) return;
-        double dx = goal.target().x() + 0.5 - player.getX(), dz = goal.target().z() + 0.5 - player.getZ();
-        if (Math.hypot(dx, dz) < FAR) return;
-        double toward = bearing(Math.toDegrees(Math.atan2(-dx, dz))); //minecraft yaw 0 faces +z
-        double off = Math.abs(wrap(toward - arrow));
-        wrongFor = off > DISAGREE_DEGREES ? wrongFor + 1 : 0;
-        if (wrongFor > DISAGREE_TICKS) goals = List.of(new Goal(goal.text(), goal.step(), Target.arrow(goal.text(), arrow), goal.quest()));
+        if (!Progress.now().tracked.isEmpty() || goals.size() != 1 || !announced.isEmpty() || seen.size() != 1) return;
+        Goal goal = goals.getFirst();
+        if (!goal.text().equals(seen.getFirst().text())) return;
+        Target target = goal.target();
+        double arrow = seen.getFirst().arrow();
+        if (target == null || !target.exact() || Double.isNaN(arrow) || !target.via().isEmpty()) return;
+        double dx = target.x() - player.getX(), dz = target.z() - player.getZ();
+        double off = Math.abs(wrap(direction(dx, dz) - bearing(player.getYRot() + arrow)));
+        wrongFor = Math.hypot(dx, dz) >= FAR && off > DISAGREE_DEGREES ? wrongFor + 1 : 0;
+        if (wrongFor >= DISAGREE_TICKS) goals = List.of(new Goal(goal.text(), goal.step(), Target.arrow(goal.text(), arrow), goal.quest()));
     }
 
     public static double wrap(double degrees) {

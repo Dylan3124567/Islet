@@ -5,6 +5,7 @@ import dylan.islet.Islet;
 import dylan.islet.SkyItem;
 import dylan.islet.Skyblock;
 import dylan.islet.items.Items;
+import dylan.islet.menus.Ghost;
 import java.util.LinkedHashMap;
 import java.util.Map;
 import java.util.regex.Pattern;
@@ -21,7 +22,7 @@ import net.minecraft.world.inventory.ContainerInput;
 import net.minecraft.world.inventory.Slot;
 import net.minecraft.world.item.ItemStack;
 
-//all keys are in the Islet group and start unbound so they never clash with yours. one press is one command
+//All keys except chat start unbound. Minecraft applies the player's saved bindings after registration.
 public class Keys {
     private static final Pattern WARDROBE = Pattern.compile("^\\(\\d+/\\d+\\) (Armor|Equipment) Sets$");
     private static final int EQUIP_ROW = 36; //the buttons that put a set on are the last row of the menu
@@ -37,7 +38,7 @@ public class Keys {
     }
 
     private static KeyMapping register(String name) {
-        return KeyMappingHelper.registerKeyMapping(new KeyMapping(name, InputConstants.UNKNOWN.getValue(), Islet.KEYS));
+        return KeyMappingHelper.registerKeyMapping(new KeyMapping(name, name.equals("key.islet.chat") ? InputConstants.KEY_APOSTROPHE : InputConstants.UNKNOWN.getValue(), Islet.KEYS));
     }
 
     //keys pressed in the world, the screens get theirs from screenKey
@@ -91,10 +92,10 @@ public class Keys {
         if (!Inventories.keys.wardrobeNumbers || !(screen.getMenu() instanceof ChestMenu menu)) return false;
         int set = event.key() - InputConstants.KEY_1;
         if (set < 0 || set > 8 || !WARDROBE.matcher(Skyblock.plain(screen.getTitle()).trim()).matches()) return false;
-        if (menu.slots.size() <= EQUIP_ROW + set) return false;
+        if (menu.getRowCount() * 9 <= EQUIP_ROW + set || mc.player.containerMenu != menu || !Carry.empty(mc)) return true;
         Slot button = menu.slots.get(EQUIP_ROW + set);
         if (button.getItem().isEmpty()) return true;
-        mc.gameMode.handleContainerInput(menu.containerId, button.index, 0, ContainerInput.PICKUP, mc.player);
+        new Ghost(menu).click(true, ContainerInput.PICKUP, 0, () -> mc.gameMode.handleContainerInput(menu.containerId, button.index, 0, ContainerInput.PICKUP, mc.player));
         return true;
     }
 

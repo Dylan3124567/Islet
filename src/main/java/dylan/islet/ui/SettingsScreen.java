@@ -66,9 +66,11 @@ public class SettingsScreen extends Screen {
 
         rows = addRenderableWidget(new Rows(minecraft, width, height - y - 22 - FOOTER, y + 22));
         fill();
-        addRenderableWidget(Button.builder(Component.translatable("islet.ui.hudEditor"), b -> minecraft.gui.setScreen(new HudEditor(this)))
-            .bounds(width / 2 - 154, height - 26, 150, 20).build());
-        addRenderableWidget(Button.builder(CommonComponents.GUI_DONE, b -> onClose()).bounds(width / 2 + 4, height - 26, 150, 20).build());
+        addRenderableWidget(Button.builder(Component.translatable("islet.ui.hudEditor"), b -> minecraft.gui.setScreen(parent instanceof HudEditor ? parent : new HudEditor(this)))
+            .bounds(width / 2 - 154, height - 26, 100, 20).build());
+        addRenderableWidget(Button.builder(Component.translatable("islet.ui.windows"), b -> minecraft.gui.setScreen(new WindowEditor(this)))
+            .bounds(width / 2 - 50, height - 26, 100, 20).build());
+        addRenderableWidget(Button.builder(CommonComponents.GUI_DONE, b -> onClose()).bounds(width / 2 + 54, height - 26, 100, 20).build());
     }
 
     private void tabLine(List<String> sections, int wide, int y) {
@@ -95,6 +97,7 @@ public class SettingsScreen extends Screen {
     @Override
     public void removed() {
         Settings.save();
+        dylan.islet.hud.Hud.changed();
     }
 
     @Override
@@ -113,7 +116,11 @@ public class SettingsScreen extends Screen {
                 if (searching && !setting.matches(query)) continue;
                 if (searching && !headed) rows.add(new Rows.Row(null, sectionName(section.getKey()), Component.empty(), this::fill));
                 headed = true;
-                rows.add(new Rows.Row(setting, setting.name, setting.tip, this::fill));
+                rows.add(new Rows.Row(setting, setting.name, setting.tip, () -> {
+                    double scroll = rows.scrollAmount();
+                    fill();
+                    rows.setScrollAmount(scroll);
+                }));
             }
         }
         rows.setScrollAmount(0);

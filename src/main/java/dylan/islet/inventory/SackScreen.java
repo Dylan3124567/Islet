@@ -27,7 +27,6 @@ public class SackScreen extends AbstractContainerScreen<ChestMenu> {
     private static final int PLAIN_H = 32; //the item, the amount and the bar
     private static final int PARTS_H = 43; //the item and a line for each quality or level
     private static final int GRID_X = 10;
-    private static final int PICK_MAX = 8;
     private static final int OFF = -10000;
     private static final float SMALL = 0.75f;
     private static final float PARTS_SMALL = 0.65f; //three lines have to fit in a card
@@ -37,6 +36,7 @@ public class SackScreen extends AbstractContainerScreen<ChestMenu> {
     private record Cell(Slot slot, Sack.Amount amount, long saved) {
     }
 
+    private final Saved owner = Saved.current();
     private final boolean listing; //the menu that lists all your sacks
     private final String name;
     private final Map<Long, int[]> hits = new HashMap<>();
@@ -76,33 +76,28 @@ public class SackScreen extends AbstractContainerScreen<ChestMenu> {
         layout();
     }
 
-    private boolean isCell(ItemStack stack) {
-        if (listing) return Skyblock.plain(stack.getHoverName()).trim().endsWith("Sack");
-        return Sack.read(stack) != null;
-    }
-
     private void sort() {
-        Saved saved = Saved.current();
         List<Cell> list = new ArrayList<>();
         List<Slot> other = new ArrayList<>();
         for (int i = 0; i < menu.getRowCount() * 9; i++) {
             Slot slot = menu.getSlot(i);
             ItemStack stack = slot.getItem();
             if (stack.isEmpty() || Filler.is(stack)) continue;
-            if (!isCell(stack)) {
+            Sack.Amount amount = listing ? null : Sack.read(stack);
+            if (listing ? !Skyblock.plain(stack.getHoverName()).trim().endsWith("Sack") : amount == null) {
                 other.add(slot);
                 continue;
             }
-            Map<String, Long> known = listing ? saved.sacks.get(Skyblock.plain(stack.getHoverName()).trim()) : null;
+            Map<String, Long> known = listing && Inventories.sacks.rememberAmounts ? owner.sacks.get(Skyblock.plain(stack.getHoverName()).trim()) : null;
             long total = known == null ? -1 : known.values().stream().mapToLong(Long::longValue).sum();
-            list.add(new Cell(slot, listing ? null : Sack.read(stack), total));
+            list.add(new Cell(slot, amount, total));
         }
         cells = list;
         others = other;
     }
 
     private void remember() {
-        if (listing || !Inventories.sacks.rememberAmounts) return;
+        if (listing || !Inventories.sacks.rememberAmounts || owner != Saved.current()) return;
         Map<String, Long> seen = new LinkedHashMap<>();
         for (Cell cell : cells) seen.put(Skyblock.plain(cell.slot().getItem().getHoverName()).trim(), cell.amount().stored());
         Saved saved = Saved.current();
@@ -244,8 +239,10 @@ public class SackScreen extends AbstractContainerScreen<ChestMenu> {
 
     @Override
     public boolean mouseClicked(MouseButtonEvent event, boolean doubled) {
+        if (!Skyblock.on() || minecraft.player == null || minecraft.player.containerMenu != menu || owner != Saved.current()) return true;
         Controls.Button button = controls.at(leftPos, topPos, toolbarY, event.x(), event.y());
         if (button != null) {
+            if (!button.accepts(event) || !Carry.empty(minecraft)) return true;
             int mouse = event.button() == InputConstants.MOUSE_BUTTON_LEFT ? 0 : 1;
             new Ghost(menu).click(true, ContainerInput.PICKUP, mouse, () -> slotClicked(button.slot(), button.slot().index, mouse, ContainerInput.PICKUP));
             return true;

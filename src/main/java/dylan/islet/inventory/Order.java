@@ -2,6 +2,7 @@ package dylan.islet.inventory;
 
 import com.google.gson.JsonArray;
 import com.google.gson.JsonObject;
+import com.google.gson.JsonPrimitive;
 import dylan.islet.Settings;
 import java.nio.file.Path;
 import java.util.ArrayList;
@@ -22,13 +23,18 @@ public class Order {
         hidden = new HashSet<>();
         JsonObject json = Settings.read(FILE);
         Set<String> known = new HashSet<>();
-        if (json.has("order")) {
-            for (var id : json.getAsJsonArray("order")) {
+        if (json.get("order") instanceof JsonArray order) {
+            for (var id : order) {
+                if (!(id instanceof JsonPrimitive value && value.isString())) continue;
                 Entry entry = Commands.find(id.getAsString());
                 if (entry != null && entry.button() && known.add(entry.id())) ids.add(entry.id());
             }
         }
-        if (json.has("hidden")) json.getAsJsonArray("hidden").forEach(id -> hidden.add(id.getAsString()));
+        if (json.get("hidden") instanceof JsonArray off) {
+            for (var id : off) if (id instanceof JsonPrimitive value && value.isString()) hidden.add(value.getAsString());
+        }
+        //Older layouts saved every default-off button in hidden. Respect edits made after the new default.
+        if (!json.has("questsDefault")) hidden.remove("quests");
         for (Entry entry : Commands.buttons()) {
             if (!known.add(entry.id())) continue;
             ids.add(position(entry), entry.id());
@@ -83,6 +89,7 @@ public class Order {
         hidden.forEach(off::add);
         json.add("order", order);
         json.add("hidden", off);
+        json.addProperty("questsDefault", true);
         Settings.write(FILE, json.toString());
     }
 

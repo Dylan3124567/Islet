@@ -41,6 +41,10 @@ public record Room(String code) {
         return "islet" + HexFormat.of().formatHex(derive("topic"), 0, 16);
     }
 
+    String archiveFolder() {
+        return HexFormat.of().formatHex(derive("archive"), 0, 16);
+    }
+
     private byte[] derive(String what) {
         try {
             Mac mac = Mac.getInstance("HmacSHA256");

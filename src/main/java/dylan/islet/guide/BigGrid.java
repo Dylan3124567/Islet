@@ -33,6 +33,7 @@ public class BigGrid extends Box {
 
     @Override
     public Hot at(int lx, int ly) {
+        if (lx < 0) return null;
         for (int i = 0; i < groups.size(); i++) {
             if (ly < tops[i] + HEAD || ly >= tops[i + 1] - 6) continue;
             int index = (ly - tops[i] - HEAD) / CELL * columns + lx / CELL;

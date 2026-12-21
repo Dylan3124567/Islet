@@ -46,7 +46,41 @@ public class Tabs {
     }
 
     public static List<Rect2i> areas(AbstractContainerScreen<?> screen) {
-        return shows(screen) ? List.of(plan(screen).box()) : List.of();
+        List<Rect2i> boxes = new ArrayList<>();
+        if (shows(screen)) boxes.add(plan(screen).box());
+        Rect2i gear = wearing(screen);
+        if (gear != null) boxes.add(gear);
+        return boxes;
+    }
+
+    //Worn equipment is separate from Hypixel's stored sets. Never replace a clickable server slot.
+    private static Rect2i wearing(AbstractContainerScreen<?> screen) {
+        if (!Skyblock.on() || !Inventories.inventory.equipment || !(screen.getMenu() instanceof ChestMenu)) return null;
+        Entry wardrobe = Commands.find("wardrobe");
+        if (wardrobe == null || !wardrobe.shows(Skyblock.plain(screen.getTitle()).trim())) return null;
+        int x = screen.leftPos + screen.imageWidth + MARGIN;
+        int width = Math.min(54, screen.width - x - MARGIN);
+        return width < 26 ? null : new Rect2i(x, Math.max(2, screen.topPos), width, 92);
+    }
+
+    private static void wearing(GuiGraphicsExtractor g, Font font, Rect2i box, int mouseX, int mouseY) {
+        int x = box.getX() + box.getWidth() / 2;
+        int y = box.getY();
+        Ui.panel(g, box.getX(), y, box.getWidth(), box.getHeight());
+        Component label = Component.translatable("islet.menus.loadouts.now");
+        float scale = Math.min(1, (box.getWidth() - 6f) / font.width(label));
+        g.pose().pushMatrix();
+        g.pose().translate(x, y + 5);
+        g.pose().scale(scale, scale);
+        Ui.centered(g, font, label, 0, 0, Ui.TEXT);
+        g.pose().popMatrix();
+        for (int i = 0; i < 4; i++) {
+            int top = y + 16 + i * Frame.CELL;
+            Ui.slot(g, x - 8, top);
+            Frame.equipment(g, font, i, new int[] {x - 8, top});
+            if (inside(x - 9, top - 1, 18, 18, mouseX, mouseY))
+                Frame.tooltip(g, font, new Frame.Spot("bauble", i), mouseX, mouseY);
+        }
     }
 
     //the middle of the button with that id, null when it isnt shown. for tests
@@ -104,6 +138,8 @@ public class Tabs {
     public static void draw(AbstractContainerScreen<?> screen, GuiGraphicsExtractor g, int mouseX, int mouseY) {
         Font font = Minecraft.getInstance().font;
         Hint.draw(g, font, screen.leftPos + screen.imageWidth / 2, Math.max(2, screen.topPos - 16));
+        Rect2i gear = wearing(screen);
+        if (gear != null) wearing(g, font, gear, mouseX, mouseY);
         if (!shows(screen)) return;
         Plan plan = plan(screen);
         String title = Skyblock.plain(screen.getTitle()).trim();
@@ -190,6 +226,11 @@ public class Tabs {
 
     //true when the click was ours
     public static boolean click(AbstractContainerScreen<?> screen, double mouseX, double mouseY, int button) {
+        Rect2i gear = wearing(screen);
+        if (gear != null && inside(gear, mouseX, mouseY)) {
+            if (button == LEFT && Carry.empty(Minecraft.getInstance())) Commands.run("/equipment");
+            return true;
+        }
         if (!shows(screen)) return false;
         Plan plan = plan(screen);
         if (!editing) {

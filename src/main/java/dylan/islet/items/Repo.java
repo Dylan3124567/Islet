@@ -47,7 +47,12 @@ public class Repo implements AutoCloseable {
         if (parts[1].equals("items") && parts.length == 3 && name.endsWith(".json")) items.put(base, entry);
         if (parts[1].equals("constants") && parts.length == 3 && name.endsWith(".json")) constants.put(base, entry);
         if (parts[1].equals("itemsOverlay") && parts.length == 4 && name.endsWith(".snbt")) {
-            int version = Integer.parseInt(parts[2]);
+            int version;
+            try {
+                version = Integer.parseInt(parts[2]);
+            } catch (NumberFormatException ignored) {
+                return;
+            }
             if (version > overlayVersions.getOrDefault(base, 0)) {
                 overlayVersions.put(base, version); //the newest data version wins
                 overlays.put(base, entry);
@@ -88,12 +93,15 @@ public class Repo implements AutoCloseable {
     }
 
     //downloads the repo when there is none and looks for a newer one once a day. never throws, the old zip stays when anything fails
-    public static void update(Path path, Path state) {
+    public static synchronized void update(Path path, Path state) {
         JsonObject saved = Settings.read(state);
-        long checked = saved.has("checked") ? saved.get("checked").getAsLong() : 0;
-        String sha = saved.has("sha") ? saved.get("sha").getAsString() : "";
-        boolean have = Files.exists(path);
-        if (have && System.currentTimeMillis() - checked < CHECK_EVERY) return;
+        long checked = 0;
+        String sha = "";
+        if (saved.has("checked") && saved.get("checked").isJsonPrimitive() && saved.getAsJsonPrimitive("checked").isNumber()) checked = saved.get("checked").getAsLong();
+        if (saved.has("sha") && saved.get("sha").isJsonPrimitive()) sha = saved.get("sha").getAsString();
+        boolean have = usable(path);
+        long age = System.currentTimeMillis() - checked;
+        if (have && age >= 0 && age < CHECK_EVERY) return;
 
         HttpClient http = HttpClient.newBuilder().connectTimeout(Duration.ofSeconds(10)).followRedirects(HttpClient.Redirect.NORMAL).build();
         try {
@@ -124,13 +132,26 @@ public class Repo implements AutoCloseable {
         return HttpRequest.newBuilder(URI.create(url)).header("User-Agent", "Islet").timeout(Duration.ofSeconds(120)).build();
     }
 
-    //into a temp file first, and it has to open as a zip before it replaces anything
+    public static boolean usable(Path path) {
+        if (!Files.isRegularFile(path)) return false;
+        try (ZipFile zip = new ZipFile(path.toFile())) {
+            return zip.stream().anyMatch(e -> e.getName().contains("/items/") && e.getName().endsWith(".json"));
+        } catch (IOException e) {
+            return false;
+        }
+    }
+
+    //a full item repo must be present before replacing the local copy
     private static void download(HttpClient http, Path path) throws IOException, InterruptedException {
         Files.createDirectories(path.getParent());
         Path temp = path.resolveSibling(path.getFileName() + ".tmp");
-        HttpResponse<Path> response = http.send(request(ZIP_URL), HttpResponse.BodyHandlers.ofFile(temp));
-        if (response.statusCode() != 200) throw new IOException("status " + response.statusCode());
-        new ZipFile(temp.toFile()).close();
-        Files.move(temp, path, StandardCopyOption.REPLACE_EXISTING);
+        try {
+            HttpResponse<Path> response = http.send(request(ZIP_URL), HttpResponse.BodyHandlers.ofFile(temp));
+            if (response.statusCode() != 200) throw new IOException("status " + response.statusCode());
+            if (!usable(temp)) throw new IOException("no items in the downloaded repo");
+            Files.move(temp, path, StandardCopyOption.REPLACE_EXISTING);
+        } finally {
+            Files.deleteIfExists(temp);
+        }
     }
 }

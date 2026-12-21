@@ -2,7 +2,8 @@ package dylan.islet.guide;
 
 import com.mojang.brigadier.arguments.StringArgumentType;
 import dylan.islet.Islet;
-import java.nio.file.Files;
+import dylan.islet.items.Items;
+import dylan.islet.items.Repo;
 import java.nio.file.Path;
 import net.fabricmc.fabric.api.client.command.v2.ClientCommandRegistrationCallback;
 import net.fabricmc.fabric.api.client.command.v2.ClientCommands;
@@ -16,7 +17,7 @@ public class Guide {
 
     private static volatile Book book;
     private static volatile boolean failed;
-    private static boolean loading;
+    private static volatile boolean loading;
     private static String pending;
 
     public static void setup() {
@@ -30,7 +31,7 @@ public class Guide {
             if (pending == null) return;
             String words = pending;
             pending = null;
-            open(mc, words);
+            if (mc.player != null && mc.gui.screen() == null) open(mc, words);
         });
     }
 
@@ -54,13 +55,14 @@ public class Guide {
 
     //reads the repo and the written chapters on its own thread, the screen waits for it
     public static synchronized void start() {
+        Items.start();
         if (book != null || loading) return;
         loading = true;
         failed = false;
         Thread thread = new Thread(() -> {
             long begin = System.currentTimeMillis();
             try {
-                if (!Files.exists(ZIP)) throw new java.io.FileNotFoundException(ZIP.toString());
+                if (!Repo.usable(ZIP)) Repo.update(ZIP, ZIP.resolveSibling("repo.json"));
                 Doc doc = new Doc();
                 Library lib = new Library(ZIP, Stages.load(doc.order()));
                 book = new Book(doc, lib, new Search(doc, lib));

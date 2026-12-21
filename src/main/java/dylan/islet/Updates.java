@@ -21,6 +21,7 @@ import net.minecraft.util.Util;
 public class Updates {
     private static final UpdateSettings settings = Settings.add("updates", new UpdateSettings());
     private static final Path OLD = FabricLoader.getInstance().getConfigDir().resolve("islet").resolve("replaced.txt");
+    private static final Pattern JAR = Pattern.compile("islet-([\\w.-]+)\\+([\\w.-]+)\\.jar");
 
     public static void setup() {
         ModContainer mod = FabricLoader.getInstance().getModContainer("islet").orElseThrow();
@@ -42,10 +43,9 @@ public class Updates {
 
     //gives back the version it got, or nothing
     public static String look(Path own, Version mine, String game) throws IOException, InterruptedException {
-        Pattern name = Pattern.compile("islet-([\\w.-]+)\\+" + Pattern.quote(game) + "\\.jar");
         for (GitHub.Download file : GitHub.files("latest")) {
-            Matcher m = name.matcher(file.name());
-            if (!m.matches() || !newer(m.group(1), mine)) continue;
+            Matcher m = JAR.matcher(file.name());
+            if (!m.matches() || !m.group(2).equals(game) || !newer(m.group(1), mine)) continue;
             Path next = own.resolveSibling(file.name());
             if (Files.exists(next)) return "";
             GitHub.get(file, next, done -> { });
@@ -67,7 +67,13 @@ public class Updates {
     public static void cleanup(Path own) throws IOException {
         if (!Files.exists(OLD)) return;
         String old = Files.readString(OLD);
-        if (old.equals(own.getFileName().toString()) || !old.matches("[^/\\\\]+\\.jar")) return;
+        Matcher previous = JAR.matcher(old), running = JAR.matcher(own.getFileName().toString());
+        if (!previous.matches() || !running.matches() || !previous.group(2).equals(running.group(2))) return;
+        try {
+            if (!newer(running.group(1), Version.parse(previous.group(1)))) return;
+        } catch (VersionParsingException e) {
+            return;
+        }
         Files.deleteIfExists(own.resolveSibling(old));
         Files.delete(OLD);
     }

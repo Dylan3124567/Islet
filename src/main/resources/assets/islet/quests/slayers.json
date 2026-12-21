@@ -18,6 +18,8 @@
    },
    {
     "text": "Kill zombies until the boss spawns",
+    "place": "Graveyard",
+    "at": [-99, 71, -54],
     "npc": ""
    },
    {
@@ -46,6 +48,8 @@
    },
    {
     "text": "Kill spiders until the boss spawns",
+    "place": "Spider Mound",
+    "at": [-147, 78, -299],
     "npc": ""
    },
    {
@@ -74,6 +78,8 @@
    },
    {
     "text": "Kill wolfs until the boss spawns",
+    "place": "Ruins",
+    "at": [-200, 90, 40],
     "npc": ""
    },
    {
@@ -102,6 +108,7 @@
    },
    {
     "text": "Kill endermans until the boss spawns",
+    "island": "combat_3",
     "npc": ""
    },
    {
@@ -130,6 +137,7 @@
    },
    {
     "text": "Kill blazes until the boss spawns",
+    "island": "crimson_isle",
     "npc": ""
    },
    {
@@ -158,6 +166,8 @@
    },
    {
     "text": "Kill vampires until the boss spawns",
+    "place": "Stillgore Château",
+    "at": [197, 88, 77],
     "npc": ""
    },
    {

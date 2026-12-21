@@ -3,9 +3,11 @@ package dylan.islet.inventory;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
 import net.minecraft.client.input.MouseButtonEvent;
+import net.minecraft.client.input.KeyEvent;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.inventory.ChestMenu;
+import net.minecraft.world.inventory.ContainerInput;
 import net.minecraft.world.inventory.Slot;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
@@ -20,14 +22,44 @@ public class CraftScreen extends AbstractContainerScreen<ChestMenu> {
     private static final int RED = 0xFFC04040;
     private static final int GREEN = 0xFF40B040;
     private static final int GRAY = 0xFF8B8B8B;
+    private Craft.Placement placement;
 
     public CraftScreen(ChestMenu menu, Inventory inventory, Component title) {
         super(menu, inventory, title, Frame.W, Frame.H);
+        placement = Craft.take();
+    }
+
+    //Only a full sync of the expected crafting table can consume this gesture.
+    public void contents() {
+        Craft.Placement click = placement;
+        cancelPlacement();
+        if (click == null || !Craft.fresh() || menu.getRowCount() != 6 || menu.getContainer().isEmpty()) return;
+        Slot target = menu.getSlot(GRID[click.cell()]);
+        if (!target.hasItem() && target.mayPlace(click.pick().carried()) && click.pick().send(this))
+            slotClicked(target, target.index, click.button(), ContainerInput.PICKUP);
+    }
+
+    private void cancelPlacement() {
+        if (placement != null) Pickup.clear(this);
+        placement = null;
+    }
+
+    @Override
+    protected void containerTick() {
+        super.containerTick();
+        if (placement != null && !Craft.fresh()) cancelPlacement();
+    }
+
+    @Override
+    public boolean keyPressed(KeyEvent event) {
+        cancelPlacement();
+        return super.keyPressed(event);
     }
 
     @Override
     protected void init() {
         super.init();
+        if (placement != null) placement.pick().preview(this);
         place();
     }
 
@@ -103,6 +135,7 @@ public class CraftScreen extends AbstractContainerScreen<ChestMenu> {
 
     @Override
     public boolean mouseClicked(MouseButtonEvent event, boolean doubled) {
+        cancelPlacement();
         var spot = hoveredSlot == null ? Frame.at(leftPos, topPos, event.x(), event.y(), true) : null;
         if (spot != null && event.button() == 1) return Frame.click(spot);
         return super.mouseClicked(event, doubled);

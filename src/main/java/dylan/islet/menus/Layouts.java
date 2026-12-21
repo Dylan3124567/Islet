@@ -40,6 +40,11 @@ public class Layouts {
 
     private static boolean good(Layout layout, List<Cell> cells, int screenWidth, int screenHeight, String title) {
         if (layout == null) return false;
+        // A decorative pane can look like an empty input. Keep the server's grid if the table changed.
+        if (title.equals("Enchant Item")) {
+            Place input = layout.places.get(19);
+            if (cells.size() != 54 || input == null || !input.real || cells.get(19).pane() || !layout.showInventory()) return false;
+        }
         String problem = layout.problem(cells);
         if (problem != null) Islet.LOG.warn("menu " + title + " fell back to a simpler layout: " + problem);
         return problem == null && layout.height <= screenHeight && layout.width <= screenWidth;

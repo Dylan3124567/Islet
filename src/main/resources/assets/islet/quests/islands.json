@@ -1,6 +1,7 @@
 [
  {
   "id": "going_deeper",
+  "ordered": true,
   "name": "Going Deeper",
   "category": "islands",
   "island": "mining_2",
@@ -12,7 +13,7 @@
   "place": "Deep Caverns",
   "requires": [
    "Reach Mining 5",
-   "Visit the Gold Mine"
+   "Visit the Golemforge"
   ],
   "steps": [
    {
@@ -21,6 +22,8 @@
    },
    {
     "text": "Travel to the Deep Caverns",
+    "island": "mining_2",
+    "objectives": ["Travel to Deep Caverns"],
     "npc": ""
    },
    {
@@ -91,6 +94,7 @@
    },
    {
     "text": "Visit the Crystal Hollows",
+    "island": "crystal_hollows",
     "npc": ""
    },
    {
@@ -360,6 +364,7 @@
  },
  {
   "id": "helpful_farmer",
+  "ordered": true,
   "name": "Helpful Farmer",
   "category": "islands",
   "island": "garden",
@@ -375,6 +380,8 @@
   "steps": [
    {
     "text": "Unlock and visit The Garden",
+    "island": "garden",
+    "objectives": ["Visit the Garden"],
     "npc": ""
    },
    {
@@ -383,6 +390,7 @@
    },
    {
     "text": "Give Sam 25 wheat",
+    "objectives": ["Bring 25 Wheat to Sam", "Give 25 Wheat to Sam"],
     "npc": "Sam"
    }
   ],
@@ -638,6 +646,9 @@
    },
    {
     "text": "Dig at 175, 42, -470 in the Glowing Mushroom Cave",
+    "place": "Glowing Mushroom Cave",
+    "island": "farming_1",
+    "at": [175, 42, -470],
     "npc": ""
    },
    {
@@ -1263,6 +1274,8 @@
    },
    {
     "text": "Go to the Dragon's Nest and be there when an Ender Dragon spawns",
+    "place": "Dragon's Nest",
+    "at": [-606, 22, -275],
     "npc": ""
    }
   ],

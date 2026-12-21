@@ -25,6 +25,7 @@ public class Layout {
             if (!saved.has(widget.id)) continue;
             try {
                 widget.place = GSON.fromJson(saved.get(widget.id), Place.class);
+                if (widget.place.anchor == null || !Float.isFinite(widget.place.scale)) throw new IllegalArgumentException("invalid anchor or scale");
                 widget.place.scale = Mth.clamp(widget.place.scale, MIN_SCALE, MAX_SCALE);
             } catch (RuntimeException e) {
                 Islet.LOG.warn("couldnt read the place of " + widget.id + ", using the default", e);
@@ -60,10 +61,12 @@ public class Layout {
 
     //pins the widget to the nearest anchor and keeps it where it is now
     public static void put(Widget widget, int x, int y, int screenWidth, int screenHeight) {
-        int freeX = Math.max(1, screenWidth - width(widget)), freeY = Math.max(1, screenHeight - height(widget));
+        int freeX = Math.max(0, screenWidth - width(widget)), freeY = Math.max(0, screenHeight - height(widget));
+        x = Math.clamp(x, 0, freeX);
+        y = Math.clamp(y, 0, freeY);
         Anchor anchor = Anchor.nearest((x + width(widget) / 2f) / screenWidth, (y + height(widget) / 2f) / screenHeight);
         widget.place.anchor = anchor;
         widget.place.dx = x - Math.round(anchor.x * freeX);
-        widget.place.dy = y - Math.round(anchor.y * freeY);
+        widget.place.dy = y - Math.round(anchor.y * freeY) - (anchor.y == 0 ? widget.lift() : 0);
     }
 }

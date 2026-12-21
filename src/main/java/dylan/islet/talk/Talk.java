@@ -2,6 +2,7 @@ package dylan.islet.talk;
 
 import dylan.islet.Chat;
 import dylan.islet.Islet;
+import dylan.islet.Runs;
 import dylan.islet.Settings;
 import dylan.islet.Skyblock;
 import dylan.islet.ui.Ui;
@@ -13,6 +14,7 @@ import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElementRegistry;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.screens.inventory.InventoryScreen;
 import net.minecraft.client.resources.sounds.SimpleSoundInstance;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.Style;
@@ -33,6 +35,8 @@ public class Talk {
 
     public static TalkSettings settings;
     private static final Deque<Line> waiting = new ArrayDeque<>();
+    private static List<Line.Choice> pending = List.of();
+    private static long answerUntil;
     private static Line line;
     private static List<FormattedCharSequence> text = List.of();
     private static int length;
@@ -42,37 +46,77 @@ public class Talk {
     private static long openedAt;
     private static long closedAt = -1;
     private static boolean useHeld;
+    private static int wrappedWidth;
 
     public static void setup() {
         settings = Settings.add("talk", new TalkSettings());
         Chat.take(Talk::hear);
         ClientTickEvents.END_CLIENT_TICK.register(Talk::tick);
         HudElementRegistry.addLast(Islet.id("talk"), (g, delta) -> {
-            if (!(Minecraft.getInstance().gui.screen() instanceof ChoiceScreen)) draw(g);
+            Minecraft mc = Minecraft.getInstance();
+            if (!mc.gui.hud.isHidden() && !(mc.gui.screen() instanceof ChoiceScreen)) draw(g);
         });
         Skyblock.onChange(on -> clear());
     }
 
     public static void clear() {
         waiting.clear();
+        pending = List.of();
         line = null;
+        text = List.of();
+        useHeld = false;
         closedAt = -1;
+        Portrait.clear();
+        var gui = Minecraft.getInstance().gui;
+        if (gui.screen() instanceof ChoiceScreen) gui.setScreen(null);
     }
 
     private static boolean hear(Component message, String plain) {
-        if (!settings.enabled) return false;
+        Minecraft mc = Minecraft.getInstance();
+        if (!settings.enabled || mc.level == null || mc.player == null || mc.gui.hud.isHidden()) return false;
+        plain = plain.stripLeading();
+        if (!(plain.startsWith("[") || plain.startsWith("Select an option:") || plain.startsWith("➜"))) return false;
         Line said = Line.of(message);
         if (said != null) {
+            if (waiting.size() >= 10 || mc.font.split(Words.line(said.text()), width() - FACE - PAD * 3).size() > maxRows()) return false;
             waiting.add(said);
-            return !settings.keepInChat;
+            pending = List.of();
+            if (!plain.contains("Select an option:"))
+                return !settings.keepInChat && Runs.of(message).runs().stream().noneMatch(run -> run.style().getClickEvent() != null);
         }
         List<Line.Choice> choices = Line.choices(message);
-        Minecraft mc = Minecraft.getInstance();
-        if (choices.isEmpty() || mc.gui.screen() != null) return false;
-        while (!waiting.isEmpty()) show(waiting.poll());
+        if (choices.isEmpty()) return false;
+        Component fallback = message;
+        if (!plain.contains("Select an option:")) {
+            if (mc.gui.screen() instanceof ChoiceScreen open && open.fallback != null)
+                fallback = open.fallback.copy().append("\n").append(message);
+            List<Line.Choice> previous = mc.gui.screen() instanceof ChoiceScreen screen ? screen.choices : pending;
+            choices = java.util.stream.Stream.concat(previous.stream(), choices.stream()).distinct().toList();
+        }
+        if (!ChoiceScreen.fits(choices.size())) return false;
+        pending = choices;
+        answerUntil = Util.getMillis() + 10_000;
+        answer(mc);
+        if (settings.keepInChat || !(mc.gui.screen() instanceof ChoiceScreen box) || !pending.isEmpty()) return false;
+        box.fallback = fallback;
+        return true;
+    }
+
+    private static void answer(Minecraft mc) {
+        if (Util.getMillis() > answerUntil) {
+            pending = List.of();
+            return;
+        }
+        //Never close a server menu, interrupt typing, or put down an item on the cursor.
+        var screen = mc.gui.screen();
+        if (screen != null && !(screen instanceof InventoryScreen || screen instanceof ChoiceScreen)) return;
+        if (mc.player.containerMenu != mc.player.inventoryMenu || !mc.player.inventoryMenu.getCarried().isEmpty()) return;
+        if (line == null && !waiting.isEmpty()) show(waiting.poll());
         typed = length;
-        mc.gui.setScreen(new ChoiceScreen(choices));
-        return false; //stays in chat too, so it can still be clicked after closing the box
+        doneAt = Util.getMillis();
+        closedAt = -1;
+        mc.gui.setScreen(new ChoiceScreen(pending));
+        pending = List.of();
     }
 
     private static void show(Line next) {
@@ -80,16 +124,28 @@ public class Talk {
         line = next;
         closedAt = -1;
         Portrait.find(next.name());
-        Component words = Words.line(next.text());
-        text = Minecraft.getInstance().font.split(words, width() - FACE - PAD * 3);
+        wrap();
+        typed = 0;
+        typedAt = doneAt = Util.getMillis();
+    }
+
+    private static int maxRows() {
+        return Math.max(1, (Minecraft.getInstance().getWindow().getGuiScaledHeight() - ABOVE_HOTBAR - PAD * 2 - 24) / LINE);
+    }
+
+    private static void wrap() {
+        wrappedWidth = width();
+        text = Minecraft.getInstance().font.split(Words.line(line.text()), wrappedWidth - FACE - PAD * 3);
         length = 0;
         for (FormattedCharSequence row : text) row.accept((at, style, c) -> ++length > 0);
-        typed = 0;
-        typedAt = Util.getMillis();
     }
 
     private static void tick(Minecraft mc) {
-        if (mc.player == null || !Skyblock.on()) return;
+        if (mc.player == null || !Skyblock.on() || !settings.enabled) {
+            if (line != null || !waiting.isEmpty() || !pending.isEmpty() || mc.gui.screen() instanceof ChoiceScreen) clear();
+            return;
+        }
+        if (!pending.isEmpty()) answer(mc);
         boolean use = mc.options.keyUse.isDown();
         boolean pressed = use && !useHeld;
         useHeld = use;
@@ -99,9 +155,16 @@ public class Talk {
             if (!waiting.isEmpty()) show(waiting.poll());
             return;
         }
+        if (wrappedWidth != width()) wrap();
+        if (text.size() > maxRows()) {
+            if (!settings.keepInChat) mc.gui.hud.getChat().addServerSystemMessage(Component.literal("[NPC] " + line.name() + ": ").append(line.text()));
+            line = null;
+            Portrait.clear();
+            return;
+        }
         if (closedAt >= 0) {
             if (!waiting.isEmpty()) show(waiting.poll());
-            else if (now - closedAt > SLIDE) line = null;
+            else if (now - closedAt > SLIDE) clear();
             return;
         }
         if (typed < length) {
@@ -111,7 +174,7 @@ public class Talk {
         long read = now - doneAt;
         if (!waiting.isEmpty()) {
             if (pressed || read > 900) show(waiting.poll());
-        } else if (!(mc.gui.screen() instanceof ChoiceScreen) && read > 2500 + length * 35L) {
+        } else if (pending.isEmpty() && !(mc.gui.screen() instanceof ChoiceScreen) && read > 2500 + length * 35L) {
             closedAt = now;
         }
     }
@@ -170,7 +233,7 @@ public class Talk {
         g.fillGradient(x + PAD, y + PAD, x + PAD + FACE, y + PAD + FACE, 0xFF7F9DB5, 0xFF3A4658);
         if (slide < 1) Portrait.draw(g, x + PAD, y + PAD, FACE, FACE, nod); //entities dont follow the slide
 
-        String name = Words.text(line.name());
+        String name = font.plainSubstrByWidth(Words.text(line.name()), width() - FACE - PAD * 3 - 12);
         int nameWidth = font.width(name) + 16;
         Ui.sprite(g, Islet.id("talk/name"), x + FACE + PAD * 2 - 4, y - 9, nameWidth, 18);
         g.text(font, name, x + FACE + PAD * 2 + 4, y - 4, 0xFFFFF2D0, true);

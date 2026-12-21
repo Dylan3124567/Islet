@@ -56,6 +56,25 @@ public class Columns implements Block {
     }
 
     @Override
+    public int shrink(int excess) {
+        int before = height();
+        int target = before - excess;
+        for (Block part : parts) {
+            if (!part.flexible() || part instanceof Cards cards && !cards.canShrink()) target = Math.max(target, part.height());
+        }
+        for (Block part : parts) {
+            int remove = part.height() - target;
+            if (remove > 0) part.shrink(remove);
+        }
+        return before - height();
+    }
+
+    @Override
+    public void compact() {
+        parts.forEach(Block::compact);
+    }
+
+    @Override
     public void place(Builder builder, int x, int y) {
         int at = x;
         for (int i = 0; i < parts.size(); i++) {

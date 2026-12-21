@@ -4,6 +4,7 @@ import com.mojang.blaze3d.platform.InputConstants;
 import dylan.islet.Islet;
 import dylan.islet.Skyblock;
 import dylan.islet.inventory.Bags;
+import dylan.islet.inventory.Carry;
 import dylan.islet.inventory.Commands;
 import dylan.islet.inventory.CraftScreen;
 import dylan.islet.inventory.Equipment;
@@ -11,6 +12,8 @@ import dylan.islet.inventory.Frame;
 import dylan.islet.inventory.Inventories;
 import dylan.islet.inventory.Locks;
 import dylan.islet.inventory.Order;
+import dylan.islet.inventory.Page;
+import dylan.islet.inventory.Pickup;
 import dylan.islet.inventory.Profile;
 import dylan.islet.inventory.Saved;
 import dylan.islet.inventory.StorageScreen;
@@ -23,6 +26,8 @@ import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
 import net.minecraft.client.gui.screens.inventory.InventoryScreen;
 import net.minecraft.client.gui.screens.options.controls.KeyBindsScreen;
 import net.minecraft.client.input.KeyEvent;
+import net.minecraft.client.input.MouseButtonEvent;
+import net.minecraft.client.input.MouseButtonInfo;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.nbt.CompoundTag;
@@ -50,6 +55,8 @@ public class InventoryTest implements FabricClientGameTest {
             storage(context);
             sacks(context);
             persistence(context);
+            staleStorage(context);
+            transfer(context);
             keybinds(context);
         });
     }
@@ -70,6 +77,14 @@ public class InventoryTest implements FabricClientGameTest {
             for (int i = 0; i < 54; i++) menu.add(i % 9 == 1 && i > 9 && i < 45 ? Fake.named(Items.DIAMOND, "Gear " + i) : Fake.pane());
             menu.set(28, Fake.named(Items.STAINED_GLASS_PANE.red(), "Empty Gloves Slot"));
             Equipment.read("Your Equipment and Stats", menu, saved);
+            check(saved.equipment[0].is(Items.DIAMOND) && saved.equipment[2].isEmpty(), "equipment slots shifted past an empty slot");
+            menu.set(10, ItemStack.EMPTY);
+            check(!Equipment.read("Stats & Equipment", menu, saved) && saved.equipment[0].is(Items.DIAMOND), "an incomplete menu cleared gear");
+            menu.set(36, Fake.named(Items.DYE.lime(), "Slot 1: Equipped"));
+            for (int i = 0; i < 4; i++) menu.set(9 * i, Fake.named(Items.EMERALD, "Worn " + i));
+            check(Equipment.read("(1/2) Equipment Sets", menu, saved) && saved.equipment[3].is(Items.EMERALD), "the worn bracelet was not read");
+            menu.set(36, Fake.named(Items.DYE.gray(), "Slot 1: Empty"));
+            check(!Equipment.read("(2/2) Equipment Sets", menu, saved) && saved.equipment[3].is(Items.EMERALD), "a second wardrobe page erased the worn set");
             saved.pet = Fake.named(Items.BONE, "[Lvl 20] Iron Golem");
         });
         context.waitTicks(2);
@@ -114,7 +129,15 @@ public class InventoryTest implements FabricClientGameTest {
             mc.player.getInventory().setItem(9, sword);
             mc.player.getInventory().setItem(10, new ItemStack(Items.COAL, 5));
             mc.player.getInventory().setItem(11, new ItemStack(Items.COAL, 5));
+            Saved.current().lockedIds.clear();
+            Saved.current().lockedSlots.clear();
+            Locks.toggle(ItemStack.EMPTY, 9);
+            check(Locks.locked(sword, 9), "a UUID bypassed a positional lock");
             Locks.toggle(sword, 9);
+            check(!Locks.locked(sword, 9), "the positional lock could not be removed");
+            Locks.toggle(sword, 9);
+            var chest = new net.minecraft.world.SimpleContainer(sword.copy());
+            check(Locks.locked(new net.minecraft.world.inventory.Slot(chest, 0, 0, 0)), "a UUID lock did not follow the item into storage");
             Locks.toggle(new ItemStack(Items.COAL), 10);
         });
         context.waitTicks(2);
@@ -208,11 +231,18 @@ public class InventoryTest implements FabricClientGameTest {
         context.getInput().pressMouse(LEFT);
         context.waitTicks(2);
         context.takeScreenshot("craft_noroom");
+        hoverButton(context, "auction");
+        context.getInput().pressMouse(LEFT);
         context.runOnClient(mc -> {
             check(Commands.sent.isEmpty(), "a command went out with a full hand and no room: " + Commands.sent);
-            mc.player.getInventory().setItem(20, new ItemStack(Items.COBBLESTONE, 40));
+            check(mc.player.inventoryMenu.getCarried().getCount() == 3, "releasing over the tab dropped the diamonds");
+            mc.player.getInventory().setItem(20, new ItemStack(Items.COBBLESTONE, 63));
             mc.player.inventoryMenu.setCarried(new ItemStack(Items.COBBLESTONE, 10));
+            check(!Carry.allows(mc), "one free position on a stack cannot fit ten");
+            mc.player.getInventory().setItem(21, new ItemStack(Items.COBBLESTONE, 55));
+            check(Carry.allows(mc), "ten items should fit across two partial stacks");
         });
+        hover(context, Frame.grid(0));
         context.waitTicks(10);
         context.getInput().pressMouse(LEFT);
         context.runOnClient(mc -> {
@@ -231,6 +261,13 @@ public class InventoryTest implements FabricClientGameTest {
         });
         context.waitTicks(2);
         context.takeScreenshot("buttons");
+        hoverButton(context, "quests");
+        context.getInput().pressMouse(LEFT);
+        context.runOnClient(mc -> {
+            check(mc.gui.screen() instanceof dylan.islet.quests.QuestScreen, "quests did not open locally");
+            mc.gui.screen().onClose();
+            check(mc.gui.screen() instanceof InventoryScreen, "closing quests did not restore the inventory");
+        });
         context.runOnClient(mc -> {
             var sack = Bags.sacks(mc.player.getInventory());
             check(sack.size() == 3 && sack.get(0).slot() == 12 && sack.get(1).slot() == 10, "the sacks came out in the wrong order");
@@ -300,7 +337,8 @@ public class InventoryTest implements FabricClientGameTest {
         context.runOnClient(mc -> {
             Fake.openEmpty(mc, 4, "Medium Backpack (Slot #1)");
         });
-        context.waitTicks(1);
+        context.waitTicks(10);
+        context.runOnClient(mc -> check(Saved.current().pages.get("bp1").stream().anyMatch(stack -> ItemStack.matches(stack, wanted[0])), "a delayed menu erased the saved page"));
         context.takeScreenshot("storage_arriving");
         context.runOnClient(mc -> {
             Fake.fill(mc, 4, backpackItems());
@@ -369,10 +407,18 @@ public class InventoryTest implements FabricClientGameTest {
 
     //the number keys of the wardrobe click the button of that set
     private void wardrobe(ClientGameTestContext context) {
+        Replay.open(context, "equipment_sets");
+        context.takeScreenshot("wearing_equipment");
+        context.runOnClient(mc -> check(dylan.islet.inventory.Tabs.areas((AbstractContainerScreen<?>) mc.gui.screen()).size() > 1, "missing worn gear panel"));
         Replay.open(context, "armor_sets");
         context.runOnClient(mc -> {
             var screen = mc.gui.screen();
             check(screen.keyPressed(new KeyEvent(InputConstants.KEY_3, 0, 0)), "key 3 wasnt taken by the wardrobe");
+            check(mc.player.containerMenu.getCarried().isEmpty(), "wardrobe picked up the button");
+            mc.player.getInventory().setItem(11, new ItemStack(Items.COAL));
+            Fake.open(mc, 4, "(1/3) Armor Sets", Fake.filled(36));
+            mc.gui.screen().keyPressed(new KeyEvent(InputConstants.KEY_3, 0, 0));
+            check(mc.player.containerMenu.getCarried().isEmpty(), "a short wardrobe clicked the inventory");
         });
     }
 
@@ -503,6 +549,7 @@ public class InventoryTest implements FabricClientGameTest {
     //the Islet group at the end of the controls screen
     private void keybinds(ClientGameTestContext context) {
         context.runOnClient(mc -> {
+            check(net.minecraft.client.KeyMapping.get("key.islet.chat").getDefaultKey().getValue() == InputConstants.KEY_APOSTROPHE, "chat key missing");
             var key = net.minecraft.client.KeyMapping.get("key.islet.backpack9");
             check(key != null && key.isUnbound() && key.getCategory().equals(Islet.KEYS), "the backpack 9 key is missing or bound");
             check(net.minecraft.client.KeyMapping.get("key.islet.recipe") != null && net.minecraft.client.KeyMapping.get("key.islet.lock") != null, "recipe or lock key missing");
@@ -529,6 +576,15 @@ public class InventoryTest implements FabricClientGameTest {
             first.save();
 
             Saved again = Saved.load("test-profile-a");
+            Saved partial = new Saved("");
+            var data = com.google.gson.JsonParser.parseString("""
+                {"equipment":false, "pages":{"ec1":null,"ec2":[{}]}, "sacks":{"Bad":null},
+                 "layout":[{},{"key":"x","name":"Bad","slots":18,"state":"open"},{"key":"bp2","name":"Bag","slots":18,"state":"open"}],
+                 "lockedSlots":[null,-1,40,9,4294967306],"lockedIds":[null,"sword"],"scroll":1e99999999999}
+                """).getAsJsonObject();
+            partial.fromJson(data, mc.level.registryAccess().createSerializationContext(com.mojang.serialization.JsonOps.INSTANCE));
+            check(partial.layout.size() == 1 && partial.layout.getFirst().key().equals("bp2") && partial.pages.containsKey("ec2"), "corruption spread to valid storage entries");
+            check(partial.lockedSlots.equals(java.util.Set.of(9, 40)) && partial.lockedIds.contains("sword"), "damaged metadata disabled valid locks");
             check(again.pages.get("ec1").size() == first.pages.get("ec1").size(), "pages came back different");
             check(again.sacks.get("Mining Sack").get("Cobblestone") == 20160 || again.sacks.get("Mining Sack").get("Cobblestone") == 28183, "sack amount lost");
             check(again.equipmentKnown && !again.equipment[0].isEmpty(), "equipment lost");
@@ -558,6 +614,102 @@ public class InventoryTest implements FabricClientGameTest {
             again.save();
             again.pages.remove("old");
         });
+    }
+
+    private void staleStorage(ClientGameTestContext context) {
+        context.waitTicks(10);
+        context.runOnClient(mc -> {
+            Profile.set("");
+            Saved saved = Saved.current();
+            saved.layout.add(new Page("bp1", "Backpack", 27, Page.OPEN));
+            var old = Fake.filled(27);
+            old[20] = new ItemStack(Items.DIAMOND);
+            saved.pages.put("bp1", List.of(old));
+            mc.player.getInventory().setItem(20, old[20].copy());
+            Fake.openEmpty(mc, 6, "Storage");
+            var screen = (StorageScreen) mc.gui.screen();
+            var click = new MouseButtonEvent(screen.leftPos + 9 + 2 * 18 + 8, screen.topPos + 19 + 13 + 2 * 18 + 8, new MouseButtonInfo(LEFT, 0));
+            Commands.sent = "";
+            screen.mouseClicked(click, false);
+            screen.mouseClicked(click, true);
+            check(Commands.sent.equals("/bp 1"), "saved page did not open");
+            //The old index now addresses inventory slot 20, which holds an identical item.
+            var smaller = Fake.filled(18);
+            smaller[0] = Fake.named(Items.BARRIER, "Close");
+            Fake.open(mc, 2, "Small Backpack (Slot #1)", smaller);
+        });
+        context.waitTicks(2);
+        context.runOnClient(mc -> {
+            check(mc.player.containerMenu.getCarried().isEmpty() && mc.player.getInventory().getItem(20).is(Items.DIAMOND), "a queued click escaped a smaller backpack");
+            Profile.set("");
+            mc.gui.setScreen(null);
+            check(Saved.current().pages.isEmpty(), "closing the old menu copied pages into another session");
+        });
+    }
+
+    private static void click(AbstractContainerScreen<?> screen, int x, int y, int button) {
+        var event = new MouseButtonEvent(screen.leftPos + x + 8, screen.topPos + y + 8, new MouseButtonInfo(button, 0));
+        screen.mouseClicked(event, false);
+        screen.mouseReleased(event);
+    }
+
+    private void transfer(ClientGameTestContext context) {
+        context.waitTicks(10);
+        context.runOnClient(mc -> {
+            mc.player.containerMenu = mc.player.inventoryMenu;
+            mc.player.inventoryMenu.setCarried(ItemStack.EMPTY);
+            give(mc);
+            var inv = new InventoryScreen(mc.player);
+            mc.gui.setScreen(inv);
+            dylan.islet.inventory.InventoryLook.place(inv, true);
+            for (int i = 0; i < 9; i++) {
+                int[] p = Frame.grid(i);
+                check(Frame.at(0, 0, p[0], p[1], false).index() == i, "incorrect grid cell " + i);
+            }
+            click(inv, Frame.bag(5)[0], Frame.bag(5)[1], RIGHT);
+            click(inv, Frame.bag(6)[0], Frame.bag(6)[1], LEFT);
+            check(mc.player.getInventory().getItem(14).getCount() == 32 && mc.player.getInventory().getItem(15).getCount() == 32
+                && inv.getMenu().getCarried().isEmpty(), "ordinary split-stack inventory movement changed");
+            click(inv, Frame.bag(0)[0], Frame.bag(0)[1], LEFT);
+            check(Pickup.current(inv) != null && mc.player.getInventory().getItem(9).getCount() == 32, "pickup left its slot before destination was known");
+            click(inv, Frame.grid(7)[0], Frame.grid(7)[1], RIGHT);
+            Fake.openEmpty(mc, 6, "Craft Item");
+            var craft = mc.player.containerMenu;
+            check(craft.getCarried().isEmpty(), "pickup ran before the live crafting sync");
+            var contents = Fake.filled(54);
+            contents[45] = Fake.named(Items.STAINED_GLASS_PANE.red(), "Recipe");
+            Fake.fill(mc, 6, contents);
+            check(craft.getSlot(29).getItem().is(Items.COAL) && craft.getSlot(29).getItem().getCount() == 1
+                && craft.getCarried().getCount() == 31, "right click did not put one coal into the correct grid cell");
+            craft.setCarried(ItemStack.EMPTY);
+            mc.gui.setScreen(null);
+        });
+        for (String change : List.of("none", "destination", "source")) {
+            context.waitTicks(10);
+            context.runOnClient(mc -> {
+                Profile.set("");
+                Saved.current().layout.add(new Page("bp1", "Backpack", 27, Page.OPEN));
+                give(mc);
+                Fake.openEmpty(mc, 6, "Storage");
+                var page = (StorageScreen) mc.gui.screen();
+                var slot = page.getMenu().getSlot(54);
+                click(page, slot.x, slot.y, LEFT);
+                click(page, 9 + 2 * 18, 19 + 13, LEFT);
+                mc.player.connection.handleContainerClose(new net.minecraft.network.protocol.game.ClientboundContainerClosePacket(page.getMenu().containerId));
+                check(mc.gui.screen() != null, "storage flashed closed during page change");
+                Fake.openEmpty(mc, 4, "Medium Backpack (Slot #1)");
+                var items = backpackItems();
+                if (change.equals("destination")) items[11] = new ItemStack(Items.DIAMOND);
+                if (change.equals("source")) mc.player.getInventory().setItem(9, new ItemStack(Items.COAL, 31));
+                Fake.fill(mc, 4, items);
+                var live = mc.player.containerMenu;
+                check(live.getCarried().isEmpty(), "deposit left an unexpected stack on the cursor");
+                if (change.equals("destination")) check(live.getSlot(11).getItem().is(Items.DIAMOND) && mc.player.getInventory().getItem(9).getCount() == 32, "changed destination was overwritten");
+                else if (change.equals("source")) check(!live.getSlot(11).hasItem() && mc.player.getInventory().getItem(9).getCount() == 31, "changed source was moved");
+                else check(live.getSlot(11).getItem().getCount() == 32 && mc.player.getInventory().getItem(9).isEmpty(), "deposit needed another click after server close");
+                mc.gui.setScreen(null);
+            });
+        }
     }
 
     private static void check(boolean ok, String message) {

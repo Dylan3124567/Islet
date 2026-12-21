@@ -1,6 +1,25 @@
 [
  {
+  "id": "cobblestone_quota",
+  "ordered": true,
+  "name": "Cobblestone Quota",
+  "category": "main",
+  "island": "hub",
+  "npc": "Lazy Miner",
+  "story": "The Lazy Miner needs help meeting his quota in the Mining District.",
+  "npcs": ["Lazy Miner"],
+  "place": "Mining District",
+  "requires": [],
+  "steps": [
+   {"text": "Talk to the Lazy Miner", "npc": "Lazy Miner", "objectives": ["Talk to Lazy Miner"]},
+   {"text": "Mine 16 Cobblestone", "npc": "", "place": "Coal Mine", "at": [-2, 64, -162], "objectives": ["Mine Cobblestone", "Collect Cobblestone", "Collect 16 Cobblestone"]},
+   {"text": "Return to the Lazy Miner", "npc": "Lazy Miner", "objectives": ["Return to Lazy Miner", "Give Lazy Miner Cobblestone", "Give the Lazy Miner Cobblestone", "Bring 16 Cobblestone to the Lazy Miner", "Give Cobblestone to the Lazy Miner"]}
+  ],
+  "rewards": [{"text": "Stone Pickaxe"}, {"text": "Silverfish Pet"}, {"text": "150 Mining XP"}, {"text": "5 SkyBlock XP"}]
+ },
+ {
   "id": "getting_started",
+  "ordered": true,
   "name": "Getting Started",
   "category": "main",
   "island": "dynamic",
@@ -63,7 +82,7 @@
   "name": "Auctioneer",
   "category": "main",
   "island": "hub",
-  "npc": "",
+  "npc": "Auction Master",
   "story": "A short visit to the Auction House. You can use the auction house without finishing it.",
   "npcs": [
    "Auction Master"
@@ -75,6 +94,7 @@
   "steps": [
    {
     "text": "Talk to the Auction Master",
+    "objectives": ["Talk to Auction Master"],
     "npc": "Auction Master"
    }
   ],
@@ -82,10 +102,11 @@
  },
  {
   "id": "saving_up",
+  "ordered": true,
   "name": "Saving Up",
   "category": "main",
   "island": "hub",
-  "npc": "",
+  "npc": "Banker",
   "story": "The Banker in the Village explains the bank and asks you to put coins in.",
   "npcs": [
    "Banker"
@@ -97,10 +118,12 @@
   "steps": [
    {
     "text": "Talk to the Banker in the Village",
+    "objectives": ["Talk to the Banker"],
     "npc": "Banker"
    },
    {
     "text": "Deposit coins at the bank",
+    "objectives": ["Deposit Coins"],
     "npc": "Banker"
    }
   ],
@@ -116,13 +139,14 @@
  },
  {
   "id": "library_card",
+  "ordered": true,
   "name": "Library Card",
   "category": "main",
   "island": "hub",
-  "npc": "",
+  "npc": "Master Librarian",
   "story": "The Librarian wants to see you use the enchanting table.",
   "npcs": [
-   "Librarian"
+   "Master Librarian"
   ],
   "place": "Library",
   "requires": [
@@ -131,11 +155,14 @@
   "steps": [
    {
     "text": "Talk to the Librarian in the Library",
-    "npc": "Librarian"
+    "objectives": ["Talk to the Librarian", "Talk to the Master Librarian", "Talk to Master Librarian"],
+    "npc": "Master Librarian"
    },
    {
     "text": "Enchant an item",
-    "npc": "Librarian"
+    "place": "Library",
+    "at": [-69, 70, -80],
+    "npc": "Master Librarian"
    }
   ],
   "rewards": [
@@ -184,48 +211,26 @@
   ]
  },
  {
-  "id": "time_to_mine",
-  "name": "Time to Mine",
+  "id": "smelter_sienna",
+  "ordered": true,
+  "name": "Smelter Sienna",
   "category": "main",
   "island": "hub",
-  "npc": "Blacksmith",
-  "story": "Your first mining errand. The Blacksmith asks for coal, and shows you reforging afterwards.",
-  "npcs": [
-   "Blacksmith"
-  ],
-  "place": "Mining District, Coal Mine, Gold Mine",
-  "requires": [
-   "Visit the Hub Island"
-  ],
+  "npc": "Smelter Sienna",
+  "story": "Get a Smelting Talisman before traveling to the Golemforge.",
+  "npcs": ["Smelter Sienna"],
+  "place": "Coal Mine",
+  "requires": [],
   "steps": [
-   {
-    "text": "Talk to the Blacksmith in the Mining District, he wants 10 coal",
-    "npc": "Blacksmith"
-   },
-   {
-    "text": "Mine coal ore until you have 10 coal",
-    "npc": ""
-   },
-   {
-    "text": "Talk to the Blacksmith again to unlock reforging",
-    "npc": "Blacksmith"
-   },
-   {
-    "text": "Travel to the Gold Mine",
-    "npc": ""
-   }
+   {"text": "Talk to Smelter Sienna", "npc": "Smelter Sienna"},
+   {"text": "Obtain a Smelting Talisman", "npc": "", "objectives": ["Get a Smelting Talisman", "Craft a Smelting Talisman"]},
+   {"text": "Travel to the Golemforge", "island": "mining_1", "npc": "", "objectives": ["Travel to Golemforge"]}
   ],
-  "rewards": [
-   {
-    "text": "110 Mining XP"
-   },
-   {
-    "text": "5 SkyBlock XP"
-   }
-  ]
+  "rewards": []
  },
  {
   "id": "first_harvest",
+  "ordered": true,
   "name": "First Harvest",
   "category": "main",
   "island": "hub",
@@ -241,14 +246,20 @@
   "steps": [
    {
     "text": "Talk to Farmer Rigby at the Farm",
+    "objectives": ["Talk to Farmer Rigby"],
     "npc": "Farmer Rigby"
    },
    {
     "text": "Collect 10 wheat and give it to Farmer Rigby",
+    "place": "Farm",
+    "at": [65, 71, -82],
+    "objectives": ["Collect Wheat", "Harvest Wheat", "Collect 10 Wheat"],
     "npc": "Farmer Rigby"
    },
    {
     "text": "Travel to The Barn",
+    "objectives": ["Travel to the Barn Island", "Visit the Barn"],
+    "island": "farming_1",
     "npc": ""
    }
   ],
@@ -267,6 +278,7 @@
  },
  {
   "id": "fishing_tutorial",
+  "ordered": true,
   "name": "Fishing Tutorial",
   "category": "main",
   "island": "hub",
@@ -282,6 +294,7 @@
   "steps": [
    {
     "text": "Talk to Fisherwoman Enid in the Village and take the fishing rod",
+    "objectives": ["Talk to Fisherwoman Enid"],
     "npc": "Fisherwoman Enid"
    },
    {
@@ -290,6 +303,7 @@
    },
    {
     "text": "Talk to Fisherwoman Enid again",
+    "objectives": ["Return to Fisherwoman Enid"],
     "npc": "Fisherwoman Enid"
    }
   ],
@@ -308,6 +322,7 @@
  },
  {
   "id": "foraging_tutorial",
+  "ordered": true,
   "name": "Foraging Tutorial",
   "category": "main",
   "island": "hub",
@@ -323,14 +338,19 @@
   "steps": [
    {
     "text": "Talk to the Lumber Jack at the Foraging Camp",
+    "objectives": ["Talk to the Lumber Jack", "Talk to Lumber Jack"],
     "npc": "Lumber Jack"
    },
    {
     "text": "Collect 20 oak logs",
+    "place": "Forest",
+    "at": [-95, 74, -40],
+    "objectives": ["Collect Oak Logs", "Chop Oak Trees"],
     "npc": ""
    },
    {
     "text": "Bring the logs to the Lumber Jack",
+    "objectives": ["Give Lumber Jack Oak Logs", "Give the Lumber Jack Oak Logs", "Return to the Lumber Jack"],
     "npc": "Lumber Jack"
    }
   ],
@@ -356,6 +376,7 @@
  },
  {
   "id": "time_to_strike",
+  "ordered": true,
   "name": "Time to Strike",
   "category": "main",
   "island": "hub",
@@ -372,26 +393,40 @@
   "steps": [
    {
     "text": "Talk to the Bartender in the Combat Settlement and take the Undead Sword",
+    "at": [-41, 69, -73],
+    "objectives": ["Talk to the Bartender", "Talk to Bartender"],
     "npc": "Bartender"
    },
    {
     "text": "Kill 10 graveyard zombies or zombie villagers",
+    "place": "Graveyard",
+    "at": [-99, 71, -54],
+    "objectives": ["Kill Zombies", "Kill 10 Zombies", "Kill Graveyard Zombies"],
     "npc": ""
    },
    {
     "text": "Talk to the Bartender again and head to Spider's Den",
+    "at": [-41, 69, -73],
+    "objectives": ["Return to the Bartender", "Talk to the Bartender again", "Return to Bartender"],
     "npc": "Bartender"
    },
    {
     "text": "Arrive in Spider's Den",
+    "island": "combat_1",
+    "objectives": ["Travel to Spider's Den", "Travel to the Spider's Den", "Visit Spider's Den"],
     "npc": ""
    },
    {
     "text": "Talk to Haymitch",
+    "island": "combat_1",
     "npc": "Haymitch"
    },
    {
-    "text": "Enter the Spider Mound and collect a string and a spider eye",
+    "text": "Enter the Spider Mound and collect 2 items, a string and a spider eye",
+    "island": "combat_1",
+    "place": "Spider Mound",
+    "at": [-147, 78, -299],
+    "objectives": ["Enter the Spider Mound", "Collect String and a Spider Eye", "Collect String and Spider Eye", "Collect a String and a Spider Eye", "Collect String and Spider Eyes"],
     "npc": ""
    }
   ],

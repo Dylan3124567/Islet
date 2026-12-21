@@ -109,7 +109,9 @@ public class Rules {
             List<Component> lines = rule.text.isEmpty() ? List.of() : List.of(part(rule.text, runs, m));
             List<Component> items = rule.items ? items(runs) : List.of();
             if (!items.isEmpty()) lines = items;
-            return new Popup(rule.group, rule.look.equals("banner"), fill(rule.icon, m), title, lines, count(rule, m), fill(rule.key, m));
+            int count = count(rule, m);
+            if (count < 1) return null;
+            return new Popup(rule.group, rule.look.equals("banner"), fill(rule.icon, m), title, lines, count, fill(rule.key, m));
         }
         return null;
     }
@@ -138,7 +140,11 @@ public class Rules {
 
     private static int count(Rule rule, Matcher m) {
         if (rule.count == 0 || m.group(rule.count) == null) return 1;
-        return Integer.parseInt(m.group(rule.count).replace(",", ""));
+        try {
+            return Integer.parseInt(m.group(rule.count).replace(",", ""));
+        } catch (NumberFormatException e) {
+            return 0;
+        }
     }
 
     //a lone $1 keeps hypixels colors, anything else is either our own text or put together from parts

@@ -87,7 +87,9 @@ public class Words {
         use(null);
         Thread thread = new Thread(() -> {
             Book read = Book.open(selected);
-            if (selected.equals(language)) Minecraft.getInstance().execute(() -> use(read));
+            Minecraft.getInstance().execute(() -> {
+                if (selected.equals(language)) use(read);
+            });
         }, "islet words");
         thread.setDaemon(true);
         thread.start();
@@ -123,7 +125,9 @@ public class Words {
     //a player said it. [BOSS] Storm: and Rewards: look the same, but nobody is called like that
     static boolean said(String plain) {
         if (!Rules.fromPlayer(plain)) return false;
-        String name = plain.substring(0, plain.indexOf(':')).strip();
+        int colon = plain.indexOf(':');
+        if (colon < 0) return true;
+        String name = plain.substring(0, colon).strip();
         if (SPEAKER.matcher(name).find()) return false;
         return book == null || book.find(Runs.of(Component.literal(name))) == null;
     }

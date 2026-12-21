@@ -7,10 +7,12 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.Locale;
 import net.minecraft.client.gui.Font;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.components.EditBox;
 import net.minecraft.client.gui.screens.Screen;
+import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
 import net.minecraft.client.input.CharacterEvent;
 import net.minecraft.client.input.KeyEvent;
 import net.minecraft.client.input.MouseButtonEvent;
@@ -39,6 +41,7 @@ public class QuestScreen extends Screen {
     private final Map<String, ItemStack> icons = new HashMap<>();
     private final List<Hit> hits = new ArrayList<>();
     private EditBox search;
+    private Progress profile;
     private List<Quest> shown = List.of();
     private String category = ALL, query = "", selected = "";
     private int left, top, w, h, catW, listX, listW, detailX, detailW, bodyTop, bodyBottom;
@@ -62,7 +65,7 @@ public class QuestScreen extends Screen {
         top = (height - h) / 2;
         bodyTop = top + BAR + PAD;
         bodyBottom = top + h - PAD;
-        catW = Math.clamp(widest() + 18, 96, w * 3 / 10);
+        catW = Math.min(Math.max(96, widest() + 18), w * 3 / 10);
         int rest = w - 2 * PAD - catW - PAD * 2;
         listX = left + PAD + catW + PAD;
         listW = rest * 2 / 5;
@@ -72,17 +75,21 @@ public class QuestScreen extends Screen {
         search = new EditBox(font, left + w - 120 - PAD + 4, top + 7, 112, 10, Component.translatable("islet.quests.search"));
         search.setHint(Component.translatable("islet.quests.search"));
         search.setBordered(false);
+        search.setValue(query);
         search.setResponder(text -> {
-            query = text.trim().toLowerCase();
+            query = text.trim().toLowerCase(Locale.ROOT);
+            listScroll = listGoal = 0;
             refresh();
         });
         addRenderableWidget(search);
 
-        Progress progress = Progress.now();
-        if (!progress.lastCategory.isEmpty() && (progress.lastCategory.equals(ALL) || Catalog.categories().contains(progress.lastCategory))) category = progress.lastCategory;
-        selected = progress.lastQuest;
+        profile = Progress.now();
+        if (Catalog.categories().contains(profile.lastCategory)) category = profile.lastCategory;
+        selected = profile.lastQuest.isEmpty() ? profile.tracked : profile.lastQuest;
         refresh();
         listScroll = listGoal = Math.max(0, indexOf(selected) * ROW - (bodyBottom - bodyTop) / 2 + ROW / 2);
+        clampScroll();
+        listScroll = listGoal;
     }
 
     private void refresh() {
@@ -90,13 +97,24 @@ public class QuestScreen extends Screen {
         for (Quest quest : Catalog.quests()) {
             if (query.isEmpty() ? category.equals(ALL) || quest.category().equals(category) : matches(quest)) out.add(quest);
         }
+        if (category.equals(ALL) && query.isEmpty()) {
+            for (Goal goal : Current.goals().reversed()) {
+                if (goal.quest() != null && out.remove(goal.quest())) out.addFirst(goal.quest());
+            }
+        }
         shown = out;
         if (indexOf(selected) < 0 && !out.isEmpty()) select(out.get(0).id());
         clampScroll();
     }
 
     private boolean matches(Quest quest) {
-        String hay = String.join(" ", quest.name(), Words.text(quest.name()), Words.text(quest.story()), quest.npc(), String.join(" ", quest.npcs()), quest.place(), Catalog.islandName(quest.island()), quest.story()).toLowerCase();
+        StringBuilder text = new StringBuilder(String.join(" ", quest.name(), Words.text(quest.name()), Words.text(quest.story()), quest.npc(), String.join(" ", quest.npcs()), quest.place(), Catalog.islandName(quest.island()), quest.story()));
+        for (Quest.Step step : quest.steps()) {
+            text.append(' ').append(step.text()).append(' ').append(Words.text(step.text()));
+            if (step.place() != null) text.append(' ').append(step.place()).append(' ').append(Words.text(step.place()));
+            if (step.objectives() != null) for (String label : step.objectives()) text.append(' ').append(label).append(' ').append(Words.text(label));
+        }
+        String hay = text.toString().toLowerCase(Locale.ROOT);
         for (String word : query.split("\\s+")) {
             if (!hay.contains(word)) return false;
         }
@@ -120,6 +138,7 @@ public class QuestScreen extends Screen {
 
     private void setCategory(String id) {
         category = id;
+        if (!query.isEmpty()) search.setValue("");
         Progress.now().lastCategory = id;
         Progress.now().touch();
         listScroll = listGoal = 0;
@@ -127,7 +146,7 @@ public class QuestScreen extends Screen {
     }
 
     private Quest quest() {
-        return Catalog.quest(selected);
+        return shown.isEmpty() ? null : Catalog.quest(selected);
     }
 
     private void clampScroll() {
@@ -145,13 +164,17 @@ public class QuestScreen extends Screen {
 
     @Override
     public void extractRenderState(GuiGraphicsExtractor g, int mx, int my, float a) {
+        if (profile != Progress.now()) {
+            minecraft.gui.setScreen(new QuestScreen(parent));
+            return;
+        }
         animate();
         hits.clear();
         tooltip = null;
         tooltipStack = ItemStack.EMPTY;
         Parchment.wood(g, left, top, w, h);
         g.outline(left, top, w, h, 0xFF120A05);
-        title(g);
+        title(g, mx, my);
         g.fill(search.getX() - 4, top + 3, search.getX() + search.getWidth() + 4, top + 17, search.isFocused() ? 0xFFE8B84A : 0xFF6A4828);
         g.fill(search.getX() - 3, top + 4, search.getX() + search.getWidth() + 3, top + 16, 0xFF1B100A);
         categories(g, mx, my);
@@ -162,13 +185,25 @@ public class QuestScreen extends Screen {
         else if (tooltip != null) g.setTooltipForNextFrame(font, tooltip, tipX, tipY);
     }
 
-    private void title(GuiGraphicsExtractor g) {
+    private void title(GuiGraphicsExtractor g, int mx, int my) {
         g.text(font, title, left + PAD + 2, top + 7, Parchment.BRIGHT, true);
         List<Quest> all = Catalog.quests();
         Progress progress = Progress.now();
         Component totals = Component.translatable("islet.quests.totals", progress.count(all, Progress.Status.DONE), all.size());
         int x = left + PAD + 2 + font.width(title) + 12;
-        if (x + font.width(totals) < search.getX() - 6) g.text(font, totals, x, top + 7, 0xFFB69A70, false);
+        int end = search.getX() - 9;
+        int width = font.width("/quests") + 10;
+        if (x + width < end) {
+            end -= width;
+            boolean hover = mx >= end && mx < end + width && my >= top + 2 && my < top + 18;
+            Parchment.button(g, end, top + 2, width, 16, hover, false);
+            g.centeredText(font, "/quests", end + width / 2, top + 6, 0xFFE8D4B0);
+            if (hover) tip(Component.translatable("islet.quests.server"), mx, my);
+            hits.add(new Hit(end, top + 2, width, 16, () -> {
+                if (dylan.islet.inventory.Commands.run("/quests")) onClose();
+            }));
+        }
+        if (x + font.width(totals) < end - 4) g.text(font, totals, x, top + 7, 0xFFB69A70, false);
     }
 
     private void categories(GuiGraphicsExtractor g, int mx, int my) {
@@ -209,7 +244,7 @@ public class QuestScreen extends Screen {
             hits.add(new Hit(left + PAD, y, catW, row, () -> setCategory(key)));
             y += row + gap;
         }
-        if (query.isEmpty()) return;
+        if (query.isEmpty() || y + 14 > bodyBottom) return;
         g.text(font, Component.translatable("islet.quests.searching", shown.size()), left + PAD + 4, y + 4, 0xFFB69A70, false);
     }
 
@@ -230,8 +265,9 @@ public class QuestScreen extends Screen {
             int textW = listW - 34;
             name(g, Words.text(quest.name()) + stretch, listX + 22, y + 3, textW, quest.island().isEmpty() ? "" : Words.text(Catalog.islandName(quest.island())));
             float fraction = progress.fraction(quest);
-            if (fraction > 0 && fraction < 1) Parchment.bar(g, listX + listW - 34, y + 14, 28, 4, fraction, Parchment.GOLD);
-            if (quest.id().equals(progress.tracked)) g.text(font, "◆", listX + listW - 14, y + 3, Parchment.GOLD, false);
+            if (fraction > 0 && fraction < 1) Parchment.bar(g, listX + 8, y + 18, 10, 4, fraction, Parchment.GOLD);
+            if (progress.pinned(quest.id())) g.blitSprite(RenderPipelines.GUI_TEXTURED, SMALL, listX + listW - 14, y + 3, 9, 9);
+            if (hover) tip(Component.literal(Words.text(quest.name())), mx, my);
             String id = quest.id();
             if (hover) hits.add(new Hit(listX, Math.max(y, bodyTop), listW, ROW, () -> select(id)));
         }
@@ -288,22 +324,31 @@ public class QuestScreen extends Screen {
 
     private void buttons(GuiGraphicsExtractor g, Quest quest, int mx, int my, int y) {
         Progress progress = Progress.now();
-        boolean tracked = quest.id().equals(progress.tracked), done = progress.status(quest.id()) == Progress.Status.DONE;
+        boolean tracked = progress.pinned(quest.id()), done = progress.status(quest.id()) == Progress.Status.DONE;
         g.fill(detailX + 6, y + 1, detailX + detailW - 6, y + 2, 0x44604020);
         int bw = (detailW - 20) / 2;
-        button(g, detailX + 8, y + 4, bw, tracked ? "islet.quests.untrack" : "islet.quests.track", mx, my, () -> progress.track(tracked ? "" : quest.id()), true);
+        if (!done) button(g, detailX + 8, y + 4, bw, tracked ? "islet.quests.unpin" : "islet.quests.pin", mx, my, () -> progress.togglePin(quest.id()), true);
+        else g.blitSprite(RenderPipelines.GUI_TEXTURED, CHECK, detailX + 3 + bw / 2, y + 7, 10, 10);
         button(g, detailX + 8 + bw + 4, y + 4, bw, done ? "islet.quests.undo" : "islet.quests.markDone", mx, my, () -> {
             if (done) progress.reset(quest.id());
-            else progress.finish(quest.id());
+            else {
+                progress.state(quest.id()).manual = true;
+                progress.finish(quest.id());
+            }
         }, false);
     }
 
     private void button(GuiGraphicsExtractor g, int x, int y, int bw, String key, int mx, int my, Runnable run, boolean main) {
         boolean hover = mx >= x && mx < x + bw && my >= y && my < y + 16;
         Parchment.button(g, x, y, bw, 16, hover, main);
-        List<FormattedCharSequence> lines = wrap(Component.translatable(key).getString(), bw - 6);
-        int at = y + (16 - lines.size() * 9) / 2 + 1;
-        for (int i = 0; i < lines.size(); i++) g.centeredText(font, lines.get(i), x + bw / 2, at + i * 9, main ? 0xFFFFE6A8 : 0xFFE8D4B0);
+        Component label = Component.translatable(key);
+        float scale = Math.min(1, (float) (bw - 6) / Math.max(1, font.width(label)));
+        g.pose().pushMatrix();
+        g.pose().translate(x + bw / 2f, y + 8);
+        g.pose().scale(scale, scale);
+        g.centeredText(font, label, 0, -4, main ? 0xFFFFE6A8 : 0xFFE8D4B0);
+        g.pose().popMatrix();
+        if (hover) tip(Component.translatable(main ? "islet.quests.pin.tip" : "islet.quests.local"), mx, my);
         hits.add(new Hit(x, y, bw, 16, run));
     }
 
@@ -313,7 +358,8 @@ public class QuestScreen extends Screen {
     }
 
     void click(int x, int y, int cw, int ch, Runnable run) {
-        hits.add(new Hit(x, y, cw, ch, run));
+        int start = Math.max(bodyTop + 3, y), end = Math.min(bodyBottom - FOOT, y + ch);
+        if (start < end) hits.add(new Hit(x, start, cw, end - start, run));
     }
 
     void tip(Component text, int x, int y) {
@@ -323,6 +369,7 @@ public class QuestScreen extends Screen {
     }
 
     void tipItem(ItemStack stack, int x, int y) {
+        if (y < bodyTop + 3 || y >= bodyBottom - FOOT) return;
         tooltipStack = stack;
         tipX = x;
         tipY = y;
@@ -405,7 +452,7 @@ public class QuestScreen extends Screen {
         }
         if (key == InputConstants.KEY_RETURN && quest() != null) {
             Progress progress = Progress.now();
-            progress.track(selected.equals(progress.tracked) ? "" : selected);
+            progress.togglePin(selected);
             return true;
         }
         return super.keyPressed(event);
@@ -434,6 +481,7 @@ public class QuestScreen extends Screen {
     @Override
     public void onClose() {
         Progress.now().save();
-        minecraft.gui.setScreen(parent);
+        boolean closed = parent instanceof AbstractContainerScreen<?> old && (minecraft.player == null || minecraft.player.containerMenu != old.getMenu());
+        minecraft.gui.setScreen(closed ? null : parent);
     }
 }

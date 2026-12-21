@@ -32,7 +32,8 @@ public record Invite(String who, List<Component> text, List<Choice> choices, int
     private static final Map<String, String> WORDS = Map.of("accept", "accept", "deny", "deny", "decline", "deny", "ignore", "block", "join", "join", "view", "view", "open", "view", "visit", "visit");
     private static final Pattern CLICK = Pattern.compile("(?i)\\W*\\bclick (?:here |this )?to [^.!]*[.!]?");
     private static final Pattern BUTTON = Pattern.compile("\\s*\\[[^]]+]\\s*");
-    private static final Pattern TIME = Pattern.compile("(\\d+) (second|minute)");
+    private static final Pattern TIME = Pattern.compile("\\b(\\d{1,6}) (second|minute)");
+    private static final Pattern ACTION = Pattern.compile("(?i)/(?:trade \\w{1,16}|(?:party|p|friend|f|guild|g|coop|duel|trade) (?:accept|deny|decline|join|view|visit)(?: \\w{1,16})?|ignore add \\w{1,16}|visit \\w{1,16})");
     private static final Pattern ARGUMENT = Pattern.compile("^/\\S+(?: \\S+)? (\\w{1,16})$");
     private static final Pattern[] NAMES = {
         Pattern.compile("\\[[A-Z]{2,8}\\+*] (\\w{1,16})"),
@@ -49,7 +50,7 @@ public record Invite(String who, List<Component> text, List<Choice> choices, int
             for (Runs.Run run : runs.runs()) {
                 ClickEvent click = run.style().getClickEvent();
                 if (click == null) continue;
-                if (!(click instanceof ClickEvent.RunCommand command)) return null;
+                if (!(click instanceof ClickEvent.RunCommand command) || !ACTION.matcher(command.command()).matches()) return null;
                 clicks.merge(command.command(), run.text(), String::concat);
             }
             Runs rest = says(runs).trim();
@@ -60,6 +61,7 @@ public record Invite(String who, List<Component> text, List<Choice> choices, int
         List<Choice> choices = new ArrayList<>();
         clicks.forEach((command, said) -> choices.add(new Choice(name(command, said), command)));
         if (!choices.isEmpty() && choices.stream().noneMatch(Choice::no)) choices.add(new Choice("later", ""));
+        if (choices.size() > CHOICES) return null;
         String plain = String.join("\n", text.stream().map(Component::getString).toList());
         return new Invite(who(plain, clicks.keySet()), text, choices, choices.isEmpty() ? 0 : seconds(plain));
     }
@@ -79,6 +81,9 @@ public record Invite(String who, List<Component> text, List<Choice> choices, int
     //the command knows best, a player can be called Accept
     private static String name(String command, String said) {
         String[] words = command.toLowerCase(Locale.ROOT).split(" ");
+        if (words[0].equals("/ignore")) return "block";
+        if (words[0].equals("/visit")) return "visit";
+        if (words[0].equals("/trade") && words.length == 2) return "accept";
         if (words.length > 1 && WORDS.containsKey(words[1])) return WORDS.get(words[1]);
         for (String word : said.toLowerCase(Locale.ROOT).split("[^a-z]+")) {
             if (WORDS.containsKey(word)) return WORDS.get(word);

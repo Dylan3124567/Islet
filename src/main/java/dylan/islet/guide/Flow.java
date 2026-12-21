@@ -9,7 +9,7 @@ import net.minecraft.network.chat.Style;
 
 //a paragraph. words wrap, items show their icon in the line and open their page, **bold** and [[#page]] work too
 public class Flow extends Box {
-    public static final int LINE = 12;
+    public static final int LINE = 14;
     private static final int ICON = 10;
 
     private record Seg(int x, int y, Component text, int color, int width, String go, String icon) {
@@ -90,18 +90,31 @@ public class Flow extends Box {
 
     private void layout(Font font, List<Token> tokens, int width) {
         int space = font.width(" ");
-        int x = indent, y = 0, right = Math.max(40, width);
+        int x = indent, y = 0, right = Math.max(indent + ICON + 10, width);
         for (Token token : tokens) {
-            Component text = Component.literal(token.text).withStyle(token.bold ? Style.EMPTY.withBold(true) : Style.EMPTY);
-            int w = font.width(text) + (token.icon.isEmpty() ? 0 : ICON + 2);
+            Style style = token.bold ? Style.EMPTY.withBold(true) : Style.EMPTY;
+            String word = token.text, icon = token.icon;
             if (token.gap && x > indent) x += space;
-            if (x + w > right && x > indent) {
-                x = indent;
-                y += LINE;
+            while (!word.isEmpty()) {
+                Component text = Component.literal(word).withStyle(style);
+                int extra = icon.isEmpty() ? 0 : ICON + 2;
+                int w = font.width(text) + extra;
+                if (x + w > right && x > indent) {
+                    x = indent;
+                    y += LINE;
+                }
+                if (x + w > right) {
+                    String part = font.substrByWidth(text, right - x - extra).getString();
+                    if (part.isEmpty()) part = word.substring(0, word.offsetByCodePoints(0, 1));
+                    text = Component.literal(part).withStyle(style);
+                    w = font.width(text) + extra;
+                }
+                segs.add(new Seg(x, y, text, token.color, w, token.go, icon));
+                if (!token.go.isEmpty()) hots.add(new Hot(x, y, w, LINE - 1, token.go, token.tip));
+                x += w;
+                word = word.substring(text.getString().length());
+                icon = "";
             }
-            segs.add(new Seg(x, y, text, token.color, w, token.go, token.icon));
-            if (!token.go.isEmpty()) hots.add(new Hot(x, y, w, LINE - 1, token.go, token.tip));
-            x += w;
         }
         height = y + LINE;
     }

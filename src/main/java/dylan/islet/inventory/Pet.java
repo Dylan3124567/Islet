@@ -16,6 +16,11 @@ public class Pet {
     private static String name = "";
     private static ItemStack icon = ItemStack.EMPTY; //for a pet you havent opened the menu with yet
 
+    static void reset() {
+        name = "";
+        icon = ItemStack.EMPTY;
+    }
+
     //the active pet in the pets menu is the one that says it can be despawned
     public static void read(String title, List<ItemStack> slots, Saved saved) {
         if (!title.equals("Pets")) return;

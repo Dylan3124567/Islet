@@ -25,8 +25,9 @@ public class Grid implements Block {
     private final boolean panels;
     private final boolean real;
     private final boolean labels;
-    private final int cw;
-    private final int ch;
+    private int cw;
+    private int ch;
+    private boolean compact;
     private final String title;
     private final Pattern active;
     private final Pattern mark;
@@ -65,6 +66,17 @@ public class Grid implements Block {
     }
 
     @Override
+    public void stretch(int width) {
+        if (labels) cw = Math.min(cw, width / cols);
+    }
+
+    @Override
+    public void compact() {
+        compact = true;
+        if (labels) ch = 35;
+    }
+
+    @Override
     public int width() {
         return cols * (cw + gapX) - gapX;
     }
@@ -75,14 +87,14 @@ public class Grid implements Block {
     }
 
     private int header() {
-        return title.isEmpty() ? 0 : 12;
+        return compact || title.isEmpty() ? 0 : 12;
     }
 
     @Override
     public void place(Builder builder, int x0, int top) {
         int x = x0;
         int y = top + header();
-        if (!title.isEmpty()) builder.out.under.add((g, font, mx, my) -> Look.heading(g, font, title, x0, top, width()));
+        if (header() > 0) builder.out.under.add((g, font, mx, my) -> Look.heading(g, font, title, x0, top, width()));
         if (panels) {
             for (int col = 0; col < cols; col++) {
                 int px = x + col * (cw + gapX);
@@ -95,7 +107,7 @@ public class Grid implements Block {
             Place place = labels ? new Place(fx + (cw - 16) / 2, fy + 2).hit(new Rect(fx, fy, cw, ch)) : new Place(fx + 1, fy + 1);
             Rule.apply(rules, cell, place);
             place.real = real;
-            place.text = cell.name().toLowerCase();
+            place.search(cell);
             builder.out.places.put(cell.slot(), place);
             decorate(builder, cell, fx, fy);
             if (labels && !cell.air()) builder.out.under.add(label(cell, fx, fy));
@@ -107,7 +119,7 @@ public class Grid implements Block {
         String name = Look.server(cell.name());
         return (g, font, mx, my) -> {
             List<String> lines = Look.two(font, name, cw - 2);
-            for (int i = 0; i < lines.size(); i++) g.text(font, lines.get(i), fx + (cw - font.width(lines.get(i))) / 2, fy + 21 + i * 9, Ui.TEXT, false);
+            for (int i = 0; i < lines.size(); i++) g.text(font, lines.get(i), fx + (cw - font.width(lines.get(i))) / 2, fy + (compact ? 18 : 21) + i * 9, Ui.TEXT, false);
         };
     }
 

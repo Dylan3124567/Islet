@@ -77,7 +77,8 @@ public class LayoutTest {
                     List<String> lore = new ArrayList<>();
                     JsonArray lines = components.has("minecraft:lore") ? components.getAsJsonArray("minecraft:lore") : new JsonArray();
                     for (JsonElement line : lines) lore.add(plain(line));
-                    cells[index] = new Cell(index, false, stack.get("id").getAsString(), name(components, stack), lore);
+                    JsonObject data = components.getAsJsonObject("minecraft:custom_data");
+                    cells[index] = new Cell(index, false, stack.get("id").getAsString(), name(components, stack), lore, data != null && data.has("id") && !data.get("id").getAsString().isEmpty());
                 }
                 List<Cell> list2 = new ArrayList<>();
                 for (int i = 0; i < size; i++) list2.add(cells[i] == null ? new Cell(i, true, "", "", List.of()) : cells[i]);
@@ -148,6 +149,48 @@ public class LayoutTest {
     }
 
     @Test
+    void compactMenusKeepTheirDesignAndLeaveSpaceForTabsAndJei() throws IOException {
+        var all = recorded();
+        all.addAll(fakes());
+        for (var menu : all) {
+            if (!new Builder(menu.cells(), menu.title(), 320).hasChrome()) continue;
+            for (int width : new int[]{320, 427}) {
+                Layout layout = Layouts.pick(menu.cells(), menu.title(), width, 240, true, true);
+                assertNotNull(layout, menu.title());
+                assertTrue(layout.width <= width - 100 && layout.height <= 240, menu.title());
+                assertNull(layout.problem(menu.cells()), menu.title());
+                if (Designs.find(menu.title(), menu.cells()) != null) assertEquals("", layout.title, menu.title());
+                if (menu.title().equals("SkyBlock Menu")) {
+                    assertNotNull(layout.quests);
+                    assertTrue(layout.quests.x() + layout.quests.w() <= layout.width - Builder.MARGIN - 23);
+                    assertTrue(layout.places.values().stream().anyMatch(place -> place.text.contains("quests & chapters")));
+                }
+                if (Set.of("Create BIN Auction", "Farm Merchant", "Trades", "Accessory Bag (1/2)", "Enchant Item").contains(menu.title()))
+                    assertTrue(layout.showInventory(), menu.title());
+            }
+        }
+    }
+
+    @Test
+    void enchantingKeepsTheInputAndInventoryTogether() {
+        var cells = fake(6, air(19), item(23, "gray_dye", "Enchant Item"), item(28, "enchanting_table", "Enchanting"),
+            item(49, "barrier", "Close"), item(50, "book", "Enchantments"), item(51, "hopper", "Sort"));
+        for (int width : new int[]{320, 427, 800}) {
+            Layout layout = Layouts.pick(cells, "Enchant Item", width, 240, true, true);
+            assertNotNull(layout);
+            assertTrue(layout.showInventory(), "hidden player inventory at width " + width);
+            assertTrue(layout.places.get(19).real);
+            assertNull(layout.problem(cells));
+        }
+    }
+
+    @Test
+    void unknownEnchantInputKeepsTheOriginalChest() {
+        var cells = fake(6, air(13), item(23, "gray_dye", "Enchant Item"), item(49, "barrier", "Close"));
+        assertNull(Layouts.pick(cells, "Enchant Item", 800, 450, true, true));
+    }
+
+    @Test
     void chestsWithoutPanesStayVanilla() {
         for (Recorded menu : fakes()) {
             if (menu.title().equals("Minion Storage") || menu.title().equals("Chest")) assertNull(Layouts.pick(menu.cells(), menu.title(), 1600, 900, true, true), menu.title());
@@ -185,6 +228,12 @@ public class LayoutTest {
                     Layout layout = Layouts.pick(menu.cells(), menu.title(), width, height, true, true, at);
                     assertNotNull(layout, menu.title());
                     seen.addAll(layout.places.keySet());
+                    if (layout.searchSlot >= 0) {
+                        assertEquals(48, layout.searchSlot);
+                        assertNotNull(layout.search);
+                        assertFalse(layout.places.containsKey(layout.searchSlot));
+                        seen.add(layout.searchSlot);
+                    }
                 }
                 for (Cell cell : menu.cells()) {
                     if (!cell.air() && !cell.blank()) assertTrue(seen.contains(cell.slot()), menu.title() + " " + cell.name() + " at " + height);
@@ -227,6 +276,8 @@ public class LayoutTest {
                     Layout layout = Layouts.pick(cells, menu.title(), height * 16 / 9, height, true, true);
                     if (layout == null) continue;
                     for (int i = 0; i < layout.texts.size(); i++) {
+                        Rect text = layout.texts.get(i);
+                        assertTrue(text.x() >= 0 && text.y() >= 0 && text.x() + text.w() <= layout.width && text.y() + text.h() <= layout.height, menu.title() + " " + text);
                         for (int k = i + 1; k < layout.texts.size(); k++) {
                             assertFalse(layout.texts.get(i).touches(layout.texts.get(k)), menu.title() + " text " + layout.texts.get(i) + " overlaps " + layout.texts.get(k) + " at " + height + (stretched ? " longer" : ""));
                         }
@@ -238,6 +289,8 @@ public class LayoutTest {
 
     @Test
     void pricesFromLore() {
+        assertEquals(9_876_543_211d, Money.of(List.of("Buy it now: 9,876,543,211 coins")).coins());
+        assertEquals(2_100_000_000d, Money.of(List.of("Starting bid: 2.1b coins")).coins());
         assertEquals(4350000, Money.of(List.of("Seller: x", "Buy it now: 4,350,000 coins")).coins(), 0.1);
         assertEquals(641.9, Money.of(List.of("Price per unit: 641.9 coins")).coins(), 0.01);
         Money items = Money.of(List.of("Cost", "4 Spider Eyes", "", "Click to trade!"));

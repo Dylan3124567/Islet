@@ -100,7 +100,7 @@ public class Worn {
             if (!file.getNamespace().equals("islet")) return;
             Identifier id = FILES.fileToId(file);
             try (var in = new InputStreamReader(resource.open(), StandardCharsets.UTF_8)) {
-                found.put(id.getPath().toUpperCase(), new Worn(id, JsonParser.parseReader(in).getAsJsonObject()));
+                found.put(id.getPath().toUpperCase(java.util.Locale.ROOT), new Worn(id, JsonParser.parseReader(in).getAsJsonObject()));
             } catch (IOException | RuntimeException e) {
                 Islet.LOG.warn("couldnt read the worn model " + id, e);
             }

@@ -1,7 +1,8 @@
 {
   "heads": [
     {"match": "\\s{1,8}NEW (?:OBJECTIVE|QUEST)!?", "icon": "islet:icon/quests"},
-    {"match": "\\s{1,8}NEW AREA DISCOVERED!?", "icon": "islet:icon/travel"},
+    {"match": "\\s*NEW AREA DISCOVERED!?\\s*", "icon": "islet:icon/travel"},
+    {"match": "\\s*COLLECTION (?:LEVEL UP|UNLOCKED!?) .+", "icon": "islet:icon/collections"},
     {"match": "\\s{1,8}(?:OBJECTIVE|QUEST|TASKS?|CHAPTER) COMPLETED?!?", "icon": "islet:icon/confirm"}
   ],
   "social": [
@@ -29,8 +30,8 @@
     {"group": "drops", "look": "toast", "match": "You have successfully picked the lock on this chest!", "title": "$0", "icon": "minecraft:tripwire_hook"},
     {"group": "drops", "look": "toast", "match": "Your Blessing enchant got you double drops!", "title": "$0", "icon": "minecraft:enchanted_book", "key": "blessing"},
 
-    {"group": "progress", "look": "toast", "match": "You earned ([\\d,]+) (GEXP|Event EXP)(?: \\+ ([\\d,]+) Event EXP)? from playing SkyBlock!", "title": "islet.popups.gexp", "text": "+$1 $2", "icon": "minecraft:experience_bottle", "key": "gexp"},
-    {"group": "progress", "look": "toast", "match": "You have (\\d+) unclaimed (.+? rewards?)!", "title": "islet.popups.unclaimed", "text": "$2", "icon": "minecraft:chest_minecart", "key": "$2"},
+    {"group": "progress", "look": "toast", "match": "You earned ([\\d,]+ (?:GEXP|Event EXP)(?: \\+ [\\d,]+ Event EXP)?) from playing SkyBlock!", "title": "islet.popups.gexp", "text": "+$1", "icon": "minecraft:experience_bottle", "key": "gexp"},
+    {"group": "progress", "look": "toast", "match": "You have (\\d+) unclaimed (.+? rewards?)!", "title": "islet.popups.unclaimed", "text": "$1 $2", "icon": "minecraft:chest_minecart", "key": "$2"},
     {"group": "drops", "look": "toast", "match": "✦ You earned ([\\d,]+) (.+?)!", "title": "islet.popups.received", "text": "$2", "icon": "minecraft:glowstone_dust", "key": "$2", "count": 1},
     {"group": "drops", "look": "toast", "match": "(EXTRA!) \\+([\\d,]+) (.+)", "title": "$1", "text": "$3", "icon": "$3", "key": "$3", "count": 2},
     {"group": "drops", "look": "toast", "match": "\\[Sacks] (.+?)\\. \\(Last .+\\)", "title": "islet.popups.sacks", "text": "$1", "icon": "islet:icon/sacks", "key": "sacks $1", "items": true},

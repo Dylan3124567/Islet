@@ -5,6 +5,7 @@ import dylan.islet.SkyItem;
 import dylan.islet.Skyblock;
 import dylan.islet.menus.Ghost;
 import dylan.islet.ui.Ui;
+import dylan.islet.words.Words;
 import java.util.ArrayList;
 import java.util.IdentityHashMap;
 import java.util.List;
@@ -14,6 +15,7 @@ import net.minecraft.ChatFormatting;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.components.EditBox;
+import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
 import net.minecraft.client.input.KeyEvent;
 import net.minecraft.client.input.MouseButtonEvent;
@@ -40,7 +42,6 @@ public class StorageScreen extends AbstractContainerScreen<ChestMenu> {
     private static final int VIEW_TOP = 19;
     private static final int ROW = 108; //the buttons, this far above the bottom
     private static final java.util.regex.Pattern SLOT_NAME = java.util.regex.Pattern.compile("\\s*\\(Slot #\\d+\\)");
-    private static final int LOAD_TICKS = 8; //an empty page is empty, we stop waiting for items after this
     private static final long DWELL = 250; //ms the mouse rests before pointing opens a page
     private static final long POINT_GAP = 600; //ms between commands sent by pointing
     private static final int DIM = 0xB0101010; //items that dont match the search
@@ -53,20 +54,22 @@ public class StorageScreen extends AbstractContainerScreen<ChestMenu> {
     private record Block(Page page, int y, int height, int rows, boolean live, List<ItemStack> items) {
     }
 
-    //a press on an item while its page is still opening, it goes out once the page is there
-    private record Press(String page, int index, int button, boolean all, ItemStack item, long time) {
+    //The slot the player clicked, its expected contents, and any stack selected for deposit.
+    private record Press(String page, int index, int button, boolean all, ItemStack item, Pickup pick, long time) {
     }
 
     private static final long WAIT = 3000; //ms, a page that takes longer isnt coming
-    private static Press press;
+    private Press press;
     private static double[] cursor; //where the mouse was when a page was asked for
     private static long cursorTime;
 
+    private final Saved owner = Saved.current();
     private final boolean storage;
     private final Page open;
     private final int enderTotal;
     private final Controls controls = new Controls();
     private final Map<ItemStack, Boolean> matches = new IdentityHashMap<>();
+    private int searchLanguage;
     private EditBox search;
     private List<Block> blocks = List.of();
     private int viewTop;
@@ -76,8 +79,8 @@ public class StorageScreen extends AbstractContainerScreen<ChestMenu> {
     private int goal = -1; //where the list is scrolling to, -1 when it isnt
     private int scroll;
     private boolean dragging;
+    private int pageButton;
     private boolean loaded;
-    private int ticks;
     private String query = "";
     private ItemStack hovered = ItemStack.EMPTY;
     private double mouseX;
@@ -93,6 +96,14 @@ public class StorageScreen extends AbstractContainerScreen<ChestMenu> {
         String text = Skyblock.plain(title).trim();
         storage = Pages.STORAGE.matcher(text).matches();
         open = Pages.fromTitle(text, menu.getRowCount() * 9 - 9);
+        StorageScreen previous = shown(Minecraft.getInstance().gui.screen());
+        if (open != null && previous != null && previous.owner == owner && open.key().equals(previous.pending)
+            && System.currentTimeMillis() - previous.pendingSince < WAIT) {
+            press = previous.press;
+            previous.press = null;
+            query = previous.query;
+            scrolledAt = new double[] {previous.mouseX, previous.mouseY};
+        }
         enderTotal = Pages.enderTotal(text);
         titleLabelX = 8;
         titleLabelY = 6;
@@ -103,21 +114,26 @@ public class StorageScreen extends AbstractContainerScreen<ChestMenu> {
         return hoveredSlot != null ? hoveredSlot.getItem() : hovered;
     }
 
+    public static StorageScreen shown(Screen screen) {
+        return screen instanceof Waiting wait ? wait.previous : screen instanceof StorageScreen page ? page : null;
+    }
+
     @Override
     protected void init() {
         super.init();
+        if (press != null && open != null && press.page().equals(open.key())) press.pick().preview(this);
         search = new EditBox(font, leftPos + 118, topPos + 4, 60, 12, Component.translatable("islet.inventory.search"));
         search.setHint(Component.translatable("islet.inventory.search"));
         search.setValue(query);
         search.setResponder(text -> {
-            query = text.trim().toLowerCase();
+            query = text.trim().toLowerCase(java.util.Locale.ROOT);
             matches.clear();
         });
         addRenderableWidget(search);
         scroll = Saved.current().scroll; //the screen before us saved it as it closed
         layout();
         Block live = blocks.stream().filter(Block::live).findFirst().orElse(null);
-        if (live != null) goal = visible(live);
+        if (live != null && scrolledAt == null) goal = visible(live);
         clamp();
     }
 
@@ -131,11 +147,13 @@ public class StorageScreen extends AbstractContainerScreen<ChestMenu> {
     @Override
     protected void containerTick() {
         super.containerTick();
+        if (!current()) return;
         buttons();
         dwell();
         if (pending != null && System.currentTimeMillis() - pendingSince > WAIT) pending = null;
-        if (!loaded && (++ticks >= LOAD_TICKS || anyItem())) loaded = true;
-        if (press != null) take();
+        if (press != null && System.currentTimeMillis() - press.time() > WAIT) cancelPress();
+        //Even an empty page has a toolbar. A timeout alone must never erase the last snapshot.
+        if (!loaded && !menu.getContainer().isEmpty()) loaded = true;
         Saved saved = Saved.current();
         if (storage) {
             List<Page> pages = Pages.fromStorage(items(0, menu.getRowCount() * 9));
@@ -151,7 +169,11 @@ public class StorageScreen extends AbstractContainerScreen<ChestMenu> {
                 saved.touch();
             }
         }
-        if (minecraft.player.tickCount % 100 == 0) matches.clear();
+        int language = Words.on() ? Words.version() : -1;
+        if (searchLanguage != language || minecraft.player.tickCount % 100 == 0) {
+            matches.clear();
+            searchLanguage = language;
+        }
     }
 
     //the server buttons, drawn by us
@@ -164,11 +186,8 @@ public class StorageScreen extends AbstractContainerScreen<ChestMenu> {
         controls.rebuild(font, found, VIEW_X, VIEW_WIDTH, true);
     }
 
-    private boolean anyItem() {
-        for (int i = 0; i < menu.getRowCount() * 9; i++) {
-            if (menu.slots.get(i).hasItem()) return true;
-        }
-        return false;
+    private boolean current() {
+        return Skyblock.on() && minecraft.player != null && minecraft.player.containerMenu == menu && owner == Saved.current();
     }
 
     private List<ItemStack> items(int from, int to) {
@@ -177,15 +196,57 @@ public class StorageScreen extends AbstractContainerScreen<ChestMenu> {
         return list;
     }
 
-    //the second press on an item, it waits for the item to show up
+    //Do not mistake a single toolbar update for an empty page.
+    public void contents() {
+        if (!current() || menu.getContainer().isEmpty()) return;
+        loaded = true;
+        if (press != null && open != null && press.page().equals(open.key())) take();
+    }
+
     private void take() {
         Press last = press;
-        if (System.currentTimeMillis() - last.time() > WAIT) press = null;
-        if (press == null || open == null || !last.page().equals(open.key())) return;
+        cancelPress();
+        if (System.currentTimeMillis() - last.time() > WAIT || last.index() >= open.slots()) return;
         Slot slot = menu.slots.get(9 + last.index());
-        if (!ItemStack.matches(slot.getItem(), last.item())) return;
-        press = null;
+        if (!ItemStack.matches(slot.getItem(), last.item()) || !last.pick().carried().isEmpty() && !slot.mayPlace(last.pick().carried())
+            || !last.pick().send(this)) return;
         slotClicked(slot, slot.index, last.button(), last.all() ? ContainerInput.QUICK_MOVE : ContainerInput.PICKUP);
+    }
+
+    private void cancelPress() {
+        if (press != null && open != null && press.page().equals(open.key())) Pickup.clear(this);
+        press = null;
+    }
+
+    //Hypixel often closes the old page immediately before opening the next one.
+    //Keep only the view during that gap. Escape, another screen or timeout discards the request.
+    public void waitForPage() {
+        if (minecraft.gui.screen() == null && pending != null && owner == Saved.current()
+            && Skyblock.on() && System.currentTimeMillis() - pendingSince < WAIT)
+            minecraft.gui.setScreen(new Waiting(this));
+    }
+
+    private static final class Waiting extends Screen {
+        private final StorageScreen previous;
+
+        Waiting(StorageScreen previous) {
+            super(previous.getTitle());
+            this.previous = previous;
+            if (previous.press != null) previous.press.pick().preview(previous);
+        }
+
+        @Override public boolean isPauseScreen() { return false; }
+
+        @Override public void removed() { Pickup.clear(previous); }
+
+        @Override public void tick() {
+            if (!Skyblock.on() || previous.owner != Saved.current() || System.currentTimeMillis() - previous.pendingSince >= WAIT)
+                onClose();
+        }
+
+        @Override public void extractRenderState(GuiGraphicsExtractor g, int x, int y, float a) {
+            if (previous.owner == Saved.current()) previous.extractRenderState(g, x, y, a);
+        }
     }
 
     //a menu that closes and opens again puts the mouse in the middle, this gives its old place back once
@@ -209,6 +270,7 @@ public class StorageScreen extends AbstractContainerScreen<ChestMenu> {
     @Override
     public void removed() {
         super.removed();
+        if (!Skyblock.on() || owner != Saved.current()) return;
         Saved saved = Saved.current();
         if (open != null && loaded && Inventories.storage.rememberPages) snapshot(saved);
         saved.scroll = scroll;
@@ -229,7 +291,7 @@ public class StorageScreen extends AbstractContainerScreen<ChestMenu> {
                 continue;
             }
             boolean live = open != null && page.key().equals(open.key());
-            List<ItemStack> items = live && loaded ? List.of() : saved.pages.getOrDefault(page.key(), List.of());
+            List<ItemStack> items = live && loaded || !Inventories.storage.rememberPages ? List.of() : saved.pages.getOrDefault(page.key(), List.of());
             int rows = rows(page, live, items);
             boolean plain = page.state().equals(Page.OPEN);
             int height = plain ? HEAD + rows * CELL + GAP : HEAD + 2; //locked pages and empty slots are just a line
@@ -261,7 +323,7 @@ public class StorageScreen extends AbstractContainerScreen<ChestMenu> {
             slot.y = OFF;
         }
         for (Block block : blocks) {
-            if (!block.live()) continue;
+            if (!block.live() || !loaded) continue;
             for (int i = 0; i < block.rows() * 9; i++) {
                 Slot slot = menu.slots.get(9 + i);
                 int y = viewTop - scroll + block.y() + HEAD + 1 + i / 9 * CELL;
@@ -444,7 +506,7 @@ public class StorageScreen extends AbstractContainerScreen<ChestMenu> {
     @Override
     protected void extractTooltip(GuiGraphicsExtractor g, int mouseX, int mouseY) {
         super.extractTooltip(g, mouseX, mouseY);
-        if (hoveredSlot != null || !menu.getCarried().isEmpty()) return;
+        if (hoveredSlot != null || !menu.getCarried().isEmpty() || Pickup.current(this) != null) return;
         if (!hovered.isEmpty()) {
             g.setTooltipForNextFrame(font, hovered, mouseX, mouseY);
             return;
@@ -472,35 +534,45 @@ public class StorageScreen extends AbstractContainerScreen<ChestMenu> {
 
     private boolean matches(ItemStack stack) {
         return matches.computeIfAbsent(stack, key -> {
-            if (Skyblock.plain(key.getHoverName()).toLowerCase().contains(query)) return true;
-            for (Component line : SkyItem.lore(key)) {
-                if (Skyblock.plain(line).toLowerCase().contains(query)) return true;
-            }
+            if (contains(key.getHoverName(), query)) return true;
+            for (Component line : SkyItem.lore(key)) if (contains(line, query)) return true;
             return false;
         });
+    }
+
+    static boolean contains(Component line, String query) {
+        return Skyblock.plain(line).toLowerCase(java.util.Locale.ROOT).contains(query)
+            || Words.on() && Skyblock.plain(Words.name(line)).toLowerCase(java.util.Locale.ROOT).contains(query);
     }
 
     //one press is one command. the server answers with the page and a new screen takes this ones place
     private void openPage(Block block, long gap) {
         if (Commands.run(block.page().command(), gap)) {
+            press = null;
             pending = block.page().key();
             pendingSince = cursorTime = System.currentTimeMillis();
             cursor = new double[] {minecraft.mouseHandler.xpos(), minecraft.mouseHandler.ypos()};
         }
     }
 
-    //null when there is no item under the mouse
+    //A deposit into an unseen cell is accepted only if it comes back empty.
     private Press press(Block block, double x, double y, int button, boolean all) {
-        int column = (int) (x - leftPos - GRID_X) / CELL;
-        int row = (int) Math.floor((y - topPos - viewTop + scroll - block.y() - HEAD - 1) / CELL);
+        double dx = x - leftPos - GRID_X;
+        double dy = y - topPos - viewTop + scroll - block.y() - HEAD - 1;
+        if (dx < 0 || dy < 0 || dx % CELL >= 16 || dy % CELL >= 16) return null;
+        int column = (int) dx / CELL;
+        int row = (int) dy / CELL;
         int index = row * 9 + column;
-        if (column > 8 || row < 0 || index >= block.items().size() || block.items().get(index).isEmpty()) return null;
-        return new Press(block.page().key(), index, button, all, block.items().get(index), System.currentTimeMillis());
+        if (column > 8 || row >= block.rows()) return null;
+        ItemStack expected = index < block.items().size() ? block.items().get(index) : ItemStack.EMPTY;
+        Pickup pick = Pickup.capture(this);
+        if (pick.carried().isEmpty() && expected.isEmpty()) return null;
+        return new Press(block.page().key(), index, button, all && pick.carried().isEmpty(), expected.copy(), pick, System.currentTimeMillis());
     }
 
     //resting the mouse on a page opens it, if the setting is on. never with something on the mouse and never because the wheel moved the list
     private void dwell() {
-        if (!Inventories.storage.openByPointing || !menu.getCarried().isEmpty() || dragging || pending != null) {
+        if (!Inventories.storage.openByPointing || !menu.getCarried().isEmpty() || Pickup.current(this) != null || dragging || pending != null) {
             dwellKey = null;
             return;
         }
@@ -520,9 +592,19 @@ public class StorageScreen extends AbstractContainerScreen<ChestMenu> {
 
     @Override
     public boolean mouseClicked(MouseButtonEvent event, boolean doubled) {
+        cancelPress();
+        if (!current()) return true;
         boolean left = event.button() == InputConstants.MOUSE_BUTTON_LEFT;
+        Block target = savedBlockAt(event.x(), event.y());
+        if (target != null && (left || event.button() == InputConstants.MOUSE_BUTTON_RIGHT)) {
+            pageButton = event.button();
+            if (pending == null) openPage(target, Commands.COOLDOWN);
+            if (target.page().key().equals(pending)) press = press(target, event.x(), event.y(), left ? 0 : 1, event.hasShiftDown());
+            return true;
+        }
         Controls.Button button = controls.at(leftPos, topPos, imageHeight - ROW, event.x(), event.y());
         if (button != null) {
+            if (!button.accepts(event) || !Carry.empty(minecraft)) return true;
             int mouse = left ? 0 : 1;
             new Ghost(menu).click(true, ContainerInput.PICKUP, mouse, () -> slotClicked(button.slot(), button.slot().index, mouse, ContainerInput.PICKUP));
             return true;
@@ -533,12 +615,6 @@ public class StorageScreen extends AbstractContainerScreen<ChestMenu> {
                 dragging = true;
                 goal = -1;
                 dragTo(event.y());
-                return true;
-            }
-            Block block = savedBlockAt(event.x(), event.y());
-            if (block != null && (left || event.button() == InputConstants.MOUSE_BUTTON_RIGHT)) {
-                if (block.page().key().equals(pending)) press = press(block, event.x(), event.y(), left ? 0 : 1, event.hasShiftDown());
-                else openPage(block, Commands.COOLDOWN);
                 return true;
             }
         }
@@ -554,6 +630,10 @@ public class StorageScreen extends AbstractContainerScreen<ChestMenu> {
 
     @Override
     public boolean mouseReleased(MouseButtonEvent event) {
+        if (event.button() == pageButton) {
+            pageButton = 0;
+            return true;
+        }
         dragging = false;
         return super.mouseReleased(event);
     }
@@ -580,6 +660,7 @@ public class StorageScreen extends AbstractContainerScreen<ChestMenu> {
 
     @Override
     public boolean keyPressed(KeyEvent event) {
+        cancelPress();
         if (!search.isFocused() || event.key() == InputConstants.KEY_ESCAPE) return super.keyPressed(event);
         search.keyPressed(event);
         return true; //so typing e doesnt close the screen

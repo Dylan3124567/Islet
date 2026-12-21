@@ -1,9 +1,13 @@
 package dylan.islet.test;
 
+import com.mojang.blaze3d.platform.InputConstants;
 import dylan.islet.hud.Hud;
 import dylan.islet.mixin.BossHealthOverlayAccessor;
+import dylan.islet.quests.Current;
+import dylan.islet.quests.Learn;
 import dylan.islet.quests.Progress;
 import dylan.islet.quests.QuestScreen;
+import dylan.islet.quests.Quests;
 import java.util.List;
 import java.util.UUID;
 import net.fabricmc.fabric.api.client.gametest.v1.FabricClientGameTest;
@@ -66,6 +70,8 @@ public class QuestsTest implements FabricClientGameTest {
             context.takeScreenshot("quest_two_objectives");
 
             context.runOnClient(mc -> {
+                if (Current.goals().size() != 1) throw new AssertionError("extra automatic marker");
+                Progress.use(new Progress());
                 clearBars();
                 sidebar("Objective \u2191", "Talk to Lift Operator");
                 bar("Objective: Talk to Lift Operator");
@@ -74,6 +80,7 @@ public class QuestsTest implements FabricClientGameTest {
             context.takeScreenshot("quest_other_island");
 
             context.runOnClient(mc -> {
+                Progress.use(new Progress());
                 clearBars();
                 sidebar("Objective \u2191", "Find the secret door");
                 bar("Objective: Find the secret door");
@@ -89,14 +96,76 @@ public class QuestsTest implements FabricClientGameTest {
             context.waitTicks(20);
 
             context.runOnClient(mc -> {
+                if (Current.goals().getFirst().target() != null) throw new AssertionError("unknown objective retained a target");
+                Learn.chat("[NPC] Bartender: Take this sword.");
+                Learn.chat("  OBJECTIVE COMPLETE");
+                Learn.chat("");
+                Learn.chat("    REWARD");
+                Learn.chat("    Undead Sword");
+                Learn.chat("");
+                Learn.chat("  NEW OBJECTIVE");
+                Learn.chat("  Kill Zombies");
+            });
+            at(context, -44, 69, -72, 60, 0);
+            context.waitTicks(7);
+            context.runOnClient(mc -> {
+                if (!Current.goals().getFirst().target().label().equals("Graveyard")) throw new AssertionError("chat destination");
+                sidebar("Objective", "Kill Zombies", "(3/10)");
+                bar("Objective: Kill Zombies");
+                bar("Wither King");
+            });
+            context.waitTicks(10);
+            context.runOnClient(mc -> {
+                if (Current.goals().size() != 1 || !Current.goals().getFirst().text().contains("3/10")) throw new AssertionError("count lost or duplicated");
+                var events = ((BossHealthOverlayAccessor) mc.gui.hud.getBossOverlay()).islet$events().values();
+                if (Quests.visibleBars(events).size() != 1) throw new AssertionError("ordinary boss bar lost");
+                Quests.settings.compass = false;
+                if (Quests.visibleBars(events).size() != 2) throw new AssertionError("hidden objective with disabled compass");
+                Quests.settings.compass = true;
+                mc.gui.setScreen(new QuestScreen(null));
+            });
+            context.getInput().typeChars("kill zombies");
+            context.waitTicks(3);
+            context.getInput().pressKey(InputConstants.KEY_RETURN);
+            context.getInput().pressKey(InputConstants.KEY_RETURN);
+            context.waitTicks(3);
+            context.takeScreenshot("quest_pin_log");
+            context.runOnClient(mc -> {
+                if (!Progress.now().tracked.equals("time_to_strike")) throw new AssertionError("pin from search");
+                mc.gui.setScreen(null);
+            });
+            context.waitTicks(8);
+            context.takeScreenshot("quest_pin_graveyard");
+            context.runOnClient(mc -> {
+                clearBars();
+                Hud.tab(List.of("Area: Deep Caverns"));
+                sidebar("Objective", "Talk to Elder Paige");
+            });
+            context.waitTicks(8);
+            context.runOnClient(mc -> {
+                var goal = Current.goals().getFirst();
+                if (!goal.quest().id().equals("time_to_strike") || !goal.target().via().equals("Golemforge"))
+                    throw new AssertionError("server objective displaced the pin");
+                if (!Progress.now().state("time_to_strike").steps.equals(java.util.Set.of(0))) throw new AssertionError("incorrect prerequisites");
+            });
+            context.takeScreenshot("quest_pin_away");
+            context.runOnClient(mc -> Progress.now().track(""));
+            context.waitTicks(6);
+            context.runOnClient(mc -> {
+                if (!Current.goals().getFirst().target().label().equals("Elder Paige")) throw new AssertionError("unpin did not restore server objective");
+                Progress.use(new Progress());
+                Hud.tab(TAB);
+                sidebar("Objective", "Find the secret door");
+            });
+            context.runOnClient(mc -> {
                 Progress progress = Progress.now();
                 progress.finish("saving_up");
                 progress.finish("auctioneer");
-                progress.start("time_to_mine", false);
-                progress.start("lost_and_found", true);
+                progress.start("smelter_sienna", false);
+                progress.start("cobblestone_quota", true);
                 progress.tick(dylan.islet.quests.Catalog.quest("slayer_voidgloom"), 0);
                 progress.start("slayer_voidgloom", false);
-                progress.track("lost_and_found");
+                progress.track("cobblestone_quota");
                 progress.lastQuest = "slayer_voidgloom";
                 progress.lastCategory = "all";
                 mc.gui.setScreen(new QuestScreen(null));
@@ -105,7 +174,6 @@ public class QuestsTest implements FabricClientGameTest {
             context.takeScreenshot("quest_log");
 
             context.runOnClient(mc -> {
-                Progress.now().lastQuest = "garden_visitors";
                 Progress.now().lastQuest = "relic_hunting";
                 mc.gui.setScreen(new QuestScreen(null));
             });

@@ -18,6 +18,7 @@ public class Skyblock {
     private static final String PINS = "\ue067⏣ф"; //the first one is from hypixels resource pack, the last is the rift
     private static final List<Consumer<Boolean>> LISTENERS = new ArrayList<>();
     private static boolean on;
+    private static int missing;
     private static String area = "";
     private static List<Component> sidebar = List.of();
 
@@ -49,6 +50,7 @@ public class Skyblock {
     }
 
     public static void set(boolean value) {
+        missing = 0;
         if (on == value) return;
         on = value;
         if (!value) {
@@ -64,10 +66,13 @@ public class Skyblock {
 
         Scoreboard board = mc.level.getScoreboard();
         Objective objective = board.getDisplayObjective(DisplaySlot.SIDEBAR);
-        if (objective == null) return; //its gone for a moment on every server swap
+        if (objective == null) {
+            if (on && ++missing >= 4) set(false); //allow brief gaps during island transfers
+            return;
+        }
 
         String brand = mc.player.connection.serverBrand();
-        boolean hypixel = brand != null && brand.toLowerCase().contains("hypixel");
+        boolean hypixel = brand != null && brand.toLowerCase(java.util.Locale.ROOT).contains("hypixel");
         set(hypixel && plain(objective.getDisplayName()).contains("SKYBLOCK"));
         if (on) readSidebar(board, objective);
     }
@@ -78,6 +83,7 @@ public class Skyblock {
         scores.sort(Comparator.comparingInt(PlayerScoreEntry::value).reversed());
 
         List<Component> lines = new ArrayList<>();
+        area = "";
         for (PlayerScoreEntry score : scores) {
             var team = board.getPlayersTeam(score.owner());
             Component line = team == null ? score.ownerName() : Component.empty().append(team.getPlayerPrefix()).append(team.getPlayerSuffix());

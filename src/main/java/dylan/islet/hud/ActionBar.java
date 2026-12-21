@@ -16,7 +16,8 @@ public class ActionBar {
     private static final Pattern HEALTH = Pattern.compile("([\\d,]+)/([\\d,]+)[❤\ue010]");
     private static final Pattern DEFENSE = Pattern.compile("([\\d,]+)[❈\ue008]( Defense)?");
     private static final Pattern MANA = Pattern.compile("([\\d,]+)/([\\d,]+)[✎\ue003]( Mana)?( ([\\d,]+)[ʬ\ue017])?");
-    private static final Pattern SKILL = Pattern.compile("\\+([\\d,.]+) ([A-Za-z]+(?: [A-Za-z]+)?)(?: \\([^()]*[A-Za-z][^()]*\\))? \\((?:([\\d,.]+)/([\\d,.]+[kKmMbB]?)|([\\d,.]+)%)\\)");
+    private static final String DECIMAL = "\\d[\\d,]*(?:\\.\\d+)?";
+    private static final Pattern SKILL = Pattern.compile("\\+(" + DECIMAL + ") ([A-Za-z]+(?: [A-Za-z]+)?)(?: \\([^()]*[A-Za-z][^()]*\\))? \\((?:(" + DECIMAL + ")/(" + DECIMAL + "[kKmMbB]?)|(" + DECIMAL + ")%)\\)");
     private static final Pattern ABILITY = Pattern.compile("-[\\d,]+ Mana \\(([^)]+)\\)");
     private static final Pattern DRILL = Pattern.compile("([\\d,]+/[\\d,.]+[kKmM]?) Drill Fuel");
     private static final Pattern SECRETS = Pattern.compile("(\\d+/\\d+) Secrets");
@@ -108,6 +109,7 @@ public class ActionBar {
         char unit = Character.toLowerCase(m.group(4).charAt(m.group(4).length() - 1));
         if (unit == 'k') need *= 1000;
         if (unit == 'm') need *= 1000000;
+        if (unit == 'b') need *= 1000000000;
         return need <= 0 ? -1 : Math.min(100, have * 100 / need);
     }
 

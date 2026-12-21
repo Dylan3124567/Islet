@@ -20,18 +20,18 @@ public class Locks {
     public static boolean locked(ItemStack stack, int inventorySlot) {
         Saved saved = Saved.current();
         String uuid = SkyItem.uuid(stack);
-        return uuid.isEmpty() ? saved.lockedSlots.contains(inventorySlot) : saved.lockedIds.contains(uuid);
+        return saved.lockedSlots.contains(inventorySlot) || !uuid.isEmpty() && saved.lockedIds.contains(uuid);
     }
 
-    //menu slots that belong to the players inventory, the others are the servers
+    //Only inventory slots have positional locks. An item's UUID follows it into storage.
     public static boolean locked(Slot slot) {
-        return slot.container instanceof Inventory && locked(slot.getItem(), slot.getContainerSlot());
+        return locked(slot.getItem(), slot.container instanceof Inventory ? slot.getContainerSlot() : -1);
     }
 
     public static void toggle(ItemStack stack, int inventorySlot) {
         Saved saved = Saved.current();
         String uuid = SkyItem.uuid(stack);
-        if (uuid.isEmpty()) toggle(saved.lockedSlots, inventorySlot);
+        if (uuid.isEmpty() || saved.lockedSlots.contains(inventorySlot)) toggle(saved.lockedSlots, inventorySlot);
         else toggle(saved.lockedIds, uuid);
         saved.touch();
     }

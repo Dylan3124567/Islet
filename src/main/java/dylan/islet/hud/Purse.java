@@ -13,14 +13,21 @@ public class Purse extends Widget {
     private static final float SCALE = 1.25f;
     private long known = -1, from, changedAt;
     private long change;
+    private Stats source;
 
     public Purse(Anchor anchor, int dx, int dy) {
         super("purse", anchor, dx, dy);
     }
 
     static long parse(String text) {
-        String digits = text.replaceAll("[^0-9]", "");
-        return digits.isEmpty() ? -1 : Long.parseLong(digits);
+        int dot = text.indexOf('.');
+        String digits = (dot < 0 ? text : text.substring(0, dot)).replace(",", "");
+        if (digits.isBlank()) return -1;
+        try {
+            return Long.parseLong(digits);
+        } catch (NumberFormatException e) {
+            return -1;
+        }
     }
 
     private long value() {
@@ -38,6 +45,12 @@ public class Purse extends Widget {
 
     private long shownValue() {
         long now = value();
+        if (Hud.editing) return now;
+        if (source != Hud.stats) {
+            source = Hud.stats;
+            known = -1;
+            changedAt = change = 0;
+        }
         if (known != now) {
             if (known >= 0) {
                 from = shownAt();
@@ -56,7 +69,7 @@ public class Purse extends Widget {
     }
 
     private long shownAt(long target, long age) {
-        float t = 1 - (float) Math.pow(1 - Math.min(1f, age / (float) COUNT_MS), 3);
+        double t = 1 - Math.pow(1 - Math.min(1d, age / (double) COUNT_MS), 3);
         return Math.round(from + (target - from) * t);
     }
 

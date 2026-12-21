@@ -1,6 +1,7 @@
 package dylan.islet.guide;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import dylan.islet.Skyblock;
 import dylan.islet.words.Book;
@@ -19,6 +20,13 @@ public class MarkupTest {
     void off() {
         Words.use(null);
         Skyblock.set(false);
+    }
+
+    @Test
+    void aWideCellCannotPushTheLastColumnOffThePage() {
+        int[] widths = Table.share(new int[] { 1100, 100, 90, 65 }, 290);
+        assertTrue(java.util.Arrays.stream(widths).sum() <= 290);
+        assertEquals(65, widths[3]);
     }
 
     @Test

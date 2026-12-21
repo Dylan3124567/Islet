@@ -14,9 +14,9 @@ import net.minecraft.world.item.Items;
 //works out which ender chest pages and backpacks there are, from the Storage menu and the titles of the pages
 public class Pages {
     public static final Pattern STORAGE = Pattern.compile("^Storage$");
-    public static final Pattern ENDER = Pattern.compile("^Ender Chest.*\\((\\d+)/(\\d+)\\)$");
-    public static final Pattern BACKPACK = Pattern.compile("^.*Backpack.*\\(Slot #(\\d+)\\)$");
-    private static final Pattern SIZE = Pattern.compile("has (\\d+) slots");
+    public static final Pattern ENDER = Pattern.compile("^Ender Chest.*\\(([1-9])/([1-9])\\)$");
+    public static final Pattern BACKPACK = Pattern.compile("^.*Backpack.*\\(Slot #([1-9]|1[0-8])\\)$");
+    private static final Pattern SIZE = Pattern.compile("has (\\d{1,2}) slots");
     private static final int ENDER_FIRST = 9; //ender chest pages sit in the second row of the Storage menu
     private static final int ENDER_LAST = 17;
     private static final int BACKPACK_FIRST = 27;
@@ -80,7 +80,7 @@ public class Pages {
     private static int size(ItemStack stack) {
         for (Component line : SkyItem.lore(stack)) {
             Matcher match = SIZE.matcher(Skyblock.plain(line));
-            if (match.find()) return Integer.parseInt(match.group(1));
+            if (match.find()) return Math.min(ENDER_SLOTS, Integer.parseInt(match.group(1)));
         }
         return 0;
     }
