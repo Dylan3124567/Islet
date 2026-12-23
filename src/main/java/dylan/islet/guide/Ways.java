@@ -19,6 +19,15 @@ public class Ways {
         List<Recipe> all = new ArrayList<>(lib.made(id));
         all.sort(Comparator.comparingInt(recipe -> recipe.kind().ordinal()));
         List<Box> boxes = new ArrayList<>();
+        for (var route : lib.sources.get(id)) {
+            switch (route.method()) {
+                case "crafting", "forge", "shop", "drops", "upgrade" -> { } //Detailed recipes below.
+                case "trade" -> {
+                    if (all.stream().noneMatch(recipe -> recipe.kind() == Kind.TRADE)) boxes.add(new Flow(font, L.t("source.trade"), width, Look.GOOD));
+                }
+                default -> boxes.add(new Flow(font, Markup.LANG + route.label().getString() + Markup.LANG_END, width, Look.GOOD));
+            }
+        }
         List<Recipe> shops = new ArrayList<>(), drops = new ArrayList<>(), trades = new ArrayList<>(), upgrades = new ArrayList<>(), stars = new ArrayList<>();
         int crafts = 0;
         for (Recipe recipe : all) {

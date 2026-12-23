@@ -39,7 +39,9 @@ public class Progress {
     public Map<String, State> quests = new LinkedHashMap<>();
     public Set<String> talked = new HashSet<>();
     public String tracked = "", focus = "", lastQuest = "", lastCategory = "";
+    private int stepLayout = 1;
     public LinkedHashSet<String> extraPins = new LinkedHashSet<>();
+    transient Npc locating;
     private transient boolean dirty;
     private transient String id = "";
 
@@ -95,6 +97,21 @@ public class Progress {
             if (state.status == null) state.status = Status.UNKNOWN;
             if (state.steps == null) state.steps = new HashSet<>();
             if (quest == null) return;
+            //Older logs combined the introduction and quota, and omitted the Keeper objective.
+            if (!json.has("stepLayout") && id.equals("lone_adventurer")) {
+                insertSteps(state, 1, 2);
+                if (state.steps.contains(0)) {
+                    state.steps.add(1);
+                    if (state.objective == 3) state.objective = 2;
+                }
+                progress.dirty = true;
+            }
+            if (!json.has("stepLayout") && id.equals("shaggys_quest")) {
+                insertSteps(state, 1, 1);
+                if (state.steps.contains(2)) state.steps.add(1);
+                else if (state.objective == 2) state.objective = 1;
+                progress.dirty = true;
+            }
             int count = quest.steps().size();
             state.steps.removeIf(i -> i == null || i < 0 || i >= count);
             if (state.objective < 0 || state.objective >= count || state.steps.contains(state.objective)) state.objective = -1;
@@ -108,7 +125,18 @@ public class Progress {
         if (!progress.available(progress.focus) || !progress.tracked.isEmpty()) progress.focus = "";
         if (Catalog.quest(progress.lastQuest) == null) progress.lastQuest = "";
         if (progress.lastCategory == null) progress.lastCategory = "";
+        if (!json.has("stepLayout")) {
+            for (String npc : progress.talked) if (npc != null) Learn.contact(progress, npc);
+            progress.dirty = true;
+        }
         return progress;
+    }
+
+    private static void insertSteps(State state, int at, int amount) {
+        Set<Integer> remapped = new HashSet<>();
+        for (Integer old : state.steps) if (old != null) remapped.add(old < at ? old : old + amount);
+        state.steps = remapped;
+        if (state.objective >= at) state.objective += amount;
     }
 
     public void touch() {
@@ -241,6 +269,31 @@ public class Progress {
         return tracked.equals(quest) || extraPins.contains(quest);
     }
 
+    //A suggestion never starts a quest. Prefer a real unfinished task on this island.
+    Quest recommend(String here) {
+        Quest elsewhere = null;
+        for (String id : quests.keySet()) {
+            Quest quest = Catalog.quest(id);
+            if (quest == null || pinned(id) || status(id) != Status.ACTIVE || next(quest) < 0) continue;
+            if (quest.area(next(quest)).equals(here)) return quest;
+            if (elsewhere == null) elsewhere = quest;
+        }
+        for (Quest quest : Catalog.quests()) {
+            if (pinned(quest.id()) || !quest.island().equals(here) || status(quest.id()) != Status.UNKNOWN) continue;
+            //Don't recommend gated, faction-specific or repeatable activities on a guess.
+            if (quest.id().equals("getting_started") && quests.isEmpty()) return quest;
+            if (quest.steps().getFirst().npc().isEmpty() || quest.category().equals("slayers")) continue;
+            if (quest.requires().stream().allMatch(s -> s.startsWith("Visit ") || finishedRequirement(s))) return quest;
+        }
+        return elsewhere;
+    }
+
+    private boolean finishedRequirement(String text) {
+        if (!text.startsWith("Finish ")) return false;
+        Quest quest = Learn.byName(text.substring(7).replaceFirst("(?i)^the ", ""));
+        return quest != null && status(quest.id()) == Status.DONE;
+    }
+
     void suggest(Quest quest) {
         if (!tracked.isEmpty() || !focus.isEmpty() || !available(quest.id())) return;
         focus = quest.id();
@@ -249,6 +302,7 @@ public class Progress {
 
     public void togglePin(String quest) {
         if (!available(quest)) return;
+        locating = null;
         if (quest.equals(tracked)) tracked = promote();
         else if (tracked.isEmpty()) tracked = quest;
         else if (!extraPins.remove(quest)) extraPins.add(quest);
@@ -258,6 +312,7 @@ public class Progress {
 
     public void track(String quest) {
         if (!quest.isEmpty() && !available(quest)) return;
+        locating = null;
         extraPins.clear();
         focus = "";
         tracked = quest;

@@ -64,15 +64,15 @@ public abstract class SignEditMixin extends Screen {
 
     @Unique private void islet$accept() {
         messages[0] = islet$browser.searchBox().getValue();
-        onClose(); //vanilla removed() sends the original sign once
+        islet$browser.waitForResults();
     }
 
     @Inject(method = "tick", at = @At("HEAD"), cancellable = true)
     private void islet$queued(CallbackInfo ci) {
-        if (islet$browser != null && islet$browser.submitted()) {
-            ci.cancel();
-            islet$accept();
-        }
+        if (islet$browser == null || minecraft.player == null || !dylan.islet.Skyblock.on()) return;
+        //A server prompt can be backed by a temporary sign outside normal editing distance.
+        ci.cancel();
+        if (islet$browser.submitted()) islet$accept();
     }
 
     @Inject(method = "keyPressed", at = @At("HEAD"), cancellable = true)

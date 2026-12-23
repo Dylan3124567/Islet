@@ -114,6 +114,7 @@ public class Stages {
                 }
                 case CRAFTING, FORGE, TRADE -> ingredients(library, recipe);
                 case UPGRADE, ESSENCE -> -1; //these make a better copy of an item you already have
+                case OBTAIN -> -1; //JEI summary, not a recipe
             };
             if (stage >= 0 && (best < 0 || stage < best)) best = stage;
         }

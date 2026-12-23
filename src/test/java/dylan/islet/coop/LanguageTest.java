@@ -10,6 +10,26 @@ import org.junit.jupiter.api.Test;
 
 //needs the real files, put the folder theyre in into ISLET_LANGUAGES
 class LanguageTest {
+    @Test
+    void translatorMarkupFallsBackToOriginal() {
+        Line line = new Line();
+        line.text = "love you";
+        for (String text : new String[]{"- <g id=\"11\">Love </g>you.", "&lt;g id=11&gt;love", "<ph/>", "Love You"}) {
+            line.translated = text;
+            Translate.put(line, line.translated);
+            assertEquals("", line.translated);
+            assertEquals("love you", line.text);
+        }
+        Translate.put(line, "te amo <3");
+        assertEquals("te amo <3", line.translated);
+        var result = com.google.gson.JsonParser.parseString("""
+                {"matches":[{"target":"pt-BR","segment":"love soup","translation":"irrelevant"},
+                            {"target":"pt-BR","segment":"love you","translation":"Te amo"}]}
+                """).getAsJsonObject();
+        Translate.accept(line, result, "<g id=1>love</g> you", "pt-BR");
+        assertEquals("Te amo", line.translated);
+    }
+
     private static Language open(String pair) throws IOException {
         String folder = System.getenv("ISLET_LANGUAGES");
         assumeTrue(folder != null);

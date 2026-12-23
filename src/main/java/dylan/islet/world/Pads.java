@@ -8,6 +8,7 @@ import java.util.HashSet;
 import java.util.Map;
 import java.util.Set;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
+import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientLevelEvents;
 import net.fabricmc.fabric.api.client.model.loading.v1.ModelLoadingPlugin;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.multiplayer.ClientLevel;
@@ -21,27 +22,40 @@ import net.minecraft.world.level.block.Blocks;
 //the slime blocks that shoot you to another island get arrows on them, pointing to where you fly
 public class Pads {
     private static final int SIDE = 5; //how far the sign can float from its pad
-    private static final int BELOW = 6;
+    private static final int BELOW = 9;
     private static final int MAX = 100;
     private static final int LOOK = 6;
 
     public static WorldSettings settings;
+    private static final Map<BlockPos, Integer> lastSeen = new HashMap<>();
     private static volatile Map<BlockPos, Pad> pads = Map.of(); //read while chunks are built, so its swapped and never changed
 
     public static void setup() {
         settings = Settings.add("world", new WorldSettings());
         ModelLoadingPlugin.register(plugin -> plugin.modifyBlockModelAfterBake().register((model, context) ->
             context.state().is(Blocks.SLIME_BLOCK) ? new PadModel(model, context.baker())
+                : context.state().is(Blocks.END_PORTAL_FRAME) ? new PedestalModel(model, context.baker())
                 : MithrilModel.wrap(model, context.baker(), context.state())));
+        ClientLevelEvents.AFTER_CLIENT_LEVEL_CHANGE.register((mc, level) -> {
+            lastSeen.clear();
+            pads = Map.of();
+            MithrilModel.clear();
+            IslandMaps.clear();
+            NoteMusic.reset();
+        });
         ClientTickEvents.END_CLIENT_TICK.register(mc -> {
-            if (mc.player != null && mc.player.tickCount % 20 == 0) {
+            if (mc.player != null && mc.player.tickCount % 5 == 0) {
                 find(mc);
+                PedestalModel.update(mc);
                 MithrilModel.update(mc);
+                if (mc.player.tickCount >= 20) IslandMaps.tick(mc);
             }
         });
         Skyblock.onChange(on -> {
+            if (!on) IslandMaps.clear();
             if (!on) NoteMusic.reset();
             if (!on) set(Minecraft.getInstance().level, Map.of());
+            if (!on) PedestalModel.update(Minecraft.getInstance());
             if (!on) MithrilModel.update(Minecraft.getInstance());
         });
     }
@@ -61,7 +75,10 @@ public class Pads {
         Set<BlockPos> done = new HashSet<>();
         for (Entity entity : level.entitiesForRendering()) {
             Component text = entity instanceof Display.TextDisplay display ? display.getText() : entity.getCustomName();
-            if (text == null || !Skyblock.plain(text).contains("Travel to:")) continue;
+            if (text == null) continue;
+            String label = Skyblock.plain(text).strip().toLowerCase(java.util.Locale.ROOT);
+            if (!(label.contains("travel to") || label.contains("warp to") || label.contains("viajar para")
+                    || label.contains("viajar a ") || label.contains("launch pad"))) continue;
             BlockPos start = slime(level, entity.blockPosition());
             if (start == null || done.contains(start)) continue;
             Set<BlockPos> blocks = spread(level, start);
@@ -69,6 +86,14 @@ public class Pads {
             for (BlockPos pos : blocks) found.put(pos, pad);
             done.addAll(blocks);
         }
+        int now = mc.player.tickCount;
+        for (var pos : found.keySet()) lastSeen.put(pos, now);
+        // Holograms disappear at entity tracking distance and briefly during refreshes.
+        pads.forEach((pos, pad) -> {
+            if (!found.containsKey(pos) && (now - lastSeen.getOrDefault(pos, now) < 20 || pos.distSqr(mc.player.blockPosition()) > 32 * 32)
+                    && level.hasChunkAt(pos) && level.getBlockState(pos).is(Blocks.SLIME_BLOCK)) found.put(pos, pad);
+        });
+        lastSeen.keySet().retainAll(found.keySet());
         set(level, Map.copyOf(found));
     }
 
@@ -81,8 +106,8 @@ public class Pads {
         changed.addAll(next.keySet());
         for (BlockPos pos : changed) {
             if (java.util.Objects.equals(before.get(pos), next.get(pos)) || !level.getChunkSource().hasChunk(pos.getX() >> 4, pos.getZ() >> 4)) continue;
-            var state = level.getBlockState(pos);
-            level.sendBlockUpdated(pos, state, state, 3);
+            int x = pos.getX() >> 4, y = pos.getY() >> 4, z = pos.getZ() >> 4;
+            level.setSectionRangeDirty(x, y, z, x, y, z);
         }
     }
 

@@ -38,6 +38,7 @@ public class Items {
     private static volatile Map<String, Entry> entries = Map.of();
     private static volatile Map<String, ItemStack> icons = Map.of();
     private static volatile List<Recipe> recipes = List.of();
+    private static volatile Sources sources;
     private static volatile boolean started;
 
     //Load only on joining SkyBlock or explicitly opening the guide.
@@ -76,6 +77,7 @@ public class Items {
         List<String> order = categories();
         Map<String, Entry> found = new LinkedHashMap<>();
         List<Recipe> all = new ArrayList<>();
+        Sources origins = new Sources(repo, repo.bazaar());
         int failed = 0;
 
         for (String name : repo.names()) {
@@ -85,12 +87,21 @@ public class Items {
                 Recipe[] own = Recipes.read(name, json).toArray(new Recipe[0]);
                 all.addAll(List.of(own));
                 boolean listed = !json.has("island") && !json.has("x") && !name.endsWith("_NPC") && !hasDrops(own);
-                found.put(name, entry(name, stack, listed, order));
+                String wiki = json.has("info") && !json.getAsJsonArray("info").isEmpty() ? json.getAsJsonArray("info").get(0).getAsString() : "";
+                found.put(name, entry(name, stack, listed, order, wiki));
+                if (listed) origins.lore(name, String.join(" ", SkyItem.lore(stack).stream().map(Skyblock::plain).toList()));
             } catch (Exception e) {
                 if (failed++ < 5) Islet.LOG.warn("skipped repo item " + name + ": " + e);
             }
         }
         if (failed > 0) Islet.LOG.warn("skipped " + failed + " repo items");
+        origins.recipes(all, id -> found.containsKey(id) ? found.get(id).name() : id);
+        for (Entry item : found.values()) {
+            if (!item.listed()) continue;
+            var routes = origins.get(item.id());
+            if (routes.size() == 1 && routes.getFirst().method().equals("crafting")) continue;
+            all.add(new Recipe(Kind.OBTAIN, "", List.of(), List.of(item.id()), List.of(), List.of(), ""));
+        }
         all.addAll(Recipes.essence(repo.constant("essencecosts")));
 
         List<Entry> sorted = new ArrayList<>(found.values());
@@ -102,6 +113,7 @@ public class Items {
             names.putIfAbsent(entry.name(), entry.stack());
         }
         icons = names;
+        sources = origins;
         recipes = Collections.unmodifiableList(all);
         entries = Collections.unmodifiableMap(ordered);
     }
@@ -111,7 +123,7 @@ public class Items {
         return false;
     }
 
-    private static Entry entry(String id, ItemStack stack, boolean listed, List<String> order) {
+    private static Entry entry(String id, ItemStack stack, boolean listed, List<String> order, String wiki) {
         String category = "";
         SkyItem.Rarity rarity = SkyItem.rarity(stack);
         List<Component> lore = SkyItem.lore(stack);
@@ -121,7 +133,7 @@ public class Items {
         }
         String word = category.substring(category.lastIndexOf(' ') + 1);
         int rank = order.contains(word) ? order.indexOf(word) : order.size();
-        return new Entry(id, stack, listed, rank, rarity == null ? 0 : rarity.ordinal(), Skyblock.plain(stack.getHoverName()));
+        return new Entry(id, stack, listed, rank, rarity == null ? 0 : rarity.ordinal(), Skyblock.plain(stack.getHoverName()), wiki);
     }
 
     private static String lastRarityLine(List<Component> lore) {
@@ -181,6 +193,15 @@ public class Items {
 
     public static List<Recipe> recipes() {
         return recipes;
+    }
+
+    public static List<Sources.Route> sources(String id) {
+        return sources == null ? List.of() : sources.get(id);
+    }
+
+    public static java.net.URI wiki(String id) {
+        Entry entry = entries.get(id);
+        return entry == null ? Entry.wiki(id, "") : Entry.wiki(entry.name(), entry.wiki());
     }
 
     //turns ENCHANTED_DIAMOND:16 into a stack. coins and items the repo doesnt know become something readable

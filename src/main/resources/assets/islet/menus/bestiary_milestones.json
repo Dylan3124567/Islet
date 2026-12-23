@@ -1,0 +1,7 @@
+{
+  "title": "^(?:\\(\\d+/\\d+\\) )?Bestiary.*Milestone",
+  "inventory": "fit", "bar": true, "width": 492,
+  "band": {"icon": "islet:icon/bestiary", "color": "brown"},
+  "blocks": [{"type": "cards", "slots": "0-44", "dense": true, "columns": 3, "visible": 6,
+              "fill": true, "cardHeight": 37, "milestones": true, "title": "islet.menus.bestiary.track"}]
+}

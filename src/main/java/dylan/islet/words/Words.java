@@ -149,7 +149,7 @@ public class Words {
         if (line == null || !on() || line.getContents() instanceof TranslatableContents) return line;
         Runs runs = Runs.of(line);
         return (Component) cached(runs, key -> {
-            Runs done = sentences(runs, true, remember);
+            Runs done = sentences(runs, remember);
             return done == null ? line : done.text();
         });
     }
@@ -209,11 +209,11 @@ public class Words {
 
         List<Component> out = new ArrayList<>();
         for (List<Runs> part : Split.paragraphs(lines)) {
-            Runs done = sentences(Split.join(part), part.size() == 1, true);
+            Runs done = sentences(Split.join(part), true);
             if (done == null && part.size() > 1) {
                 //maybe they dont belong together after all
                 for (Runs line : part) {
-                    Runs alone = sentences(line, true, true);
+                    Runs alone = sentences(line, true);
                     out.add((alone == null ? line : alone).text());
                 }
                 continue;
@@ -234,8 +234,9 @@ public class Words {
         return out;
     }
 
-    //null when nothing in it could be translated. partly is ok for a line, half a paragraph isnt
-    private static Runs sentences(Runs runs, boolean partly, boolean remember) {
+    //Only fall back to translating line by line if no sentence matched. One new sentence
+    //must not discard translations that spanned two or more server-wrapped lines.
+    private static Runs sentences(Runs runs, boolean remember) {
         Runs whole = book.find(runs.trim());
         if (whole == null) whole = piece(runs, 0);
         if (whole == null) whole = book.shape(runs.trim(), name -> piece(name, 1));
@@ -246,11 +247,8 @@ public class Words {
         boolean any = false;
         for (Split.Piece sentence : Split.sentences(runs)) {
             Runs done = piece(sentence.runs(), 0);
-            if (done == null && partly) done = swap(sentence.runs(), Split.shouts(sentence.runs()), 0);
-            if (done == null) {
-                if (remember) Missing.add(sentence.runs());
-                if (!partly && Split.core(sentence.runs()) != null) return null;
-            }
+            if (done == null) done = swap(sentence.runs(), Split.shouts(sentence.runs()), 0);
+            if (done == null && remember) Missing.add(sentence.runs());
             any |= done != null;
             out.addAll(runs.cut(at, sentence.from()).runs());
             out.addAll((done == null ? sentence.runs() : done).runs());

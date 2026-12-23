@@ -6,9 +6,6 @@ import com.google.gson.JsonObject;
 import dylan.islet.SkyItem;
 import dylan.islet.items.Recipe;
 import dylan.islet.items.Recipe.Kind;
-import java.net.URI;
-import java.net.URLEncoder;
-import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.LinkedHashSet;
 import java.util.List;
@@ -71,7 +68,7 @@ public class ItemPage {
         String chapter = book.doc().order().get(Math.min(info.stage, book.doc().order().size() - 1));
         column.add(new Flow(font, L.t("item.stage", "[[#" + chapter + "|" + book.doc().chapters.get(chapter).title() + "]]"), width - Portrait.SIZE - 8, Look.TEXT));
         if (lib.bazaar.contains(info.id)) column.add(new Flow(font, L.t("item.bazaar"), width - Portrait.SIZE - 8, Look.GOOD));
-        else if (TRADED.contains(info.kind)) column.add(new Flow(font, L.t("item.auction"), width - Portrait.SIZE - 8, Look.DIM));
+        else if (TRADED.contains(info.kind) && info.lore.stream().noneMatch(line -> line.contains("Soulbound"))) column.add(new Flow(font, L.t("item.auction"), width - Portrait.SIZE - 8, Look.DIM));
         return new Beside(new Portrait(info.id), Portrait.SIZE, column, 8);
     }
 
@@ -107,7 +104,7 @@ public class ItemPage {
                 }
             }
         }
-        if (made.stream().anyMatch(recipe -> recipe.kind() == Kind.ESSENCE || recipe.kind() == Kind.UPGRADE)) return L.t("advice.upgrade");
+        if (!lib.sources.get(info.id).isEmpty()) return Markup.LANG + lib.sources.get(info.id).getFirst().label().getString() + Markup.LANG_END;
         return L.t("advice.none");
     }
 
@@ -220,11 +217,7 @@ public class ItemPage {
     }
 
     private void wiki() {
-        String url = "https://hypixelskyblock.minecraft.wiki/w/" + URLEncoder.encode(info.name.replace(' ', '_'), StandardCharsets.UTF_8);
-        try {
-            URI link = URI.create(info.wiki);
-            if ("https".equalsIgnoreCase(link.getScheme()) && link.getHost() != null) url = info.wiki;
-        } catch (IllegalArgumentException ignored) { } //Use the item name when the repository link is malformed.
+        var url = dylan.islet.items.Entry.wiki(info.name, info.wiki);
         Canvas canvas = new Canvas();
         Flow link = new Flow(font, L.t("item.wiki"), width, Look.LINK);
         canvas.put(0, 4, link);

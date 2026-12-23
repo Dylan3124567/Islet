@@ -2,6 +2,14 @@ package dylan.islet.test;
 
 import dylan.islet.world.Pads;
 import dylan.islet.world.NoteMusic;
+import dylan.islet.hud.Pickups;
+import dylan.islet.world.MithrilModel;
+import dylan.islet.world.Ores;
+import net.minecraft.core.component.DataComponents;
+import net.minecraft.nbt.CompoundTag;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.item.component.CustomData;
 import net.fabricmc.fabric.api.client.gametest.v1.FabricClientGameTest;
 import net.fabricmc.fabric.api.client.gametest.v1.context.ClientGameTestContext;
 import net.minecraft.core.BlockPos;
@@ -30,6 +38,7 @@ public class PadsTest implements FabricClientGameTest {
             server.runCommand("fill 1 121 -8 1 122 -8 minecraft:gray_wool");
             server.runCommand("fill 3 121 -8 3 122 -8 minecraft:light_blue_wool");
             server.runCommand("setblock -3 121 -8 minecraft:prismarine");
+            server.runCommand("fill 5 120 -10 7 122 -8 minecraft:dark_prismarine");
             for (String at : new String[] {"0 124 -11", "0 124 11", "11 124 0", "-11 124 0"}) {
                 server.runCommand("summon minecraft:armor_stand " + at + " {Invisible:1b,Marker:1b,CustomNameVisible:1b,CustomName:\"Travel to:\"}");
             }
@@ -65,6 +74,49 @@ public class PadsTest implements FabricClientGameTest {
             context.waitTicks(12);
             world.getConnection().waitForChunksRender();
             context.takeScreenshot("mithril");
+            server.runCommand("fill 1 121 -8 2 122 -8 minecraft:bedrock");
+            context.waitTicks(5);
+            context.runOnClient(mc -> {
+                for (var pos : new BlockPos[]{ new BlockPos(0, 121, -8), new BlockPos(6, 121, -9) }) {
+                    if (!MithrilModel.vein(mc.level, pos, mc.level.getBlockState(pos))) throw new AssertionError("lost vein " + pos);
+                }
+                var spent = new BlockPos(1, 121, -8);
+                if (MithrilModel.vein(mc.level, spent, mc.level.getBlockState(spent))) throw new AssertionError("bedrock replaced");
+                if (Ores.stacks().stream().map(dylan.islet.items.Keys::of).distinct().count() != Ores.values().length)
+                    throw new AssertionError("JEI merged ores");
+                var inventory = mc.player.getInventory();
+                var hook = skyItem(Items.FISHING_ROD, "GRAPPLING_HOOK");
+                var model = dylan.islet.textures.Textures.model(hook, net.minecraft.resources.Identifier.parse("hypixel_skyblock:item/grappling_hook"));
+                if (!model.equals(dylan.islet.Islet.id("grappling_hook"))) throw new AssertionError("wrong hook model " + model);
+                inventory.setItem(0, hook);
+                var torch = skyItem(Items.TORCH, "INFINI_TORCH");
+                inventory.setItem(1, torch);
+                Pickups.clear();
+                Pickups.tick(mc, 100);
+                inventory.setItem(1, ItemStack.EMPTY);
+                Pickups.tick(mc, 102);
+                inventory.setItem(1, torch);
+                if (Pickups.tick(mc, 104) || !Pickups.log().isEmpty()) throw new AssertionError("phantom InfiniTorch");
+                inventory.setItem(2, torch.copy());
+                if (!Pickups.tick(mc, 106) || Pickups.log().getFirst().count() != 1) throw new AssertionError("missed genuine gain");
+                Pickups.clear();
+            });
+            server.runCommand("gamemode survival @a");
+            context.waitTicks(10);
+            context.takeScreenshot("grappling_hook");
+            if (net.fabricmc.loader.api.FabricLoader.getInstance().isModLoaded("xaeroworldmap")) {
+                // The test server has no Hypixel sidebar. Supply a zone while the player is looking at Mithril.
+                context.runOnClient(mc -> zone("Royal Mines"));
+                context.waitTicks(25);
+                context.takeScreenshot("mine_hud");
+                context.getInput().pressKey(com.mojang.blaze3d.platform.InputConstants.KEY_M);
+                context.waitTicks(16);
+                context.takeScreenshot("mine_map");
+                context.runOnClient(mc -> {
+                    mc.gui.setScreen(null);
+                    zone("");
+                });
+            }
             context.runOnClient(mc -> dylan.islet.hud.Hud.fake = false);
             notes(context);
             server.runCommand("kill @e[type=minecraft:armor_stand]");
@@ -74,6 +126,22 @@ public class PadsTest implements FabricClientGameTest {
                 dylan.islet.Skyblock.set(false);
             });
         }
+    }
+
+    private static ItemStack skyItem(net.minecraft.world.item.Item base, String id) {
+        CompoundTag tag = new CompoundTag();
+        tag.putString("id", id);
+        ItemStack stack = new ItemStack(base);
+        stack.set(DataComponents.CUSTOM_DATA, CustomData.of(tag));
+        return stack;
+    }
+
+    private static void zone(String name) {
+        try {
+            var field = dylan.islet.Skyblock.class.getDeclaredField("area");
+            field.setAccessible(true);
+            field.set(null, name);
+        } catch (ReflectiveOperationException e) { throw new AssertionError(e); }
     }
 
     private static void notes(ClientGameTestContext context) {

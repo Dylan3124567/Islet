@@ -1,19 +1,25 @@
 package dylan.islet.items.jei;
 
 import dylan.islet.Skyblock;
+import dylan.islet.inventory.StorageScreen;
+import dylan.islet.menus.MenuScreen;
 import dylan.islet.items.Keys;
 import dylan.islet.items.Recipe.Kind;
 import dylan.islet.ui.ExtraAreas;
+import dylan.islet.ui.WindowEditor;
 import java.util.Collection;
 import java.util.List;
 import mezz.jei.api.IModPlugin;
 import mezz.jei.api.gui.handlers.IGlobalGuiHandler;
+import mezz.jei.api.gui.handlers.IGuiProperties;
 import mezz.jei.api.ingredients.subtypes.ISubtypeInterpreter;
 import mezz.jei.api.registration.IGuiHandlerRegistration;
 import mezz.jei.api.registration.IRecipeCategoryRegistration;
 import mezz.jei.api.registration.ISubtypeRegistration;
 import mezz.jei.api.runtime.IJeiRuntime;
 import net.minecraft.client.Minecraft;
+import net.minecraft.client.gui.screens.Screen;
+import net.minecraft.client.gui.screens.inventory.SignEditScreen;
 import net.minecraft.client.renderer.Rect2i;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.Identifier;
@@ -48,12 +54,27 @@ public class IsletJei implements IModPlugin {
 
     @Override
     public void registerGuiHandlers(IGuiHandlerRegistration registration) {
+        registration.addGuiScreenHandler(SignEditScreen.class, IsletJei::transition);
+        registration.addGuiScreenHandler(MenuScreen.SearchWait.class, IsletJei::transition);
+        registration.addGuiScreenHandler(StorageScreen.Waiting.class, IsletJei::transition);
         registration.addGlobalGuiHandler(new IGlobalGuiHandler() {
             @Override
             public Collection<Rect2i> getGuiExtraAreas() {
-                return Minecraft.getInstance().gui.screen() instanceof ExtraAreas screen ? screen.extraAreas() : List.of();
+                Screen current = Minecraft.getInstance().gui.screen();
+                if (current instanceof ExtraAreas screen) return screen.extraAreas();
+                return WindowEditor.shown(current) instanceof ExtraAreas screen ? screen.extraAreas() : List.of();
             }
         });
+    }
+
+    private record Bounds(Class<? extends Screen> screenClass, int guiLeft, int guiTop, int guiXSize, int guiYSize,
+                          int screenWidth, int screenHeight) implements IGuiProperties {}
+
+    //JEI normally hides on a sign or between containers. Keep the bounds of the visible menu.
+    private static IGuiProperties transition(Screen current) {
+        var shown = WindowEditor.shown(current);
+        return shown == null ? null : new Bounds(current.getClass(), shown.leftPos, shown.topPos,
+            shown.imageWidth, shown.imageHeight, shown.width, shown.height);
     }
 
     @Override

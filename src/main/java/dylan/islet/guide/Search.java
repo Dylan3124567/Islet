@@ -1,18 +1,20 @@
 package dylan.islet.guide;
 
 import com.google.gson.JsonObject;
+import dylan.islet.items.Recipe;
 import dylan.islet.words.Words;
 import java.util.ArrayList;
 import java.util.Comparator;
+import java.util.HashMap;
 import java.util.List;
 import java.util.Locale;
-import java.util.Set;
+import java.util.Map;
 import java.util.regex.Pattern;
 
 //everything you can look up, with one scan per search. built once, off the main thread
 public class Search {
     public enum Kind {
-        ITEM, NPC, PAGE, TEXT
+        ITEM, NPC, PAGE, TEXT, MOB
     }
 
     //ref is the item id or page id, stage is the journey chapter it belongs to or -1
@@ -29,14 +31,29 @@ public class Search {
     }
 
     private final List<Entry> all = new ArrayList<>();
+    private final Map<String, String> npcTerms = new HashMap<>();
+    private final Library lib;
     private volatile Alt[] alts; //the same titles in the players language, same order as all
     private volatile int probe = -1;
 
     public Search(Doc doc, Library lib) {
-        for (Info info : lib.ordered) all.add(new Entry(Kind.ITEM, info.name, "item:" + info.id, info.id, info.stage, low(info.name), words(info.name), low(String.join(" ", info.lore)), low(String.join(" ", info.lore))));
+        this.lib = lib;
+        for (Info info : lib.ordered) {
+            String body = String.join(" ", info.lore) + " " + info.id.replace('_', ' ') + " " + info.craftText;
+            all.add(new Entry(info.mob() ? Kind.MOB : Kind.ITEM, info.name, "item:" + info.id, info.id, info.stage, low(info.name), words(info.name), body, low(body)));
+        }
         for (Info info : lib.npcs) {
-            String place = lib.stages.order.get(Math.max(0, info.stage));
-            all.add(new Entry(Kind.NPC, info.name, "item:" + info.id, info.id, info.stage, low(info.name), words(info.name), low(String.join(" ", info.lore) + " " + place), low(String.join(" ", info.lore) + " " + place)));
+            List<String> terms = new ArrayList<>(info.lore);
+            terms.add(Place.area(lib, info.island));
+            JsonObject notes = doc.npcs.get(info.id);
+            if (notes != null) for (String key : List.of("why", "wants", "reward", "tip"))
+                if (notes.has(key)) terms.add(plain(notes.get(key).getAsString(), lib));
+            for (var recipe : info.own) if (recipe.kind() == Recipe.Kind.SHOP)
+                for (String out : recipe.out()) terms.add(lib.name(Recipe.base(out)));
+            String alias = info.id.equals("JAX_NPC") ? " archer archery arqueiro arquero стрелец лучник" : "";
+            String body = String.join(" ", terms) + alias;
+            npcTerms.merge(npcKey(info.name, info.island), low(body), (a, b) -> a + " " + b);
+            all.add(new Entry(Kind.NPC, info.name, "item:" + info.id, info.id, info.stage, low(info.name), words(info.name + alias), body, low(body)));
         }
         List<String> order = doc.order();
         for (Doc.Page page : doc.pages.values()) {
@@ -50,6 +67,14 @@ public class Search {
                 }
             }
         }
+    }
+
+    private static String npcKey(String name, String island) {
+        return island + ":" + low(name).replace(" (npc)", "").strip();
+    }
+
+    public String npcTerms(String name, String island) {
+        return npcTerms.getOrDefault(npcKey(name, island), "");
     }
 
     //when a language is on, the titles are translated once on a thread of their own, so searching works in both languages
@@ -86,20 +111,49 @@ public class Search {
         return id.startsWith("#") ? id.substring(1).replace('_', ' ') : lib.name(id);
     }
 
-    public List<Hit> find(String query, Set<Kind> kinds, int stage, int limit) {
+    static class Filters {
+        Kind kind;
+        int stage = -1, rarity = -1, craft;
+        String method = "", group = "";
+
+        boolean matches(Entry entry, Library lib) {
+            if (kind != null && entry.kind != kind || stage >= 0 && entry.stage != stage) return false;
+            if (craft == 0 && method.isEmpty() && rarity < 0 && group.isEmpty()) return true;
+            if (entry.kind != Kind.ITEM) return false;
+            Info info = lib.items.get(entry.ref);
+            return (craft == 0 || (craft == 1) == lib.sources.has(info.id, "crafting"))
+                && (method.isEmpty() || lib.sources.has(info.id, method))
+                && (rarity < 0 || info.rarity == rarity)
+                && (group.isEmpty() || group.equals(groupOf(info.kind)));
+        }
+
+        static String groupOf(String kind) {
+            return switch (kind) {
+                case "SWORD", "LONGSWORD", "BOW", "WAND" -> "weapons";
+                case "HELMET", "CHESTPLATE", "LEGGINGS", "BOOTS" -> "armor";
+                case "NECKLACE", "CLOAK", "BELT", "GLOVES", "BRACELET" -> "equipment";
+                case "AXE", "PICKAXE", "DRILL", "SHOVEL", "ROD", "TOOL", "HOE" -> "tools";
+                case "ACCESSORY" -> "accessories";
+                case "PET" -> "pets";
+                case "COSMETIC", "DYE", "SKIN" -> "cosmetics";
+                default -> "other";
+            };
+        }
+    }
+
+    List<Hit> find(String query, Filters filters) {
         String[] tokens = words(query);
         List<Hit> hits = new ArrayList<>();
-        if (tokens.length == 0) return hits;
         String whole = low(query).trim();
         Alt[] names = alts;
         for (int i = 0; i < all.size(); i++) {
             Entry entry = all.get(i);
-            if (!kinds.contains(entry.kind) || stage >= 0 && entry.stage != stage) continue;
-            int score = score(entry, names == null ? null : names[i], tokens, whole);
+            if (!filters.matches(entry, lib)) continue;
+            int score = tokens.length == 0 ? 1 : score(entry, names == null ? null : names[i], tokens, whole);
             if (score > 0) hits.add(new Hit(entry, score));
         }
-        hits.sort(Comparator.comparingInt((Hit hit) -> -hit.score).thenComparingInt(hit -> hit.entry.title.length()));
-        return hits.size() > limit ? hits.subList(0, limit) : hits;
+        if (tokens.length != 0) hits.sort(Comparator.comparingInt((Hit hit) -> -hit.score).thenComparingInt(hit -> hit.entry.title.length()));
+        return hits;
     }
 
     //looks at the english names and the translated ones, whichever fits better
@@ -115,12 +169,13 @@ public class Search {
         if (alt != null && !lower.contains(whole) && alt.lower.contains(whole)) lower = alt.lower;
         if (lower.equals(whole)) total += 300;
         else if (lower.startsWith(whole)) total += 150;
-        else if (lower.contains(whole)) total += 60;
+        else if (lower.contains(whole)) total += 30;
+        else if (entry.kind == Kind.NPC && java.util.Arrays.asList(entry.words).contains(whole)) total += 150;
         return total + switch (entry.kind) {
             case PAGE -> 25;
             case NPC -> 10;
             case TEXT -> -5;
-            case ITEM -> 0;
+            case ITEM, MOB -> 0;
         };
     }
 

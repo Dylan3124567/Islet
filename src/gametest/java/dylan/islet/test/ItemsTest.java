@@ -75,6 +75,16 @@ public class ItemsTest implements FabricClientGameTest {
             context.takeScreenshot("items_recipe_kat");
             show(context, Items.get("ADAPTIVE_CHESTPLATE"), RecipeIngredientRole.OUTPUT);
             context.takeScreenshot("items_recipe_essence");
+            show(context, Items.get("RECOMBOBULATOR_3000"), RecipeIngredientRole.OUTPUT);
+            context.takeScreenshot("items_source_catacombs");
+            show(context, context.computeOnClient(mc -> dylan.islet.world.Ores.MITHRIL_1.stack()), RecipeIngredientRole.OUTPUT);
+            context.takeScreenshot("items_source_ore");
+            context.runOnClient(mc -> {
+                var pages = JeiHandle.runtime.getRecipeManager().createRecipeLookup(Types.of(Recipe.Kind.OBTAIN)).get()
+                    .map(recipe -> recipe.out().getFirst()).collect(java.util.stream.Collectors.toSet());
+                for (String id : List.of("ISLET_ORE_MITHRIL_1", "RECOMBOBULATOR_3000", "ENCHANTED_DIAMOND"))
+                    if (!pages.contains(id)) throw new AssertionError("Missing JEI source page for " + id);
+            });
 
             ItemStack book = live(context, "ender_chest", 27);
             ItemStack pet = live(context, "pets", 10);

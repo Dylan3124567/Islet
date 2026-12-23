@@ -13,10 +13,12 @@ import net.minecraft.world.item.ItemStack;
 public class Learn {
     private static final Pattern HEADER = Pattern.compile("(?i)^(NEW OBJECTIVE|NEW QUEST|QUEST STARTED|(?:OBJECTIVE|QUEST) COMPLETED?)!?(?:\\s*[:»➜-]\\s*|\\s+|$)(.*)$");
     private static final Pattern TALK = Pattern.compile("^\\[NPC] (.+?):");
-    private static final Pattern LOG_TITLE = Pattern.compile("(?i)(?:\\(\\d+/\\d+\\)\\s*)?(Quest Log|Quests & Chapters|Quests and Chapters|Completed Quests|Active Quests)(?:\\s*\\(\\d+/\\d+\\))?");
-    private static final Pattern DONE = Pattern.compile("(?i)(?:Status:\\s*)?(?:[✔✓]\\s*)?(?:Quest )?Completed?!?(?:\\s*[✔✓])?");
-    private static final Pattern ACTIVE = Pattern.compile("(?i)(?:Status:\\s*)?(?:In progress|Active)");
-    private static final Pattern CHECK = Pattern.compile("^[✔✓]\\s*|\\s*[✔✓]$");
+    private static final String PAGE = "\\s*[\\[(]\\d+\\s*/\\s*\\d+[\\])]\\s*";
+    private static final Pattern LOG_TITLE = Pattern.compile("(?i)(?:" + PAGE + ")?(?:Quest Log\\s*[»➜:→-]\\s*)?(Quest Log|Quests & Chapters|Quests and Chapters|Completed Quests|Active Quests)(?:" + PAGE + ")?");
+    private static final Pattern DONE = Pattern.compile("(?i)(?:Status:\\s*)?(?:[✔✓☑]\\s*)?(?:Quest )?Completed?!?(?:\\s*[✔✓☑])?");
+    private static final Pattern ACTIVE = Pattern.compile("(?i)(?:Status:\\s*)?(?:Quest )?(?:In progress|Active)!?");
+    private static final Pattern CHECK = Pattern.compile("^[✔✓☑]\\s*|\\s*[✔✓☑]$");
+    private static final Pattern STEP = Pattern.compile("(?i)^(?:[➜➤►→▶◆▸]|(?:Current )?Objective:)\\s*(.+)");
     private static String pending = "";
     private static Objectives.Match candidate;
     private static int remaining;
@@ -32,7 +34,7 @@ public class Learn {
     }
 
     private static void read(String line) {
-        String text = line.strip();
+        String text = line.strip().replace('’', '\'');
         String event = pending;
         Objectives.Match previous = candidate;
         reset();
@@ -46,9 +48,14 @@ public class Learn {
             Progress progress = Progress.now();
             String name = talk.group(1).trim();
             if (progress.talked.add(name)) progress.touch();
-            if (name.equals("Auction Master")) progress.finish("auctioneer");
+            if (Current.located() != null && Current.located().name().equalsIgnoreCase(name)) Current.locate(null);
+            contact(progress, name);
+            String dialogue = text.substring(talk.end()).strip();
+            if (name.equals("Shaggy") && dialogue.startsWith("Wow, you actually challenged"))
+                progress.finish("shaggys_quest");
+            if (name.equals("Lone Adventurer") && dialogue.startsWith("Alright, not bad, not bad"))
+                objective("Return to the Lone Adventurer");
             if (name.equals("Lazy Miner")) {
-                String dialogue = text.substring(talk.end()).strip();
                 if (dialogue.startsWith("Gotten your hands on any ") && dialogue.endsWith("Mining Fortune yet?")
                     || dialogue.startsWith("I wonder what happens past 100 ") && dialogue.endsWith("Mining Fortune?"))
                     progress.finish("cobblestone_quota");
@@ -90,6 +97,31 @@ public class Learn {
         }
     }
 
+    //Only unambiguous introductions. A shared NPC, a trade or a repeated conversation isn't proof.
+    static void contact(Progress progress, String npc) {
+        String id = switch (npc) {
+            case "Auction Master" -> "auctioneer";
+            case "Banker" -> "saving_up";
+            case "Master Librarian", "Librarian" -> "library_card";
+            case "Smelter Sienna" -> "smelter_sienna";
+            case "Farmer Rigby" -> "first_harvest";
+            case "Lumber Jack" -> "foraging_tutorial";
+            case "Farmhand" -> "back_at_barnyard";
+            case "Shaggy" -> "shaggys_quest";
+            case "Spider Tamer" -> "arachnes_web";
+            case "Lone Adventurer" -> "lone_adventurer";
+            case "Marco" -> "marco_artist";
+            case "Carpenter" -> "carpentry";
+            case "Lapis Miner" -> "helpful_miner";
+            case "Guildford" -> "dungeon_hub_racing";
+            case "Guber" -> "the_end_race";
+            default -> "";
+        };
+        Quest quest = Catalog.quest(id);
+        if (quest != null && progress.status(id) == Progress.Status.UNKNOWN) progress.complete(quest, 0);
+        else if (quest != null && !progress.state(id).manual && progress.next(quest) == 0) progress.complete(quest, 0);
+    }
+
     private static Objectives.Match liveStep() {
         if (Current.seen().size() != 1) return null;
         Objectives.Match match = Objectives.current(Current.seen().getFirst().text());
@@ -117,7 +149,7 @@ public class Learn {
     }
 
     public static Quest byName(String name) {
-        String key = Catalog.key(name);
+        String key = Objectives.key(name);
         if (key.isEmpty()) return null;
         Quest found = null;
         for (Quest quest : Catalog.quests()) {
@@ -177,9 +209,14 @@ public class Learn {
             }
             if (status == Progress.Status.ACTIVE) progress.start(quest.id(), false);
             Matcher step = CHECK.matcher(line.strip());
-            if (!step.find()) continue;
-            Objectives.Match match = Objectives.match(step.replaceAll(""));
-            if (match != null && match.quest() == quest) confirm(match);
+            Matcher next = STEP.matcher(line.strip());
+            if (step.find()) {
+                Objectives.Match match = Objectives.match(step.replaceAll(""));
+                if (match != null && match.quest() == quest) confirm(match);
+            } else if (next.matches()) {
+                Objectives.Match match = Objectives.current(next.group(1));
+                if (match != null && match.quest() == quest) progress.observe(quest, match.step(), match.count());
+            }
         }
     }
 }

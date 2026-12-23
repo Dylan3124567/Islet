@@ -34,7 +34,7 @@ public final class NoteMusic extends AbstractSoundInstance implements AudioStrea
     private static final Map<Identifier, CompletableFuture<Sample>> samples = new HashMap<>();
     private static final Map<SoundSource, Sequence> sequences = new EnumMap<>(SoundSource.class);
     private final float[] mix = new float[RATE * 5];
-    private final long start;
+    private final Rhythm rhythm = new Rhythm();
     private int head, end;
     private volatile boolean closed;
     private static int seen, mixed, late;
@@ -50,11 +50,12 @@ public final class NoteMusic extends AbstractSoundInstance implements AudioStrea
 
     private record Sample(float[] data, float rate) {}
 
-    private NoteMusic(Identifier id, SoundSource source, long now) {
+    public interface Arrival { long islet$arrival(); }
+
+    private NoteMusic(Identifier id, SoundSource source) {
         super(id, source, RandomSource.create());
         relative = true;
         attenuation = Attenuation.NONE;
-        start = now;
     }
 
     public static void reset() {
@@ -94,7 +95,7 @@ public final class NoteMusic extends AbstractSoundInstance implements AudioStrea
                 : CompletableFuture.supplyAsync(() -> decode(file));
         }).getNow(null);
 
-        long now = System.nanoTime();
+        long now = packet instanceof Arrival arrival ? arrival.islet$arrival() : System.nanoTime();
         Sequence seq = sequences.computeIfAbsent(channel, key -> new Sequence());
         if (seq.count == 0 || now - seq.last > 1_500_000_000L) {
             seq.first = now;
@@ -111,7 +112,7 @@ public final class NoteMusic extends AbstractSoundInstance implements AudioStrea
         float volume = Math.clamp(packet.getVolume() * sound.getVolume().sample(random), 0f, 1f);
         if (!Float.isFinite(pitch) || !(volume > 0)) return false;
         if (seq.stream == null || seq.stream.closed || !manager.isActive(seq.stream)) {
-            seq.stream = new NoteMusic(id, channel, now);
+            seq.stream = new NoteMusic(id, channel);
             seq.stream.add(sample, pitch, volume, now);
             if (manager.play(seq.stream) == SoundEngine.PlayResult.NOT_STARTED) {
                 seq.stream = null;
@@ -141,13 +142,37 @@ public final class NoteMusic extends AbstractSoundInstance implements AudioStrea
         }
     }
 
-    //Round arrivals to the nearest server tick with room for four 40ms OpenAL buffers and jitter.
-    static int onset(long elapsed) {
-        return (5 + (int) Math.round(elapsed / 50_000_000d)) * BEAT;
+    // Follow the phrase's pulse, not the jitter on each packet. Simultaneous notes share one sample.
+    static final class Rhythm {
+        private long start = Long.MIN_VALUE, last;
+        private double pulse, time;
+        private int repeats;
+
+        int frame(long arrival) {
+            if (start == Long.MIN_VALUE) start = last = arrival;
+            double gap = (arrival - last) / 1e6;
+            if (gap >= 24) {
+                double elapsed = (arrival - start) / 1e6;
+                double error = elapsed - time;
+                if (pulse > 0 && gap < 500 && Math.abs(gap - pulse) <= Math.min(45, pulse * .42)) {
+                    pulse += (gap - pulse) / Math.min(8, ++repeats);
+                } else {
+                    pulse = gap;
+                    repeats = 1;
+                }
+                double period = Math.rint(pulse / 50) * 50;
+                if (repeats >= 3 && Math.abs(period - pulse) > 10) period = pulse;
+                double next = repeats >= 2 && Math.abs(error - period) <= 40 ? period : Math.round(error / 50) * 50;
+                // Correct phase slowly. Real rests and changes of tempo retain their duration.
+                time += Math.max(25, next + Math.clamp((error - next) * .12, -3, 3));
+                last = arrival;
+            }
+            return 5 * BEAT + (int) Math.round(time * RATE / 1000);
+        }
     }
 
     private synchronized boolean add(Sample sample, float pitch, float volume, long now) {
-        int frame = onset(now - start);
+        int frame = rhythm.frame(now);
         if (closed || frame > head + RATE / 2 || head > 1_000_000_000) return false;
         if (frame < head) {
             frame = head;
@@ -171,7 +196,9 @@ public final class NoteMusic extends AbstractSoundInstance implements AudioStrea
         ByteBuffer out = ByteBuffer.allocateDirect(n * 2).order(ByteOrder.nativeOrder());
         for (int i = 0; i < n; i++) {
             int slot = head++ % mix.length;
-            out.putShort((short) (32767 * Math.clamp(mix[slot], -1f, 1f)));
+            float value = mix[slot], peak = Math.abs(value);
+            if (peak > .8f) value = Math.copySign(1f - .2f / (1f + 5 * (peak - .8f)), value);
+            out.putShort((short) (32767 * value));
             mix[slot] = 0;
         }
         return out.flip();

@@ -8,9 +8,9 @@ import dylan.islet.ui.Ui;
 import dylan.islet.words.Words;
 import java.net.URI;
 import java.util.ArrayList;
-import java.util.EnumSet;
 import java.util.List;
-import java.util.Set;
+import java.util.function.IntConsumer;
+import java.util.function.IntFunction;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.components.EditBox;
 import net.minecraft.client.gui.screens.ConfirmLinkScreen;
@@ -33,8 +33,11 @@ public class GuideScreen extends Screen {
     private final Nav nav = new Nav();
     private final Toc toc = new Toc();
     private final List<Button> buttons = new ArrayList<>();
-    private final Set<Kind> kinds = EnumSet.allOf(Kind.class);
-    private int stageFilter = -1;
+    private static final List<String> METHODS = List.of("", "shop", "drops", "forge", "trade", "upgrade", "bazaar", "catacombs", "slayer", "skymart", "mining", "activity", "brew", "fishing", "prestige", "fire", "taylor", "seasonal");
+    private static final List<String> GROUPS = List.of("", "weapons", "armor", "equipment", "tools", "accessories", "pets", "cosmetics", "other");
+    private Search.Filters filters = new Search.Filters();
+    private String picker = "";
+    private int page, total;
 
     private Book book;
     private EditBox search;
@@ -99,15 +102,25 @@ public class GuideScreen extends Screen {
         int home = font.width(L.c("home")) + 10;
         buttons.add(new Button(x + 2 * HEADER + 4, y, home, HEADER, L.c("home"), () -> open("home"), false));
         int boxX = x + 2 * HEADER + home + 8;
+        int browse = font.width(L.c("browse")) + 12;
+        buttons.add(new Button(boxX, y, browse, HEADER, L.c("browse"), this::browse, false));
+        boxX += browse + 4;
         search.setX(boxX);
         search.setY(y + 1);
         search.setWidth(Math.max(60, px + pw - 6 - boxX));
+    }
+
+    private void browse() {
+        if (!Nav.isSearch(nav.now.go())) open("search:");
+        setFocused(search);
+        search.setFocused(true);
     }
 
     //first frame with the data: opens where you were, or at the words from the command
     private void ready() {
         book.search().refresh();
         if (!search.getValue().isBlank()) typed(search.getValue());
+        else if (query.startsWith("item:") && book.lib().items.containsKey(query.substring(5))) open(query);
         else if (query.isBlank()) {
             String go = progress.last.isEmpty() ? "home" : progress.last;
             if (go.startsWith("page:") && book.doc().find(go.substring(5)) == null) go = "home";
@@ -127,11 +140,9 @@ public class GuideScreen extends Screen {
             tocOpen = false;
             layout();
         }
-        if (text.isBlank()) {
-            nav.leaveSearch();
-        } else {
-            nav.go("search:" + text, "");
-        }
+        page = 0;
+        picker = "";
+        nav.go("search:" + text, "");
         scroll = target = nav.now.scroll();
         relayout();
     }
@@ -139,7 +150,10 @@ public class GuideScreen extends Screen {
     private void runSearch() {
         String query = nav.now.go().substring(7);
         List<Rows.Row> rows = new ArrayList<>();
-        for (Search.Hit hit : book.search().find(query, kinds, stageFilter, RESULTS)) rows.add(row(hit.entry(), query));
+        List<Search.Hit> hits = book.search().find(query, filters);
+        total = hits.size();
+        page = Math.clamp(page, 0, Math.max(0, (total - 1) / RESULTS));
+        for (int i = page * RESULTS; i < Math.min(total, (page + 1) * RESULTS); i++) rows.add(row(hits.get(i).entry(), query));
         int selected = results != null && shown.equals(nav.now.go()) ? results.selected : 0;
         results = new Rows(font, rows, colW);
         results.selected = rows.isEmpty() ? -1 : Math.clamp(selected, 0, rows.size() - 1);
@@ -149,10 +163,12 @@ public class GuideScreen extends Screen {
         Library lib = book.lib();
         Doc doc = book.doc();
         switch (entry.kind()) {
-            case ITEM -> {
+            case ITEM, MOB -> {
                 Info info = lib.items.get(entry.ref());
-                String kind = SkyItem.Rarity.values()[info.rarity].name().replace('_', ' ') + " " + info.kind;
-                return new Rows.Row(info.id, info.name, L.t("dash", kind.trim(), doc.journey.get(Math.min(info.stage, doc.journey.size() - 1)).title()), entry.go(), color(info), false);
+                String kind = entry.kind() == Kind.MOB ? L.p("item.mob") : SkyItem.Rarity.values()[info.rarity].name().replace('_', ' ') + " " + info.kind;
+                String desc = L.t("dash", kind.trim(), doc.journey.get(Math.clamp(info.stage, 0, doc.journey.size() - 1)).title());
+                if (lib.sources.has(info.id, "crafting")) desc = L.t("dash", L.c("craftable"), desc);
+                return new Rows.Row(info.id, info.name, desc, entry.go(), color(info), false);
             }
             case NPC -> {
                 Info info = lib.items.get(entry.ref());
@@ -256,6 +272,7 @@ public class GuideScreen extends Screen {
     }
 
     private void afterMove() {
+        picker = "";
         if (tocOpen) {
             tocOpen = false;
             layout();
@@ -350,45 +367,95 @@ public class GuideScreen extends Screen {
 
     private final List<Button> chips = new ArrayList<>();
 
-    //what to look for, and in which part of the game
+    //All selectors share the same wrapping row, including the chooser on narrow windows.
+    private int chipX, chipY;
+
+    private void chip(Component label, boolean on, Runnable run) {
+        int w = Math.min(contentW - 12, font.width(label) + 10);
+        if (chipX + w > contentX + contentW - 6) nextRow();
+        chips.add(new Button(chipX, chipY, w, 14, label, run, on));
+        chipX += w + 3;
+    }
+
+    private void nextRow() {
+        chipX = contentX + 6;
+        chipY += 17;
+    }
+
+    private void choices(String key, int selected, int count, IntFunction<Component> label, IntConsumer select) {
+        if (!picker.equals(key)) {
+            chip(label.apply(selected), selected != 0, () -> picker = key);
+            return;
+        }
+        chip(label.apply(selected), true, () -> picker = "");
+        options = () -> {
+            nextRow();
+            for (int i = 0; i < count; i++) {
+                int choice = i;
+                chip(label.apply(i), i == selected, () -> {
+                    select.accept(choice);
+                    if (!key.equals("stage")) filters.kind = Kind.ITEM;
+                    refresh(0);
+                });
+            }
+        };
+    }
+
+    private Runnable options;
+
     private int filters(GuiGraphicsExtractor g, int mx, int my) {
         chips.clear();
-        int x = contentX + 6, y = bodyY + 3;
+        chipX = contentX + 6;
+        chipY = bodyY + 3;
+        options = null;
+        chip(L.c("all"), filters.kind == null && filters.stage < 0, () -> {
+            filters = new Search.Filters();
+            refresh(0);
+        });
         for (Kind kind : Kind.values()) {
-            Component label = L.c("kind." + kind.name().toLowerCase(java.util.Locale.ROOT));
-            int w = font.width(label) + 10;
-            if (x + w > contentX + contentW - 6) {
-                x = contentX + 6;
-                y += 17;
-            }
-            chips.add(new Button(x, y, w, 14, label, () -> toggle(kind), kinds.contains(kind)));
-            x += w + 3;
+            chip(L.c("kind." + kind.name().toLowerCase(java.util.Locale.ROOT)), filters.kind == kind, () -> {
+                if (kind != Kind.ITEM) {
+                    int stage = filters.stage;
+                    filters = new Search.Filters();
+                    filters.stage = stage;
+                }
+                filters.kind = kind;
+                refresh(0);
+            });
         }
-        Doc doc = book.doc();
-        Component stage = stageFilter < 0 ? L.c("stage.any") : Component.literal(Markup.plain(doc.journey.get(stageFilter).title()));
-        int w = font.width(stage) + 10;
-        if (x + w + 6 > contentX + contentW - 6) {
-            x = contentX;
-            y += 17;
+        nextRow();
+        choices("stage", filters.stage + 1, book.doc().journey.size() + 1,
+            i -> i == 0 ? L.c("stage.any") : Component.literal(Markup.plain(book.doc().journey.get(i - 1).title())), i -> filters.stage = i - 1);
+        if (filters.kind == null || filters.kind == Kind.ITEM) {
+            for (int flag : List.of(1, -1)) chip(L.c(flag == 1 ? "craftable" : "uncraftable"), filters.craft == flag, () -> {
+                filters.kind = Kind.ITEM;
+                filters.craft = filters.craft == flag ? 0 : flag;
+                refresh(0);
+            });
+            choices("method", METHODS.indexOf(filters.method), METHODS.size(),
+                i -> L.c(i == 0 ? "anySource" : "method." + METHODS.get(i)), i -> filters.method = METHODS.get(i));
+            choices("group", GROUPS.indexOf(filters.group), GROUPS.size(),
+                i -> L.c(i == 0 ? "anyGroup" : "group." + GROUPS.get(i)), i -> filters.group = GROUPS.get(i));
+            choices("rarity", filters.rarity + 1, SkyItem.Rarity.values().length + 1,
+                i -> i == 0 ? L.c("anyRarity") : Component.literal(Words.text(SkyItem.Rarity.values()[i - 1].name().replace('_', ' '))), i -> filters.rarity = i - 1);
         }
-        chips.add(new Button(x + 6, y, w, 14, stage, this::nextStage, stageFilter >= 0));
+        if (options != null) options.run();
+        else if (total > 0) {
+            if (page > 0) chip(Component.literal("<"), false, () -> refresh(page - 1));
+            String range = total <= RESULTS ? String.valueOf(total) : (page * RESULTS + 1) + "-" + Math.min(total, (page + 1) * RESULTS) + "/" + total;
+            chip(Component.literal(range), false, () -> refresh(0));
+            if (total > (page + 1) * RESULTS) chip(Component.literal(">"), false, () -> refresh(page + 1));
+        }
         for (Button chip : chips) drawButton(g, chip, mx, my);
-        return y + 17 - bodyY;
+        return Math.min(bodyH - 8, chipY + 17 - bodyY);
     }
 
-    private void toggle(Kind kind) {
-        if (kinds.contains(kind) && kinds.size() > 1) kinds.remove(kind);
-        else kinds.add(kind);
+    private void refresh(int toPage) {
+        picker = "";
+        page = toPage;
         results = null;
-        relayout();
         target = scroll = 0;
-    }
-
-    private void nextStage() {
-        stageFilter = stageFilter + 1 >= book.doc().journey.size() ? -1 : stageFilter + 1;
-        results = null;
         relayout();
-        target = scroll = 0;
     }
 
     private void drawButton(GuiGraphicsExtractor g, Button b, int mx, int my) {
@@ -458,6 +525,11 @@ public class GuideScreen extends Screen {
             ConfirmLinkScreen.confirmLinkNow(this, URI.create(go.substring(4)));
             return;
         }
+        if (go.startsWith("locate:")) {
+            dylan.islet.quests.Current.locate(NpcPage.target(book.lib().items.get(go.substring(7))));
+            relayout();
+            return;
+        }
         open(go);
     }
 
@@ -513,17 +585,20 @@ public class GuideScreen extends Screen {
                 relayout();
                 return true;
             }
-            if (!search.getValue().isEmpty()) {
-                search.setValue("");
-                setFocused(null);
+            if (!picker.isEmpty()) {
+                picker = "";
+                return true;
+            }
+            if (Nav.isSearch(nav.now.go())) {
+                nav.leaveSearch();
+                afterMove();
                 return true;
             }
             onClose();
             return true;
         }
         if (key == InputConstants.KEY_F && event.hasControlDown()) {
-            search.setFocused(true);
-            setFocused(search);
+            if (book != null) browse();
             return true;
         }
         if (event.hasAltDown() && key == InputConstants.KEY_LEFT) {

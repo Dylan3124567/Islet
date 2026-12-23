@@ -4,6 +4,17 @@ import java.util.List;
 
 public record Quest(String id, String name, String category, String island, String npc, String story, String place,
                     List<String> npcs, List<String> requires, List<Step> steps, List<Reward> rewards, boolean ordered) {
+    public String area(int step) {
+        return steps.get(step).island() == null ? island : steps.get(step).island();
+    }
+
+    public String location(int step) {
+        Step stop = steps.get(step);
+        if (stop.place() != null) return stop.place();
+        if (stop.island() == null && !place.isEmpty()) return place;
+        return Catalog.islandName(area(step));
+    }
+
     public Npc person(String name) {
         for (Step stop : steps) {
             if (name.equals(stop.npc()) && stop.at() != null && stop.place() == null) return stop.destination(island);

@@ -75,14 +75,9 @@
   "island": "mining_3",
   "npc": "Gwendolyn",
   "story": "Gwendolyn sends you to the Crystal Hollows and Emissary Braum waits at the end.",
-  "npcs": [
-   "Gwendolyn",
-   "Emissary Braum"
-  ],
+  "npcs": ["Gwendolyn", "Emissary Braum"],
   "place": "Dwarven Mines, Crystal Hollows",
-  "requires": [
-   "Reach Heart of the Mountain 4"
-  ],
+  "requires": ["Reach Heart of the Mountain 4"],
   "steps": [
    {
     "text": "Reach Heart of the Mountain level 4",
@@ -95,18 +90,22 @@
    {
     "text": "Visit the Crystal Hollows",
     "island": "crystal_hollows",
-    "npc": ""
+    "npc": "",
+    "objectives": ["Travel to the Crystal Hollows"]
    },
    {
     "text": "Mine 10 ruby gemstones",
-    "npc": ""
+    "npc": "",
+    "island": "crystal_hollows",
+    "objectives": ["Mine Ruby Gemstones"]
    },
    {
     "text": "Talk to Emissary Braum",
     "npc": "Emissary Braum"
    }
   ],
-  "rewards": []
+  "rewards": [],
+  "ordered": true
  },
  {
   "id": "beyond_the_wall",
@@ -115,14 +114,9 @@
   "island": "mining_3",
   "npc": "Dulin",
   "story": "Dulin helps you forge a railroad pass for the Ticket Master.",
-  "npcs": [
-   "Dulin",
-   "Ticket Master"
-  ],
+  "npcs": ["Dulin", "Ticket Master"],
   "place": "Hanging Court, The Forge, Dwarven Base Camp",
-  "requires": [
-   "Reach Heart of the Mountain 7"
-  ],
+  "requires": ["Reach Heart of the Mountain 7"],
   "steps": [
    {
     "text": "Reach Heart of the Mountain level 7",
@@ -130,11 +124,12 @@
    },
    {
     "text": "Talk to Dulin in the Hanging Court",
-    "npc": "Dulin"
+    "npc": "Dulin",
+    "objectives": ["Talk to Dulin"]
    },
    {
     "text": "Forge the Secret Railroad Pass",
-    "npc": ""
+    "npc": "Forge Foreman"
    },
    {
     "text": "Give the pass to the Ticket Master",
@@ -152,7 +147,8 @@
    {
     "text": "5 SkyBlock XP"
    }
-  ]
+  ],
+  "ordered": true
  },
  {
   "id": "trial_of_the_jungle",
@@ -749,23 +745,19 @@
   "island": "hub",
   "npc": "Fisherman Gerald",
   "story": "A rusty ship needs its engine, and you fish for it.",
-  "npcs": [
-   "Fisherman Gerald",
-   "Captain Baha"
-  ],
+  "npcs": ["Fisherman Gerald", "Captain Baha"],
   "place": "Fishing Outpost, Fisherman's Hut",
-  "requires": [
-   "Finish the Fishing Tutorial",
-   "Reach Fishing level 5"
-  ],
+  "requires": ["Finish the Fishing Tutorial", "Reach Fishing level 5"],
   "steps": [
    {
     "text": "Talk to Fisherman Gerald",
-    "npc": "Fisherman Gerald"
+    "npc": "Fisherman Gerald",
+    "objectives": ["Talk to Gerald"]
    },
    {
     "text": "Fish up a Rusty Ship Engine",
-    "npc": ""
+    "npc": "",
+    "objectives": ["Fish up the Rusty Ship Engine"]
    },
    {
     "text": "Show the engine to Gerald and Captain Baha, this unlocks the Ship Navigator",
@@ -773,7 +765,7 @@
    },
    {
     "text": "Apply the engine to the ship",
-    "npc": ""
+    "npc": "Baha"
    }
   ],
   "rewards": [
@@ -790,7 +782,8 @@
    {
     "text": "Access to Backwater Bayou"
    }
-  ]
+  ],
+  "ordered": true
  },
  {
   "id": "one_mans_trash",
@@ -838,13 +831,9 @@
   "island": "fishing_1",
   "npc": "Hattie",
   "story": "Hattie shows you how fishing hotspots work.",
-  "npcs": [
-   "Hattie"
-  ],
+  "npcs": ["Hattie"],
   "place": "Backwater Bayou",
-  "requires": [
-   "Visit Backwater Bayou"
-  ],
+  "requires": ["Visit Backwater Bayou"],
   "steps": [
    {
     "text": "Talk to Hattie",
@@ -852,11 +841,12 @@
    },
    {
     "text": "Fish at the hotspot that appears behind her",
-    "npc": ""
+    "npc": "Hattie"
    },
    {
     "text": "Talk to Hattie again",
-    "npc": "Hattie"
+    "npc": "Hattie",
+    "objectives": ["Return to Hattie"]
    }
   ],
   "rewards": [
@@ -870,7 +860,8 @@
    {
     "text": "5 SkyBlock XP"
    }
-  ]
+  ],
+  "ordered": true
  },
  {
   "id": "into_the_woods",
@@ -879,25 +870,23 @@
   "island": "foraging_1",
   "npc": "Charlie",
   "story": "Charlie wants birch logs and thanks you with trousers.",
-  "npcs": [
-   "Charlie"
-  ],
+  "npcs": ["Charlie"],
   "place": "Birch Park",
-  "requires": [
-   "Finish the Foraging Tutorial"
-  ],
+  "requires": ["Finish the Foraging Tutorial"],
   "steps": [
    {
     "text": "Talk to Charlie in Birch Park",
-    "npc": "Charlie"
+    "npc": "Charlie",
+    "objectives": ["Talk to Charlie"]
    },
    {
     "text": "Bring him 64 birch logs",
-    "npc": "Charlie"
+    "npc": "Charlie",
+    "objectives": ["Collect Birch Logs", "Give Charlie Birch Logs"]
    },
    {
     "text": "Take Charlie's Trousers",
-    "npc": ""
+    "npc": "Charlie"
    },
    {
     "text": "Talk to Charlie again",
@@ -924,7 +913,8 @@
    {
     "text": "Access to Spruce Woods"
    }
-  ]
+  ],
+  "ordered": true
  },
  {
   "id": "a_helping_hand",
@@ -1256,13 +1246,9 @@
   "island": "combat_3",
   "npc": "Pearl Dealer",
   "story": "The Pearl Dealer shows you around the End.",
-  "npcs": [
-   "Pearl Dealer"
-  ],
+  "npcs": ["Pearl Dealer"],
   "place": "The End, Dragon's Nest",
-  "requires": [
-   "Visit The End"
-  ],
+  "requires": ["Visit The End"],
   "steps": [
    {
     "text": "Talk to the Pearl Dealer",
@@ -1270,7 +1256,10 @@
    },
    {
     "text": "Mine 1 end stone",
-    "npc": ""
+    "npc": "",
+    "objectives": ["Mine End Stone"],
+    "place": "The End",
+    "at": [-525, 101, -276]
    },
    {
     "text": "Go to the Dragon's Nest and be there when an Ender Dragon spawns",
@@ -1283,7 +1272,8 @@
    {
     "text": "100 Combat XP"
    }
-  ]
+  ],
+  "ordered": true
  },
  {
   "id": "select_a_faction",

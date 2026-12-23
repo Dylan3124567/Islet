@@ -95,6 +95,10 @@ public class GuideTest implements FabricClientGameTest {
             context.takeScreenshot("guide_small_page");
             show(context, "item:ASPECT_OF_THE_END");
             context.takeScreenshot("guide_small_item");
+            look(context, "archer");
+            context.takeScreenshot("guide_small_search");
+            show(context, "item:JAX_NPC");
+            context.takeScreenshot("guide_small_npc");
             context.getInput().resizeWindow(1600, 900);
             context.waitTicks(10);
             context.runOnClient(mc -> mc.gui.setScreen(null));

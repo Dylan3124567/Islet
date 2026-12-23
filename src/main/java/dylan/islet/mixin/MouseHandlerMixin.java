@@ -4,7 +4,6 @@ import com.mojang.blaze3d.platform.InputConstants;
 import com.llamalad7.mixinextras.injector.ModifyExpressionValue;
 import com.llamalad7.mixinextras.injector.ModifyReturnValue;
 import dylan.islet.ui.WindowEditor;
-import dylan.islet.inventory.StorageScreen;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.MouseHandler;
 import org.spongepowered.asm.mixin.Final;
@@ -41,13 +40,14 @@ public class MouseHandlerMixin {
         return delta / WindowEditor.transform(minecraft.gui.screen()).scale();
     }
 
-    //the mouse stays where it was when you go from one storage page to the next
-    @Inject(method = "releaseMouse", at = @At("TAIL"))
+    //Gui.setScreen resyncs from SDL after releaseMouse. Restore at that final step.
+    @Inject(method = "resyncMousePosition", at = @At("HEAD"), cancellable = true)
     private void stay(CallbackInfo info) {
-        double[] at = StorageScreen.cursor();
-        if (at == null) return;
+        double[] at = WindowEditor.transitionCursor;
+        if (at == null || minecraft.gui.screen() == null) return;
         xpos = at[0];
         ypos = at[1];
         InputConstants.releaseMouse(minecraft.getWindow(), xpos, ypos);
+        info.cancel();
     }
 }

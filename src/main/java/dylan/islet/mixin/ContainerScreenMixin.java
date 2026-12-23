@@ -11,9 +11,11 @@ import dylan.islet.inventory.Craft;
 import dylan.islet.inventory.Keys;
 import dylan.islet.inventory.Locks;
 import dylan.islet.inventory.Pickup;
+import dylan.islet.inventory.StorageScreen;
 import dylan.islet.inventory.Tabs;
 import dylan.islet.inventory.Watch;
 import dylan.islet.menus.Ghost;
+import dylan.islet.menus.MenuScreen;
 import dylan.islet.ui.ExtraAreas;
 import java.util.List;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
@@ -39,6 +41,12 @@ public abstract class ContainerScreenMixin implements ExtraAreas {
 
     private AbstractContainerScreen<?> self() {
         return (AbstractContainerScreen<?>) (Object) this;
+    }
+
+    //The vanilla sprite highlights just the item, even on a full-width button.
+    @Inject(method = {"extractSlotHighlightBack", "extractSlotHighlightFront"}, at = @At("HEAD"), cancellable = true)
+    private void islet$highlight(GuiGraphicsExtractor g, CallbackInfo ci) {
+        if (self() instanceof MenuScreen screen && screen.customHighlight(screen.hoveredSlot)) ci.cancel();
     }
 
     private InventoryScreen inventory() {
@@ -73,7 +81,6 @@ public abstract class ContainerScreenMixin implements ExtraAreas {
 
     @Inject(method = "mouseClicked", at = @At("HEAD"), cancellable = true)
     private void click(MouseButtonEvent event, boolean doubled, CallbackInfoReturnable<Boolean> cir) {
-        if (inventory() != null) Craft.cancel();
         if (Tabs.click(self(), event.x(), event.y(), event.button()) || inventory() != null && InventoryLook.click(inventory(), event)) {
             islet$consumedButton = event.button();
             cir.setReturnValue(true);
@@ -100,7 +107,8 @@ public abstract class ContainerScreenMixin implements ExtraAreas {
     @ModifyExpressionValue(method = {"extractCarriedItem", "extractTooltip"}, at = @At(value = "INVOKE", target = "Lnet/minecraft/world/inventory/AbstractContainerMenu;getCarried()Lnet/minecraft/world/item/ItemStack;"))
     private ItemStack selection(ItemStack actual) {
         Pickup pick = Pickup.current(self());
-        return pick == null ? actual : pick.carried();
+        if (pick != null) return pick.carried();
+        return self() instanceof StorageScreen storage ? storage.cursorPreview(actual) : actual;
     }
 
     @ModifyExpressionValue(method = "extractSlot", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/inventory/Slot;getItem()Lnet/minecraft/world/item/ItemStack;"))
@@ -119,8 +127,10 @@ public abstract class ContainerScreenMixin implements ExtraAreas {
 
     @Inject(method = "keyPressed", at = @At("HEAD"), cancellable = true)
     private void key(KeyEvent event, CallbackInfoReturnable<Boolean> cir) {
-        if (inventory() != null) Craft.cancel();
-        if (Keys.screenKey(self(), event)) cir.setReturnValue(true);
+        if (Keys.screenKey(self(), event)) {
+            if (inventory() != null) Craft.cancel();
+            cir.setReturnValue(true);
+        }
     }
 
     @Inject(method = "slotClicked(Lnet/minecraft/world/inventory/Slot;IILnet/minecraft/world/inventory/ContainerInput;)V", at = @At("HEAD"), cancellable = true)

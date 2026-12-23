@@ -28,8 +28,15 @@
   "place": "Redstone Caverns",
   "requires": [],
   "steps": [
-   {"text": "Craft a Personal Compactor", "npc": ""},
-   {"text": "Talk to the Redstone Miner", "npc": "Redstone Miner"}
+   {
+    "text": "Craft a Personal Compactor",
+    "npc": "",
+    "place": "Redstone Caverns"
+   },
+   {
+    "text": "Talk to the Redstone Miner",
+    "npc": "Redstone Miner"
+   }
   ],
   "rewards": []
  },
@@ -79,30 +86,43 @@
   "island": "combat_3",
   "npc": "Lone Adventurer",
   "story": "The Lone Adventurer has offers if you are strong enough, among them a Void Sword and a Dragon Shortbow.",
-  "npcs": [
-   "Lone Adventurer",
-   "Pearl Dealer"
-  ],
+  "npcs": ["Lone Adventurer", "Pearl Dealer"],
   "place": "The End, Dragon's Nest",
-  "requires": [
-   "Visit The End"
-  ],
+  "requires": ["Visit The End"],
   "steps": [
    {
-    "text": "Talk to the Lone Adventurer and kill 5 endermen",
-    "npc": "Lone Adventurer"
+    "text": "Talk to the Lone Adventurer",
+    "npc": "Lone Adventurer",
+    "at": [-525, 101, -276],
+    "objectives": ["Talk to Lone Adventurer"]
+   },
+   {
+    "text": "Kill 5 nearby Endermen",
+    "npc": "",
+    "place": "The End",
+    "at": [-525, 101, -276],
+    "objectives": ["Kill nearby Endermen", "Kill 5 Endermen"]
+   },
+   {
+    "text": "Return to the Lone Adventurer",
+    "npc": "Lone Adventurer",
+    "at": [-525, 101, -276],
+    "objectives": ["Return to Lone Adventurer"]
    },
    {
     "text": "Wear all 8 pieces of Ender Armor at the Dragon's Nest gate",
-    "npc": ""
+    "npc": "Lone Adventurer",
+    "objectives": ["Wear a full set of Ender Armor", "Collect Ender Armor"]
    },
    {
     "text": "Kill Seers until one drops a Dragon Shortbow and bring it to him",
-    "npc": "Lone Adventurer"
+    "npc": "Lone Adventurer",
+    "objectives": ["Find the Dragon Shortbow", "Retrieve the Dragon Shortbow"]
    },
    {
     "text": "Talk to the Pearl Dealer to claim the same bow",
-    "npc": "Pearl Dealer"
+    "npc": "Pearl Dealer",
+    "objectives": ["Claim the Dragon Shortbow"]
    },
    {
     "text": "Reach Combat level 18 and talk to the Lone Adventurer to finish",
@@ -119,7 +139,8 @@
    {
     "text": "Unlocks the Ender Dragon stats menu"
    }
-  ]
+  ],
+  "ordered": true
  },
  {
   "id": "warriors_quest",

@@ -19,7 +19,7 @@ public class Defense extends Widget {
         builtFor = Hud.version;
         builtSample = Hud.editing;
         Stats stats = Hud.view();
-        text = Bar.number(stats.defense) + " §7(" + Bar.number(stats.effectiveHealth()) + " EHP)";
+        text = Bar.number(stats.defense) + " §7(" + Bar.number(stats.effectiveHealth()) + " " + net.minecraft.network.chat.Component.translatable("islet.hud.effectiveHp").getString() + ")";
         width = 11 + Draw.font().width(text) + Draw.PAD;
     }
 

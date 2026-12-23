@@ -54,7 +54,7 @@ public class Compass extends Widget {
         List<Goal> goals = goals();
         if (goals.isEmpty()) return false;
         Goal goal = goals.getFirst();
-        return !goal.step().isEmpty() || goal.target() == null || !goal.target().via().isEmpty() ||
+        return Current.showingTip() || !goal.step().isEmpty() || goal.target() == null || !goal.target().via().isEmpty() ||
             goal.target().exact() && !goal.text().contains(goal.target().label());
     }
 
@@ -152,10 +152,18 @@ public class Compass extends Widget {
         if (extraLine()) {
             Target t = goal.target();
             Component route;
-            if (t == null) route = Component.translatable("islet.quests.nowhere");
+            if (t == null) {
+                String place = Current.location(goal);
+                route = place.isEmpty() ? Component.translatable("islet.quests.serverObjective") : Component.literal(Words.text(place));
+            }
             else if (!t.via().isEmpty()) route = t.route();
             else if (t.exact() && !goal.step().contains(t.label())) route = Component.literal(Words.text(t.label()));
             else route = Component.literal(Words.text(goal.text()));
+            if (Current.showingTip()) {
+                if (t != null && t.via().isEmpty() && goal.quest() != null)
+                    route = Component.literal(Words.text(goal.quest().name()));
+                route = Component.translatable("islet.quests.tip", route);
+            }
             String shown = Draw.font().plainSubstrByWidth(route.getString(), WIDTH - 6);
             g.fill(WIDTH / 2 - Draw.font().width(shown) / 2 - 3, y + Draw.LINE - 1, WIDTH / 2 + (Draw.font().width(shown) + 1) / 2 + 3, y + 2 * Draw.LINE - 1, 0x55000000);
             g.centeredText(Draw.font(), shown, WIDTH / 2, y + Draw.LINE, 0xFF9FD8FF);

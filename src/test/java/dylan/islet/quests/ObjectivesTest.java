@@ -400,6 +400,90 @@ public class ObjectivesTest {
     }
 
     @Test
+    void endermenAndReusedGreetingFromTheLiveSessionAdvanceWithoutAnExtraClick() {
+        Progress progress = Progress.now();
+        Quest lone = Catalog.quest("lone_adventurer");
+        Learn.chat("NEW OBJECTIVE\nKill nearby Endermen");
+        Current.objectives(Objectives.sidebar(List.of("Objective", "Kill nearby Endermen", "(4/5)")));
+        assertEquals("4/5", progress.state(lone.id()).lastCount);
+        Learn.chat("NEW OBJECTIVE\nTalk to Lone Adventurer");
+        Current.update("combat_3");
+        assertEquals(Set.of(0, 1), progress.state(lone.id()).steps);
+        assertEquals(2, progress.next(lone));
+        assertEquals(101, Current.goals().getFirst().target().y());
+        Learn.objective("Wear a full set of Ender Armor");
+        Current.update("combat_3");
+        assertEquals(22, Current.goals().getFirst().target().y());
+        assertFalse(progress.state(lone.id()).manual);
+        assertNull(Objectives.match("Kill nearby Endermen (5/50)"));
+    }
+
+    @Test
+    void oldChecksAndConfirmedConversationsSurviveNewSteps() {
+        Progress progress = Progress.read(JsonParser.parseString("""
+            {"talked":["Smelter Sienna","Lone Adventurer","Lazy Miner"],
+             "quests":{"shaggys_quest":{"status":"ACTIVE","manual":true,"steps":[0],"objective":1},
+             "lone_adventurer":{"status":"ACTIVE","manual":true,"steps":[0],"objective":1}}}
+            """).getAsJsonObject());
+        assertEquals(2, progress.next(Catalog.quest("lone_adventurer")));
+        assertEquals(Set.of(0, 1), progress.state("lone_adventurer").steps);
+        assertEquals(1, progress.next(Catalog.quest("shaggys_quest")));
+        assertEquals(Set.of(0), progress.state("smelter_sienna").steps);
+        assertEquals(Progress.Status.UNKNOWN, progress.status("cobblestone_quota"));
+    }
+
+    @Test
+    void questLogArrowsAndAreaTravelHaveSpecificTargets() {
+        Progress p = Progress.now();
+        Learn.entry("Quest Log » Active Quests [1/2]", "Shaggy’s Quest", List.of("➜ Kill an Arachne's Keeper"));
+        assertEquals(Set.of(0), p.state("shaggys_quest").steps);
+        p.track("shaggys_quest");
+        Current.update("combat_1");
+        assertEquals("Arachne's Sanctuary", Current.goals().getFirst().target().label());
+        Learn.entry("Quest Log » Completed Quests (1 / 3)", "Shaggy's Quest", List.of());
+        assertEquals(Progress.Status.DONE, p.status("shaggys_quest"));
+        assertEquals("fishing_1", Objectives.destination("Travel to the \ue067 Backwater Bayou."));
+        p.track("helpful_farmer");
+        Learn.objective("Bring 25 Wheat to Sam");
+        Current.update("hub");
+        assertFalse(Current.goals().getFirst().target().via().isEmpty());
+        Current.update("garden");
+        assertEquals("The Garden", Current.location(Current.goals().getFirst()));
+    }
+
+    @Test
+    void npcFinderKeepsTheQuestAndPinAndClearsAtDialogue() {
+        Progress p = Progress.now();
+        p.track("time_to_strike");
+        Npc jax = NpcSearch.find("archer", "hub", null).getFirst();
+        assertEquals("Jax", jax.name());
+        Current.locate(jax);
+        Current.update("hub");
+        assertEquals("Jax", Current.goals().getFirst().target().label());
+        assertEquals("time_to_strike", p.tracked);
+        Learn.chat("[NPC] Jax: Hello");
+        Current.update("hub");
+        assertNull(Current.located());
+        assertEquals("Bartender", Current.goals().getFirst().target().label());
+        Current.locate(jax);
+        Current.locate(jax);
+        assertNull(Current.located());
+    }
+
+    @Test
+    void tipsAreReadOnlyAndPreferLocalProgress() {
+        Progress p = Progress.now();
+        assertNotNull(p.recommend("hub"));
+        assertTrue(p.quests.isEmpty());
+        Learn.objective("Kill nearby Endermen (1/5)");
+        Learn.objective("Kill an Arachne's Keeper");
+        assertEquals("shaggys_quest", p.recommend("combat_1").id());
+        assertEquals("lone_adventurer", p.recommend("combat_3").id());
+        assertEquals("", p.focus);
+        assertEquals("", p.tracked);
+    }
+
+    @Test
     void progressAddsUp() {
         Progress progress = new Progress();
         Quest quest = Catalog.quest("slayer_revenant");

@@ -1,6 +1,8 @@
 package dylan.islet.quests;
 
 import dylan.islet.Islet;
+import dylan.islet.hud.Hud;
+import dylan.islet.hud.Layout;
 import net.minecraft.client.Camera;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
@@ -131,6 +133,13 @@ public class Marker {
         int pad = EDGE + 6;
         float t = Math.min((cx - pad) / Math.max(0.01f, Math.abs(dx)), (cy - pad) / Math.max(0.01f, Math.abs(dy)));
         float x = cx + dx * t, y = cy + dy * t;
+        // The compass already shows this direction and distance. Don't print a second marker over its text.
+        var compass = Hud.widget("compass");
+        if (Hud.active() && compass.place.on && compass.shows()) {
+            int left = Layout.x(compass, width), top = Layout.y(compass, height);
+            if (x >= left - 16 && x <= left + Layout.width(compass) + 16
+                    && y >= top - 18 && y <= top + Layout.height(compass) + 18) return;
+        }
         float pulse = 0.8f + 0.2f * (float) Math.sin(Util.getMillis() / 300.0);
         int alpha = Math.round(255 * pulse);
         g.blitSprite(RenderPipelines.GUI_TEXTURED, SMALL, Math.round(x) - 5, Math.round(y) - 5, 10, 10, ARGB.white(alpha));

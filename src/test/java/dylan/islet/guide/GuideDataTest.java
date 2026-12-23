@@ -41,6 +41,43 @@ public class GuideDataTest {
     }
 
     @Test
+    void browseBySourceOrNpcService() {
+        Search search = new Search(doc, library);
+        Search.Filters filter = new Search.Filters();
+        assertEquals("JAX_NPC", search.find("archer", filter).getFirst().entry().ref());
+        filter.kind = Search.Kind.NPC;
+        assertEquals("JAX_NPC", search.find("archer", filter).getFirst().entry().ref());
+        assertTrue(search.npcTerms("Jax", "hub").contains("arrow swapper"));
+        assertTrue(search.find("archery hub", filter).stream().anyMatch(hit -> hit.entry().ref().equals("JAX_NPC")));
+        filter.kind = Search.Kind.ITEM;
+        filter.group = "weapons";
+        filter.craft = 1;
+        assertTrue(search.find("aspect end", filter).stream().anyMatch(hit -> hit.entry().ref().equals("ASPECT_OF_THE_END")));
+        filter.craft = -1;
+        assertTrue(search.find("aspect end", filter).stream().noneMatch(hit -> hit.entry().ref().equals("ASPECT_OF_THE_END")));
+        filter.group = "";
+        filter.method = "catacombs";
+        assertTrue(search.find("", filter).stream().anyMatch(hit -> hit.entry().ref().equals("RECOMBOBULATOR_3000")));
+        filter.method = "bazaar";
+        filter.craft = 1;
+        assertTrue(search.find("", filter).stream().anyMatch(hit -> hit.entry().ref().equals("ENCHANTED_DIAMOND")));
+    }
+
+    @Test
+    void acquisitionRoutesDistinguishLimitedSalesAndUpgrades() {
+        var sources = library.sources;
+        assertTrue(sources.has("PET_SKIN_SHEEP_BLACK", "fire"));
+        assertTrue(sources.has("NECRON_DIAMOND_KNIGHT", "taylor"));
+        assertTrue(sources.has("MERCENARY_KNIGHT", "event"));
+        assertTrue(sources.has("GOD_POTION", "bits"));
+        assertTrue(sources.has("TALISMAN_ENRICHMENT_DEFENSE", "legacy"));
+        assertTrue(sources.get("HOT_AURORA_BOOTS").stream().anyMatch(r -> r.method().equals("prestige") && r.detail().equals("Aurora Boots")));
+        assertTrue(sources.get("POTION_STRENGTH;1").stream().anyMatch(r -> r.method().equals("brew") && r.detail().equals("Blaze Powder")));
+        assertTrue(sources.get("BLOBFISH_DIAMOND").stream().anyMatch(r -> r.detail().equals("Crimson Isle")));
+        assertTrue(sources.get("TREE_FROG_DIAMOND").stream().anyMatch(r -> r.detail().equals("Lotus Atoll")));
+    }
+
+    @Test
     void markupBecomesStyles() {
         Book book = new Book(doc, library, new Search(doc, library));
         var text = Markup.read("Buy **16** of [[ENCHANTED_DIAMOND]] or [[#hub|the Hub]].", book);

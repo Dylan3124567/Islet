@@ -104,6 +104,7 @@ public class Tabs {
         int cols = editing ? Math.clamp((space - 10) / step, 2, 4) : space >= 2 * step - GAP ? 2 : 1;
         int width = cols * step - GAP;
         List<Entry> list = editing ? Order.all() : Order.shown();
+        int rowStep = screen.height < 275 ? SIZE : step;
 
         List<int[]> spots = new ArrayList<>();
         int col = 0;
@@ -111,7 +112,7 @@ public class Tabs {
         String group = null;
         for (Entry entry : list) {
             if (!editing && group != null && !entry.group().equals(group)) {
-                if (col != 0) y += step;
+                if (col != 0) y += rowStep;
                 col = 0;
                 y += GROUP;
             }
@@ -119,13 +120,23 @@ public class Tabs {
             spots.add(new int[] {col * step, y});
             if (++col == cols) {
                 col = 0;
-                y += step;
+                y += rowStep;
             }
         }
-        if (col != 0) y += step;
+        if (col != 0) y += rowStep;
         int height = editing ? y + 2 + 16 + 4 + 14 : y + 2 + 12;
+        if (height > screen.height - 4) {
+            //Custom button orders can create many partial rows. Reflow before hiding any buttons.
+            int rows = Math.max(1, (screen.height - (editing ? 54 : 18)) / SIZE);
+            cols = Math.max(cols, Math.ceilDiv(list.size(), rows));
+            width = cols * step - GAP;
+            for (int i = 0; i < spots.size(); i++)
+                spots.set(i, new int[]{i % cols * step, (editing ? HEAD : 0) + i / cols * SIZE});
+            y = (editing ? HEAD : 0) + Math.ceilDiv(list.size(), cols) * SIZE;
+            height = y + (editing ? 36 : 14);
+        }
 
-        int x0 = screen.leftPos - MARGIN - width - (editing ? 5 : 0);
+        int x0 = Math.max(editing ? 6 : 2, screen.leftPos - MARGIN - width - (editing ? 5 : 0));
         int top = Math.max(2, Math.min(screen.topPos, screen.height - height - 2));
         List<Placed> buttons = new ArrayList<>();
         for (int i = 0; i < list.size(); i++) buttons.add(new Placed(list.get(i), x0 + spots.get(i)[0], top + spots.get(i)[1]));

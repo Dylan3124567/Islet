@@ -144,7 +144,12 @@ public class Sync {
         if (!recipesAdded) {
             for (Kind kind : Kind.values()) {
                 var present = recipes.createRecipeLookup(Types.of(kind)).includeHidden().get().collect(Collectors.toSet());
-                List<Recipe> own = Items.recipes().stream().filter(recipe -> recipe.kind() == kind && !present.contains(recipe)).toList();
+                List<Recipe> own = new ArrayList<>();
+                for (Recipe recipe : Items.recipes()) if (recipe.kind() == kind && !present.contains(recipe)) own.add(recipe);
+                if (kind == Kind.OBTAIN) for (var ore : dylan.islet.world.Ores.values()) {
+                    Recipe page = new Recipe(kind, "", List.of(), List.of("ISLET_ORE_" + ore.name()), List.of(), List.of(), "");
+                    if (!present.contains(page)) own.add(page);
+                }
                 if (!own.isEmpty()) recipes.addRecipes(Types.of(kind), own);
             }
             recipesAdded = true;
@@ -170,6 +175,7 @@ public class Sync {
     private static List<ItemStack> listed() {
         List<ItemStack> list = new ArrayList<>();
         for (Entry entry : Items.entries()) if (entry.listed()) list.add(Items.shown(entry.stack()));
+        list.addAll(dylan.islet.world.Ores.stacks());
         return list;
     }
 }

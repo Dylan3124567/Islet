@@ -34,6 +34,7 @@ public class Islet implements ClientModInitializer {
         Items.setup();
         Textures.setup();
         Inventories.setup(); //before menus, so storage screens win over the plain ones
+        dylan.islet.menus.AccessoryBag.setup();
         Menus.setup();
         Hud.setup();
         Popups.setup();

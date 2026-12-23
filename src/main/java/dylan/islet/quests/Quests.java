@@ -1,5 +1,6 @@
 package dylan.islet.quests;
 
+import com.mojang.brigadier.arguments.StringArgumentType;
 import dylan.islet.Chat;
 import dylan.islet.Islet;
 import dylan.islet.Settings;
@@ -47,8 +48,18 @@ public class Quests {
                 }
                 pending = new QuestScreen(null);
                 return 1;
-            }))
+            })).then(ClientCommands.literal("npc")
+                .executes(run -> findNpc(""))
+                .then(ClientCommands.literal("clear").executes(run -> { Current.locate(null); return 1; }))
+                .then(ClientCommands.argument("query", StringArgumentType.greedyString())
+                    .executes(run -> findNpc(StringArgumentType.getString(run, "query")))))
         ));
+    }
+
+    private static int findNpc(String query) {
+        if (!settings.enabled) return 0;
+        pending = new QuestScreen(null, query);
+        return 1;
     }
 
     //the chat screen closes itself after a command, so the screen opens on the next tick

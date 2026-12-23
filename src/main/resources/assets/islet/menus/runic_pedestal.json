@@ -1,0 +1,5 @@
+{
+  "title": "^Run(?:ic|e) (?:Pedestal|Table)$",
+  "inventory": "true", "bar": true,
+  "blocks": [{"type": "pedestal"}]
+}

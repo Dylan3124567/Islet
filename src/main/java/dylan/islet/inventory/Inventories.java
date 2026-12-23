@@ -25,6 +25,7 @@ public class Inventories {
         Saved.setup();
         Keys.setup();
         ClientTickEvents.END_CLIENT_TICK.register(mc -> {
+            if (!Commands.awaitingStorage()) Commands.clearStorage();
             if (mc.player != null && mc.player.tickCount % 20 == 0 && Skyblock.on()) Pet.readTab(mc);
         });
 

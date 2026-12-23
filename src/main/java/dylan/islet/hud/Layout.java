@@ -47,15 +47,23 @@ public class Layout {
         return Math.max(1, Math.round(widget.height() * widget.place.scale));
     }
 
+    private static boolean besideHotbar(Widget widget) {
+        return widget instanceof Defense && widget.place.anchor == Anchor.BOTTOM
+            && widget.place.dx == widget.home.dx && widget.place.dy == widget.home.dy;
+    }
+
     public static int x(Widget widget, int screenWidth) {
         Place place = widget.place;
         int x = Math.round(place.anchor.x * (screenWidth - width(widget))) + place.dx;
+        if (besideHotbar(widget)) x = screenWidth / 2 + 96;
         return Mth.clamp(x, 0, Math.max(0, screenWidth - width(widget)));
     }
 
     public static int y(Widget widget, int screenHeight) {
         Place place = widget.place;
         int y = Math.round(place.anchor.y * (screenHeight - height(widget))) + place.dy + (place.anchor.y == 0 ? widget.lift() : 0);
+        if (besideHotbar(widget) && net.minecraft.client.Minecraft.getInstance().getWindow().getGuiScaledWidth() / 2 < 96 + width(widget))
+            y = screenHeight - 48 - height(widget);
         return Mth.clamp(y, 0, Math.max(0, screenHeight - height(widget)));
     }
 

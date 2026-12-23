@@ -366,6 +366,7 @@ public class Coop {
                 try {
                     Line line = GSON.fromJson(history.get(i), Line.class);
                     if (line == null || !line.valid()) continue;
+                    if (!line.translated.isEmpty()) Translate.put(line, line.translated);
                     if (!Relay.sameServer(settings.server, line.url)) {
                         line.url = "";
                         if (line.picture()) line.gone = !Files.isRegularFile(Pictures.file(line));

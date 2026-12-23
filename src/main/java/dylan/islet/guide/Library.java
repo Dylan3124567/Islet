@@ -1,25 +1,23 @@
 package dylan.islet.guide;
 
 import com.google.gson.JsonArray;
-import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
 import dylan.islet.Islet;
 import dylan.islet.items.Recipe;
 import dylan.islet.items.Recipes;
 import dylan.islet.items.Repo;
+import dylan.islet.items.Sources;
 import java.io.InputStreamReader;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Path;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.HashMap;
-import java.util.HashSet;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
-import java.util.zip.ZipFile;
 
 //the whole repo as the guide needs it: every item, who makes it, who uses it, the constants, and the order of play
 public class Library {
@@ -31,7 +29,8 @@ public class Library {
     public final Map<String, List<Recipe>> making = new HashMap<>();
     public final Map<String, List<Recipe>> using = new HashMap<>();
     public final Map<String, JsonObject> constants = new HashMap<>();
-    public final Set<String> bazaar = new HashSet<>();
+    public final Set<String> bazaar;
+    public final Sources sources;
     public final List<Info> ordered = new ArrayList<>(); //items and mobs in the order a player meets them
     public final List<Info> npcs = new ArrayList<>();
     public final Stages stages;
@@ -39,35 +38,27 @@ public class Library {
     public Library(Path zip, Stages stages) throws Exception {
         this.stages = stages;
         try (Repo repo = new Repo(zip)) {
+            bazaar = repo.bazaar();
+            sources = new Sources(repo, bazaar);
             for (String name : repo.names()) {
                 try {
                     items.put(name, Info.of(name, repo.item(name)));
+                    sources.lore(name, String.join(" ", items.get(name).lore));
                 } catch (Exception e) {
                     Islet.LOG.warn("guide skipped " + name + ": " + e);
                 }
             }
             for (String name : CONSTANTS) constants.put(name, repo.constant(name));
         }
-        readBazaar(zip);
         index();
         stages.assign(this);
         sort();
     }
 
-    //an array, which Repo.constant doesnt read
-    private void readBazaar(Path zip) throws Exception {
-        try (ZipFile file = new ZipFile(zip.toFile())) {
-            var entry = file.stream().filter(e -> e.getName().endsWith("constants/bazaarstocks.json")).findFirst();
-            if (entry.isEmpty()) return;
-            try (var in = new InputStreamReader(file.getInputStream(entry.get()), StandardCharsets.UTF_8)) {
-                for (JsonElement stock : JsonParser.parseReader(in).getAsJsonArray()) bazaar.add(stock.getAsJsonObject().get("id").getAsString());
-            }
-        }
-    }
-
     private void index() {
         List<Recipe> all = new ArrayList<>();
         for (Info info : items.values()) all.addAll(info.own);
+        sources.recipes(all, this::name);
         all.addAll(Recipes.essence(constant("essencecosts")));
         for (Recipe recipe : all) {
             for (String out : recipe.out()) making.computeIfAbsent(base(out), k -> new ArrayList<>()).add(recipe);

@@ -48,6 +48,8 @@ public class Split {
         if (above.length() + 1 + below.split(" ", 2)[0].length() < WRAP) return false;
         if (!Character.isLetterOrDigit(below.charAt(0)) && "+(\"'“*".indexOf(below.charAt(0)) < 0 && below.charAt(0) < 0xe000) return false;
         if (LABEL_LINE.matcher(below).matches()) return false;
+        //An area icon can be the last glyph on one line and its coloured name on the next.
+        if (Character.getType(above.charAt(above.length() - 1)) == Character.PRIVATE_USE) return true;
 
         Style last = style(a, false);
         Style next = style(b, true);

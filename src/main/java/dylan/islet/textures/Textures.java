@@ -91,7 +91,9 @@ public class Textures {
     public static Identifier model(ItemStack stack, Identifier current) {
         //without hypixels resource pack its items would be purple squares
         if (!hypixelPack && current != null && current.getNamespace().equals("hypixel_skyblock")) current = stack.getPrototype().get(DataComponents.ITEM_MODEL);
-        if (!settings.itemTextures || !Skyblock.on() || current == null || !current.getNamespace().equals("minecraft")) return current;
+        if (!settings.itemTextures || !Skyblock.on() || current == null) return current;
+        if (!current.getNamespace().equals("minecraft")
+                && !(current.getNamespace().equals("hypixel_skyblock") && "GRAPPLING_HOOK".equals(idOf(stack)))) return current;
         Identifier ours = find(stack);
         return ours == null ? current : ours;
     }

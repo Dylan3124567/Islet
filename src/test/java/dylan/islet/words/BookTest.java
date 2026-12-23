@@ -21,6 +21,13 @@ class BookTest {
     }
 
     @Test
+    void commaEndsAnAmountAndMissingBulletsStayAbsent() {
+        assertEquals("Tier #, upgrade at #.", key("Tier 5, upgrade at 1,250."));
+        Book book = Book.read("pt", new StringReader("{\"* §1Honeyhives §2refill §3#% §4faster.\":\"* §1Colmeias §2reabastecem §3#% §4mais rápido.\"}"));
+        assertEquals("Colmeias reabastecem 10% mais rápido.", book.find(runs("Honeyhives refill 10% faster.")).plain());
+    }
+
+    @Test
     void sameKeyForEveryAmountAndColor() {
         assertEquals("Grants §1+#* Strength §2for #s.", key("§7Grants §a+5❁ Strength §7for 10s."));
         assertEquals(key("§7Grants §a+5❁ Strength §7for 10s."), key("§8Grants§c +1,250.5\ue00d Strength§8 for 3s."));
@@ -92,6 +99,32 @@ class BookTest {
             for (String text : new String[] {"Zorp", "Zorp!", "Zorp.", "Zorp blim", "Zorp: +100", "Zorp blim, quop and vex", "Hey everyone come here!"}) {
                 assertNull(book.shape(runs(text), name -> name), language + " " + text);
             }
+        }
+    }
+
+    @Test
+    void partialWrappedDescriptionKeepsKnownSentences() {
+        Words.settings = new WordsSettings();
+        Words.reading(true);
+        Words.use(Book.read("pt", new StringReader("{\"Follow the path to the nearest village.\":\"Siga o caminho até a aldeia mais próxima.\"}")));
+        try {
+            var part = Split.paragraphs(List.of(Component.literal("Follow the path to the nearest"), Component.literal("village. New text here.")));
+            assertEquals(1, part.size());
+            assertEquals("Siga o caminho até a aldeia mais próxima. New text here.", Words.name(Split.join(part.getFirst()).text()).getString());
+        } finally {
+            Words.use(null);
+        }
+    }
+
+    @Test
+    void areaNameAfterWrappedIcon() {
+        List<Component> lines = List.of(Component.literal("§6This item will vanish from your"), Component.literal("§6inventory after leaving the §7\uE067"), Component.literal("§2Critter Safari§6!"));
+        var parts = Split.paragraphs(lines);
+        assertEquals(1, parts.size());
+        for (String language : List.of("pt_br", "es_es", "mk_mk", "ru_ru")) {
+            Runs translated = Book.open(language).find(Split.join(parts.getFirst()));
+            assertTrue(translated.plain().contains("\uE067"), language);
+            assertFalse(translated.plain().contains("will vanish"), language);
         }
     }
 

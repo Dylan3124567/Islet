@@ -44,6 +44,7 @@ public class Builder {
         this.screenWidth = screenWidth;
         this.cells = cells;
         this.title = title;
+        out.claim = Claim.find(title, cells);
         findState();
         for (Cell cell : cells) {
             if (cell.slot() == 48 && (title.equals("Auctions Browser") || title.startsWith("Auctions: "))
@@ -160,6 +161,7 @@ public class Builder {
 
     //named slots in the top or bottom row that holds the buttons, they go in the footer
     public List<Cell> takeBar() {
+        if (out.pedestal != null) return takeRest(false);
         List<Cell> taken = new ArrayList<>();
         for (Cell cell : cells) {
             if (used.contains(cell.slot()) || cell.air() || cell.blank() || !chromeRows().contains(cell.row())) continue;
@@ -193,6 +195,7 @@ public class Builder {
 
     public Block make(JsonObject spec) {
         String type = spec.get("type").getAsString();
+        if (type.equals("pedestal") && cells.size() == 54) return new Pedestal(this);
         if (type.equals("fixed")) return new Fixed(this, spec);
         if (type.equals("stat")) return Stat.of(this, spec);
         if (type.equals("lines")) return Lines.of(this, spec);
@@ -211,6 +214,7 @@ public class Builder {
     }
 
     public Block block(String type, JsonObject spec, List<Cell> picked) {
+        if (type.equals("mountain")) return new Mountain(picked);
         return type.equals("grid") ? new Grid(spec, picked) : new Cards(spec, picked, available() - 2 * MARGIN);
     }
 
@@ -354,9 +358,10 @@ public class Builder {
             band.controls(title.equals("SkyBlock Menu"), searchable);
             return;
         }
+        int right = out.claimControl(out.width - MARGIN, 2);
         if (!searchable) return;
-        int room = out.width - MARGIN - 84 - Look.width(Look.server(out.title == null ? title : out.title)) - 16;
-        if (room >= 0) out.search = new Rect(out.width - MARGIN - 84, 3, 84, 12);
+        int room = right - 84 - Look.width(Look.server(out.title == null ? title : out.title)) - 16;
+        if (room >= 0) out.search = new Rect(right - 84, 3, 84, 12);
     }
 
     private String pages() {

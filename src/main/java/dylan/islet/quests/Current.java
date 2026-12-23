@@ -19,6 +19,7 @@ public class Current {
 
     private static List<Objectives.Seen> seen = List.of();
     private static List<Goal> goals = List.of();
+    private static boolean showingTip, tipsEnabled;
     private static String announced = "", builtIsland;
     private static int wrongFor, remaining;
 
@@ -28,6 +29,20 @@ public class Current {
 
     public static boolean any() {
         return !goals.isEmpty();
+    }
+
+    //NPC directions temporarily take the compass without editing the player's pins.
+    public static Npc located() {
+        return Progress.now().locating;
+    }
+
+    public static void locate(Npc npc) {
+        Progress.now().locating = java.util.Objects.equals(located(), npc) ? null : npc;
+        invalidate();
+    }
+
+    public static boolean showingTip() {
+        return showingTip;
     }
 
     static void invalidate() {
@@ -77,17 +92,30 @@ public class Current {
             announced = "";
             builtIsland = null;
         }
-        if (here.equals(builtIsland)) return;
+        boolean tips = Quests.settings != null && Quests.settings.recommendations;
+        if (here.equals(builtIsland) && tips == tipsEnabled) return;
+        tipsEnabled = tips;
+        showingTip = false;
         wrongFor = 0;
         Progress progress = Progress.now();
         Quest pinned = Catalog.quest(progress.tracked);
-        if (pinned != null) {
+        Npc npc = located();
+        if (npc != null) {
+            goals = List.of(new Goal(npc.name(), "", toward(npc, here, Double.NaN), null));
+        } else if (pinned != null) {
             List<Goal> out = new ArrayList<>();
             out.add(tracked(pinned, here, true));
             for (String id : progress.extraPins) out.add(tracked(Catalog.quest(id), here, true));
             goals = List.copyOf(out);
         } else {
             Goal goal = automatic(progress, here);
+            if (goal == null && tips) {
+                Quest next = progress.recommend(here);
+                if (next != null) {
+                    goal = tracked(next, here, false);
+                    showingTip = true;
+                }
+            }
             goals = goal == null ? List.of() : List.of(goal);
         }
         builtIsland = here;
@@ -109,6 +137,9 @@ public class Current {
             return tracked(match.quest(), here, false);
         }
         if (other == null) return null;
+        String island = Objectives.destination(other.text());
+        if (!island.isEmpty() && !island.equals(here))
+            return new Goal(other.text(), "", route(Catalog.islandName(island), island, here, other.arrow()), null);
         Npc npc = Objectives.npcIn(other.text(), here);
         Target target = npc == null ? arrow(other.text(), other.arrow()) : toward(npc, here, other.arrow());
         return new Goal(other.text(), "", target, null);
@@ -118,6 +149,7 @@ public class Current {
         Learn.reset();
         seen = List.of();
         goals = List.of();
+        showingTip = false;
         announced = "";
         builtIsland = null;
         remaining = wrongFor = 0;
@@ -137,7 +169,7 @@ public class Current {
             }
         }
         Npc npc = stop == null ? Catalog.npc(quest.npc(), quest.island()) : stop.destination(quest.island());
-        Target target = npc == null ? travel(stop, here, arrow) : toward(npc, here, arrow);
+        Target target = npc == null ? travel(quest, step, here, arrow) : toward(npc, here, arrow);
         Progress.State state = Progress.now().quests.get(quest.id());
         if (state != null && state.objective == step && !state.lastCount.isEmpty() && !text.contains("/"))
             text += " (" + state.lastCount + ")";
@@ -149,11 +181,23 @@ public class Current {
     }
 
     //A travel step needs a portal until arrival, then no further position.
-    private static Target travel(Quest.Step stop, String here, double arrow) {
-        if (stop == null) return null;
-        String to = stop.island();
-        if (to == null || to.equals(here)) return arrow(stop.text(), arrow);
-        return route(Catalog.islandName(to), to, here, arrow);
+    private static Target travel(Quest quest, int step, String here, double arrow) {
+        if (step < 0) return null;
+        Quest.Step stop = quest.steps().get(step);
+        String to = quest.area(step);
+        //Levels, crafting and roaming collectibles have no fixed island requirement.
+        boolean anywhere = stop.island() == null && (stop.text().startsWith("Reach ") || stop.text().startsWith("Craft ")
+            || quest.id().equals("fairy_souls") || stop.text().equals("Defeat the boss"));
+        if (!anywhere && !to.equals(here) && !to.isEmpty()) return route(Catalog.islandName(to), to, here, arrow);
+        return arrow(stop.text(), arrow);
+    }
+
+    public static String location(Goal goal) {
+        Quest quest = goal.quest();
+        int step = quest == null ? -1 : Progress.now().next(quest);
+        if (step >= 0) return quest.location(step);
+        String destination = Objectives.destination(goal.text());
+        return destination.isEmpty() ? Hud.stats.location : Catalog.islandName(destination);
     }
 
     static Target toward(Npc npc, String here, double arrow) {

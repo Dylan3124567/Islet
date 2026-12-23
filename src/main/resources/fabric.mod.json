@@ -13,6 +13,7 @@
     "client": [
       "dylan.islet.Islet"
     ],
+    "jade": ["dylan.islet.world.OreTooltip"],
     "jei_mod_plugin": [
       "dylan.islet.items.jei.IsletJei"
     ]

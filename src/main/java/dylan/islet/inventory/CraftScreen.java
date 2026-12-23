@@ -23,17 +23,23 @@ public class CraftScreen extends AbstractContainerScreen<ChestMenu> {
     private static final int GREEN = 0xFF40B040;
     private static final int GRAY = 0xFF8B8B8B;
     private Craft.Placement placement;
+    private QuickMoves moves;
+    private boolean loaded;
 
     public CraftScreen(ChestMenu menu, Inventory inventory, Component title) {
         super(menu, inventory, title, Frame.W, Frame.H);
         placement = Craft.take();
+        if (placement != null) moves = placement.moves();
     }
 
     //Only a full sync of the expected crafting table can consume this gesture.
     public void contents() {
+        if (menu.getRowCount() != 6 || menu.getContainer().isEmpty()) return;
+        loaded = true;
+        if (moves != null) moves.apply(this, GRID);
         Craft.Placement click = placement;
         cancelPlacement();
-        if (click == null || !Craft.fresh() || menu.getRowCount() != 6 || menu.getContainer().isEmpty()) return;
+        if (click == null || !Craft.fresh() || click.cell() < 0 || click.pick().carried().isEmpty()) return;
         Slot target = menu.getSlot(GRID[click.cell()]);
         if (!target.hasItem() && target.mayPlace(click.pick().carried()) && click.pick().send(this))
             slotClicked(target, target.index, click.button(), ContainerInput.PICKUP);
@@ -42,17 +48,18 @@ public class CraftScreen extends AbstractContainerScreen<ChestMenu> {
     private void cancelPlacement() {
         if (placement != null) Pickup.clear(this);
         placement = null;
+        moves = null;
     }
 
     @Override
     protected void containerTick() {
         super.containerTick();
-        if (placement != null && !Craft.fresh()) cancelPlacement();
+        if (moves != null && !moves.valid()) cancelPlacement();
     }
 
     @Override
     public boolean keyPressed(KeyEvent event) {
-        cancelPlacement();
+        if (event.isEscape() || minecraft.options.keyInventory.matches(event)) cancelPlacement();
         return super.keyPressed(event);
     }
 
@@ -123,6 +130,7 @@ public class CraftScreen extends AbstractContainerScreen<ChestMenu> {
             if (stack.is(Items.BARRIER)) g.fill(slot.x, slot.y, slot.x + 16, slot.y + 16, 0xAAC6C6C6); //no recipe, the barrier is only a sign
         }
         Frame.gear(g, font, leftPos, topPos, mouseX, mouseY, true);
+        if (moves != null) moves.draw(g, this, true);
     }
 
     @Override
@@ -135,6 +143,15 @@ public class CraftScreen extends AbstractContainerScreen<ChestMenu> {
 
     @Override
     public boolean mouseClicked(MouseButtonEvent event, boolean doubled) {
+        if (!loaded && QuickMoves.shift(event)) {
+            Slot slot = QuickMoves.playerSlot(this, event);
+            if (slot != null && (placement == null || placement.pick().carried().isEmpty())) {
+                if (moves == null || !moves.valid()) moves = new QuickMoves();
+                moves.deposit(slot);
+            }
+            return true;
+        }
+        if (!loaded && moves != null && (!moves.empty() || placement != null && !placement.pick().carried().isEmpty())) return true;
         cancelPlacement();
         var spot = hoveredSlot == null ? Frame.at(leftPos, topPos, event.x(), event.y(), true) : null;
         if (spot != null && event.button() == 1) return Frame.click(spot);

@@ -132,6 +132,7 @@ public class Frame {
     //items and pictures of the spots that arent slots of the menu. relative to the panel, mouse is absolute
     public static void gear(GuiGraphicsExtractor g, Font font, int left, int top, int mouseX, int mouseY, boolean worn) {
         Minecraft mc = Minecraft.getInstance();
+        if (!worn) Ui.slot(g, col(4), row(3));
         if (worn) {
             for (int i = 0; i < 4; i++) item(g, font, mc.player.getItemBySlot(WORN[i]), armor(i), null);
             item(g, font, mc.player.getOffhandItem(), offhand(), null);
@@ -173,6 +174,7 @@ public class Frame {
 
     public static int[] place(Spot spot) {
         return switch (spot.kind()) {
+            case "trash" -> new int[] {col(4), row(3)};
             case "armor" -> armor(spot.index());
             case "offhand" -> offhand();
             case "quick" -> quick(spot.index());
@@ -197,6 +199,7 @@ public class Frame {
             if (over(left, top, quick(i), mouseX, mouseY)) return new Spot("quick", i);
         }
         if (!worn) {
+            if (over(left, top, new int[]{col(4), row(3)}, mouseX, mouseY)) return new Spot("trash", 0);
             for (int i = 0; i < 9; i++) {
                 if (over(left, top, grid(i), mouseX, mouseY)) return new Spot("craft", i);
             }

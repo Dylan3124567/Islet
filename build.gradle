@@ -12,11 +12,24 @@ repositories {
     }
 }
 
+configurations { xaero }
+
 dependencies {
     minecraft "com.mojang:minecraft:${project.minecraft}"
     implementation "net.fabricmc:fabric-loader:${project.loader}"
     implementation "net.fabricmc.fabric-api:fabric-api:${project.fabricApi}"
     compileOnly "maven.modrinth:jei:${project.jei}-fabric"
+    // Optional overlays. Use the instance's jars for offline development.
+    if (project.hasProperty('isletMods')) {
+        compileOnly fileTree(isletMods) { include 'Jade-*.jar', 'DistantHorizons-*.jar' }
+        xaero fileTree(isletMods) { include 'xaerominimap-*.jar' }
+    } else {
+        compileOnly 'maven.modrinth:jade:71CTWqdE'
+        compileOnly 'maven.modrinth:distanthorizons:IhoXrCRh'
+        xaero 'maven.modrinth:xaeros-minimap:nlWMQvIZ'
+    }
+    compileOnly configurations.xaero.incoming.files
+    compileOnly files(provider { zipTree(configurations.xaero.singleFile).matching { include 'META-INF/jars/xaerolib-*.jar' }.files })
 
     localRuntime "maven.modrinth:jei:${project.jei}-fabric"
     localRuntime "maven.modrinth:mezzconfig:${project.mezzconfig}"
@@ -55,5 +68,6 @@ java {
 compileJava.options.encoding = 'UTF-8'
 
 test {
+    maxHeapSize = '1536m'
     useJUnitPlatform()
 }

@@ -40,6 +40,7 @@ public class WindowEditor extends Screen {
     private static final EnumMap<Group, Position> saved = new EnumMap<>(Group.class);
     private static final Position DEFAULT = new Position(0, 0, 100);
     public static MenuScreen auction;
+    public static double[] transitionCursor;
 
     static {
         var json = Settings.read(FILE);
@@ -80,11 +81,16 @@ public class WindowEditor extends Screen {
         public double mouseY(double raw) { return (raw - y) / scale; }
     }
 
+    public static AbstractContainerScreen<?> shown(Screen screen) {
+        if (screen instanceof AbstractSignEditScreen) return auction;
+        if (screen instanceof MenuScreen.SearchWait wait) return wait.browser();
+        return screen instanceof AbstractContainerScreen<?> container ? container : StorageScreen.shown(screen);
+    }
+
     public static Transform transform(Screen screen) {
         if (screen == null || saved.isEmpty() || screen.width <= 0 || screen.height <= 0) return Transform.NONE;
-        if (screen instanceof AbstractSignEditScreen && auction != null) screen = auction;
-        StorageScreen storage = StorageScreen.shown(screen);
-        if (storage != null) screen = storage;
+        var container = shown(screen);
+        if (container != null) screen = container;
         Group group = screen instanceof MenuScreen ? Group.MENUS
             : screen instanceof InventoryScreen && Skyblock.on() && Inventories.inventory.revamp || screen instanceof CraftScreen ? Group.INVENTORY
             : screen instanceof StorageScreen || screen instanceof SackScreen ? Group.STORAGE

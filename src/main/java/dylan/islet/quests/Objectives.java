@@ -22,7 +22,7 @@ public class Objectives {
     private static final Pattern COUNT = Pattern.compile("[\\[(]?\\d+\\s*/\\s*\\d+[\\])]?");
     private static final Pattern PROGRESS = Pattern.compile("(.+?)(?:\\s*:\\s*|\\s+|(?=[\\[(]))[\\[(]?(\\d{1,6})\\s*/\\s*([1-9]\\d{0,5})[\\])]?");
     private static final Pattern ACTION = Pattern.compile("(?i)^(?:talk to|speak to|return to|visit|meet|give|bring|deliver|show|find|help)\\s+");
-    private static final Pattern BADGE = Pattern.compile("\\p{Co}\\s*|\\.$");
+    private static final Pattern BADGE = Pattern.compile("[\\p{Co}⏣ф]\\s*|[.!]$");
     private static final String ARROWS = "↑↗→↘↓↙←↖"; //clockwise from straight ahead
     private static final int MAX = 4;
 
@@ -73,7 +73,7 @@ public class Objectives {
 
     static String key(String text) {
         Matcher count = PROGRESS.matcher(text.trim());
-        return Catalog.key(BADGE.matcher(count.matches() ? count.group(1) : text).replaceAll(""));
+        return Catalog.key(BADGE.matcher(count.matches() ? count.group(1) : text.trim()).replaceAll("")).replace('’', '\'');
     }
 
     //A boss bar may supply the count while only the sidebar has the arrow.
@@ -94,9 +94,22 @@ public class Objectives {
         if (match == null || match.step() != 0 || match.stop().npc().isEmpty()) return match;
         Quest quest = match.quest();
         int next = Progress.now().next(quest);
+        //The End switches straight from 4/5 to the original greeting without a completion banner.
+        if (quest.id().equals("lone_adventurer") && next == 1) {
+            String last = Progress.now().state(quest.id()).lastCount;
+            if (last.equals("4/5") || last.equals("5/5")) return new Match(quest, 2, "");
+        }
         if (quest.ordered() && next >= 2 && quest.steps().get(next).npc().equals(match.stop().npc())
             && quest.steps().get(next).place() == null) return new Match(quest, next, "");
         return match;
+    }
+
+    static String destination(String text) {
+        String key = key(text);
+        if (!key.startsWith("travel to ") && !key.startsWith("visit ") && !key.startsWith("go to ")) return "";
+        String name = key.substring(key.startsWith("travel to ") ? 10 : 6);
+        String island = Catalog.islandId(name);
+        return !island.isEmpty() || !name.startsWith("the ") ? island : Catalog.islandId(name.substring(4));
     }
 
     //Only an entire step or an explicit server label can identify a quest. A shared NPC cannot.

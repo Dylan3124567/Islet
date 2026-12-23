@@ -10,10 +10,13 @@ import java.net.http.HttpRequest;
 import java.net.http.HttpResponse;
 import java.nio.charset.StandardCharsets;
 import java.time.Duration;
+import java.util.regex.Pattern;
 import net.minecraft.client.Minecraft;
 
 //Only the recipient translates. Either player can keep the text away from MyMemory.
 public class Translate {
+    //Some translation memory hits contain fragments of XLIFF from unrelated documents.
+    private static final Pattern XLIFF = Pattern.compile("(?i)(?:<|&(?:amp;)?lt;)/?(?:g|ph|x|bpt|ept|it|bx|ex|mrk)(?:\\s|/?>|/?&(?:amp;)?gt;)");
     public static String url = "https://api.mymemory.translated.net/get"; //the test has its own
     private static final long REST = 3_600_000; //ms, when todays 5000 letters are used up
     private static long until;
@@ -93,14 +96,30 @@ public class Translate {
             String text = json.getAsJsonObject("responseData").get("translatedText").getAsString();
             if (text.startsWith("MYMEMORY WARNING")) until = System.currentTimeMillis() + REST;
             if (out() || json.get("responseStatus").getAsInt() != 200) return;
-            put(line, text.replace("&#39;", "'").replace("&quot;", "\"").replace("&lt;", "<").replace("&gt;", ">").replace("&amp;", "&"));
+            accept(line, json, text, mine());
         } catch (RuntimeException e) {
             Islet.LOG.warn("the translator said something odd", e);
         }
     }
 
-    private static void put(Line line, String text) {
-        String clean = Line.clean(text);
-        if (!clean.equalsIgnoreCase(line.text)) line.translated = clean;
+    static void accept(Line line, JsonObject json, String text, String target) {
+        put(line, decode(text));
+        if (!line.translated.isEmpty() || !(json.get("matches") instanceof com.google.gson.JsonArray matches)) return;
+        // Only use alternatives for this exact message and target, never a similar sentence.
+        for (var value : matches) {
+            if (!(value instanceof JsonObject hit) || !hit.has("segment") || !hit.has("target") || !hit.has("translation")) continue;
+            if (!line.text.equalsIgnoreCase(hit.get("segment").getAsString()) || !target.equalsIgnoreCase(hit.get("target").getAsString())) continue;
+            put(line, decode(hit.get("translation").getAsString()));
+            if (!line.translated.isEmpty()) return;
+        }
+    }
+
+    private static String decode(String text) {
+        return text.replace("&#39;", "'").replace("&quot;", "\"").replace("&lt;", "<").replace("&gt;", ">").replace("&amp;", "&");
+    }
+
+    static void put(Line line, String text) {
+        String clean = XLIFF.matcher(text).find() ? "" : Line.clean(text);
+        line.translated = clean.equalsIgnoreCase(line.text) ? "" : clean;
     }
 }

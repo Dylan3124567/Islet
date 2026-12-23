@@ -28,6 +28,7 @@ public class Cards implements Block {
     private final boolean real;
     private final boolean reserve;
     private final boolean levels;
+    private final boolean milestones;
     private final int stats;
     private final int accent;
     private final String value;
@@ -51,6 +52,7 @@ public class Cards implements Block {
         real = spec.has("real");
         reserve = spec.has("reserve");
         levels = spec.has("levels");
+        milestones = spec.has("milestones");
         desc = !compact && (!spec.has("desc") || spec.get("desc").getAsBoolean());
         stats = spec.has("stats") ? spec.get("stats").getAsInt() : 0;
         accent = spec.has("accent") ? Look.dye(spec.get("accent").getAsString()) : 0;
@@ -60,12 +62,13 @@ public class Cards implements Block {
         value = spec.has("value") ? spec.get("value").getAsString() : "";
         center = spec.has("center");
         empty = spec.has("empty") ? Look.tr(spec.get("empty").getAsString()) : "";
-        names = shownNames(cells);
+        boolean skills = spec.has("skills");
+        names = skills ? cells.stream().map(Rank::skill).toArray(String[]::new) : shownNames(cells);
         purse = value.equals("price") || value.equals("auto") ? Money.purse() : -1;
         cardW = spec.has("cardWidth") ? spec.get("cardWidth").getAsInt() : needed();
         cardH = spec.has("cardHeight") ? spec.get("cardHeight").getAsInt() : compact ? 20 : bars ? 32 : itemCosts() ? 36 : 26;
         int want = Math.max(1, Math.min(spec.has("columns") ? spec.get("columns").getAsInt() : 2, cells.size()));
-        while (want > 1 && want * ((fill ? 64 : cardW) + GAP) - GAP > screenWidth) want--;
+        while (want > 1 && want * ((milestones ? 145 : skills ? 125 : fill ? 64 : cardW) + GAP) - GAP > screenWidth) want--;
         cols = want;
         int all = (cells.size() + cols - 1) / cols;
         shown = spec.has("visible") ? reserve ? spec.get("visible").getAsInt() : Math.min(all, spec.get("visible").getAsInt()) : all;
@@ -210,6 +213,7 @@ public class Cards implements Block {
     }
 
     private Piece card(int index, Cell cell, Rect rect, List<Rect> texts) {
+        if (milestones && !tight) return milestone(cell, rect);
         Progress progress = bars && !tight ? Progress.of(cell.lore()) : null;
         String name = names[index];
         String level = null;
@@ -284,6 +288,35 @@ public class Cards implements Block {
                 Look.progress(g, textX, rect.y() + rect.h() - 9, avail - progressW - 3, progress.fraction());
             } else if (subtitle) {
                 g.text(font, line, textX, rect.y() + 14, Look.SECONDARY, false);
+            }
+        };
+    }
+
+    private Piece milestone(Cell cell, Rect rect) {
+        String name = Look.server(cell.name());
+        String lore = String.join(" ", cell.lore()).toLowerCase(java.util.Locale.ROOT);
+        boolean claimed = lore.contains("already claimed") || lore.contains("have claimed") || lore.contains("reward claimed")
+            || cell.lore().stream().anyMatch(line -> line.strip().matches("(?i)claimed!?"));
+        boolean claim = !claimed && Claim.action(cell) != null;
+        boolean locked = lore.contains("not unlocked") || lore.contains("locked!") || lore.contains("not reached");
+        Progress progress = Progress.of(cell.lore());
+        String reward = find(cell, "(?i)^.*Combat (?:XP|EXP).*");
+        if (reward == null) reward = find(cell, "(?i)^(?:\\+|.*Health|.*SkyBlock XP).*");
+        String shown = Look.server(orEmpty(reward));
+        String status = claim ? Look.tr("islet.menus.bestiary.claim") : claimed ? Look.tr("islet.menus.bestiary.claimed")
+            : progress != null ? progress.text() : locked ? Look.tr("islet.inventory.storage.locked") : "";
+        int stripe = claim ? 0xffffc54a : claimed ? 0xff388e61 : 0xff6f7e91;
+        int x = rect.x() + SIDE - 3;
+        int room = rect.w() - SIDE;
+        return (g, font, mx, my) -> {
+            Ui.card(g, rect.x(), rect.y(), rect.w(), rect.h(), rect.has(mx, my), !locked);
+            g.fill(rect.x() + 1, rect.y() + 1, rect.x() + 4, rect.y() + rect.h() - 1, stripe);
+            Look.text(g, font, name, x, rect.y() + 4, room);
+            g.text(font, Look.fit(font, shown, room), x, rect.y() + 15, Look.SECONDARY, false);
+            g.text(font, Look.fit(font, status, room), x, rect.y() + 26, claim ? Look.GOLD : Look.SECONDARY, false);
+            if (!claimed && !claim && progress != null) {
+                int label = font.width(status) + 5;
+                Look.progress(g, x + label, rect.y() + 27, room - label, progress.fraction());
             }
         };
     }

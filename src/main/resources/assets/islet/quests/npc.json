@@ -6,13 +6,9 @@
   "island": "mining_2",
   "npc": "Lapis Miner",
   "story": "The Lapis Miner wants a lapis pickaxe, and it is used up when you hand it over.",
-  "npcs": [
-   "Lapis Miner"
-  ],
+  "npcs": ["Lapis Miner"],
   "place": "Lapis Quarry",
-  "requires": [
-   "Visit the Lapis Quarry"
-  ],
+  "requires": ["Visit the Lapis Quarry"],
   "steps": [
    {
     "text": "Talk to the Lapis Miner",
@@ -24,7 +20,8 @@
    },
    {
     "text": "Give the Lapis Miner a Lapis Pickaxe",
-    "npc": "Lapis Miner"
+    "npc": "Lapis Miner",
+    "objectives": ["Give the Lapis Miner the Lapis Pickaxe"]
    }
   ],
   "rewards": [
@@ -42,7 +39,8 @@
    {
     "text": "5 SkyBlock XP"
    }
-  ]
+  ],
+  "ordered": true
  },
  {
   "id": "redstone_maniac",
@@ -124,32 +122,40 @@
   "island": "combat_1",
   "npc": "Shaggy",
   "story": "Shaggy wants you to bring Arachne out of hiding.",
-  "npcs": [
-   "Shaggy"
-  ],
+  "npcs": ["Shaggy"],
   "place": "Grandma's House, Arachne's Sanctuary",
-  "requires": [
-   "Visit Spider's Den"
-  ],
+  "requires": ["Visit Spider's Den"],
   "steps": [
    {
     "text": "Talk to Shaggy in Grandma's House",
-    "npc": "Shaggy"
+    "npc": "Shaggy",
+    "objectives": ["Talk to Shaggy"]
+   },
+   {
+    "text": "Kill an Arachne's Keeper",
+    "npc": "",
+    "place": "Arachne's Sanctuary",
+    "at": [-282, 47, -190]
    },
    {
     "text": "Summon Arachne with 4 Arachne's Callings or an Arachne Crystal",
-    "npc": ""
+    "npc": "",
+    "place": "Arachne's Sanctuary",
+    "at": [-282, 47, -190],
+    "objectives": ["Summon Arachne"]
    },
    {
     "text": "Talk to Shaggy again",
-    "npc": "Shaggy"
+    "npc": "Shaggy",
+    "objectives": ["Return to Shaggy"]
    }
   ],
   "rewards": [
    {
     "text": "Access to the Arachne Crystal shop"
    }
-  ]
+  ],
+  "ordered": true
  },
  {
   "id": "arachnes_web",
@@ -158,25 +164,25 @@
   "island": "combat_1",
   "npc": "Spider Tamer",
   "story": "The Spider Tamer pays you in spider essence for helping against Arachne.",
-  "npcs": [
-   "Spider Tamer"
-  ],
+  "npcs": ["Spider Tamer"],
   "place": "Arachne's Sanctuary",
-  "requires": [
-   "Visit Spider's Den"
-  ],
+  "requires": ["Visit Spider's Den"],
   "steps": [
    {
     "text": "Talk to the Spider Tamer in Arachne's Sanctuary",
-    "npc": "Spider Tamer"
+    "npc": "Spider Tamer",
+    "objectives": ["Talk to the Spider Tamer", "Talk to Spider Tamer"]
    },
    {
     "text": "Help kill Arachne",
-    "npc": ""
+    "npc": "",
+    "place": "Arachne's Sanctuary",
+    "at": [-282, 47, -190]
    },
    {
     "text": "Talk to the Spider Tamer again",
-    "npc": "Spider Tamer"
+    "npc": "Spider Tamer",
+    "objectives": ["Return to the Spider Tamer"]
    }
   ],
   "rewards": [
@@ -186,7 +192,8 @@
    {
     "text": "Access to the Spider Essence shop"
    }
-  ]
+  ],
+  "ordered": true
  },
  {
   "id": "marco_artist",
@@ -195,25 +202,24 @@
   "island": "hub",
   "npc": "Marco",
   "story": "Marco in the Flower House needs red flowers for his paintings.",
-  "npcs": [
-   "Marco"
-  ],
+  "npcs": ["Marco"],
   "place": "Flower House",
-  "requires": [
-   "Visit the Hub Island"
-  ],
+  "requires": ["Visit the Hub Island"],
   "steps": [
    {
     "text": "Talk to Marco in the Flower House",
-    "npc": "Marco"
+    "npc": "Marco",
+    "objectives": ["Talk to Marco"]
    },
    {
     "text": "Pick 5 rose red from the flowers outside",
-    "npc": ""
+    "npc": "",
+    "objectives": ["Collect Rose Red", "Collect 5 Rose Red"]
    },
    {
     "text": "Give Marco the rose red",
-    "npc": "Marco"
+    "npc": "Marco",
+    "objectives": ["Give Marco 5 Rose Red", "Return to Marco"]
    }
   ],
   "rewards": [
@@ -223,7 +229,8 @@
    {
     "text": "Canvas Room access"
    }
-  ]
+  ],
+  "ordered": true
  },
  {
   "id": "carpentry",
@@ -232,21 +239,19 @@
   "island": "hub",
   "npc": "Carpenter",
   "story": "The Carpenter wants wool and gives you carpentry in return.",
-  "npcs": [
-   "Carpenter"
-  ],
+  "npcs": ["Carpenter"],
   "place": "Foraging Camp",
-  "requires": [
-   "Visit the Hub Island"
-  ],
+  "requires": ["Visit the Hub Island"],
   "steps": [
    {
     "text": "Talk to the Carpenter at the Foraging Camp",
-    "npc": "Carpenter"
+    "npc": "Carpenter",
+    "objectives": ["Talk to the Carpenter", "Talk to Carpenter"]
    },
    {
     "text": "Give him 64 white wool",
-    "npc": "Carpenter"
+    "npc": "Carpenter",
+    "objectives": ["Give the Carpenter Wool", "Give the Carpenter 64 Wool"]
    }
   ],
   "rewards": [
@@ -256,7 +261,8 @@
    {
     "text": "Carpentry Table recipe"
    }
-  ]
+  ],
+  "ordered": true
  },
  {
   "id": "safety_first",

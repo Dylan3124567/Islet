@@ -23,6 +23,6 @@ public record Recipe(Kind kind, String source, List<String> in, List<String> out
     }
 
     public enum Kind {
-        CRAFTING, FORGE, SHOP, TRADE, DROPS, UPGRADE, ESSENCE
+        CRAFTING, FORGE, SHOP, TRADE, DROPS, UPGRADE, ESSENCE, OBTAIN
     }
 }

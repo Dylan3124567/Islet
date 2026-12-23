@@ -1,6 +1,8 @@
 package dylan.islet.quests;
 
 import com.mojang.blaze3d.platform.InputConstants;
+import dylan.islet.guide.Book;
+import dylan.islet.guide.Guide;
 import dylan.islet.items.Items;
 import dylan.islet.words.Words;
 import java.util.ArrayList;
@@ -38,6 +40,11 @@ public class QuestScreen extends Screen {
     }
 
     private final Screen parent;
+    private final boolean finder;
+    private Book book;
+    private List<Npc> npcs = List.of();
+    private Quest recommendation;
+    private int cursor;
     private final Map<String, ItemStack> icons = new HashMap<>();
     private final List<Hit> hits = new ArrayList<>();
     private EditBox search;
@@ -53,8 +60,14 @@ public class QuestScreen extends Screen {
     private int tipX, tipY;
 
     public QuestScreen(Screen parent) {
-        super(Component.translatable("islet.quests.title"));
+        this(parent, null);
+    }
+
+    public QuestScreen(Screen parent, String npcQuery) {
+        super(Component.translatable(npcQuery == null ? "islet.quests.title" : "islet.quests.npcs"));
         this.parent = parent;
+        finder = npcQuery != null;
+        if (finder) query = Catalog.key(npcQuery);
     }
 
     @Override
@@ -72,8 +85,10 @@ public class QuestScreen extends Screen {
         detailX = listX + listW + PAD;
         detailW = left + w - PAD - detailX;
 
-        search = new EditBox(font, left + w - 120 - PAD + 4, top + 7, 112, 10, Component.translatable("islet.quests.search"));
-        search.setHint(Component.translatable("islet.quests.search"));
+        Component hint = Component.translatable(finder ? "islet.quests.findNpc" : "islet.quests.search");
+        search = new EditBox(font, left + w - 120 - PAD + 4, top + 7, 112, 10, hint);
+        search.setHint(hint);
+        search.setMaxLength(100);
         search.setBordered(false);
         search.setValue(query);
         search.setResponder(text -> {
@@ -84,6 +99,11 @@ public class QuestScreen extends Screen {
         addRenderableWidget(search);
 
         profile = Progress.now();
+        if (finder) {
+            Guide.start();
+            refresh();
+            return;
+        }
         if (Catalog.categories().contains(profile.lastCategory)) category = profile.lastCategory;
         selected = profile.lastQuest.isEmpty() ? profile.tracked : profile.lastQuest;
         refresh();
@@ -93,11 +113,20 @@ public class QuestScreen extends Screen {
     }
 
     private void refresh() {
+        if (finder) {
+            book = Guide.book();
+            cursor = 0;
+            npcs = NpcSearch.find(query, Current.island(), book);
+            clampScroll();
+            return;
+        }
+        recommendation = Quests.settings.recommendations ? profile.recommend(Current.island()) : null;
         List<Quest> out = new ArrayList<>();
         for (Quest quest : Catalog.quests()) {
             if (query.isEmpty() ? category.equals(ALL) || quest.category().equals(category) : matches(quest)) out.add(quest);
         }
         if (category.equals(ALL) && query.isEmpty()) {
+            if (recommendation != null && out.remove(recommendation)) out.addFirst(recommendation);
             for (Goal goal : Current.goals().reversed()) {
                 if (goal.quest() != null && out.remove(goal.quest())) out.addFirst(goal.quest());
             }
@@ -105,6 +134,10 @@ public class QuestScreen extends Screen {
         shown = out;
         if (indexOf(selected) < 0 && !out.isEmpty()) select(out.get(0).id());
         clampScroll();
+    }
+
+    boolean recommended(Quest quest) {
+        return quest == recommendation && profile.next(quest) >= 0 && !profile.pinned(quest.id());
     }
 
     private boolean matches(Quest quest) {
@@ -150,7 +183,7 @@ public class QuestScreen extends Screen {
     }
 
     private void clampScroll() {
-        listGoal = Math.clamp(listGoal, 0, Math.max(0, shown.size() * ROW - (bodyBottom - bodyTop)));
+        listGoal = Math.clamp(listGoal, 0, Math.max(0, (finder ? npcs.size() : shown.size()) * ROW - (bodyBottom - bodyTop)));
     }
 
     //eases both scrollers toward their goal, by time so it feels the same at any frame rate
@@ -177,9 +210,14 @@ public class QuestScreen extends Screen {
         title(g, mx, my);
         g.fill(search.getX() - 4, top + 3, search.getX() + search.getWidth() + 4, top + 17, search.isFocused() ? 0xFFE8B84A : 0xFF6A4828);
         g.fill(search.getX() - 3, top + 4, search.getX() + search.getWidth() + 3, top + 16, 0xFF1B100A);
-        categories(g, mx, my);
-        list(g, mx, my);
-        detail(g, mx, my);
+        if (finder) {
+            if (book != Guide.book()) refresh();
+            directory(g, mx, my);
+        } else {
+            categories(g, mx, my);
+            list(g, mx, my);
+            detail(g, mx, my);
+        }
         super.extractRenderState(g, mx, my, a);
         if (!tooltipStack.isEmpty()) g.setTooltipForNextFrame(font, tooltipStack, tipX, tipY);
         else if (tooltip != null) g.setTooltipForNextFrame(font, tooltip, tipX, tipY);
@@ -192,6 +230,24 @@ public class QuestScreen extends Screen {
         Component totals = Component.translatable("islet.quests.totals", progress.count(all, Progress.Status.DONE), all.size());
         int x = left + PAD + 2 + font.width(title) + 12;
         int end = search.getX() - 9;
+        if (finder) {
+            shortcut(g, end, mx, my, "←", Component.translatable("islet.quests.title"), () -> minecraft.gui.setScreen(new QuestScreen(parent)));
+            Component count = Component.translatable("islet.quests.searching", npcs.size());
+            if (x + font.width(count) < end - 28) g.text(font, count, x, top + 7, 0xFFB69A70, false);
+            return;
+        }
+        end = shortcut(g, end, mx, my, Component.translatable("islet.quests.npcs").getString(),
+            Component.translatable("islet.quests.npcHint"), () -> minecraft.gui.setScreen(new QuestScreen(parent, query)));
+        if (recommendation != null && recommended(recommendation) && x + 20 < end) {
+            Quest suggestion = recommendation;
+            Component tip = Component.translatable("islet.quests.tip", Words.text(suggestion.name())).append("\n")
+                .append(Words.text(suggestion.steps().get(profile.next(suggestion)).text()));
+            end = shortcut(g, end, mx, my, "★", tip, () -> {
+                setCategory(ALL);
+                select(suggestion.id());
+                detailScroll = detailGoal = 0;
+            });
+        }
         int width = font.width("/quests") + 10;
         if (x + width < end) {
             end -= width;
@@ -204,6 +260,49 @@ public class QuestScreen extends Screen {
             }));
         }
         if (x + font.width(totals) < end - 4) g.text(font, totals, x, top + 7, 0xFFB69A70, false);
+    }
+
+    private int shortcut(GuiGraphicsExtractor g, int end, int mx, int my, String label, Component hint, Runnable action) {
+        int width = font.width(label) + 12;
+        Hit hit = new Hit(end - width, top + 2, width, 16, action);
+        boolean hover = hit.at(mx, my);
+        Parchment.button(g, hit.x(), hit.y(), width, 16, hover, false);
+        g.centeredText(font, label, hit.x() + width / 2, top + 6, Parchment.BRIGHT);
+        if (hover) tip(hint, mx, my);
+        hits.add(hit);
+        return hit.x() - 3;
+    }
+
+    private void directory(GuiGraphicsExtractor g, int mx, int my) {
+        int x = left + PAD, width = w - 2 * PAD;
+        Parchment.paper(g, x, bodyTop, width, bodyBottom - bodyTop);
+        g.enableScissor(x + 2, bodyTop + 2, x + width - 2, bodyBottom - 2);
+        if (npcs.isEmpty()) g.centeredText(font, Component.translatable("islet.quests.noNpc"), x + width / 2, bodyTop + 16, Parchment.FADED);
+        for (int i = 0; i < npcs.size(); i++) {
+            int y = bodyTop + Math.round(i * ROW - listScroll);
+            if (y >= bodyBottom || y + ROW <= bodyTop) continue;
+            Npc npc = npcs.get(i);
+            boolean pinned = npc.equals(Current.located());
+            Hit row = new Hit(x + 3, Math.max(bodyTop + 2, y), width - 6, Math.min(y + ROW, bodyBottom - 2) - Math.max(bodyTop + 2, y), () -> locate(npc));
+            boolean hover = row.at(mx, my);
+            if (hover || i == cursor || pinned) g.fill(x + 3, y + 1, x + width - 3, y + ROW - 1, hover ? 0x50804010 : 0x30D9A441);
+            int start = x + 18, split = x + width / 2;
+            g.text(font, pinned ? "◆" : i == cursor ? "›" : "·", x + 7, y + 8, Parchment.GOLD, false);
+            g.text(font, font.plainSubstrByWidth(npc.name(), split - start - 5), start, y + 3, Parchment.INK, false);
+            g.text(font, font.plainSubstrByWidth(Words.text(Catalog.islandName(npc.island())), split - start - 5), start, y + 13, Parchment.FADED, false);
+            g.text(font, npc.x() + ", " + npc.y() + ", " + npc.z(), split, y + 8, 0xFF2F6080, false);
+            Component action = Component.translatable(pinned ? "islet.quests.unpin" : "islet.quests.pin");
+            g.text(font, action, x + width - 11 - font.width(action), y + 8, Parchment.GOLD, false);
+            if (hover) tip(Component.translatable("islet.quests.npcPin", npc.name()), mx, my);
+            hits.add(row);
+        }
+        g.disableScissor();
+        scrollbar(g, x + width - 5, bodyTop + 3, bodyBottom - bodyTop - 6, listScroll, npcs.size() * ROW);
+    }
+
+    private void locate(Npc npc) {
+        Current.locate(npc);
+        onClose();
     }
 
     private void categories(GuiGraphicsExtractor g, int mx, int my) {
@@ -267,6 +366,7 @@ public class QuestScreen extends Screen {
             float fraction = progress.fraction(quest);
             if (fraction > 0 && fraction < 1) Parchment.bar(g, listX + 8, y + 18, 10, 4, fraction, Parchment.GOLD);
             if (progress.pinned(quest.id())) g.blitSprite(RenderPipelines.GUI_TEXTURED, SMALL, listX + listW - 14, y + 3, 9, 9);
+            else if (recommended(quest)) g.text(font, "★", listX + listW - 14, y + 3, Parchment.GOLD, false);
             if (hover) tip(Component.literal(Words.text(quest.name())), mx, my);
             String id = quest.id();
             if (hover) hits.add(new Hit(listX, Math.max(y, bodyTop), listW, ROW, () -> select(id)));
@@ -414,7 +514,7 @@ public class QuestScreen extends Screen {
 
     @Override
     public boolean mouseScrolled(double x, double y, double scrollX, double scrollY) {
-        if (x >= listX && x < listX + listW) listGoal -= (float) scrollY * ROW * 1.5f;
+        if (finder || x >= listX && x < listX + listW) listGoal -= (float) scrollY * ROW * 1.5f;
         else if (x >= detailX) detailGoal -= (float) scrollY * 24;
         clampScroll();
         detailGoal = Math.max(0, detailGoal);
@@ -433,6 +533,10 @@ public class QuestScreen extends Screen {
     @Override
     public boolean keyPressed(KeyEvent event) {
         int key = event.key();
+        if (finder && key == InputConstants.KEY_RETURN && !npcs.isEmpty()) {
+            locate(npcs.get(cursor));
+            return true;
+        }
         if (search.isFocused()) {
             if (key == InputConstants.KEY_ESCAPE) search.setFocused(false);
             else if (key == InputConstants.KEY_RETURN || key == InputConstants.KEY_DOWN) search.setFocused(false);
@@ -443,7 +547,7 @@ public class QuestScreen extends Screen {
             move(key == InputConstants.KEY_DOWN ? 1 : -1);
             return true;
         }
-        if (key == InputConstants.KEY_LEFT || key == InputConstants.KEY_RIGHT) {
+        if (!finder && (key == InputConstants.KEY_LEFT || key == InputConstants.KEY_RIGHT)) {
             List<String> ids = new ArrayList<>(List.of(ALL));
             ids.addAll(Catalog.categories());
             int at = Math.floorMod(ids.indexOf(category) + (key == InputConstants.KEY_RIGHT ? 1 : -1), ids.size());
@@ -459,9 +563,11 @@ public class QuestScreen extends Screen {
     }
 
     private void move(int by) {
-        if (shown.isEmpty()) return;
-        int at = Math.clamp(indexOf(selected) + by, 0, shown.size() - 1);
-        select(shown.get(at).id());
+        int size = finder ? npcs.size() : shown.size();
+        if (size == 0) return;
+        int at = Math.clamp((finder ? cursor : indexOf(selected)) + by, 0, size - 1);
+        if (finder) cursor = at;
+        else select(shown.get(at).id());
         float y = at * ROW;
         if (y < listGoal) listGoal = y;
         else if (y + ROW > listGoal + bodyBottom - bodyTop) listGoal = y + ROW - (bodyBottom - bodyTop);

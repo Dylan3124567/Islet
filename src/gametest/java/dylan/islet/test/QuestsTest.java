@@ -198,7 +198,44 @@ public class QuestsTest implements FabricClientGameTest {
             context.runOnClient(mc -> mc.gui.setScreen(new QuestScreen(null)));
             context.waitTicks(10);
             context.takeScreenshot("quest_log_small");
-            context.runOnClient(mc -> mc.gui.setScreen(null));
+            context.runOnClient(mc -> mc.gui.setScreen(new QuestScreen(null, "archer")));
+            context.waitTicks(5);
+            context.takeScreenshot("quest_find_npc");
+            context.getInput().pressKey(InputConstants.KEY_RETURN);
+            context.waitTicks(4);
+            context.runOnClient(mc -> {
+                if (Current.located() == null || !Current.located().name().equals("Jax")) throw new AssertionError("NPC role search");
+                if (!Progress.now().pinned("cobblestone_quota")) throw new AssertionError("lost pin while locating NPC");
+                Current.locate(null);
+                Progress.use(new Progress());
+                Hud.tab(List.of("Area: The End"));
+                sidebar("Objective", "Kill nearby Endermen", "(4/5)");
+            });
+            context.waitTicks(8);
+            context.runOnClient(mc -> {
+                if (!Progress.now().state("lone_adventurer").lastCount.equals("4/5")) throw new AssertionError("lost Endermen quota");
+                Learn.chat("NEW OBJECTIVE\nTalk to Lone Adventurer");
+            });
+            context.waitTicks(3);
+            context.runOnClient(mc -> {
+                var goal = Current.goals().getFirst();
+                if (!goal.target().exact() || goal.target().y() != 101) throw new AssertionError("wrong Lone Adventurer stage");
+                Progress.use(new Progress());
+                Hud.tab(TAB);
+                sidebar("Purse: 10");
+            });
+            context.waitTicks(8);
+            context.takeScreenshot("quest_recommended");
+            context.runOnClient(mc -> {
+                if (!Current.showingTip()) throw new AssertionError("no recommendation");
+                Quests.settings.recommendations = false;
+            });
+            context.waitTicks(3);
+            context.runOnClient(mc -> {
+                if (Current.any()) throw new AssertionError("hidden tip still visible");
+                Quests.settings.recommendations = true;
+                mc.gui.setScreen(null);
+            });
             context.getInput().resizeWindow(1600, 900);
             context.waitTicks(3);
         });

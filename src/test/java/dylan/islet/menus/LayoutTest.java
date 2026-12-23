@@ -172,6 +172,65 @@ public class LayoutTest {
     }
 
     @Test
+    void mountainAndMilestonesKeepTheServerSlots() {
+        List<Cell> tree = fake(6, item(0, "lime_stained_glass_pane", "Tier 5"), item(4, "diamond", "Peak of the Mountain"),
+            item(13, "emerald", "Mining Speed"), item(14, "coal", "Mining Fortune"), item(40, "coal", "Mole"),
+            item(45, "chest", "Loadouts"), item(46, "arrow", "Above"), item(47, "arrow", "Below"),
+            item(48, "arrow", "Go Back"), item(49, "barrier", "Close"), item(50, "book", "Heart of the Mountain"),
+            item(51, "emerald", "Crystals"), item(52, "ruby", "Reset Heart of the Mountain"));
+        List<Cell> milestones = fake(6, item(10, "book", "Bestiary Milestone 1"), item(11, "book", "Bestiary Milestone 2"),
+            item(12, "book", "Bestiary Milestone 3"), item(45, "arrow", "Previous Page"), item(53, "arrow", "Next Page"));
+        for (int width : new int[]{320, 427, 960}) {
+            int height = width == 960 ? 540 : 240;
+            Layout layout = Layouts.pick(tree, "Heart of the Mountain", width, height, true, false);
+            assertNotNull(layout);
+            assertEquals(Place.Frame.NONE, layout.places.get(4).frame);
+            assertEquals(layout.places.get(13).x, layout.places.get(4).x);
+            assertTrue(layout.places.get(14).x > layout.places.get(13).x);
+            assertTrue(layout.places.get(40).y > layout.places.get(13).y);
+            Layout bestiary = Layouts.pick(milestones, "(2/4) Bestiary Milestones", width, height, true, false);
+            assertNotNull(bestiary);
+            assertTrue(bestiary.places.containsKey(45) && bestiary.places.containsKey(53));
+            assertTrue(bestiary.places.get(10).hit.h() >= 37);
+            assertTrue(bestiary.places.get(10).hit.w() >= 145);
+        }
+    }
+
+    @Test
+    void bestiaryTargetsTheHighestClaimableTierOnTheWholeServerPage() {
+        var cells = fake(6, item(48, "arrow", "Go Back"), item(53, "arrow", "Next Page"));
+        for (int i = 0; i < 25; i++) cells.set(i, item(i, "book", "Milestone " + (i + 1)));
+        cells.set(2, new Cell(2, false, "book", "Milestone IX", List.of("Click to claim!")));
+        cells.set(21, new Cell(21, false, "book", "Milestone XIX", List.of("Click to claim your rewards!")));
+        cells.set(22, new Cell(22, false, "book", "Milestone 18", List.of("Click to claim!")));
+        cells.set(23, new Cell(23, false, "book", "Milestone 20", List.of("Locked!", "Click to claim!")));
+        cells.set(24, new Cell(24, false, "book", "Milestone 21", List.of("Already claimed!")));
+        for (int width : new int[]{320, 427, 960}) {
+            var layout = Layouts.pick(cells, "(2/4) Bestiary Milestones", width, 240, true, false);
+            assertEquals(new Claim(cells.get(21), 0, true, true), layout.claim);
+            assertTrue(layout.hidden.contains(21));
+            assertNotNull(layout.claimBox);
+            assertTrue(layout.search == null || !layout.claimBox.touches(layout.search));
+            assertNull(layout.problem(cells));
+        }
+        assertEquals(new Claim(cells.get(2), 0, false, false), Claim.find("Commission Milestones", cells));
+        assertNull(Claim.find("Backpack", List.of(cells.get(2))));
+        assertEquals(new Claim(cells.get(21), 0, false, false), Claim.find("Starlyn Sisters", cells));
+        cells.set(51, new Cell(51, false, "chest", "Rewards", List.of("Right-Click to claim all!")));
+        assertEquals(new Claim(cells.get(51), 1, true, false), Claim.find("Commission Milestones", cells));
+        assertNull(Claim.find("Bestiary Milestones", fake(6)).target());
+    }
+
+    @Test
+    void skillsDisplayBothRanksButNeverInventOneForAMenuLink() {
+        assertEquals("Hunting V (5)", Rank.skill(item(33, "bow", "Hunting V")));
+        assertEquals("Farming XLIX (49)", Rank.skill(item(20, "hoe", "Farming 49")));
+        assertEquals("Runecrafting XXIV (24)", Rank.skill(item(29, "book", "Runecrafting XXIV")));
+        assertEquals("Social (0)", Rank.skill(new Cell(32, false, "book", "Social", List.of("Progress to Level I: 36.4%"))));
+        assertEquals("Dungeoneering", Rank.skill(item(34, "book", "Dungeoneering")));
+    }
+
+    @Test
     void enchantingKeepsTheInputAndInventoryTogether() {
         var cells = fake(6, air(19), item(23, "gray_dye", "Enchant Item"), item(28, "enchanting_table", "Enchanting"),
             item(49, "barrier", "Close"), item(50, "book", "Enchantments"), item(51, "hopper", "Sort"));

@@ -261,6 +261,16 @@ public class InventoryTest implements FabricClientGameTest {
         });
         context.waitTicks(2);
         context.takeScreenshot("buttons");
+        context.runOnClient(mc -> {
+            if (Order.hidden(Commands.find("guide"))) Order.toggle(Commands.find("guide"));
+        });
+        hoverButton(context, "guide");
+        context.getInput().pressMouse(LEFT);
+        context.runOnClient(mc -> {
+            check(mc.gui.screen() instanceof dylan.islet.guide.GuideScreen, "guide did not open locally");
+            mc.gui.screen().onClose();
+            check(mc.gui.screen() instanceof InventoryScreen, "guide did not return to inventory");
+        });
         hoverButton(context, "quests");
         context.getInput().pressMouse(LEFT);
         context.runOnClient(mc -> {
@@ -331,12 +341,22 @@ public class InventoryTest implements FabricClientGameTest {
         context.runOnClient(mc -> {
             check(Commands.sent.equals("/bp 1") && Commands.count == 1, "pressing a saved page sent " + Commands.count + " " + Commands.sent);
             check(!wanted[0].isEmpty(), "the test points at nothing");
+            var storage = (StorageScreen) mc.gui.screen();
+            check(ItemStack.matches(storage.cursorPreview(ItemStack.EMPTY), wanted[0]) && storage.getMenu().getCarried().isEmpty(),
+                "preview must be immediate and leave real slots alone");
+            double mx = mc.mouseHandler.xpos(), my = mc.mouseHandler.ypos();
+            mc.player.connection.handleContainerClose(new net.minecraft.network.protocol.game.ClientboundContainerClosePacket(storage.getMenu().containerId));
+            check(StorageScreen.shown(mc.gui.screen()) == storage, "lost the storage view between packets");
+            check(mc.mouseHandler.xpos() == mx && mc.mouseHandler.ypos() == my, "server close recentered the mouse");
         });
+        context.waitTicks(2);
+        context.takeScreenshot("storage_waiting");
 
         //the page we pressed comes in empty first, what we remember of it stays visible
         context.runOnClient(mc -> {
             Fake.openEmpty(mc, 4, "Medium Backpack (Slot #1)");
         });
+        hover(context, 130, 150);
         context.waitTicks(10);
         context.runOnClient(mc -> check(Saved.current().pages.get("bp1").stream().anyMatch(stack -> ItemStack.matches(stack, wanted[0])), "a delayed menu erased the saved page"));
         context.takeScreenshot("storage_arriving");
@@ -346,7 +366,7 @@ public class InventoryTest implements FabricClientGameTest {
         });
         context.waitTicks(3);
         context.takeScreenshot("storage_arrived");
-        //the second press took the item as soon as it was there
+        //The first press takes the item as soon as it arrives. Repeated presses do not replace it.
         context.runOnClient(mc -> {
             ItemStack carried = mc.player.containerMenu.getCarried();
             check(ItemStack.matches(carried, wanted[0]), "wanted " + wanted[0] + " on the mouse, got " + carried);
@@ -414,6 +434,7 @@ public class InventoryTest implements FabricClientGameTest {
         context.runOnClient(mc -> {
             var screen = mc.gui.screen();
             check(screen.keyPressed(new KeyEvent(InputConstants.KEY_3, 0, 0)), "key 3 wasnt taken by the wardrobe");
+            check(screen.keyPressed(new KeyEvent(InputConstants.KEY_NUMPAD3, 0, 0)), "keypad 3 wasnt taken by the wardrobe");
             check(mc.player.containerMenu.getCarried().isEmpty(), "wardrobe picked up the button");
             mc.player.getInventory().setItem(11, new ItemStack(Items.COAL));
             Fake.open(mc, 4, "(1/3) Armor Sets", Fake.filled(36));
@@ -673,6 +694,8 @@ public class InventoryTest implements FabricClientGameTest {
             click(inv, Frame.bag(0)[0], Frame.bag(0)[1], LEFT);
             check(Pickup.current(inv) != null && mc.player.getInventory().getItem(9).getCount() == 32, "pickup left its slot before destination was known");
             click(inv, Frame.grid(7)[0], Frame.grid(7)[1], RIGHT);
+            mc.player.connection.handleContainerClose(new net.minecraft.network.protocol.game.ClientboundContainerClosePacket(inv.getMenu().containerId));
+            check(mc.gui.screen() == inv && Pickup.current(inv) != null, "crafting lost the selection across a server close");
             Fake.openEmpty(mc, 6, "Craft Item");
             var craft = mc.player.containerMenu;
             check(craft.getCarried().isEmpty(), "pickup ran before the live crafting sync");
@@ -684,7 +707,26 @@ public class InventoryTest implements FabricClientGameTest {
             craft.setCarried(ItemStack.EMPTY);
             mc.gui.setScreen(null);
         });
-        for (String change : List.of("none", "destination", "source")) {
+        context.waitTicks(10);
+        context.runOnClient(mc -> {
+            mc.player.containerMenu = mc.player.inventoryMenu;
+            mc.player.inventoryMenu.setCarried(ItemStack.EMPTY);
+            give(mc);
+            var inv = new InventoryScreen(mc.player);
+            mc.gui.setScreen(inv);
+            dylan.islet.inventory.InventoryLook.place(inv, true);
+            click(inv, Frame.bag(0)[0], Frame.bag(0)[1], LEFT);
+            check(Commands.run(Commands.find("storage")), "selected stack blocked the storage shortcut");
+            mc.player.connection.handleContainerClose(new net.minecraft.network.protocol.game.ClientboundContainerClosePacket(inv.getMenu().containerId));
+            Fake.openEmpty(mc, 6, "Storage");
+            var storage = (StorageScreen) mc.gui.screen();
+            check(Pickup.current(storage) != null && mc.player.containerMenu.getCarried().isEmpty(), "local selection lost entering storage");
+            storage.getMenu().setCarried(new ItemStack(Items.DIAMOND));
+            check(!Commands.run(Commands.find("enderchest")) && storage.getMenu().getCarried().is(Items.DIAMOND), "changed page with a real cursor stack");
+            storage.getMenu().setCarried(ItemStack.EMPTY);
+            mc.gui.setScreen(null);
+        });
+        for (String change : List.of("none", "destination", "source", "during gap", "before fill")) {
             context.waitTicks(10);
             context.runOnClient(mc -> {
                 Profile.set("");
@@ -694,10 +736,14 @@ public class InventoryTest implements FabricClientGameTest {
                 var page = (StorageScreen) mc.gui.screen();
                 var slot = page.getMenu().getSlot(54);
                 click(page, slot.x, slot.y, LEFT);
-                click(page, 9 + 2 * 18, 19 + 13, LEFT);
+                boolean delayed = change.equals("during gap") || change.equals("before fill");
+                click(page, 9 + 2 * 18, delayed ? 19 : 19 + 13, LEFT);
                 mc.player.connection.handleContainerClose(new net.minecraft.network.protocol.game.ClientboundContainerClosePacket(page.getMenu().containerId));
                 check(mc.gui.screen() != null, "storage flashed closed during page change");
+                if (change.equals("during gap")) mc.gui.screen().mouseClicked(new MouseButtonEvent(page.leftPos + 9 + 2 * 18 + 8,
+                    page.topPos + 19 + 13 + 8, new MouseButtonInfo(LEFT, 0)), false);
                 Fake.openEmpty(mc, 4, "Medium Backpack (Slot #1)");
+                if (change.equals("before fill")) click((StorageScreen) mc.gui.screen(), 9 + 2 * 18, 19 + 13, LEFT);
                 var items = backpackItems();
                 if (change.equals("destination")) items[11] = new ItemStack(Items.DIAMOND);
                 if (change.equals("source")) mc.player.getInventory().setItem(9, new ItemStack(Items.COAL, 31));

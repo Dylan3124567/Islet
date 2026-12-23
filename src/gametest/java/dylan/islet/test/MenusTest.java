@@ -56,6 +56,7 @@ public class MenusTest implements FabricClientGameTest {
             ghost(context);
             search(context);
             auctionSearch(context);
+            milestones(context);
             context.runOnClient(mc -> {
                 var editor = new WindowEditor(null);
                 mc.gui.setScreen(editor);
@@ -236,9 +237,44 @@ public class MenusTest implements FabricClientGameTest {
             throw new AssertionError("right click did not clear search");
     }
 
+    private static void milestones(ClientGameTestContext context) {
+        context.runOnClient(mc -> {
+            var items = Fake.filled(54);
+            for (int i = 0; i < 15; i++) items[10 + i % 5 + 9 * (i / 5)] = Fake.named(Items.BOOK,
+                "Bestiary Milestone " + (i + 1), i % 5 == 4 ? "+10,000 Combat XP" : "+1 Health",
+                i < 3 ? "Already claimed!" : i < 6 ? "Click to claim!" : "Progress: " + (95 - i * 6) + "%");
+            items[48] = Fake.named(Items.ARROW, "Go Back");
+            items[49] = Fake.named(Items.BARRIER, "Close");
+            items[53] = Fake.named(Items.ARROW, "Next Page");
+            Fake.open(mc, 6, "(1/5) Bestiary Milestones", items);
+        });
+        context.waitTicks(3);
+        context.takeScreenshot("bestiary_milestones");
+        Button claim = context.computeOnClient(mc -> mc.gui.screen().children().stream()
+            .filter(c -> c instanceof Button b && b.visible && b.active
+                && b.getMessage().getString().equals(Component.translatable("islet.menus.claim.all").getString()))
+            .map(c -> (Button) c).findFirst().orElseThrow());
+        int scale = context.computeOnClient(mc -> (int) mc.getWindow().getGuiScale());
+        context.getInput().setCursorPos((claim.getX() + claim.getWidth() / 2) * scale, (claim.getY() + 8) * scale);
+        context.getInput().pressMouse(InputConstants.MOUSE_BUTTON_LEFT);
+        context.waitTicks(2);
+        context.runOnClient(mc -> {
+            var menu = mc.player.containerMenu;
+            if (claim.active || !menu.getCarried().isEmpty() || !menu.getSlot(19).getItem().is(Items.BOOK))
+                throw new AssertionError("Claim All did not wait for the server with an empty cursor");
+            for (int id : new int[]{13, 14, 19})
+                menu.getSlot(id).set(Fake.named(Items.BOOK, "Bestiary Milestone", "Already claimed!"));
+        });
+        context.waitTicks(2);
+        context.runOnClient(mc -> {
+            if (claim.active) throw new AssertionError("Claim All active without a claimable tier");
+        });
+        context.getInput().setCursorPos(5, 5);
+    }
+
     //Use the real sign editor in the replay world, including the container close before the sign arrives.
     private static SignEditScreen sign(Minecraft mc, String prompt) {
-        mc.player.connection.handleContainerClose(new ClientboundContainerClosePacket(mc.player.containerMenu.containerId));
+        if (mc.gui.screen() instanceof MenuScreen) mc.player.connection.handleContainerClose(new ClientboundContainerClosePacket(mc.player.containerMenu.containerId));
         var sign = new SignBlockEntity(mc.player.blockPosition().above(), Blocks.OAK_SIGN.defaultBlockState());
         sign.setLevel(mc.level);
         List<Component> lines = List.of(Component.empty(), Component.literal("^^^^^^^^^^^^^^^"), Component.literal(prompt), Component.literal("here"));
@@ -261,7 +297,7 @@ public class MenusTest implements FabricClientGameTest {
 
     private static void auctionSearch(ClientGameTestContext context) {
         var input = context.getInput();
-        for (String mode : List.of("typing", "early enter", "ordinary sign")) {
+        for (String mode : List.of("typing", "gap", "early enter", "ordinary sign")) {
             Replay.open(context, "auction_browser");
             var browser = context.computeOnClient(mc -> (MenuScreen) mc.gui.screen());
             int[] at = context.computeOnClient(mc -> {
@@ -275,12 +311,21 @@ public class MenusTest implements FabricClientGameTest {
             });
             input.setCursorPos(at[0], at[1]);
             input.pressMouse(InputConstants.MOUSE_BUTTON_LEFT);
+            if (mode.equals("gap")) {
+                context.runOnClient(mc -> {
+                    double mx = mc.mouseHandler.xpos(), my = mc.mouseHandler.ypos();
+                    mc.player.connection.handleContainerClose(new ClientboundContainerClosePacket(mc.player.containerMenu.containerId));
+                    if (!(mc.gui.screen() instanceof MenuScreen.SearchWait)) throw new AssertionError("auction browser disappeared before sign");
+                    if (mc.mouseHandler.xpos() != mx || mc.mouseHandler.ypos() != my) throw new AssertionError("auction sign recentered the mouse");
+                });
+                context.waitTicks(2);
+            }
             input.typeChars("ender");
             boolean early = mode.equals("early enter");
             boolean ordinary = mode.equals("ordinary sign");
-            if (early) input.pressKey(InputConstants.KEY_RETURN);
+            if (early) input.pressKey(InputConstants.KEY_NUMPADENTER);
             context.waitTicks(3);
-            String prompt = ordinary ? "Enter amount" : "Enter search";
+            String prompt = ordinary ? "Enter amount" : mode.equals("gap") ? "Enter your query" : "Enter search";
             var editor = context.computeOnClient(mc -> {
                 if (!browser.searchBox().getValue().equals("ender") || !browser.getMenu().getCarried().isEmpty()
                     || !browser.getMenu().getSlot(48).getItem().is(Items.OAK_SIGN)) throw new AssertionError("auction search lost input or picked up the sign");
@@ -292,12 +337,13 @@ public class MenusTest implements FabricClientGameTest {
                 if (shared == ordinary) throw new AssertionError("wrong sign binding for " + mode);
                 input.typeChars(ordinary ? "42" : " pearl");
                 context.waitTicks(2);
-                context.takeScreenshot(ordinary ? "auction_ordinary_sign" : "auction_search_typing");
+                context.takeScreenshot(ordinary ? "auction_ordinary_sign" : mode.equals("gap") ? "auction_delayed_sign" : "auction_search_typing");
                 input.pressKey(ordinary ? InputConstants.KEY_ESCAPE : InputConstants.KEY_RETURN);
                 context.waitTicks(1);
             }
             context.runOnClient(mc -> {
                 if (mc.gui.screen() == editor) throw new AssertionError("sign still open after " + mode);
+                if (!ordinary && !(mc.gui.screen() instanceof MenuScreen.SearchWait)) throw new AssertionError("auction browser disappeared after sign");
                 checkSign(editor, ordinary ? "42" : early ? "ender" : "ender pearl", prompt);
             });
         }

@@ -28,6 +28,7 @@ public class InventoryLook {
     //puts the slots and the size where the current look wants them, vanilla when its off
     public static void place(InventoryScreen screen, boolean wanted) {
         boolean active = wanted && active(screen.getMenu());
+        if (!active) Trash.clear(screen);
         var slots = screen.getMenu().slots;
         for (int i = 0; i < 5; i++) {
             slots.get(i).x = active ? OFF : CRAFT[i][0];
@@ -67,20 +68,51 @@ public class InventoryLook {
 
     //items and pictures on top of the slot frames
     public static void slots(InventoryScreen screen, GuiGraphicsExtractor g, int mouseX, int mouseY) {
-        if (active(screen.getMenu())) Frame.gear(g, Minecraft.getInstance().font, screen.leftPos, screen.topPos, mouseX, mouseY, false);
+        if (!active(screen.getMenu())) return;
+        Frame.gear(g, Minecraft.getInstance().font, screen.leftPos, screen.topPos, mouseX, mouseY, false);
+        QuickMoves storage = Commands.opening(screen);
+        if (storage != null) storage.draw(g, screen, false);
+        else Craft.draw(screen, g);
+        Trash.draw(screen, g, Frame.col(4), Frame.row(3));
     }
 
     public static void tooltip(InventoryScreen screen, GuiGraphicsExtractor g, int mouseX, int mouseY) {
         if (!active(screen.getMenu()) || screen.hoveredSlot != null || !screen.getMenu().getCarried().isEmpty() || Pickup.current(screen) != null) return;
         var spot = Frame.at(screen.leftPos, screen.topPos, mouseX, mouseY, false);
-        if (spot != null) Frame.tooltip(g, Minecraft.getInstance().font, spot, mouseX, mouseY);
+        if (spot != null && spot.kind().equals("trash")) Trash.tooltip(screen, g, mouseX, mouseY);
+        else if (spot != null) Frame.tooltip(g, Minecraft.getInstance().font, spot, mouseX, mouseY);
     }
 
     //a press on the grid, the equipment or the pet
     public static boolean click(InventoryScreen screen, MouseButtonEvent event) {
         if (!active(screen.getMenu())) return false;
+        if (dylan.islet.menus.AccessoryBag.open(screen, event)) return true;
+        if (QuickMoves.shift(event) && !event.hasControlDown()) {
+            Slot slot = QuickMoves.playerSlot(screen, event);
+            var player = Minecraft.getInstance().player;
+            if (slot != null && player != null && !player.isSpectator()) {
+                QuickMoves storage = Commands.opening(screen);
+                if (storage != null) {
+                    storage.deposit(slot);
+                    return true;
+                }
+                var gear = slot.getItem().get(net.minecraft.core.component.DataComponents.EQUIPPABLE);
+                if (gear == null || !player.getItemBySlot(gear.slot()).isEmpty()) {
+                    Craft.shift(screen, slot);
+                    return true;
+                }
+            }
+        }
         var spot = Frame.at(screen.leftPos, screen.topPos, event.x(), event.y(), false);
-        if (spot == null) return false;
+        if (spot == null) {
+            Craft.cancel();
+            return false;
+        }
+        if (spot.kind().equals("trash")) {
+            Craft.cancel();
+            Trash.click(screen, event);
+            return true;
+        }
         boolean left = event.button() == InputConstants.MOUSE_BUTTON_LEFT;
         if (spot.kind().equals("craft") && spot.index() >= 0 && (left || event.button() == InputConstants.MOUSE_BUTTON_RIGHT)) {
             Craft.open(screen, spot.index(), left ? 0 : 1);

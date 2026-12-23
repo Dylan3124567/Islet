@@ -86,6 +86,11 @@ public class Book {
         if (found == null && (!key.numbers().isEmpty() || !key.icons().isEmpty())) found = plain.get(text.plain());
         //the icon in front of a place is missing in some of the english lines
         if (found == null && !key.plain().startsWith("*")) found = plain.get(key.plain().replace("* ", ""));
+        // The server also sends bullet descriptions without their leading icon.
+        if (found == null && key.plain().contains(" ")) {
+            String bullet = plain.get("* " + key.plain());
+            if (bullet != null && bullet.startsWith("* ")) found = bullet.substring(2);
+        }
         return found == null ? null : fill(found, key, false);
     }
 

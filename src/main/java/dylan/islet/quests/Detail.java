@@ -41,7 +41,7 @@ class Detail {
         int next = progress.next(quest);
         if (next >= 0) {
             Quest.Step stop = quest.steps().get(next);
-            String heading = progress.pinned(quest.id()) ? "islet.quests.pinned" : "islet.quests.next";
+            String heading = progress.pinned(quest.id()) ? "islet.quests.pinned" : screen.recommended(quest) ? "islet.quests.recommended" : "islet.quests.next";
             y = header(screen, g, heading, x, y, w);
             y = paragraph(screen, g, Words.text(stop.text()), x, y, w, Parchment.INK);
             if (state != null && state.objective == next && !state.lastCount.isEmpty())
@@ -50,8 +50,8 @@ class Detail {
             if (target != null) {
                 String place = Words.text(target.name()) + "  " + target.x() + ", " + target.y() + ", " + target.z();
                 y = paragraph(screen, g, place, x, y, w, 0xFF2F6080);
-            } else if (stop.island() != null) {
-                y = paragraph(screen, g, Words.text(Catalog.islandName(stop.island())), x, y, w, 0xFF2F6080);
+            } else {
+                y = paragraph(screen, g, Words.text(quest.location(next)), x, y, w, 0xFF2F6080);
             }
             y += 5;
         }

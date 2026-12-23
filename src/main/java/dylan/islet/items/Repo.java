@@ -16,7 +16,9 @@ import java.nio.file.Path;
 import java.nio.file.StandardCopyOption;
 import java.time.Duration;
 import java.util.HashMap;
+import java.util.HashSet;
 import java.util.Map;
+import java.util.Set;
 import java.util.TreeMap;
 import java.util.zip.ZipEntry;
 import java.util.zip.ZipFile;
@@ -70,6 +72,21 @@ public class Repo implements AutoCloseable {
 
     public JsonObject constant(String name) throws IOException {
         return constants.containsKey(name) ? json(constants.get(name)) : new JsonObject();
+    }
+
+    public Set<String> bazaar() throws IOException {
+        Set<String> ids = new HashSet<>();
+        //NEU lists stock aliases only. The bundled IDs that match directly are from
+        //https://api.hypixel.net/v2/skyblock/bazaar (2026-12-22 UTC), without orders or prices.
+        try (var in = new InputStreamReader(Repo.class.getResourceAsStream("/assets/islet/skyblock/bazaar.json"), StandardCharsets.UTF_8)) {
+            for (var id : JsonParser.parseReader(in).getAsJsonArray()) if (items.containsKey(id.getAsString())) ids.add(id.getAsString());
+        }
+        ZipEntry entry = constants.get("bazaarstocks");
+        if (entry == null) return ids;
+        try (var in = new InputStreamReader(zip.getInputStream(entry), StandardCharsets.UTF_8)) {
+            for (var stock : JsonParser.parseReader(in).getAsJsonArray()) ids.add(stock.getAsJsonObject().get("id").getAsString());
+        }
+        return ids;
     }
 
     //null when the item has no overlay

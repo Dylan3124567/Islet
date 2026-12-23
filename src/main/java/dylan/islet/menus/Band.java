@@ -56,7 +56,7 @@ public class Band implements Block {
     }
 
     void controls(boolean main, boolean searchable) {
-        int right = rect.x() + width - valueWidth() - 5;
+        int right = out.claimControl(rect.x() + width - valueWidth() - 5, rect.y() + 4);
         if (main) {
             //Keep the last 23 px of the band clear for the local minigame.
             int w = Math.min(width - 96, Look.width(Look.tr("islet.inventory.button.quests")) + 12);
@@ -70,7 +70,7 @@ public class Band implements Block {
         }
         titleWidth = right - rect.x() - 26;
         out.texts.add(new Rect(rect.x() + 26, rect.y() + 8, Math.min(Look.width(title), titleWidth), 8));
-        if (cell != null && (main || out.search != null))
+        if (cell != null && (main || out.search != null || out.claimBox != null))
             out.places.get(cell.slot()).hit(new Rect(rect.x(), rect.y(), right - rect.x(), HEIGHT));
     }
 

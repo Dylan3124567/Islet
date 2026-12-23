@@ -11,7 +11,7 @@ import net.minecraft.network.chat.Style;
 //so one translation fits every amount and color. what was taken out is kept to put back in
 public record Key(String text, String plain, List<Runs.Run> numbers, List<Runs.Run> icons, List<Style> styles) {
     //roman numbers go up to LXXXIX, like a skill level
-    private static final Pattern NUMBER = Pattern.compile("\\d[\\d,]*(?:\\.\\d+)?|(?<= )(?:(?:XL|L?X{0,3})(?:IX|IV|V?I{1,3}|V)|XL|L?X{1,3}|L)(?=$|[,)/\\]➜.]| ?➜)|(?<= )(?:(?:XL|L?X{0,3})(?:IX|IV|VI{0,3}|II{1,2})|XL|L?X{1,3}|L)(?![\\w'’])");
+    private static final Pattern NUMBER = Pattern.compile("\\d+(?:,\\d+)*(?:\\.\\d+)?|(?<= )(?:(?:XL|L?X{0,3})(?:IX|IV|V?I{1,3}|V)|XL|L?X{1,3}|L)(?=$|[,)/\\]➜.]| ?➜)|(?<= )(?:(?:XL|L?X{0,3})(?:IX|IV|VI{0,3}|II{1,2})|XL|L?X{1,3}|L)(?![\\w'’])");
 
     public static Key of(Runs runs) {
         StringBuilder text = new StringBuilder();
